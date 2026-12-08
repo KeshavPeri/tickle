@@ -526,7 +526,10 @@ async function init(){
   DAILY = await loadJSON("./data/daily.json");
 
   const key = todayKey();
-  const todaysTicker = DAILY[key] || STOCKS[0].ticker;
+  // If the schedule has no entry for today, rotate through the universe by day
+  // number (same rule as scripts/update_daily.mjs) so the puzzle still changes daily.
+  const dayIndex = Math.floor(Date.now() / 86400000);
+  const todaysTicker = DAILY[key] || STOCKS[dayIndex % STOCKS.length].ticker;
   ANSWER = STOCKS.find(s => s.ticker === todaysTicker) || STOCKS[0];
 
   // Answer snapshot (real numbers)
