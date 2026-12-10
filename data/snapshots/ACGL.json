@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T12:59:50.432Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:24.030Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    107.27999877929688,
-    108.12000274658203,
     109.13999938964844,
     109.16999816894531,
     109.23999786376953,
@@ -24,11 +22,11 @@
     104.36000061035156,
     105.36000061035156,
     105.11000061035156,
-    104.79000091552734
+    104.79000091552734,
+    103.63999938964844,
+    103.06999969482422
   ],
   "6m": [
-    87.62000274658203,
-    87.88999938964844,
     88.33999633789062,
     91.19000244140625,
     89.61000061035156,
@@ -158,10 +156,11 @@
     104.36000061035156,
     105.36000061035156,
     105.11000061035156,
-    104.79000091552734
+    104.79000091552734,
+    103.63999938964844,
+    103.06999969482422
   ],
   "1y": [
-    91.91999816894531,
     91.7699966430664,
     93.63999938964844,
     93.91999816894531,
@@ -411,12 +410,20 @@
     104.36000061035156,
     105.36000061035156,
     105.11000061035156,
-    104.79000091552734
+    104.79000091552734,
+    103.63999938964844,
+    103.06999969482422
   ],
-  "lastClose": 104.79000091552734,
-  "oneYearReturn": 14.001308749949578,
+  "lastClose": 103.06999969482422,
+  "oneYearReturn": 12.313395951956345,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Arch Capital Group Ltd. stock underperforms Wednesday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZTRuMmVpU3IyRFJvRWx6Zm1kdE5XWGRZcERyZUQwU2pGSElHaHhndVFZZEduX2Y4TWJqLUVjWkctTFN2b2RRRUxTUENuWnVlSWh1MUdMUkFyZkNIUWhQSjFRcjBGcWEwUGVsLV9NS2tyb3MwODd0dVhiWmdtZ3NRYXY2SU1sSGNFSVBXdkw0c0xzbkNIdXRnLWpURnppOTlBWkR4SjhkM2JJbFNfbmJCb0VmQnp0WUlhcHFGWTRRb0FFck5EeW1wOVhSMFY3TndHMUZyMEFhLUI?oc=5"
+    },
     {
       "headline": "Arch Capital Group (ACGL) Stock Could Be A Bargain As Earnings Matter Most - Webull",
       "source": "Webull",
@@ -424,16 +431,10 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Wbzg0MFBzejBNMlhmRVAxOGtCalpUbzdOMmVzVVlCdW80VWlLcEZ1T0RLakQwZDZrTGdQYldSUFhuWGNEVi1SNFFhdkNZZ2hPZlBxT0o4WmY?oc=5"
     },
     {
-      "headline": "If You Invested $1000 in Arch Capital Group 10 Years Ago, This Is How Much You'd Have Now - Yahoo Finance",
+      "headline": "Arch Capital Group (ACGL) Maintains Margin Strength Despite Softer Top-Line Growth - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-11-12",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0NZdDRfWHc4akVSajNhd2xqMlNDWEFPU0RuNlY1VmtwOHhER3hSbzVINHNGUzBjOW5tdUFkdkxXN1NvRHVpOERhTTFLQTY0UDdqd2dwTnFWLVB4MXdDSU0xQWVOOTV6UXlCVGtxdl84MmVxWU9NOXQtc1JsdzlWZ3Etd3AyWnVEVmJKN2hOVVZ0a0xmeElKMDZ2SkxoZw?oc=5"
-    },
-    {
-      "headline": "Arch Capital Group Ltd. Announces Appointment of Allan Voltz as President and CEO of Arch U.S. Mortgage, Effective January 1, 2027 - marketscreener.com",
-      "source": "marketscreener.com",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWGNpdWZKT2U5ekEtNTRKVlkzSjlYMzFiQ3R0RVVoQkxXQXFEQzBJR0lnOXVTS20yMHlCWWJWb09kRzJHcThyMmVkbmpiN1VmNmtWSUJudTNHR25uVmZ3Z1hxYkU1RU95XzBNQ0ZzMlBVZmJ6MGNrMy1jVGluajkyaUI3UXBzSlNNTVlJNVNQWEM0V1IyV25XcF82OXpLY3ZSN0dlU3V1NTUtQm4xX2NkX2tHU1ZTQkJWRXo5SzhRamE5VGstbmlZcTVLTERQUWF0WjdneERaMWFwOTdXejlQVUpQTm0zUQ?oc=5"
+      "when": "2026-11-24",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdThNQmZQRFVzOGZrbE9Hd0R1SDhXUmdCVUx4dVJxczI5WnViXzhoVXluZ1NTOWd6SzJBbzMxUzd6Nm1WeW81TzYtemVQVk03aElNZnlaejJsODFiSGhoNXJqQnpGVk9tYnQ5WGZvbGJnSXZJeXJJYmpnUEFMUmNQLWpXSUJiRzVxS2dmaXNVdXhVZThyWFpLR0E2X2RVY0k?oc=5"
     }
   ],
   "insight": "Tracking Arch Capital Group (ACGL)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:11.564Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:43.460Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    49.400001525878906,
-    49.90999984741211,
     52,
     52.689998626708984,
     52.36000061035156,
@@ -24,11 +22,11 @@
     51.38999938964844,
     50.189998626708984,
     50.22999954223633,
-    50.459999084472656
+    50.459999084472656,
+    51.11000061035156,
+    50.16999816894531
   ],
   "6m": [
-    54.68000030517578,
-    54.470001220703125,
     55.2400016784668,
     53.75,
     52.97999954223633,
@@ -158,10 +156,11 @@
     51.38999938964844,
     50.189998626708984,
     50.22999954223633,
-    50.459999084472656
+    50.459999084472656,
+    51.11000061035156,
+    50.16999816894531
   ],
   "1y": [
-    58.52000045776367,
     57.25,
     56.06999969482422,
     55.56999969482422,
@@ -411,11 +410,32 @@
     51.38999938964844,
     50.189998626708984,
     50.22999954223633,
-    50.459999084472656
+    50.459999084472656,
+    51.11000061035156,
+    50.16999816894531
   ],
-  "lastClose": 50.459999084472656,
-  "oneYearReturn": -13.773071275192924,
+  "lastClose": 50.16999816894531,
+  "oneYearReturn": -12.366815425423034,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "EQT Corporation (EQT) Stock Price, News, Quote & History - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YUVFRa0h6SGg3Y19Wc1Q2cEdHZEJmS3JMWUh1clJKMVZFY3dMdHF3VTZ6MVBZMDZfdGk0aVZ2MW00SHd6UmJUd09URGE?oc=5"
+    },
+    {
+      "headline": "EQT (NYSE:EQT) - Stock Analysis - Simply Wall St",
+      "source": "Simply Wall St",
+      "when": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MWlJEVGZ4UXJ0MVRGVEp0UXBJM29TbWpDblVMOUZWYURlYndUMXJKMGlhMVg3TF9mYWNxZDB1cGNrZVJZMVZFaWlfaU1FR3QzOXJqSWtORlBGWjRpSlR0Vw?oc=5"
+    },
+    {
+      "headline": "EQT Corporation (NYSE:EQT) Share Price, Forecast & Analysis - Stocks Down Under",
+      "source": "Stocks Down Under",
+      "when": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YcExib1lZOXhZYW5yZXJOOU5SOThMZTFpTi1STmN2RWNZOW1fekFFNWF6eWVCcFNMSlVsSGU0eU1oNWg0NkgycDhUazFJSTZMeWMxdlhPSC1UWEl1ZkVGalBB?oc=5"
+    }
+  ],
   "insight": "Tracking EQT Corporation (EQT)."
 }

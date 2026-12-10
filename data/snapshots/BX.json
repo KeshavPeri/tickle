@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T12:59:58.597Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:31.931Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    119.5,
-    124.05000305175781,
     122.52999877929688,
     122.01000213623047,
     118.54000091552734,
@@ -24,11 +22,11 @@
     124.05000305175781,
     121.87999725341797,
     119.55000305175781,
-    120.2300033569336
+    120.2300033569336,
+    118.93000030517578,
+    113.90499877929688
   ],
   "6m": [
-    114.91000366210938,
-    110.27999877929688,
     118.55000305175781,
     115.3499984741211,
     114.19000244140625,
@@ -158,10 +156,11 @@
     124.05000305175781,
     121.87999725341797,
     119.55000305175781,
-    120.2300033569336
+    120.2300033569336,
+    118.93000030517578,
+    113.90499877929688
   ],
   "1y": [
-    156.02000427246094,
     156.60000610351562,
     154.11000061035156,
     151.17999267578125,
@@ -411,29 +410,31 @@
     124.05000305175781,
     121.87999725341797,
     119.55000305175781,
-    120.2300033569336
+    120.2300033569336,
+    118.93000030517578,
+    113.90499877929688
   ],
-  "lastClose": 120.2300033569336,
-  "oneYearReturn": -22.93936670648113,
+  "lastClose": 113.90499877929688,
+  "oneYearReturn": -27.263732860902014,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Blackstone Inc. stock rises Thursday, outperforms market - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-03",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZl95TTNGb3FaQndxZVhxb2l3TnV6N1YxLWZ5Sk1vY2d6QURRdDIyQ0NfOVJTcnh6aVRkaV9ab0ZWMDEwUXpKYlRxMTRNdEhmWmI3eF90elJnSG01THkyeG5ReVNpbDZNOTduS1BpUFF4M3NJak9hdkd6SWgzNzlwQVplc0hMeHdOUkNXaEJnaWl2bXF3WUhFQTJad1FCVXY1U1A0ZHpodjNmZlpCR3BYbmZ6Z2JaSXFKUVpXd0JNSWN0M29HcE1MRmNKcjM?oc=5"
+      "headline": "Blackstone Inc. (BX) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore",
+      "source": "Yahoo Finance Singapore",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YaklSLTRlV095MEVPS1NnSk1QQ3piUUFNQkVJX2RSWHB0Qm84dHB3MUU5YnZJcTgyTENzUHBRbW9Bb1JUSklmTlQ1YWtob2FGMGpCTEdZQV9WV2E3bUpN?oc=5"
     },
     {
-      "headline": "Blackstone Inc. (BX) Stock Forecasts - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-11-24",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS3QyblRJaHFYcjc2Vnl5aVV2d0gtd2dJbzBaZ3RNOWEyM1F5MDVNdUxSYmMyVEN1MFN5VlFnX21jZF9GZV83ejdvQlJtWU1lU2s4Wk1EZlZWb2lrSlRKZ3pZQzg2a2h0T01hNkR1TUZFeExPLV9ySjFZUGFha0ZZWWhoTnpLYnlwY2c1QTBB?oc=5"
+      "headline": "Blackstone Inc Stock (BX) Moved Down by 3.53% on Dec 10: Facts Behind the Movement - TradingKey",
+      "source": "TradingKey",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdUxSSXlRajhzaUVoa0NycGtJMnV3bHA1QU9pYkVXTEp4MUFKOUZUSTIydFdYdGZNVUFoZEZtbVVyVDZ3ZnlSM0tldXZwOHY3X1N6RjVMal9tc3hKRC1wTmcwTXd3WkJIN1FJWGJsYmRudjNjV085eXpUSENQNW5tTzVmWEg3U0Rr?oc=5"
     },
     {
-      "headline": "Blackstone Inc (NYSE:BX) Tests Well as a Quality Investing Candidate Despite Liquidity and Dividend Risks - ChartMill",
-      "source": "ChartMill",
-      "when": "2026-11-11",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUXNUcHYwRG1Ib2hLNTVubVpLQUhDbFdsTDA0QnV4b0pZTldRVVQwRmxCd3NNQUNFaXNwTzI4eWZpMjJibTFIM1daSkhYdFMtTGd6M19IN1hyZHZnRWdUMVdCcTNiUVVXUG4wcmdmWWRhTlJhbFVnQzlSWDB1LXdMSnVocE9sMmlwZUlWbW12LTJzTzJDQVZPc2hTZ3JNenZFeUV6VE9qeUozR0pJTnpwaDRELXlUUm55ak0zY1FNbWdBVUhscURoRzVlemlkT0ZEWnRQcUV0R21BUnlsdmxGMU5SVzdlS3M?oc=5"
+      "headline": "Blackstone becomes Eckart’s majority owner, while its executive team keeps leading the supplier. - StockTitan",
+      "source": "StockTitan",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdklsTThCbVNXTlJiR050MHlLSlFfQ3hHUFRLM3QzOWZVMFNrWUxxYzMtdWVhcWVPbVJkNDBwLTdxcmY0Z3p4SkFXYTBiMG5TTVNlSDd3RmVlNm05Rk1GRmNaN0VoejAtaHZrWWZROUlLNWJORGgxWU04Mm85ZWFNeE83UV84LTF5eXc2eFhSN3IxSWp1cUdSdDd3RlNCQUV2bXhzaWROOUlvdXlfRXBJWFpocTBjbXNSVVZZ?oc=5"
     }
   ],
   "insight": "Tracking Blackstone Inc. (BX)."

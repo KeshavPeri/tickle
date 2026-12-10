@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:17.345Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:47.754Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    114.37999725341797,
-    111.70999908447266,
     113.12999725341797,
     113.54000091552734,
     112.33000183105469,
@@ -24,11 +22,11 @@
     98.1500015258789,
     100.62000274658203,
     100.47000122070312,
-    100.4000015258789
+    100.4000015258789,
+    102.0999984741211,
+    100.74500274658203
   ],
   "6m": [
-    88.55000305175781,
-    83.9800033569336,
     84.83999633789062,
     84.37999725341797,
     80.69999694824219,
@@ -158,10 +156,11 @@
     98.1500015258789,
     100.62000274658203,
     100.47000122070312,
-    100.4000015258789
+    100.4000015258789,
+    102.0999984741211,
+    100.74500274658203
   ],
   "1y": [
-    126.13999938964844,
     128.3000030517578,
     126.05000305175781,
     124.80000305175781,
@@ -411,11 +410,32 @@
     98.1500015258789,
     100.62000274658203,
     100.47000122070312,
-    100.4000015258789
+    100.4000015258789,
+    102.0999984741211,
+    100.74500274658203
   ],
-  "lastClose": 100.4000015258789,
-  "oneYearReturn": -20.40589661353832,
+  "lastClose": 100.74500274658203,
+  "oneYearReturn": -21.477006741815703,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "GoDaddy executives confident in its AI transition: Wedbush - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3VWS0RHd2c5VkVyY0hxZXJJUmVZcjJNcXloZ1lmTVRvV3FMMV95SFVrTjdtUGNDd3N2N2x5TXVlaW5rUEVYTlNLeTRRbVl4OGNidFNnNGZrV0pqMWpESjhPS1pYNWdVSDBFdWVxR0MyZDZhNWU0VC0wWXl0U0RsUFMyVVVXVkR1RXBPaF9FaUQzQ3dkRXVxTTltZw?oc=5"
+    },
+    {
+      "headline": "GoDaddy Inc (38D.HM) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore",
+      "source": "Yahoo Finance Singapore",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFalZ5Q21VS0JfUllETm9JeXVHRHBoQl9OajZkYWZxeml5TVlOS2xkRWxxLWkzRURGVTh4X2FsclAxQzAtMDVPMmluY0tUWk5SOTNkd0h5d2tWSDBRQU1Ia3RqWFg?oc=5"
+    },
+    {
+      "headline": "GoDaddy prices $2.2B convertible notes to refinance and buy back stock - Dealroom",
+      "source": "Dealroom",
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVhrWkxtbWFjUVdOYkxJWTI4a0xlR0dGaXpPaGQtMC1ETUppbmh0WWE4S2VibEFrd1ZKR3NaekFGYmZmemt0dDNDYXQtdVNGMHo0ckI2UERwRFByYk4tcmFpRVFtYlJKaE54MG83Z001NEFUdkhXMUYwdmREOUowLXpPNFI2dFEzQktwR0tMcVFiNTZiamhxNmEwMzRQeldYWDFXRnl3?oc=5"
+    }
+  ],
   "insight": "Tracking GoDaddy (GDDY)."
 }

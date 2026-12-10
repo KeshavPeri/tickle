@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:44.140Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:32:12.279Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    125.5199966430664,
-    125.66000366210938,
     125.55000305175781,
     125.66999816894531,
     126.19000244140625,
@@ -24,11 +22,11 @@
     126.04000091552734,
     126.76000213623047,
     125.72000122070312,
-    126.30999755859375
+    126.30999755859375,
+    126.22000122070312,
+    123.9000015258789
   ],
   "6m": [
-    113.05999755859375,
-    116.88999938964844,
     117.73999786376953,
     118.87999725341797,
     119.83000183105469,
@@ -158,10 +156,11 @@
     126.04000091552734,
     126.76000213623047,
     125.72000122070312,
-    126.30999755859375
+    126.30999755859375,
+    126.22000122070312,
+    123.9000015258789
   ],
   "1y": [
-    115.05999755859375,
     113.18000030517578,
     115.5199966430664,
     116.69999694824219,
@@ -411,29 +410,31 @@
     126.04000091552734,
     126.76000213623047,
     125.72000122070312,
-    126.30999755859375
+    126.30999755859375,
+    126.22000122070312,
+    123.9000015258789
   ],
-  "lastClose": 126.30999755859375,
-  "oneYearReturn": 9.77750759491455,
+  "lastClose": 123.9000015258789,
+  "oneYearReturn": 9.471639151615104,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Home Depot vs. Walmart: Which Stock Is a Better Buy for 2027? - Yahoo Finance",
+      "headline": "Revisiting Former Stock Picks Walmart, Armstrong World Industries, and Atlanta Braves Holdings - Barron's",
+      "source": "Barron's",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSzYxa0dURXAwTTF0M0R4SVNUbzhCaU1lTmVHVGVJZTFtYlBtNVYtNE9mOTZ6cTZNeUlILTF4UURhZXFlZEpwZ2o2UGk0eVlGS2ZFbklNVFNpUENndDZCZUFMY2tCcUNnREF1OGs3RnMyalpmT3gzcTlzMVRiaTlkV3gwS0NHSzNCek54RUJyQlE1MTFoSXRRdUhkcnRGdw?oc=5"
+    },
+    {
+      "headline": "Walmart (WMT): Advertising and Membership Are Adding to the Retail Moat - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMjJMeWZBZzBaeHZpb2hiaHZOVnpmYTZCcmQ2cDdWblVUbHhxRnoybkNia1Exa0hfYkdSSGltTVZIWmhGV1NnMUhSVVRvWW1aRkVaQi1OX25DU2dXVnJKUXA3aHgtSWU3emZnbkJZTEk0Zm5tci1QQkNqcFdNdkx3Rk5JNlBDTWhwaE1rbjhMOEdKT1hUalow?oc=5"
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOENjX2EwU00yMTlMNVJXQzVQN05fM0tveG92blc0ZF9NVDVuenFud01LRHBXcTBYUGQ4NDZsTjhqZV9iQ0VHV2ozdmlQcnBVYmtILTY3RFJwTS1iaEJmc1VPdll3Z1AtYXJ6WGtqTFNTcnFYRVBUdXVORWxqaEx4R1Vhdm1EQXk5X0tnQUJPS05FV2wyc0JJcWpvMkt3dk9yc21ab0NYWmUtM0w3RXc?oc=5"
     },
     {
-      "headline": "Walmart Inc. Common Stock (WMT) Stock Price and Data - Business Insider",
-      "source": "Business Insider",
-      "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14eVduRGIwRG1wX3NoRkQtclRLcGxCeE4zQVRZdi0tdEpKV1BJY3kyZ1dmSHVBcXZoNGd1WUY0TlFGeGhkZjA2Qkc0X05XbEZBNkt4OGVhM01YbDFEejlOZGRTeG1LTTQ?oc=5"
-    },
-    {
-      "headline": "Blackout Rucking Crew Walks Toys and Canned Food to Lawton Walmart for Share Your Christmas - KSWO 7News",
-      "source": "KSWO 7News",
+      "headline": "Should You Be Worried About Walmart Stock? - Trefis",
+      "source": "Trefis",
       "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUEsxdEVYZ1FsM0FiaWlWV3NJTUZrcExnelRBVHhBX2tzVkJMWEIzVU83TGhhZl84LTFkUzVwVnlhbUhFdWpfdHZUU21PZVFCRlpTUy1pblkxaEd4NkJES1dGY21KUjBpcGdVNUNiZ05ZZno1T0VrMVFLczBqWUtMOWxRYmY3OGYtVHVEZmVVWkNlMEU4em5uaEdDTWphc1hIVE9WOXJSOG5VMUF6aE9QcTBWRdIBxwFBVV95cUxQRVBTNWdjaFZKRlFmQlR3OHdweFV0c0tFckFPcXRObl85SkRKLWtoV3ZHVC00NWoxOG9VNElGeW1yRWp1bTFXYmlhLW4wM3VORElHdTNhaTJUWlRqRXlwa0diT1pVdVVqQkZwWWVvSGlfejNOdUZlOFpxWE55LVlIVjdLRFM2eHRpa1JFN0xHSm8xLXJjeXVOUTNKVjk3RTdVdzFNSEcxSlExMkFvUWFSRW9QQUhfMlJkUjdfTENJVUdXMEJHeTVZ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRmk4S3FBQUdkdUVGTDRURVpDeVc0SDhQRnRhX0t2Z0V3RXNVdFB4d0poWkV5R2hXVEk2bUlWN2s2MG5yN0EwbEgwUmRBd3paS0ZqV3VBNjlJbXdqWm9iNFVBSHp2SWxNY1pVaTFxOEloWEVGcHdQdTI4NkhZR0V6d203YmJwU3R5d3VrdWJrSDdxY3o5bzBVd3M2cFZzRnBoLV9v?oc=5"
     }
   ],
   "insight": "Tracking Walmart (WMT)."

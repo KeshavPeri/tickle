@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:41.184Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:32:09.398Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    108.41000366210938,
-    110.81999969482422,
     110.9000015258789,
     110.69000244140625,
     108.22000122070312,
@@ -24,11 +22,11 @@
     104.54000091552734,
     104.37999725341797,
     102.76000213623047,
-    101.33000183105469
+    101.33000183105469,
+    101.43000030517578,
+    99.06999969482422
   ],
   "6m": [
-    104.30999755859375,
-    104.01000213623047,
     106.95999908447266,
     105.98999786376953,
     105.44999694824219,
@@ -158,10 +156,11 @@
     104.54000091552734,
     104.37999725341797,
     102.76000213623047,
-    101.33000183105469
+    101.33000183105469,
+    101.43000030517578,
+    99.06999969482422
   ],
   "1y": [
-    105.37000274658203,
     103.55999755859375,
     104.95999908447266,
     104.9000015258789,
@@ -411,29 +410,31 @@
     104.54000091552734,
     104.37999725341797,
     102.76000213623047,
-    101.33000183105469
+    101.33000183105469,
+    101.43000030517578,
+    99.06999969482422
   ],
-  "lastClose": 101.33000183105469,
-  "oneYearReturn": -3.834109148923214,
+  "lastClose": 99.06999969482422,
+  "oneYearReturn": -4.335648869853547,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "What T. Rowe Price Shares Fund Close Means For Shareholders - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNEVjUE5zV01YX00wNEZqTE1qSVliaGpzempTOUgxU2lKV09EVDdBZ01EZlk0TkNmd29tMUppcmRGZEZyYmZqNGltSWplV3ZFejBnX0FmbllySmgyYUFRV0U5aEV1VWlFX2tNUkx1ZVJsdFBKaXJRTXFHZ0x5N1JGV1VsVmk0Yk5mNEo4TDBHa1dyTGs?oc=5"
+      "headline": "T. Rowe Price Group, Inc. (TROW) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "source": "Yahoo! Finance Canada",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xUUkwX2dPblZQNXRuRVB6U3FOcmo5VDh2YlNqMW5fSERyWi1DamxtRjk1US02MG0tLXNIUnp4RS0waHRuR0dqTmFnM0dsOS1uc2c?oc=5"
+    },
+    {
+      "headline": "REG - T.Rowe Price Assoc BAWAG Group AG - Form 8.3 - Bawag Group AG - TradingView",
+      "source": "TradingView",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSUthMGJkTGtSd210clBEalZyZEdTbzFDWks4SGNOdmdjeU1yRFFaU1hkNmEtSVFkZ20zMG9NYlB6U3duSXJuZ29WaFNTSVVTRmNEdDZRVXNVLWlhXzFrTV95aVkzSFNBUFd3R2dXdFNvWUJNSF96Yy1fckF4WE9LeDdTWC05LVUxcm4wZmRRUldneDctNmFheWVTV1Z1dzFLM05JMTM5R2pDY0dOZ2RseEZ0dzE2al9pdThVTEpQY2RxVnRZWTV1WXR3bm85UF9WUnZv?oc=5"
     },
     {
       "headline": "T. Rowe Price Group Inc. stock underperforms Monday when compared to competitors - MarketWatch",
       "source": "MarketWatch",
       "when": "2026-12-07",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOHMzLXZVa2xwSzBJNXpZVDRXdkJ0Q1l1aVpIVHMzcW9FSXlqSl9Wem11V29NQk5zLUJYYWdhaW1PVnk4RFU1VjV4YzlUNVNibElvQ2ZBRGF5MFNGTFp3X2xxMjJ6Vy1sZ0s1ajkwVjlrQktuanZLRVZNTUxmOTVZT2RsRWFGZVFQeHRXOWxfM2p4WkhVUVg0Q0hJa1BtVVZETG9YcTBhcEEzT1NWV284SWZRNnA5UVRKU1pRSEtBUHpBNGJuanJ1WWF5U0V4X1Zid0pKZg?oc=5"
-    },
-    {
-      "headline": "An $850,000 Portfolio in T. Rowe Price, ONEOK and Portland General Electric Pays $40,569 a Year in Dividends. Here’s What Happens if One Cuts - TIKR.com",
-      "source": "TIKR.com",
-      "when": "2026-12-06",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYXdsbXY3aXJjVnZONmEwd1BMTGdVSGpGN3RYNm1kcTRZTVhRY1ZUVkVuTzFjalJFeHF6cmFIZlBkcDBMSEJEODRmSTZTTHo3RjQ3dU10akZ3OHlaYXZ1b3JUdWpBT05hUmdLZmhSOVBoMHJFQUd2Z3BPb1hSekl5VUgyX3YzOW54cGJ0WEdOWGc1a01MZHJKcVpDZHR1dmdHOE96WXhITDZycHFSbjRTTTExakktVW90aXRQS05pVldUdkFRVVM4YTBvc2xLUEo3eVotT3BRcE0wWkp2dDNPaVQ2a2pkV2w1WmtrbTVGY3o?oc=5"
     }
   ],
   "insight": "Tracking T. Rowe Price (TROW)."

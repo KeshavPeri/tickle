@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:36.702Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:32:04.727Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    59.2400016784668,
-    60.04999923706055,
     58.779998779296875,
     59.47999954223633,
     58.29999923706055,
@@ -24,11 +22,11 @@
     58.029998779296875,
     57.5099983215332,
     57.84000015258789,
-    57.11000061035156
+    57.11000061035156,
+    56.810001373291016,
+    54.70000076293945
   ],
   "6m": [
-    44.529998779296875,
-    42.61000061035156,
     42.75,
     41.290000915527344,
     41.2599983215332,
@@ -158,10 +156,11 @@
     58.029998779296875,
     57.5099983215332,
     57.84000015258789,
-    57.11000061035156
+    57.11000061035156,
+    56.810001373291016,
+    54.70000076293945
   ],
   "1y": [
-    60.779998779296875,
     61.15999984741211,
     61.689998626708984,
     61.65999984741211,
@@ -411,29 +410,31 @@
     58.029998779296875,
     57.5099983215332,
     57.84000015258789,
-    57.11000061035156
+    57.11000061035156,
+    56.810001373291016,
+    54.70000076293945
   ],
-  "lastClose": 57.11000061035156,
-  "oneYearReturn": -6.0381675594824165,
+  "lastClose": 54.70000076293945,
+  "oneYearReturn": -10.562457653024342,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "PayPal CEO Signals Multi-Year Turnaround As Branded Checkout Growth Tracks Near 1% - Yahoo Finance",
-      "source": "Yahoo Finance",
+      "headline": "PayPal Holdings, Inc. Common Stock (PYPL) Stock Price and Data - Business Insider",
+      "source": "Business Insider",
       "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYm1lWGQwUTV0SHlnVnZLdUhOaXd1OVhxb00tR1RmSzhqNE5KUC16S21mWkd2TmFBREF6dGw4Y29ITlk1WHozT29DVmhxV3djWnQydW1mQk15ejVCeUN0YmFEUTE0UGttaTRRakhYUFJaT2hIcUJ2VUxqOHhhUko0WjRHdEY0NWlSZjJvRW1GQUdvazc4MlJfMFRFd3NLZFBuN1E?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04VnhJMUZNeXdhOHlSbFUtbGtTOTJIdU5wYmdaUnRjNUFyR2g5WlJUNmdtSVdrTzYtZUFwcVFZcVNvdF9qUjdTV0lPQXFsUEJxdXp5VjUydHk2THhRTHFZLTFhUEZQTi1o?oc=5"
     },
     {
-      "headline": "How Cost Cuts And Reinvestment Will Impact PayPal Stock Investors - Simply Wall St",
-      "source": "Simply Wall St",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVGJBQ2J6ZnpZNFF3cVdpRG12UFRxWHdwbXN6eHV1bWhtSW5TX1hLXzVjRkdzTS1rbGJJU1BSQmdycXhfam5LX3ZYSzUzQ1BXMnp4bWY2UGIya0ZDWTlLV0k5NEdVZE16cldFOW1MdWI0NUVUWEg5WU94eFJYQU1MV3Q5TU5ad0N6bG5qYUd4N1UyS21RTE9IUjI2VWsxRllWSTdFMzRvR1JSQXJibWxvMHdrajNvLXhNaWNUVTZxc2RTY3U3bkl0c0hWQW9hZEJWeUp4b3pTOUszQ2NrMmZCR2dn0gHnAUFVX3lxTE1rSWs4UFRZVG9ZNlhLM2xOYmhDMmphSUs5dW53NzYtRGQ4dGRZZUZTTFBFZllIa1V1SHJpOUp2NFBIUV84aXdWWFRYeDZPcGcwc0pQT0E4WE9Kc3dNWHJ4SUc1MTM3UndxSG9pVkhBdWdiLThMc3Jwdm5oa0hhaFNmRnBpY0t1MDRJaE01SU5pbVpha3ZRVW1Ua1VaSnV6eG1ORWNIa1g1U3lOdUFmY0dEd0pjc05icEVhRHBHTUtVSmxkZEtoaXZXUVlxNlBKQ3lZYW4zdGpTWFl4Q1Zlb2U4ZW5lcUZQbw?oc=5"
+      "headline": "PayPal Stock (PYPL) Could Benefit from Higher Margins in 2027 - The Globe and Mail",
+      "source": "The Globe and Mail",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSUg3d01nSmJKY0dDUWNaaHV5Z1YyMlhfcm9wTUVUR2hyZ2VDNjZ5OVk0dnBYcF8wZXRNS1had2NhM2ZHT2RGMnR3TkJfWmVtd3FfUW5DRFNOMTBnZ2xoN2FKZk5DQ1pyRzIyMDRLZW85NUVjVFhlVGFlU05mRy1DLWIyNzFFTUtjWWE4ZVltZjNoeTdJd2huSEpwLWxSS1ZxV0ktUzJucmdxRW1PcGpONlBOQWJEck1yV2U5TUI0UVV6V09iTFhxZjZXMWhJV2NYa0pYcllzcw?oc=5"
     },
     {
-      "headline": "PayPal (PYPL) Stock May Be Undervalued As Executive Reshuffle Unfolds - Webull",
-      "source": "Webull",
-      "when": "2026-12-05",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xb1BKaVdUMXVaT1phRTc0ZW0xZ1dDMVNOOEZ1Vk1pVlFjLVRPRXlEQTgzY0xCcEF0MU5PWENzYjRjd1JnZE1MRUdPdzJ0S0s0VG9UT2h5S2U?oc=5"
+      "headline": "Coinbase, PayPal among crypto firms pledging to publish quantum security roadmaps - CoinDesk",
+      "source": "CoinDesk",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUU5wUmZQMjNDQm9sdXNLaGlCN2ZGc1VINmdzQXZ4MU5HOUxjcHhHQWotSnI4cmxxbzBMcE5vWmtiYkppNW4xUko5eUdwcE1hMXA3cXBjWl9TRm9WdmdaM3ByQWoySkxwVGNFVzBxQkFGTE1FMnp1NENQcWoxX0ttR3hPTTBOWkJ1YmtTdFR6NDRJV3lrU1JfYmRkazc1S1NJWFMwVTZnT1hGTndkQ1hrMXRzUEpFYkZxdW1BUy1kVDVROXc?oc=5"
     }
   ],
   "insight": "Tracking PayPal (PYPL)."

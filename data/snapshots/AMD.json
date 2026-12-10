@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T12:59:52.919Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:26.756Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    449.0400085449219,
-    508.5799865722656,
     515.2100219726562,
     552.9000244140625,
     585.2999877929688,
@@ -24,11 +22,11 @@
     490.42999267578125,
     451.1400146484375,
     428.69000244140625,
-    418.9599914550781
+    418.9599914550781,
+    437.8500061035156,
+    419.7200012207031
   ],
   "6m": [
-    521.5399780273438,
-    542.52001953125,
     523.2000122070312,
     466.3800048828125,
     490.3299865722656,
@@ -158,10 +156,11 @@
     490.42999267578125,
     451.1400146484375,
     428.69000244140625,
-    418.9599914550781
+    418.9599914550781,
+    437.8500061035156,
+    419.7200012207031
   ],
   "1y": [
-    221.6199951171875,
     221.4199981689453,
     221.42999267578125,
     210.77999877929688,
@@ -411,29 +410,31 @@
     490.42999267578125,
     451.1400146484375,
     428.69000244140625,
-    418.9599914550781
+    418.9599914550781,
+    437.8500061035156,
+    419.7200012207031
   ],
-  "lastClose": 418.9599914550781,
-  "oneYearReturn": 89.04431038974701,
+  "lastClose": 419.7200012207031,
+  "oneYearReturn": 89.55830760167076,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "What's Going On With AMD Stock Tuesday? - Benzinga",
-      "source": "Benzinga",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbGxoOS1vbWZ4czZQVkJHR2lfM0o5b1JrZEVmVFNMRTgwQTluQ2pLLXl5alZpaTQyUWduWWRkazZqSGF2MmwyOUt6TDdkc25jbjlBZW5VRl9QNm1nNl9URW4ta1R4NDViVy0zSWhEMUt0OEpvMTExd2F3RVI0dEZwVWxfSTNoTzRKSDdCLVFmZ3RZWkVGc3BpYjJwaEhlQ0FfQzVB?oc=5"
-    },
-    {
-      "headline": "Meta Wants 10% of AMD. That Alone Is a Compelling Reason to Buy the Stock - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSy0wNVpqZENCRDJkMXJ3TC1JS3JQRHpDcldwalNuWXpsalh1NGhBRTR3WDktWU5tQndkVGd0SUVmdk5sY19pZ3B6TC1FR2tyVkpCZkVCNUZ6YXU5NW1IRVdGTXZBT2pmLVVuZ1hOYkdpbklPSXlLaTdLci1aWmZWc1dFelZTNzE5VmZkMkJ6VTR5aGEzR203T0NxcmRxQWpsU2xFazN1UWxjR3FGU2tuLW5NUXVpZw?oc=5"
-    },
-    {
-      "headline": "Advanced Micro Devices (AMD): A Data Center Pivot With Weak Gaming and Client Sales - Yahoo Finance",
+      "headline": "AMD Says AI Chip Demand Is Gated by Supply and Still Expects 80%+ Growth in 2027 - Yahoo Finance",
       "source": "Yahoo Finance",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOU1IdHJGaUVMRGtWLUJnNUs0dlZSYzFjRk9CV0JoZm9INklRM2JEd0FqTFhheWJPcWYycFFRbDdrZXFoTlJfNENjbWd2ZE8wLU1XR08weTJBWmdLNE1KWmphRklvM1NqZUFDejVUQkNpbE82S2NVZk1CTWN6a0tpWlhYeVNac29pOWZhaHZNQzM?oc=5"
+    },
+    {
+      "headline": "Long-Term Signal Flashing For Struggling AMD Stock - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdTE2Y3JoZ3dtZUJtOXZ5bW51Q1NuRWdFeTZBeGc2clUyZHRaTFpQNC04a2RaOFR6Vm5fVnZMcUFPcEszcjNNaXY2MTJKZWlxSDhORjRTZDc2VFYzYWJMTm5heUhRZUpJYmFHaHk0MTJ0VUhHV3NXVWZYVDdXc055YklBQ0duVkFvMm9EdU9MTkh6dDV4SzFtR2lzOXNhYnozSjJR?oc=5"
+    },
+    {
+      "headline": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? - The Motley Fool",
+      "source": "The Motley Fool",
       "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMExuV0ZuUXRXTmtWd1g0T0trZHZ4ZmtCWWg0NDloR2lBRVExRjUxTzFLUmJjZmNVNXkyazRCM0o1a1BBazRnVGIzWHRCYkwxTXlveEJ6cXJaRTFQd0UtUGhNTmhxWUVQeXJOZVQ1RlV4QS1XZDNqaWFsSURzb0RXNm1UQ0c3clZOZWhEVE9pV21QNWwwVkhTaFc3LVg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUo5czNOc2V4UUtHSDd2c2FoSE9kV1d1ZHNUVUVmWHBnYlZWZjRsbF9VNVdkaUY0V0VlMmtzSl9zcHZ3a1VxNDNsM0p0VGZ0QVhJVFdrNlpNWlEwOWRqNjB6enhTRnZoMXNkVS1RMnVTUTFMUFZXWnAtNHNpbGp4cDdBRDNuSkd4NzdVZ3B3cFZMMmlwM3ozNUpiYm55R25VMmo3VHE4ZGtJcVVwMkRN?oc=5"
     }
   ],
   "insight": "Tracking Advanced Micro Devices (AMD)."

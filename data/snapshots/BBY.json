@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T12:59:56.693Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:30.237Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    99.62999725341797,
-    106.27999877929688,
     104.0999984741211,
     105.16000366210938,
     103.41000366210938,
@@ -24,11 +22,11 @@
     104.43000030517578,
     105.61000061035156,
     102.68000030517578,
-    101.75
+    101.75,
+    100.91999816894531,
+    100.37999725341797
   ],
   "6m": [
-    72.77999877929688,
-    71.7300033569336,
     70.98999786376953,
     71.54000091552734,
     74.16999816894531,
@@ -158,10 +156,11 @@
     104.43000030517578,
     105.61000061035156,
     102.68000030517578,
-    101.75
+    101.75,
+    100.91999816894531,
+    100.37999725341797
   ],
   "1y": [
-    73.16999816894531,
     74.12000274658203,
     74.97000122070312,
     73.45999908447266,
@@ -411,29 +410,31 @@
     104.43000030517578,
     105.61000061035156,
     102.68000030517578,
-    101.75
+    101.75,
+    100.91999816894531,
+    100.37999725341797
   ],
-  "lastClose": 101.75,
-  "oneYearReturn": 39.05972741049564,
+  "lastClose": 100.37999725341797,
+  "oneYearReturn": 35.42902527489031,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Best Buy (BBY) Stock Gets Fair Value Boost After Split Analyst Calls - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNem5oQU16MjhleXlIQjJTQUZpRnF0cGNSUVZXUUkweDFMdk1ua1JBcEx6bUxmZVlQanJKX1NCblEzbFBsdkR0cGdyMDNzTXRFODk0YzBBX21BdWFoOXAyRlZPa3IwTlY0QnRpRDR6QTAybUJjMngyalE5OU9aSEZRM0ZfZTNYX3BXY1dya0l6SFBYZw?oc=5"
+    },
+    {
+      "headline": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUo5czNOc2V4UUtHSDd2c2FoSE9kV1d1ZHNUVUVmWHBnYlZWZjRsbF9VNVdkaUY0V0VlMmtzSl9zcHZ3a1VxNDNsM0p0VGZ0QVhJVFdrNlpNWlEwOWRqNjB6enhTRnZoMXNkVS1RMnVTUTFMUFZXWnAtNHNpbGp4cDdBRDNuSkd4NzdVZ3B3cFZMMmlwM3ozNUpiYm55R25VMmo3VHE4ZGtJcVVwMkRN?oc=5"
+    },
     {
       "headline": "Best Buy reports comparable sales growth of 6.1%, highest in five years - CNBC",
       "source": "CNBC",
       "when": "2026-11-24",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsMENfR2tOY1lmMDB4VC1ySEJXR0xDbnozRGZMNUc2VXhIelg2ZlpTRFVkZXRtem1yLU9LY29IUG1Ka0FuSlgzcXBnWm5qZlA1ZmU1RzRsaWZFQVFoSjJ2NFhRZEtMellvdmJHRlZTMTJSZzlq0gF6QVVfeXFMT1NIQVlRWlIwcjhtbS1GbUhNeVo3dXFBSmpieGlGdzJKSWpCdkJLdmhGTXZfV0tWbVVGd2U1aFRKUXVxMU5hVWg0azFSQ0RLS3RINDVjM2tUMlVVeWVJX0trb3BJLUdfOFE3LUV5LWhfcTZnYjIyUFNyaWc?oc=5"
-    },
-    {
-      "headline": "Is Best Buy (BBY) Stock Outpacing Its Retail-Wholesale Peers This Year? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-10-06",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMnNsNGk3ZjFlVmF0T3NOalZvUFZLUnhVeGM0Z3lDZUZQblJXemU4bUg3Y1RLdk5BTEliVTMtU1FMY3N3WVRia2pxbmpzZTBya0h2bmJjTkhiaHRpNUcxN1l4eTNSeDU0RFlBejlHclVqOEU5VXlqN0E4S3NNZHF6NEswVWlKZDZ6YjQtdzhTX0RpVEdvRS12Zg?oc=5"
-    },
-    {
-      "headline": "Best Buy Reports Earnings Tomorrow. Here's What Investors Should Be Watching. - The Motley Fool",
-      "source": "The Motley Fool",
-      "when": "2026-11-23",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWW1FbW9YNVBhYi1RY0Nyd1pUVXVBNTRfbXBaUjM5OHFpZkd3REN4dDRzZWt6Wno1dU1rX0luMnN0WTZhUlI4QXU1eWpnSVlhc1lyOS1BOTNIZkc0ZW1IdG1mcUt0OVRib212NDduRDVENmtsX2lsTUVBcGJYRGVhQUx2LUdOVnMwaU9hRThBa0huYXpsMHQ3NGVucUxqSUk3TnMwc3FNVFZwWk5IXzBPdE9ZUlBlOXdkeEE?oc=5"
     }
   ],
   "insight": "Tracking Best Buy (BBY)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:16.961Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:47.356Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    65.37000274658203,
-    67.0999984741211,
     67.7300033569336,
     67.88999938964844,
     67.8499984741211,
@@ -24,11 +22,11 @@
     68,
     68.43000030517578,
     67.41000366210938,
-    66.2300033569336
+    66.2300033569336,
+    66.91999816894531,
+    64.76000213623047
   ],
   "6m": [
-    60.15999984741211,
-    60.599998474121094,
     61.470001220703125,
     61.279998779296875,
     61.15999984741211,
@@ -158,10 +156,11 @@
     68,
     68.43000030517578,
     67.41000366210938,
-    66.2300033569336
+    66.2300033569336,
+    66.91999816894531,
+    64.76000213623047
   ],
   "1y": [
-    53.66999816894531,
     54.79999923706055,
     55.459999084472656,
     54.93000030517578,
@@ -411,12 +410,20 @@
     68,
     68.43000030517578,
     67.41000366210938,
-    66.2300033569336
+    66.2300033569336,
+    66.91999816894531,
+    64.76000213623047
   ],
-  "lastClose": 66.2300033569336,
-  "oneYearReturn": 23.402283615608148,
+  "lastClose": 64.76000213623047,
+  "oneYearReturn": 18.17518802524745,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Fortive Corp. stock underperforms Tuesday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaEVWN3V1eHZjSFBaUkxWaHo0eGVvQjltOU1aejZsU2x2T0QwMVJEZ1gxMzkwRk0wVVFGLUpKcUg0ZVByQ3pfS1hLNHNKWDJUOWhUSVRRbkhLdHU5YlhtdzBMU2c5d1M3VXp2bF80bEVXbUJrdTRTcHc0NWtTb2syTFc5Ty1maE5ta041UTN4ZlpGTVRCVDhwZ1RDc3lJbUYxb3NkRHpBaHVNc3U4cUNFX3F0aUhLa2lUdTh0cnZYaFhJdndoY21jNw?oc=5"
+    },
     {
       "headline": "Fortive (NYSE:FTV) Shapes a High-Scoring Technical Breakout Setup - ChartMill",
       "source": "ChartMill",
@@ -424,16 +431,10 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWQ4ZG5HSFJ4LVFfRFFIbFNzdzE3NzBwRDludm1WdkNGWXRNM2dvdmZINllLTXR2X0ZfZEFlVGtTaE9LYVB4YVFleVFiR0pRUXh1ckxXY0hsa0l6TFliNkQ0Z1hXbG9yMVUxMWJrLUlnRTB4Y3F2OUkxU2k5eFYtRGRudi1hSDlDMzJrWWtmT1dtVi14SFRDODEzUGxSMFViYUhjd0FxQXE5RGh6VlFKQXB4aw?oc=5"
     },
     {
-      "headline": "Fortive Corp. stock underperforms Tuesday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGlaaUxSZGNqUFFNNUF3WjBiTHd1dDdMc2RtMmxDTEY4anVvRGdyWEVUNlUySjV6VEpyRVZaSkY2NnhrTVhhLUE1OG9qS3RiQXlJaGIwNXNqVTZZUUJhdjlObkpWLWJRX0NlQzF0OFRLenRIcW1XUTAycmhvNWE2QTVmaEtHblQ2MWlkNnQ0VHpGTU02NWVTREs4c1JfNkxSM2dkTzNscGgtb1F0YXZWY2pma2JXLXNCUVdwd05wVVYwODFrb3lfSkliZ3lNeHlEX0Y0YzlzQkFDWDM1dkcwXw?oc=5"
-    },
-    {
-      "headline": "Do Wall Street Analysts Like Fortive Stock? - Yahoo Finance",
+      "headline": "Does Fortive (FTV) Look Fairly Valued As AI Power Needs Grow? - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-11-16",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaVVxeUtvWUtVcWdOaWZ0OFJNbUJySDd2LXBDZ3prUmxzVkU2U2ZzMF9lbU9JcjZRQkd2V3B3QUxuMEtYWWVuejVuRE5Ja1FuQkxoLTkwMV9pc0pLLWNzWnF5UUhOMHd2ZHYtVEFDNzRjZmVWOXRYeEpwS09kaWlJdnRrUlVTU0xwYXFsZWU2cmdMT2NMSlFqYVp0eXcwYVBh?oc=5"
+      "when": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXhGWDQzcHRsYkhOeEQyQ2xoYWQ1ZnVJY3Z6bEoyUnVmNFlOY0luSUJ5OTlaWk9lbkx0bTd5SFkxYjZxWl9SUmdOZDl3RWdCY0xNclpBUnZfSmxuZlUzbkpZOV9OTW9MbHl2WTFFcVE2ZTVjOHNkZnJNUzQ2MVdMYnZuZ0l4bEJRM2lRa3BYcVpQV0g3c29SdA?oc=5"
     }
   ],
   "insight": "Tracking Fortive (FTV)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:12.482Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:44.047Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    87.54000091552734,
-    87.98999786376953,
     88.44000244140625,
     88.33999633789062,
     88.2699966430664,
@@ -24,11 +22,11 @@
     88.26000213623047,
     88.1500015258789,
     87.11000061035156,
-    86.37000274658203
+    86.37000274658203,
+    85.45999908447266,
+    84.80999755859375
   ],
   "6m": [
-    81.3499984741211,
-    81.06999969482422,
     81.88999938964844,
     83.2699966430664,
     81.69000244140625,
@@ -158,10 +156,11 @@
     88.26000213623047,
     88.1500015258789,
     87.11000061035156,
-    86.37000274658203
+    86.37000274658203,
+    85.45999908447266,
+    84.80999755859375
   ],
   "1y": [
-    73.5,
     73.51000213623047,
     73.37000274658203,
     73.80000305175781,
@@ -411,29 +410,31 @@
     88.26000213623047,
     88.1500015258789,
     87.11000061035156,
-    86.37000274658203
+    86.37000274658203,
+    85.45999908447266,
+    84.80999755859375
   ],
-  "lastClose": 86.37000274658203,
-  "oneYearReturn": 17.510207818478953,
+  "lastClose": 84.80999755859375,
+  "oneYearReturn": 15.372051549422979,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Evergy Inc. stock underperforms Monday when compared to competitors - MarketWatch",
+      "headline": "Evergy Inc. stock underperforms Wednesday when compared to competitors - MarketWatch",
       "source": "MarketWatch",
-      "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRzQtQ2VMdnVLeGN6cEJLWkM5UzlYU0gzRHFLN25VSldRUUo0SHpQQkhlQ2hkRWxoMTZjZVpqX0xqSGV5SmxFdjRkZW9Bdi13WnQwX2dOSXZNY3phTDNFMHV6eWdpMjNoRXhJa3ZGODBxaS1sMUNTOGdNUTZfbkczRE1JQzFURFJxNDhQTGFnc3ladUdBYWVWX2d3aUltVjc3eVY4QzZVcExxZF9Ha2NXZUxQQVRycE9leEgxazR3ZzdqNVlzNzhCVlRCY1ZkTGtrdkFfVUo0SzE0VnB1?oc=5"
-    },
-    {
-      "headline": "Alliant Energy Expects Power Demand to Jump 60% by 2031. These 3 Midwest Utilities Stand Out - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ0gwcmdmNG13Y3JVRTNmNW9RbllZQXhWUWVFYkk5YXZaR1BJRXNEUzMzU2FUY2VKUWNVN292U0VnZnZiOFl0ZjRHTnBWUEdmNTdlZkhHRTloNGtYbkdKY0tJYUpmbThvdjdralpJTVdVLVNvZXBhUXg1TEtXTU81OXl6UFo5OUp0dzhlbDU1M1Z6Y01PREMxeDMxM3ZnSEJONm53QlVHY0toZFB1OXhSUWtPb3lMUTdWWkh6d3lKaWFuYW1MbU4wOW5pWE5JalE?oc=5"
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaUpyMklFeUg3R0U4c0xvVEhOaUZLTFlkbjV0bXBEeEZBVGpSdC1RdHhpSHk0blRzU0lzbjVlNUN5QkRXa2w1N2Q0R1piOTJBYUFMWWFqaUs0T043cVdUbHhmYzBuc01UeG9DSGF6T3hjaF9lMFc5ZmotMkR6UHo3ZHA5RzVTN3pTNDAxUVllWUVWNERackhDdW5HWi1WV1RqYjBnVFRyc1ZkN08xa000SkxmaWVLQm9VMXl5T05mQkMybXFqWXQ4VA?oc=5"
     },
     {
       "headline": "Is Evergy, Inc. (EVRG) A Good Stock To Buy Now? - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-06-11",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN2wzeTZOZXF4MjdyaWR5dEh4bWtHSkRyX2ZnckpmcGpYOEZDS0Q1UFhTWHJmemVPWHF1dERvYmtIUExIS2ZWMk9jQ0pTRGE4WWFRMldtMzBKR2NjVnNsMWhzZUZabUZ4T0RLamN2NEliLVVNcFRaZG5MUW1XaVhBLThFWHZXLTZGRHk3NVFKRGp2S2pOQVE?oc=5"
+    },
+    {
+      "headline": "Evergy Inc. stock underperforms Monday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRzQtQ2VMdnVLeGN6cEJLWkM5UzlYU0gzRHFLN25VSldRUUo0SHpQQkhlQ2hkRWxoMTZjZVpqX0xqSGV5SmxFdjRkZW9Bdi13WnQwX2dOSXZNY3phTDNFMHV6eWdpMjNoRXhJa3ZGODBxaS1sMUNTOGdNUTZfbkczRE1JQzFURFJxNDhQTGFnc3ladUdBYWVWX2d3aUltVjc3eVY4QzZVcExxZF9Ha2NXZUxQQVRycE9leEgxazR3ZzdqNVlzNzhCVlRCY1ZkTGtrdkFfVUo0SzE0VnB1?oc=5"
     }
   ],
   "insight": "Tracking Evergy (EVRG)."

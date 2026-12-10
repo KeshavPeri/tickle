@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:21.199Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:49.267Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    97.4000015258789,
-    97.7699966430664,
     101.58999633789062,
     100.2300033569336,
     88.19000244140625,
@@ -24,11 +22,11 @@
     95.58999633789062,
     94.56999969482422,
     93.75,
-    93.29000091552734
+    93.29000091552734,
+    92.43000030517578,
+    86.95999908447266
   ],
   "6m": [
-    74.02999877929688,
-    67.8499984741211,
     67.80999755859375,
     66.31999969482422,
     64.5,
@@ -158,10 +156,11 @@
     95.58999633789062,
     94.56999969482422,
     93.75,
-    93.29000091552734
+    93.29000091552734,
+    92.43000030517578,
+    86.95999908447266
   ],
   "1y": [
-    77.5,
     80.33999633789062,
     81.91999816894531,
     82.05000305175781,
@@ -411,12 +410,20 @@
     95.58999633789062,
     94.56999969482422,
     93.75,
-    93.29000091552734
+    93.29000091552734,
+    92.43000030517578,
+    86.95999908447266
   ],
-  "lastClose": 93.29000091552734,
-  "oneYearReturn": 20.374194729712702,
+  "lastClose": 86.95999908447266,
+  "oneYearReturn": 8.239983878938578,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Global Payments Has a $650 Million Cost-Savings Goal. Will It Be Enough? - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-11-26",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkVmT0Q1anE4MEhFdjRNVmhmOWlweFpQeDZUdDF2NlNuYVh0NkpzRWxHV2RCY0hXMUZFeWF6NUpPS3k5MGlvdVpuYmRkeUVqd21BM2duWWR4UmZQT1FZZnBRRGZBVXpNOEJOSEVKd0J4eUR1MDZPd3VmaEFSM3RkY1dzOXZkMWhDbzVycmF3TnFZUFdlWGthaFE1d2RBa3FvU1lnbERoNWhoZGFfWnVfMEZjX28?oc=5"
+    },
     {
       "headline": "Global Payments (GPN) Stock May Be Undervalued After Its 30% Rise - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -428,12 +435,6 @@
       "source": "Reuters",
       "when": "2026-11-24",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSXNDTlRtNHJfMUNUdUFuQ2xzOXF0MlBuS19YR3JGZ0F6UTRUTU1BTU42WFdVT0FaTzUzUWFjUl9LT3JDOGMzdENrVVV6RUVCMUViQjFTSGNsc19NNTU5amx3VGZsUWtsMTdJU3JzcWFrT0ozUEJMRGZWUHdSZEdRSjNZdGdaaWlDMklRRlJHMVFaUzhrV3VQelc4dEZZbUFHOEhDaFphcjViOEg1NEtrU3M2OVd1Z1N4Z19GMmxScXNpVm51WmhxeDZBbjg?oc=5"
-    },
-    {
-      "headline": "Global Payments Has a $650 Million Cost-Savings Goal. Will It Be Enough? - The Motley Fool",
-      "source": "The Motley Fool",
-      "when": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkVmT0Q1anE4MEhFdjRNVmhmOWlweFpQeDZUdDF2NlNuYVh0NkpzRWxHV2RCY0hXMUZFeWF6NUpPS3k5MGlvdVpuYmRkeUVqd21BM2duWWR4UmZQT1FZZnBRRGZBVXpNOEJOSEVKd0J4eUR1MDZPd3VmaEFSM3RkY1dzOXZkMWhDbzVycmF3TnFZUFdlWGthaFE1d2RBa3FvU1lnbERoNWhoZGFfWnVfMEZjX28?oc=5"
     }
   ],
   "insight": "Tracking Global Payments (GPN)."

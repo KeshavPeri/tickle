@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:31.755Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:32:00.224Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    641.010009765625,
-    646.4500122070312,
     656.8599853515625,
     661.530029296875,
     651.510009765625,
@@ -24,11 +22,11 @@
     656.2100219726562,
     660.719970703125,
     659.5999755859375,
-    665.2000122070312
+    665.2000122070312,
+    662.5599975585938,
+    655.0349731445312
   ],
   "6m": [
-    630.27001953125,
-    613.5800170898438,
     618.8699951171875,
     615.4600219726562,
     602.9400024414062,
@@ -158,10 +156,11 @@
     656.2100219726562,
     660.719970703125,
     659.5999755859375,
-    665.2000122070312
+    665.2000122070312,
+    662.5599975585938,
+    655.0349731445312
   ],
   "1y": [
-    537.219970703125,
     538.1900024414062,
     549.6099853515625,
     551.0900268554688,
@@ -411,12 +410,20 @@
     656.2100219726562,
     660.719970703125,
     659.5999755859375,
-    665.2000122070312
+    665.2000122070312,
+    662.5599975585938,
+    655.0349731445312
   ],
-  "lastClose": 665.2000122070312,
-  "oneYearReturn": 23.822651517664774,
+  "lastClose": 655.0349731445312,
+  "oneYearReturn": 21.71072858527247,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Is MSCI Inc. Stock Outperforming the Dow? - Barchart.com",
+      "source": "Barchart.com",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSXdNb1BIMThtZjVOdjRwTVI4MGxOMkptM1dhS1NhUkd5TTA3QlpyeEhlaE5YdUpRd0ZZVlVhWFR1YkxfRlJEd0c5M0J2dnE3SjIyVVBFSkNwYjJaVmg2bE5MbkVOc290U2ZrVW1wTkFvdlB5U0RNNjF5bkpIaGFuWktjLXBSUTBKLS1R?oc=5"
+    },
     {
       "headline": "MSCI Inc. stock underperforms Thursday when compared to competitors - MarketWatch",
       "source": "MarketWatch",
@@ -428,12 +435,6 @@
       "source": "Seeking Alpha",
       "when": "2026-12-07",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX2p3RUtZeTkzZkQ3NEdad0lxZTdUZ09JSW5IVG1MX2VTLWZMQ0NwcFh6N2F2ajAxdC1LOWRvX0JKWDJYaFhvSlNLZzhMY1gyMW1XYjJ5SjRWZWh4eWJDY1gwY2R6a1p1TmNweWJxMTNMSDhDeVpZSl94TUVtZzZtR3RnSWdHbXJhcGNCNEJxSVFrUGpz?oc=5"
-    },
-    {
-      "headline": "MSCI - MSCI Inc Stock Price and Quote - Finviz",
-      "source": "Finviz",
-      "when": "2026-05-27",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9TT3o0OXJwR1dfbjR0WlZRMll5cGwzWHlpSFdCMl8zQzRidW5HdXdLeU9HV294TWdqRVpFbGZaUWhxcHpjTWc?oc=5"
     }
   ],
   "insight": "Tracking MSCI Inc. (MSCI)."

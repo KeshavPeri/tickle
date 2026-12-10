@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:23.306Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:51.091Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    28.459999084472656,
-    28.25,
     28.420000076293945,
     28.959999084472656,
     28.8799991607666,
@@ -24,11 +22,11 @@
     31.540000915527344,
     31.5,
     31.229999542236328,
-    31.190000534057617
+    31.190000534057617,
+    31.110000610351562,
+    30.165000915527344
   ],
   "6m": [
-    27.290000915527344,
-    26.040000915527344,
     26.299999237060547,
     25.579999923706055,
     25.3799991607666,
@@ -158,10 +156,11 @@
     31.540000915527344,
     31.5,
     31.229999542236328,
-    31.190000534057617
+    31.190000534057617,
+    31.110000610351562,
+    30.165000915527344
   ],
   "1y": [
-    25.3799991607666,
     25.489999771118164,
     25.40999984741211,
     24.739999771118164,
@@ -411,11 +410,32 @@
     31.540000915527344,
     31.5,
     31.229999542236328,
-    31.190000534057617
+    31.190000534057617,
+    31.110000610351562,
+    30.165000915527344
   ],
-  "lastClose": 31.190000534057617,
-  "oneYearReturn": 22.89204714503042,
+  "lastClose": 30.165000915527344,
+  "oneYearReturn": 18.340530350676037,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "HP (HPQ) Stock Could Be 43% Undervalued On Fresh AI Workplace Push - Yahoo Finance Singapore",
+      "source": "Yahoo Finance Singapore",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MY0NRLXBSSzFsUUVyYkxEVHRpMGVRM3BDa21MZ2xVVi11YWFMcUNxTVhmcnM5NzlheHA1WS1WMkphNDhJNEhDNzR5VDNYdG5HUzR6dlhrV0M5SkJ2WXJvTFNxNzVJUm9rUDhxakhzZmJGVUJDY09UMVZR?oc=5"
+    },
+    {
+      "headline": "Why HP Inc. Stock Jumped Nearly 15% Today - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLURBY3htakJEOVR1bWo3bU5rRzgtNlRnR0dMSlBNME9UcGVUaXBuVzNGRlJkMWtxZ0IwUmFYRlF5VF9NSlZ1dkZ6Q3FETXVPYVJteVlEYlpwcTRDR1daUFlHb0pmS1VmZENJc1Rnc3Y0ckZwR3RNSklyeExyb1MtR3Y3UE1xNzc5Zmc?oc=5"
+    },
+    {
+      "headline": "Anthropic, Nvidia, Micron, HP Inc., Dell, Deere, and More Stocks That Explain Today’s Market - Barron's",
+      "source": "Barron's",
+      "when": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iQlFOSngtQlZtTnpMQ0J4MmJsNGRhN3JoX2dqeWQyV2FPMkp4a1Mzd2JZZFc2bFNyZjVmX2FMUTVBQnFQam9VRS15NllJU2hTV2RlLUlFN1l4cEhVVzR0a0YtSEs?oc=5"
+    }
+  ],
   "insight": "Tracking HP Inc. (HPQ)."
 }

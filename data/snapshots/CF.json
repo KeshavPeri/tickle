@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:00.133Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:33.903Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    119.38999938964844,
-    119.27999877929688,
     122.36000061035156,
     123.23999786376953,
     124.91999816894531,
@@ -24,11 +22,11 @@
     120.23999786376953,
     120.30999755859375,
     117.76000213623047,
-    116.58000183105469
+    116.58000183105469,
+    117.16000366210938,
+    115.55000305175781
   ],
   "6m": [
-    113.4800033569336,
-    116.5999984741211,
     117.5199966430664,
     113.48999786376953,
     109.44999694824219,
@@ -158,10 +156,11 @@
     120.23999786376953,
     120.30999755859375,
     117.76000213623047,
-    116.58000183105469
+    116.58000183105469,
+    117.16000366210938,
+    115.55000305175781
   ],
   "1y": [
-    76.69999694824219,
     76.08999633789062,
     78.66000366210938,
     79.19000244140625,
@@ -411,29 +410,31 @@
     120.23999786376953,
     120.30999755859375,
     117.76000213623047,
-    116.58000183105469
+    116.58000183105469,
+    117.16000366210938,
+    115.55000305175781
   ],
-  "lastClose": 116.58000183105469,
-  "oneYearReturn": 51.99479331103999,
+  "lastClose": 115.55000305175781,
+  "oneYearReturn": 51.85965121964035,
   "marketCap": null,
   "topNews": [
     {
       "headline": "CF Industries Holdings Inc. stock outperforms competitors despite losses on the day - MarketWatch",
       "source": "MarketWatch",
       "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQWNrRFdMaXpGMHFjNHdkTjRIMzNvWHpNNFZoN1RmNGwwa3JlNmRKb3V5Q0E2amVKc3B4NFJpVWc4OVRhT1lQRU1aQW1uUWxSZmdxRjRnMUxDOXY2OW9IaU1aWWlDNU9RYmtHckNUNHVIbXlGR25QY0xYWnVwRUo2ejhoZzhFTW1LMDg4Wm5vQnRqalhSV2xYdktBNVZ3RmlGNkpLdGp0eE1tRXpTcGZhNzlhNHJNbWszajAzWmxiQTkzVUpQSGw1cFJrOEY5TU1Sa0ptY0lOX05MMF9UZDBxVXVEUEZYT3J3NnZPYXktbjNTZw?oc=5"
-    },
-    {
-      "headline": "CF Industries Holdings (NYSE:CF) - Stock Analysis - Simply Wall St",
-      "source": "Simply Wall St",
-      "when": "2026-12-06",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VbkpHaDFGSlRSV29iTU85V1NnU21Fc2s4TUdhdEtXUmppVVV5T3JrYVppQ0l6bVFiZkJFNUZwX09iQWdJSUcwS3I4R2RLelg2N2FWNV9NUXdya0N3Z1FxRnFuemJVYzFkWkp5SGgxdnpwTUtRSlpFZjJQSWU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT1Y5TjIyQno4QnQtNXBXQ1dfU1pTOWJZbDZSaE0wRy15Zlhzd0xhallDU1hqcHJEQ21vUVlQaUVIZmdLUzNnT2RRUV8xZUNIaWdOV2NIQWVteG9LODZ6WWVVVGs5NFVTX1hUb3FMZllrVDcxMWZvNFpuVHQwc3dfLTVyY1dfcTB3S05HZElrdjJZeENRMWxhMVdzT19kcHFfRWJ6bmpvZFhvV2ViRXh3NFhiX0Z6cG5pSExzSTItZUJrd3lreXN4Qi04TkNGMGpEbXFtbkZ6RGhxQQ?oc=5"
     },
     {
       "headline": "CF Industries (CF) Stock Still Looks Undervalued on Earnings - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-11-19",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQal9faXJJOEkxX1h5emFpX0stRU5zSHpySDd4R2xhdGc0MXk5VFluVjJCOUMweVpkUk9TS0lBRmxoOVBUN1FKMjV0WnVMWENOaVdxcjRHbnQ0QW9tdk56SGREZjFRZDNYNUh0Y1hjcXF1cnRRRnhsbVc3MmVyVVJLRDlOLTl5bUFpQnhWS2NjYzVNUDh4MmVvQw?oc=5"
+    },
+    {
+      "headline": "CF Industries Holdings, Inc. Announces Executive Appointment - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaEc0ZWxSZVNJRGdBTTVPRURRVm9oR25BN2x1emFnX1p0S2VmVTI0anRUTGZCUzRyZThlbkVhNV9raHpoem5YbkJGNmlQZmxGeW95ZTY3ck5DRlBreFQzNW9TaHZuTzdnb3NIdXM2MmhrQm5kWnZRSlBqWUdBc2NqS29Ea2JWaloyMVMwWkM1VTFtcTRu?oc=5"
     }
   ],
   "insight": "Tracking CF Industries (CF)."

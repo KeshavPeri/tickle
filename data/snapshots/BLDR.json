@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T12:59:57.493Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:31.486Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    62.540000915527344,
-    65.97000122070312,
     62.93000030517578,
     62.34000015258789,
     60.119998931884766,
@@ -24,11 +22,11 @@
     59.939998626708984,
     59.119998931884766,
     56.880001068115234,
-    55.58000183105469
+    55.58000183105469,
+    56.88999938964844,
+    54.11000061035156
   ],
   "6m": [
-    75.37000274658203,
-    74.26000213623047,
     74.9800033569336,
     73.63999938964844,
     73.12000274658203,
@@ -158,10 +156,11 @@
     59.939998626708984,
     59.119998931884766,
     56.880001068115234,
-    55.58000183105469
+    55.58000183105469,
+    56.88999938964844,
+    54.11000061035156
   ],
   "1y": [
-    105.01000213623047,
     109.58000183105469,
     109.87000274658203,
     108.4800033569336,
@@ -411,29 +410,31 @@
     59.939998626708984,
     59.119998931884766,
     56.880001068115234,
-    55.58000183105469
+    55.58000183105469,
+    56.88999938964844,
+    54.11000061035156
   ],
-  "lastClose": 55.58000183105469,
-  "oneYearReturn": -47.07170678946352,
+  "lastClose": 54.11000061035156,
+  "oneYearReturn": -50.620551463600236,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Builders FirstSource, Inc. (BLDR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "source": "Yahoo! Finance Canada",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QZlBwYU0zbWNwaEhhZFpIaUtadTN5cTdTcVRCX25QbnIwSVpLT2k5ZXVNOFpNSy1CLWxzU2szQUNFVGpSdjUwelhFbTZjTFoycFE?oc=5"
+      "headline": "Builders FirstSource Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTVZocVk4azJEUVpyeWhzM1F2M0JHdWhRMGtWdkNQV3FoZ056ZmRFTFREZHBNeTlLclI1Q0lrdFVyMmF1ejJLQzdmRzlCdzhMMERzOTJIcnh2SmY3WXNabXRtdWI1T0NzbXd5OXFGX2NKOVJpcHMyTHZMMEkyNFNVaVZQYzhGZ3E5U2VVNU5IUUd2SDY2YUdkZVczVUpJQk02QkZyZ2ZYSXlsc3RRazJjRkxpVk9vOTNlUk9Db2dyaFdnRDNQQUF1NW1JSTZHMWYwUVozREtmMEdidUpKM0VmNzQ5SVRleHpEQVE?oc=5"
     },
     {
-      "headline": "Builders FirstSource Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNLU91Wks3NnBxSmpXdXJDUUlZb1BnZnJjZ2lKRUU0SDhsWGJTZXJWOGQ3YjFLNk91UUtnTlVXdm5GM3dEdl9TQml3bDRPMkdHUk1WZldTdWxNbTZBaVYxZEhySk16T2drS0NYYW5VaV9sbG5pbDRzSUs4Rkc3WUxZMXRHUXVkdXFNWnhmU2Y0RDVjSE9XcmttNWxLN2Nnb1ByLVdHeDJ4M0swVEJFVkNzMjJJa1ZfWmVOeC1FenQtc1RpV1FtRHhnZnZlTXRQdXIyRFdJWnBzMllpM08zTFh1LXBHaTZJZlZVbGRpVmZ2WlQ?oc=5"
+      "headline": "About Builders FirstSource (Stove Tokenized Stock) - Coinbase",
+      "source": "Coinbase",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaVBmcWN6Vk41WmdZWEgzeGRqV1NadlhubFN1YXYyejRTZHZNT0hkdnpGVDFpWDV6VmUzQWJWdWNSMTVac3RBSHlqSzhhbW04cV9ZMjZlbEdyNDlyNGJJZTRuWnhuWDRyZ2dWdGpaVFhVcVA2a0taUDduUWV4RDZGNnRIQzJfZw?oc=5"
     },
     {
-      "headline": "Builders FirstSource Inc. stock underperforms Friday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSW55RVNCOGdmLTIzOWEwcUxHQTRRckRudXlQUUwzTElOdGlwb1NYV3JSUVdhM3dvNEMwZHN1VmhSNnpyYzJXQTRhSDlNaXJ2ZGp2Y0hzNEx1TTRWbVVFUTJnRl9UYmRtV216Z3c1dl9pUmFMMjlYM09oM0xTdVZ0eDN3cG5BLXQ4UXhReHhDYUF0RHROV1haTk82YWZiNURLRGtqZjZzTzlGbGM4QldBQU5uNXBaNnAzNndNLW85TC0xeExzTEprS1hBdGVtelhBckNkUzBfTQ?oc=5"
+      "headline": "Builders Firstsource Stock Price Forecast. Should You Buy BLDR? - StockInvest.us",
+      "source": "StockInvest.us",
+      "when": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3RkRScHNhY2hPNTNrYm1VRmU0QUF4RnhmUTd1eWRPSkJhWVpJT0l4R091NTVJY3B4TEJCbFZOTnVSbGJqQW1zdg?oc=5"
     }
   ],
   "insight": "Tracking Builders FirstSource (BLDR)."

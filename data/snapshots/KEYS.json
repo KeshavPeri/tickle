@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:27.426Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:55.966Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    272.1300048828125,
-    288.9700012207031,
     291.4599914550781,
     305.6400146484375,
     304.2300109863281,
@@ -24,11 +22,11 @@
     303.0299987792969,
     291.739990234375,
     290.510009765625,
-    295.1700134277344
+    295.1700134277344,
+    300.6700134277344,
+    294.0199890136719
   ],
   "6m": [
-    346.57000732421875,
-    350.4800109863281,
     343.1099853515625,
     329.8299865722656,
     331.6000061035156,
@@ -158,10 +156,11 @@
     303.0299987792969,
     291.739990234375,
     290.510009765625,
-    295.1700134277344
+    295.1700134277344,
+    300.6700134277344,
+    294.0199890136719
   ],
   "1y": [
-    210.4600067138672,
     212.77999877929688,
     214.13999938964844,
     208.80999755859375,
@@ -411,29 +410,31 @@
     303.0299987792969,
     291.739990234375,
     290.510009765625,
-    295.1700134277344
+    295.1700134277344,
+    300.6700134277344,
+    294.0199890136719
   ],
-  "lastClose": 295.1700134277344,
-  "oneYearReturn": 40.24993063363124,
+  "lastClose": 294.0199890136719,
+  "oneYearReturn": 38.18027573100988,
   "marketCap": null,
   "topNews": [
     {
       "headline": "Keysight Technologies Inc. stock outperforms competitors on strong trading day - MarketWatch",
       "source": "MarketWatch",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWTFqTndremE5TEw5YU5tbkxQcGRMZXFTVWkwbFBnRWxMSTVod1A2YloxWndreFYxM0NPUWVHdmY0SGNEYklOd29HdGdPR3VRRzBNSnFveHozNmJFLWxjTjBQbXRvc0dqalR0NjhKMHJtNFpyeWJ2MVBKelJaeTE4T215YWk3alRYcmFKcmFEckJzcXFBWWxKc3hzbXpPTjd2UElkb21oenZpS05VZVVrdExUS1NSX0YxZXlnQWxSdUl1SG5weFlEdzJscXdlVkFUVFhRekRWbmlnREdMY2htYjZLOXhYZG5xSmZV?oc=5"
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZDBDWXZMRnRtSWo5dEtGcm9idkx5c18tTl9VS2szdE84Sl9Bc2t6WklORXNkZTBUTktrWjA2eGQydDhnR0xxY21NS0RoWXBPOTItbmI2Y25pcElVQXJEc1FaSUdjdnlXRTltanc0V0dKU2NvRElMaXRzNTM5bk1MVHJjTnN4c3FMQXgtT29kdGwzVy16bGF5RnY5WkVqbmF0Zjd2NldFMEt6cUhhZFpaYmlPV0NZUkZwaXhhZ3RpUVpSLWlGWmdPc05pampLUmpvZ1VDNWFnMVpIQXJHRXB2bEZ3ZmVjeG9CUHJN?oc=5"
+    },
+    {
+      "headline": "Zacks.com featured highlights include Western Digital, Keysight and Pebblebrook - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR0gyeUpHeFJzU2lFNXNxN1BiblpnemFqV1lfYmZCRWZvemhVd05lWGNNcUNYLWVsdE5YdXFqaEthYUtNR2gzcndrT1NrWTdDdUNpbDlabDNXUWR2ZFQ1NVNqVVRPZGZZUldRYW5BeVhYQ1ZCNDJGRnFDQzVWYXNLcEhlSmFPVEZvN3lxQ3VHVFJxcEEwZVBKeFFfUk54XzY4dEZSTmVzRVU4NzVrRWc?oc=5"
     },
     {
       "headline": "Keysight Technologies (KEYS) Stock Trades Below Fair Value Following Its 114% Run - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-04",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNHRodFFJMnMydEZhT2hiZ2d5Qm1XODVqTXVJRW1TWXd2V0Z0TThWalhkcEs4ZC1tM2YzUVF0elNNZUdFNS1uX212NTdjOGZUNklnRnFnVVcyUHJVVDFxeEF3aU8yVVh3VFRham5sWGxHTDlpcHNiQmFaMFJ2MHk4YWtkeXJZdXlpNWZ2YXMxNUhBOGx3RjlqenpHdVY0Y052cTh2UTJNaw?oc=5"
-    },
-    {
-      "headline": "Keysight Technologies (NYSE:KEYS) Shows Broad-Based High Growth and Improving Fundamentals - ChartMill",
-      "source": "ChartMill",
-      "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd0hISnFPOUI5cWlVYk5qY3ZNTEgzVU5mMndKWG1UdFE4WWJVRGNraDNubVRKUWNHbndZNFFxMTUzZ0haNXBCdWxyZ0ZRRVdqc0lxaVJ6RlFPUWZFejNRemVaYXJ1UlJhdmw1dUJySUhEVldsc0Vqdm5RZ04xOGtzYktVX0lIc1VPcnZsUW9lalZaYU9xSHZlS25jaDh1OGxVSmFrT00yYUF0VHkzY2JxR2hUZ3RjLVB2RFl3QndSUzdYY2d4VEI4OEh4dS1WbDdfazdleVVR?oc=5"
     }
   ],
   "insight": "Tracking Keysight Technologies (KEYS)."

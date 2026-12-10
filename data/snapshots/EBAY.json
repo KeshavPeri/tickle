@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:09.493Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:41.862Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    121.95999908447266,
-    120.97000122070312,
     123.5199966430664,
     122.68000030517578,
     120.13999938964844,
@@ -24,11 +22,11 @@
     107.38999938964844,
     108.01000213623047,
     109.5199966430664,
-    108.1500015258789
+    108.1500015258789,
+    106.58000183105469,
+    102.71499633789062
   ],
   "6m": [
-    108.87999725341797,
-    108.81999969482422,
     109.1500015258789,
     109.3499984741211,
     108.44000244140625,
@@ -158,10 +156,11 @@
     107.38999938964844,
     108.01000213623047,
     109.5199966430664,
-    108.1500015258789
+    108.1500015258789,
+    106.58000183105469,
+    102.71499633789062
   ],
   "1y": [
-    83.88999938964844,
     82.62999725341797,
     84.4000015258789,
     85.36000061035156,
@@ -411,11 +410,32 @@
     107.38999938964844,
     108.01000213623047,
     109.5199966430664,
-    108.1500015258789
+    108.1500015258789,
+    106.58000183105469,
+    102.71499633789062
   ],
-  "lastClose": 108.1500015258789,
-  "oneYearReturn": 28.91882502412322,
+  "lastClose": 102.71499633789062,
+  "oneYearReturn": 24.307152065942788,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "eBay Inc. (EBAY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "source": "Yahoo! Finance Canada",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fZXRTaGZxdHNwM3hHNGFqYjNhVWxiVGxUTEotUjlsdl93emtPLWVJVVNSSElHQ2dWTl8xcFlyZkxodXFmQmZyQzk5NVJnRXFNb3c?oc=5"
+    },
+    {
+      "headline": "eBay Inc. (EBAY) stock price, news, quote and history - Yahoo Finance Singapore",
+      "source": "Yahoo Finance Singapore",
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oZ0ZUVGFLbktCZDhNMElzaHVoZUZWUV8zT0R6cExoSWZXN1BMWEhMM2dzWXV1U2xOVlZGUC00SW9SeTRiQlRocGZnOEJyM2NGbHc?oc=5"
+    },
+    {
+      "headline": "eBay Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ3hQRTZPTlNhZWFObURlSE4tYVFpcjR5MzdQVTBwZXVmX25VLUtsNTUzbzRjS2tlNzNIM0MzUmpaWHQ2YllCNDVidHFPd2JHaEc1YW1YR2F5bWJwNS1uMWdlbmJFa1NTbi1BMkE3d1ZKN1hJUjFtZERnOGJYQ3JvLUFQTkVOTzVVOURVWjVsSzIyclF0WmdRN3Vwdm5aWTdtWW51WllKb0JHWnFLOUpCdG84Nmo4bGZoc3ZMUA?oc=5"
+    }
+  ],
   "insight": "Tracking eBay Inc. (EBAY)."
 }

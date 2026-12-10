@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:32.611Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:32:00.743Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    690,
-    733.1500244140625,
     725.1099853515625,
     811.2999877929688,
     798.4400024414062,
@@ -24,11 +22,11 @@
     761.0999755859375,
     727.0800170898438,
     678.1199951171875,
-    665.1500244140625
+    665.1500244140625,
+    739.0800170898438,
+    742.635009765625
   ],
   "6m": [
-    1064.0999755859375,
-    1079.5699462890625,
     996,
     864.010009765625,
     949.280029296875,
@@ -158,10 +156,11 @@
     761.0999755859375,
     727.0800170898438,
     678.1199951171875,
-    665.1500244140625
+    665.1500244140625,
+    739.0800170898438,
+    742.635009765625
   ],
   "1y": [
-    252.4199981689453,
     263.7099914550781,
     258.4599914550781,
     241.13999938964844,
@@ -411,29 +410,31 @@
     761.0999755859375,
     727.0800170898438,
     678.1199951171875,
-    665.1500244140625
+    665.1500244140625,
+    739.0800170898438,
+    742.635009765625
   ],
-  "lastClose": 665.1500244140625,
-  "oneYearReturn": 163.5092422308299,
+  "lastClose": 742.635009765625,
+  "oneYearReturn": 181.6104940385354,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYW43RDBETHh0X09lTWo5eXNrdXRNd0JKQmZwWXpXM0dPTzFZODRTZTFWcFlyVkpKR3JqSENIRDBfMUt4YUZ1R2RKWERjSmN1LWxjSlZjcVJ4c3RTUXFzSHU3QXQyTHhma2dwNTVkRHF6TG1DU3N2bW9lNVZDWHlnTnY3UW13NndYcUhBS1NUVkhPc2g3LVE0RmRmMUprN0w4d2k1eXZKcmxQMFFXOTMyZVRQd2xlWl9weDllekhWQmdZLU5vUlV6eWZDTGhsQQ?oc=5"
-    },
-    {
-      "headline": "Micron Stock Is Waiting on Buybacks. What Happens When They Come. - Barron's",
-      "source": "Barron's",
-      "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwVkxmdlRDaWtteHlJci1mSmZoWWM0WkNlVWlQVG5yUEpZdzNXQ3g4VUwybEE2aHprVVhRZXBscTk3XzI1TW9BTlVVaElaM1FZMUxEbjFGVHAxRUpTZnFNUWZHZm94cUtwYjdKZFJBM0NLaS1aSUFDWQ?oc=5"
-    },
-    {
-      "headline": "Prediction: Micron Stock Will Do This After Its December Earnings Report - Yahoo Finance",
-      "source": "Yahoo Finance",
+      "headline": "Why Micron Stock Suddenly Popped Today - The Motley Fool",
+      "source": "The Motley Fool",
       "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLWxRLWpHOVp6aW1jZm5VTUFuU0hXMW1vYWlxcEkzYUNBOXFHWnplODhPN18yUHFpT0gxUmNnVV91aUtKLWR1c2QyTi0xZk4xdGdXWWVvYTYzdS0yaVB2LVFIRDBiMjlybFZpdFMtdEg4YjZVSFZGR1ZQd0l2ZzNyM3BTa28xcl9hN1prZFMtMVBTd21pcGVSTHMxYzZJb0ZCNDRXOEQzMTNCUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT19UbmtJXzVFOVV5cllUaVhSQjdSa090ckFyNzZWLU5GdDF4ejU5eGFwWXY3bkx6YzhFbk01R3o1b1pZbzZLOWlGYTlTWW1iUzV6TVBRUnVYeXpwcjRqQjZnNzFxZ25tTmtGX3plLXpHN1k0TVREQmk0c2VIWldxVklZUklLa0Nx?oc=5"
+    },
+    {
+      "headline": "Micron Technology Stock Is Falling Thursday: What's Going On? - Benzinga",
+      "source": "Benzinga",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlpxbzYzb2YtVzFFZVQ2amFyNlZqRXZ5VW5BdVR1WUd4NERMa2ZjSzRIcm11WElqeThkMGJvRHdCTDhxWnJkRlJuX01UQmxCUXphM0NtbHdkSUhFYzNHSWYzd0dPVnA2TUVDaHJLVkVzQnFFRFVicHFwRjhtREZwcW5sb0VoZlBMLWxJc1pWU1Y1OTEwYUhta1FCMXRZTk1XdzE0Rm9YTWlaLThCcnpkS01oSQ?oc=5"
+    },
+    {
+      "headline": "Micron Soars 9% as RBC Sees DRAM Upcycle Running “Another 4-5 Quarters” - TIKR.com",
+      "source": "TIKR.com",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSjdhdy1EY08xZWhGUEdzUENxZUxHblhWNWFORkt1VlBwTXNCOUh3Nzc3cF9GaDNRcVY3dEhJMVVJTEFQWmU5Sk5yMS1kMk5aU2FyOTJkc1lSWmtiYXVSNE9mWnVqSmJBOEYxU1hFbUxXSWpfam5mUWZsSHFDblgwRUYwMU9iYnhLY0pEVXNFWjd3Q2ZEZlFIdE1TSUV2RjdyY3lQOXloVGRfYzczYjZBUnhfVzY3Ul9lY1VEcHBqaWYtaHlmTi14WmRuYnNLaEZT?oc=5"
     }
   ],
   "insight": "Tracking Micron Technology (MU)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:23.139Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:51.098Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    220.0500030517578,
-    229,
     228.22000122070312,
     227.63999938964844,
     223.4499969482422,
@@ -24,11 +22,11 @@
     237.32000732421875,
     232.74000549316406,
     230.25,
-    231.6999969482422
+    231.6999969482422,
+    235.8300018310547,
+    229.6199951171875
   ],
   "6m": [
-    246.70162963867188,
-    234.1478729248047,
     228.25379943847656,
     224.4048309326172,
     222.12899780273438,
@@ -158,10 +156,11 @@
     237.32000732421875,
     232.74000549316406,
     230.25,
-    231.6999969482422
+    231.6999969482422,
+    235.8300018310547,
+    229.6199951171875
   ],
   "1y": [
-    199.44415283203125,
     201.42633056640625,
     203.30361938476562,
     203.10435485839844,
@@ -411,29 +410,31 @@
     237.32000732421875,
     232.74000549316406,
     230.25,
-    231.6999969482422
+    231.6999969482422,
+    235.8300018310547,
+    229.6199951171875
   ],
-  "lastClose": 231.6999969482422,
-  "oneYearReturn": 16.172870278817502,
+  "lastClose": 229.6199951171875,
+  "oneYearReturn": 13.997010456131187,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Caterpillar vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027? - Nasdaq",
+      "headline": "Wall Street Analysts Think Honeywell International (HON) Is a Good Investment: Is It? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRTFjQmE1SXlvdXpaYjBobnR2alctUjF0SWotRFEyeExONHVkSHlEN2NZQWFVc2JCRjBCSFFFdEhiLV9vZFN6WWJPVUd5eXdXZmFGTXh0ZnNFTGpMVFBTbTBjWG81d2tzeVhqRFh1eWlHdFNVMVRQaFJHUDRGQW8xbTJZZE9pSi1DZTRST3hXbktsSnpKQVFHdWJnUlAxQ0J6LXRn?oc=5"
+    },
+    {
+      "headline": "Corning vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027? - Nasdaq",
       "source": "Nasdaq",
-      "when": "2026-12-03",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUDVnNDhLRE1MYkNGMVFsbnpQalRhbVY0dTFPcm14NVc1N2k1bHg2QzYxVWNfektKZ0JGamNVU0lLUkR5UUJsZHhHd2g3OEo5Y013cGVtamN0TXZ4MWw0LUsxdDIyVl9hb29DTERpWHJHMWJ0UEQtRVdpTkxCYlJNa3FyNkVyczU1SURtWXNqMlJ1amg4NXc0ZHpoY2Rfdw?oc=5"
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1lmUlh6LTN0ZW5yd0lfZVRpNWNFaFFMY1lSRUduMnpFemVsekpOR01VUkduR2FvZk5ya0k2Yy1Mc1FnVnBIcUtoR2xIU1VHVEMzNVA1MHpVbTRoT3ZQREZ1ZXFQallBb19Ud1NGcFNFcDB3Um9LdE9jQ3FTR0xKdTZGczRDcUswb3haLTdmbWNzZUxQd0ZnMg?oc=5"
     },
     {
-      "headline": "Honeywell International vs. Vertiv: Which Industrials Stock Is a Better Buy for 2027? - The Motley Fool",
-      "source": "The Motley Fool",
-      "when": "2026-11-17",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMmRTSkIwbC1PVm55WEJGZkttODEzbUIzeGRNNUIxVE5RSmg3X3Vnc0VmdHFvWmtBaVVqX2FENWRwQ19TWV80YkExd2g4UzZITGkwZXJIVjcwa0FQUEpLWkktYkJRU0xCN2hsZGpkYXhHNEpUN1BERXFYMFJ4V0YxNnJRbG9sOXFCWk9JUWpYeFlld25sQlVnaUduVXotdUxkV01zZ2Q4Um5HdTY5ajgxa3dJRFVHbGdsNnNrMngyOWhYN05MWXRlRnUycUVST0U5?oc=5"
-    },
-    {
-      "headline": "Honeywell International Stock: Is HON Outperforming the Industrials Sector? - Webull",
-      "source": "Webull",
-      "when": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iOFBuLXNadnZoZV9PX2lFUm10enA5T3lKcHRwWTF6dzFBVjh1aV9jb1d2QmlHMVNhaXg2NTJMUjRWQU9jUmQzQWx5ZHRkYjVtRl9ONHBrdHg?oc=5"
+      "headline": "Honeywell Aerospace Inc. (HONA) stock price, news, quote and history - Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yMk9FblRIUUxQMWwyVEFjb3kzUlJESVFYSHlzeF9hbjZ3LV9ZQkVhVWQyWlNOd29VTk0yU1ZVU1pLMzhjVmw4SUtpZHMxSUR6VXc?oc=5"
     }
   ],
   "insight": "Tracking Honeywell (HON)."

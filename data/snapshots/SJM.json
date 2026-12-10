@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:38.052Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:32:06.174Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    130.5500030517578,
-    133.25999450683594,
     133.60000610351562,
     133.07000732421875,
     131.7100067138672,
@@ -24,11 +22,11 @@
     132.5800018310547,
     136.16000366210938,
     135.16000366210938,
-    135.36000061035156
+    135.36000061035156,
+    132.44000244140625,
+    130.3800048828125
   ],
   "6m": [
-    100.47000122070312,
-    101.2699966430664,
     101.12000274658203,
     103.54000091552734,
     101.7699966430664,
@@ -158,10 +156,11 @@
     132.5800018310547,
     136.16000366210938,
     135.16000366210938,
-    135.36000061035156
+    135.36000061035156,
+    132.44000244140625,
+    130.3800048828125
   ],
   "1y": [
-    99.4000015258789,
     99.68000030517578,
     100.91000366210938,
     101.56999969482422,
@@ -411,29 +410,31 @@
     132.5800018310547,
     136.16000366210938,
     135.16000366210938,
-    135.36000061035156
+    135.36000061035156,
+    132.44000244140625,
+    130.3800048828125
   ],
-  "lastClose": 135.36000061035156,
-  "oneYearReturn": 36.177060897841564,
+  "lastClose": 130.3800048828125,
+  "oneYearReturn": 30.798559875247765,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "The J. M. Smucker Company Announces Pricing Terms of Cash Tender Offers for its Senior Notes - Yahoo Finance",
-      "source": "Yahoo Finance",
+      "headline": "The J. M. Smucker Company Announces Pricing Terms of Cash Tender Offers for its Senior Notes - Morningstar",
+      "source": "Morningstar",
       "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMFhLM0djem1VaUEwUm43Mm1UQm1ncnNYWGx4bExDTlFKMEIwQ2xrc3RWNDhjMlBRSmNQY2hVcGJSdXlzQloxWDFRUVJDeUJyU1FlbFpDRjUwb2hHUUdfQlQ2MVFmZGxQcU9wYUdfYmhBT2hmemdpdzlLMjcxaW1iaFNwUFlrYmZHUWlOM1l6T2JSUFB1bFJEMXFn?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX3drWnJENVBxX0EwWFhUTXdwVlpGQl9GMWZQcXE4LXVqd1RxVnFYeFVZV0dNMjFHdnMyZnVNWHQ4OVFDQVZvYy1qWW9xb0tjUU1CcFJTb0FDMkV6cU54SVdvVHFaSmFORUdGdk9BN3M5NGljMldncEVXOE5kcU5lTW9NUzROaEg5ZG9qWXBVMDRDWW9TaXdaMmtRYjVPZS1vXzRCdU1kMHQ2MU9HaDNpNTRhS0dkcGVqRkh2WFpFZmRBeV9PeGxQWkZzeE04ekNoaVByXzB1dERRSnZlSjJ4WUNuV2dMUQ?oc=5"
+    },
+    {
+      "headline": "The J. M. Smucker Company Announces Pricing Terms of Cash Tender Offers for Its Senior Notes - www.marketscreener.com",
+      "source": "www.marketscreener.com",
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSFhZWjUxVEc2TkFDOXNYVFdDcDBLRWNoVnFaZVp0NVBFYkdSbVV1QUZMWnpnLVRfd2R1bXpVZDN4LXhER1RPZ19hMmFZWVZzSXRaLVJkZkh3Mi1FTlRmY0gxcmIyWnVpcW5uTlRSbWg3MlRMVTF6ajVwR1JianNtUTdGOFBLNHlxdnFsRmZGWmxSN3AxaUVTcHpObFc0YnZlS25wTUNYeTVxV3Jsc0dKclVueXU0QkNnMVlGUWdud3ZxQjlIMkFQQ2ZXU1dKY1dFVWVVaU96MHc5OTg?oc=5"
     },
     {
       "headline": "Jm Smucker Company (the) Stock Price Forecast. Should You Buy SJM? - StockInvest.us",
       "source": "StockInvest.us",
       "when": "2020-12-01",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiNk1pSWdGU0ZqV3pQTFUyOWZOR2Y4UVloRmttMDVxS3IxQ3RPZFpTcDlMY01DNWhhS3JxOEM1eXVSZEhpdDI0?oc=5"
-    },
-    {
-      "headline": "What Is The Ownership Structure Like For The J. M. Smucker Company (NYSE:SJM)? - Moomoo",
-      "source": "Moomoo",
-      "when": "2022-04-29",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2JLYzktSWxfQmVQSTZnUENjXzFZVlRGWnV1VXp0U2V2b3haZnVPbVF4TGhITHp2XzdxYkFBeEszQnYxMzN6dG5ZZXNNR1YzMEIyd29IQ1JCZUswSmxkeHhaSmk1UW1PTmdPX1BwaEd5bTBNSDU0NDJKNG85U3FrMEJWNUNLcG5HTUhvNDF5QzdmcWQw?oc=5"
     }
   ],
   "insight": "Tracking J.M. Smucker Company (The) (SJM)."

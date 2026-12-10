@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:11.983Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:43.628Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    272.17999267578125,
-    275.5400085449219,
     275.75,
     274,
     271.79998779296875,
@@ -24,11 +22,11 @@
     274.0400085449219,
     276.45001220703125,
     274.3500061035156,
-    274.2699890136719
+    274.2699890136719,
+    269.07000732421875,
+    268.68499755859375
   ],
   "6m": [
-    277.57000732421875,
-    277.7900085449219,
     284.6099853515625,
     285.42999267578125,
     282,
@@ -158,10 +156,11 @@
     274.0400085449219,
     276.45001220703125,
     274.3500061035156,
-    274.2699890136719
+    274.2699890136719,
+    269.07000732421875,
+    268.68499755859375
   ],
   "1y": [
-    252.1999969482422,
     255.2100067138672,
     258.1300048828125,
     257.6199951171875,
@@ -411,29 +410,31 @@
     274.0400085449219,
     276.45001220703125,
     274.3500061035156,
-    274.2699890136719
+    274.2699890136719,
+    269.07000732421875,
+    268.68499755859375
   ],
-  "lastClose": 274.2699890136719,
-  "oneYearReturn": 8.750988236514138,
+  "lastClose": 268.68499755859375,
+  "oneYearReturn": 5.279961792342362,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Essex Property Trust (ESS) Stock Looks Like A Discount To Fair Value - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLWRPU2txbE1pOEpLUjRrX0RhNWczQ0VnVWxwTGdQY0lnMWpKV0RvVEVmTnJNNXFpWEthYVpuZU9aUDgycFJCNFdwaXRNVnRKQ0duQ1pvQ0thQk5NZmRkSVBKRW5MczVlcGtRZl80Nmt2XzRnbXhEMVRCcHM1Q0lpVGpBSFh1OTUwVWZ2cVhxOVduSmpBV2ln?oc=5"
-    },
-    {
-      "headline": "Essex Property Trust Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
+      "headline": "Essex Property Trust Inc. stock underperforms Wednesday when compared to competitors - MarketWatch",
       "source": "MarketWatch",
-      "when": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNmlnS0stS01heElMenNaZVQ2N1VrMzhjMGZiMUdOUlBZeHR2RHE4MmNJelhBcW1tUGtZMjdGdVFHd3BydVpnb3NnNWo1S2JWQTczWEhzendwTGhXcnFMMDVMWDBpU1l1TUNVdUVtb3RpYVNhSVRSajdQdDBvT2xUY0VJRVU4TmVqNld4ZEc3bWxmSXRKblgzNkxrM3UwdkhjVHhVWUR0RU84NWRFaFBhYXRuRlp6aHljYmlfSklKRWNwQVV0alNLdlMtUXIzcUFvWDJNUm5ZNVU?oc=5"
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPU3lLVmRQenh0Q1BJZ2Z0ZDdtQnRxN1pabDRtZlVURWUyNl90djFuMXRWVlNpa0hEc0JURWtRSm16SnBUUnM0eHE5TEdEdHZBa2pYUmFSNllrZHI5bkNtZHo4VGhtUFMzU3pueU5HQ3AxQjd1eXk3VWRmZWdIbXdvQ1hoZXlEcUwxUEZHWndxTDUyOVE1NXk1dHhtbmVoU2pOSG1Sdmc4aFZUeWp5cnQ3ZFplcUJfalpfMWItZWJ3U1hwNEQ0TGJTZWZHWkJKX2hMY3lGUWUzd19BNFk?oc=5"
     },
     {
-      "headline": "Essex Property Trust Declares Quarterly Distributions - marketscreener.com",
-      "source": "marketscreener.com",
+      "headline": "Essex Property Trust Declares Quarterly Distributions - Yahoo Finance",
+      "source": "Yahoo Finance",
       "when": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSU5YWFdvcjFNdjVaNHduYWtYUTRqbTNnTFpCZWNvbW5PbUZqeDBLRnM4djByejJlMDBCeUFYMzFXNXVPZUlWWHNnWGhzMS0wV3luN014cExlLU5mc3hsUW13T3V0SmtRTXQ2a0NjSU8wYnIwZmtSaE9sUV8za0xyTTFieXBkQ1BEZHJ2N3lkbVBLT09sMTV6RVdQOG05d21tVUQ2Tk1KUjZsZw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObXVwQmxUVVUyTjc1MlJBeC1rMkQ0cXk2bm0xS2dMQXZURGNtaElNZTd0bDB4U3d6R1BJTEhfdS1rYW14dXlUb1k5MGZqQWoyU1BaX1ZaaHA0WWw4czRJd1dGSTZDRHRxdFRrNHd5M3VpZHAxdTBkV3J0OUI2OThDNnBnQUc3M09aTWhkN2M1U1BKOTJ2dHRBXzlXSldVdDEtMXZr?oc=5"
+    },
+    {
+      "headline": "Essex Property Trust stock price target cut by Mizuho to $290 on 2027 outlook - Investing.com",
+      "source": "Investing.com",
+      "when": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOGZVanMtM1Q3Y0xvamRFTzhVRkpLM2h1aXhPaVpZMEs5S3VVekRORFUzVXl2TVRJV2pIVUUyaU80ME9hRXdUamZKT3ZUYmhCbzNWNTVXai11TlB0QUxOMnJvQkxTREpKeW1UeHlsZlIyUmh4NHNpMm5OR1hHY19ha2NVYlFxcFFhdkVNRHJ4QVNWY1VhYkVRZlRTSFVNRll3N20zVVJVTWozSmxrWGpOQ1lHYVVObk5WRDE3TFlsTVFMcXNiZ0kyTWFuck10bGxpQ0E?oc=5"
     }
   ],
   "insight": "Tracking Essex Property Trust (ESS)."

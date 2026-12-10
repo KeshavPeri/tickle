@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:14.102Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:45.724Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    327.8900146484375,
-    326.7200012207031,
     325.9800109863281,
     334.8800048828125,
     331.7099914550781,
@@ -24,11 +22,11 @@
     324.19000244140625,
     332.05999755859375,
     327.5199890136719,
-    338.010009765625
+    338.010009765625,
+    330.4599914550781,
+    323.2900085449219
   ],
   "6m": [
-    255.82000732421875,
-    253.44000244140625,
     255.02000427246094,
     255.6199951171875,
     246.3800048828125,
@@ -158,10 +156,11 @@
     324.19000244140625,
     332.05999755859375,
     327.5199890136719,
-    338.010009765625
+    338.010009765625,
+    330.4599914550781,
+    323.2900085449219
   ],
   "1y": [
-    287.55999755859375,
     288.20001220703125,
     291.54998779296875,
     292.4700012207031,
@@ -411,12 +410,20 @@
     324.19000244140625,
     332.05999755859375,
     327.5199890136719,
-    338.010009765625
+    338.010009765625,
+    330.4599914550781,
+    323.2900085449219
   ],
-  "lastClose": 338.010009765625,
-  "oneYearReturn": 17.54416909005275,
+  "lastClose": 323.2900085449219,
+  "oneYearReturn": 12.175570732690804,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Should Record ASV Growth Require Action From FactSet Stock Investors? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT2Y4Vm1MS2hrMlc1SHktWkstTzh4M2RBS2xMalh1dEJPV2VBa0RlMFNFeEJla1hrSWRnZW50V2RYaHBEV1JOakNlaUZTa2ZGSXNjMDlGeEltaUdlemtYVGFXUTR1RDNtcXNnbGEzTTRPT1U4T3E0RWNpTUJ4OV90WlZJRUgwTTZLR1NMMXhIbldrelV3dGliNXBGcGZkQQ?oc=5"
+    },
     {
       "headline": "Here's Why Investors Should Retain FactSet Stock in Their Portfolios - Nasdaq",
       "source": "Nasdaq",
@@ -424,16 +431,10 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeGRiOVVxS2lsdGYzUlVQanA5ZHhRNTNIcWxPX3dxOVZjc1NlRGNUNHBHQzVmeF83d3p1cS1SN0F1X2dYT1pLM2NSNmJkQWtHWktBZlNQbHZ5eWNnZHNzVHFiUnZSRzJ2elIwR2ZXYlZPU2xfQjViZHBEWG1uX1VZZnhKdUJqR1hKd25xcjg4SzNQbmFiUXQwS2pCUVQ?oc=5"
     },
     {
-      "headline": "Here's Why Investors Should Retain FactSet Stock in Their Portfolios - Yahoo Finance Singapore",
-      "source": "Yahoo Finance Singapore",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXRBUmc0TTJUQ0RPTGpjR2RNa2JRdlJBYnd6M0dfdkFEYlhmSkNQZFZsNGFDUGZuSmtoYUVHdGVoMWpuaEh1a0xzeVhOd2JQQlE5MGxYWkx4NDZtN0FSZEt2cWQ1Tk90MVgxTkNfclVTel9qRllLc01xQVB5RDVsaEtCQklBUHRqWXYw?oc=5"
-    },
-    {
-      "headline": "FactSet Research Systems Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "headline": "FactSet Research Systems Inc. stock underperforms Wednesday when compared to competitors - MarketWatch",
       "source": "MarketWatch",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVWFHdFBUVTdYOGlNclpzUkdWU1I1QXhmWXVIZ0VuTVd4dVVLRWJJbE11enB2WHhFVTZrRVcxY3FMVGJUaEVVMURuZ3NaVkUtRFkyYWtJd0YzbGlRandPak93S2pUZmc1bGQ0TElSRnh5SjVUNW0zRW10V2JfYkZKZ09NYUZxeWlTVUpydl9sSkRMV04zQTRVUm9qM1psWEl3UGdSekRTQzlKbW5GTndtamRNYUItQ2JRN2xMMy1hRjR4SEU3MUVVZkowdERlcmhRUHhKTm01bXpWZjEzMmUxUS1MWEk1REszS1RXclFVbw?oc=5"
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZmVjWTZ6a1ZPazNKWlBPQjJQWG1rdDNKTmdMN253eEJRdHFJX0g2WU5pX1oxWk1WcC1oREczcWktLURiMlNGbmRZZFVoN3lkaU1zeVZhMzZNc1pNci1TVVlNSjZkei13VzlOV0MtNVd1WmFYMjVFbVJpZHhvT195T3BpUjFpZkxMaGczUWZVbVBqWkNwT0kxZUx5cWlMeWpnMGQyWnlKRmhlYkNsNlQzUS1JUkExekc4NEtzNFZLNlVPRlpodGFNZVh4V21VUVJnT0hZZG1YMUg5YWloZWw4dQ?oc=5"
     }
   ],
   "insight": "Tracking FactSet (FDS)."

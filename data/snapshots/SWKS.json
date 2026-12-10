@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:39.185Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:32:07.429Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    82.19000244140625,
-    82.83000183105469,
     82.70999908447266,
     87.63999938964844,
     90.02999877929688,
@@ -24,11 +22,11 @@
     81.94000244140625,
     81.69000244140625,
     78.19999694824219,
-    76.05000305175781
+    76.05000305175781,
+    78.31999969482422,
+    75.85320281982422
   ],
   "6m": [
-    79.12000274658203,
-    80.66000366210938,
     79.93000030517578,
     73.56999969482422,
     75.37000274658203,
@@ -158,10 +156,11 @@
     81.94000244140625,
     81.69000244140625,
     78.19999694824219,
-    76.05000305175781
+    76.05000305175781,
+    78.31999969482422,
+    75.85320281982422
   ],
   "1y": [
-    68.54000091552734,
     68.80999755859375,
     68.25,
     66.97000122070312,
@@ -411,29 +410,31 @@
     81.94000244140625,
     81.69000244140625,
     78.19999694824219,
-    76.05000305175781
+    76.05000305175781,
+    78.31999969482422,
+    75.85320281982422
   ],
-  "lastClose": 76.05000305175781,
-  "oneYearReturn": 10.957108310351833,
+  "lastClose": 75.85320281982422,
+  "oneYearReturn": 10.235729561293722,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Skyworks Solutions Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
+      "headline": "Skyworks Solutions Inc. stock outperforms competitors on strong trading day - MarketWatch",
       "source": "MarketWatch",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVEFMR1NPR3FDMnlVNnAyR19FYUkzU1NiaFVmOExUYlAxWmN2cWtXc212cXZ6bkJOTDJNdXJnT18zWUJLU1Y5VV9KRzdLeHVJeFhub2VZdVpvQkFubk5WRjBLV1JHMFExR3FIMkFNRG5oZFhPYmJLMnFyR05yMF8yQVJKclpYU215d0VNRDJNZzdVMFZISTNDazNZVFVVblBvbHQ4ck9kN3R4Q1Znd083X1kzM2g0NGdQWFhZeFhBQW9yWEotLS00QUFmMTRpTVo2NEhnNUdrcEJLTXBNMFhkNG1qVjd1UUVURURYVmtB?oc=5"
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc0Z2UGFabEZuYzItclFxbERGOTNWb3JFOFNVT09Md1Btb3BDVmlTMzV0RThzck95MkNxQ3FwMzE5a2pEQVdMdmtqZnhRbU40WnNGSHNIZGJMUlVtWmZQemhKQ0kzSDhNdjk5VWoxejJVZ2dieUNWd1RkN1A5MGlrcHl5YXlobWFnMUxHWGJwZVFpb3JManRuN0JVWEZHWDN2WVJhRkd4X1BIMWpfR2V6Ti13aGxVOXdsSXh4dlFNeWo3RUVWZmZBeWNBRXkwdW1PM2pwUGg1VXhTaS1TeEFscXBDNzhCQzg?oc=5"
     },
     {
-      "headline": "Is Skyworks Solutions (SWKS) Priced For Perfection On Earnings? - Yahoo Finance",
+      "headline": "Skyworks Solutions (SWKS) Stock Trades Up, Here Is Why - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORUx4VU9rZ1Z2Zzg0ekdZWFpDYWNKSllDNUdMc3RBN0ZRXzU2dTNYVnBRU3FaUm5sa0JGaEQtY3J6TGE1RzZXLVF0dU5KczlUb0dlNjk5bEs1R05OeDZKU01Kb1hvM2pJTzhKN29TRkx3Yks4b05TblVxVUx1ZGtsTmNaSVFaVkJTem1hU0tLanhoa18yQkZRQ0NrVFNZSXVsUDhtX1B6bWpzUQ?oc=5"
+      "when": "2026-09-11",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa1d1Y3UyNnFWWlo0azVsX3p2Sy1zQmRMX2VKcGRWTnVFd0N2S2o1alJWZGFSaHpqUzFOOUNTTE1vdkgyTmZ4a2J3bHhYMHdqY09WVnhKTVA3cFJlc0dwNkxkWFFjZGdjUVowZjhNN1Z2TXNjRnhjSHhweHBDUTlOcWo3bVRzUDFFOGQtVzY2RGxnUEloc0V6RGEyM3RPNUtyX3RZ?oc=5"
     },
     {
-      "headline": "Skyworks Solutions Inc. stock underperforms Monday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOVozb0QwNTRfZGpfMXp5SGY0S1N2SVVtcjVIVkgtTTNkbkFObkhFZXVBZE1FX1pXRF8zcHQ1cUhkSTNZMUN5bmg0UWtmMlNYZEVjeDBfZW5DWDZaOTRINHU3TWNLajBaZDVoZ0l2TndNRVRlSVpseEpSVWw2N3pfOERvQVhxUXpCRmxDVk5oNzBPMmxuMllfUDcwOXV6MFllSzcyX0R4ZEFYdVZDRDR4cldmbm14dVpob3hvYTJFVjVMV0RIaGhETnQ5cFRnSzJLTmtZMQ?oc=5"
+      "headline": "Skyworks Solutions Stock: 9 Straight Green Days, Up 12% - Trefis",
+      "source": "Trefis",
+      "when": "2026-10-24",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlAySEx4QmF4UkN2RW5qeDc4MnA0QzJMZjJXV3lUM2FFTFJCVmNFazA3TGdEYTZCaFVxVXlJN2pNWm9wa0QtSU9LazVMUGRicURJVzN6dDdGb1BELWRYSnpSRmNWQ3dTMmNEQWllenBYOGZCRVJfS0Ita0c2cEwzRFVYbUowMFBMcThqTGUzSDdRUlBOLTI3UkMyRFgtWTBvOU54X0I1dFM4UTFlTzJkNkFURQ?oc=5"
     }
   ],
   "insight": "Tracking Skyworks Solutions (SWKS)."

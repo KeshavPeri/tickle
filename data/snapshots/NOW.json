@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:33.108Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:32:01.490Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    101.97000122070312,
-    102.76000213623047,
     99.61000061035156,
     102.76000213623047,
     100.66000366210938,
@@ -24,11 +22,11 @@
     87.75,
     84.45999908447266,
     83.48999786376953,
-    86.16999816894531
+    86.16999816894531,
+    83.9800033569336,
+    80.8949966430664
   ],
   "6m": [
-    127.6500015258789,
-    117.9000015258789,
     119.36000061035156,
     112.44999694824219,
     114.19000244140625,
@@ -158,10 +156,11 @@
     87.75,
     84.45999908447266,
     83.48999786376953,
-    86.16999816894531
+    86.16999816894531,
+    83.9800033569336,
+    80.8949966430664
   ],
   "1y": [
-    170.98199462890625,
     170.71200561523438,
     173.4980010986328,
     173.01199340820312,
@@ -411,29 +410,31 @@
     87.75,
     84.45999908447266,
     83.48999786376953,
-    86.16999816894531
+    86.16999816894531,
+    83.9800033569336,
+    80.8949966430664
   ],
-  "lastClose": 86.16999816894531,
-  "oneYearReturn": -49.60288166250144,
+  "lastClose": 80.8949966430664,
+  "oneYearReturn": -52.61317658853203,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "ServiceNow (NOW) Stock Sees Modest Fair Value Cut After Mixed Analyst Revisions - Yahoo Finance",
+      "headline": "ServiceNow (NOW) Stock Dips While Market Gains: Key Facts - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR0t4WDMzUjNqdnBDazhDTmI1Vnl0dk4wbkdiMEYxTk1DQzllSnhMNGkxMTVoek81TlBjZ29EaXdUUUYyWUtaTlMtUGU3N2FQM29TZTlsYzRPeEkzNno4SVJHVU5keDFVMHN1eC1iZzYyck9YSjdPeGs3eENnY213RmZ4WVJpc2lGdHhZWU1zZmROSmRRTTJCV0NpNGtwQQ?oc=5"
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMWJOU3pzMEt0NlFtQnctd0liM2VrZ2RVR3ZfOXlqUmh1bjhIVEVhVk16ZjFzZi1CMGx6dlZZVWF5VW5XWUVuRkdQWFlHWk9OTW9oajBSOC12QWpKNnBKYzh2alRHRy1GR0dEVEJkYWtObjdSTXJaUnNsR24yX2NySXNPNzA5OXQxcUhjQ1A5ZExNQmIwcHUzVTJiZnQ?oc=5"
     },
     {
-      "headline": "International Business Machines vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027? - The Motley Fool",
-      "source": "The Motley Fool",
-      "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMlZjc3djZG1GWW5HR01WRnh3eG5FNkJKdENCTVZCb3F5eG5tcF9JaFJySFE5OUNrbGtUakd1Q3ZxM19BZGJzaDFLM3ozVjRKMU9NbE5fUnZhQllVSmNkSnBRTlE4ZDJwaElGSll6RGFoaHlsUXBjNTNtVUp1RVNwZlRhR3JueUpYLTE5N3JONWV0cTF4R0pSQlFrZDk3dGVqVWgzd1Nza1pJd3VlYVZEQnF2NXQ4SThzNVFsMU4tWHhvVzV6VTYzQzlmdlFzTHBKSF8tYWEzaw?oc=5"
+      "headline": "ServiceNow: Willing To Bite At Deeply Lower Prices (Rating Upgrade) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTW0yM21tSm5jZWYwV1dlTTFidEtjZmY2QTFrNFBOZG5jMEdzR0E3TkhuVGc0YTNUZjdyY3lDLUNKNExfaVM3N3Nfd3ppb1Z2eVdZY0x0SUxVQmVqR3BWWlVzbTRRdTNhUl9qanhYS0ZzeTZMeERISEwxd00wWXlaSVZuMHQ1YTkxVU5SaDFtUGhFUjlaRXZGcG9MOEhmblpmb1M0?oc=5"
     },
     {
-      "headline": "ServiceNow Down 49%: What Would Its CEO Say? - Trefis",
-      "source": "Trefis",
+      "headline": "ServiceNow Stock Hasn’t Been This Cheap on Sales in 13 Years. Buy the Dip? - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
       "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcDFGcVNLVzJqZDdldDMyUkNXV1hSOVlkZElxdDExVTRyeVNrQ25CVHpSRDBUOE1OMS1IbWYzdHpJM2lVWDZtR0Y5WEVkb2Y1aGpsN0dwZEdPdnZFTWNPcUxQRTBnc05sdThNemFMeS1vYkZ6eTF1dGFfSG4yMmJkQVFPb2FYUzZUMWVya3NIVjJqVEd4VTk4NlJXU25nWmRUUHNN?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLTY2RUVMOHBCMUQwUWdSWFVWNEk1SUVfVHNMckJnYzZJbFVrR1NqUFBGUExpSW10endhMGZpeklmeGszYW9udTlIX2pvbktaeGs0V2R5QTJmVS10ZnR6ZkxEUkQ0dmtYOUxINW9OWDM4Z1NNV1JOSl92bXJnTmVxMUNSM3hiUlk3SHhKNExnLWRCQXZXUElpeTVlZm5IRzRCRndhdzEtUDZBMjNKU0ZaUG9FRTYtQQ?oc=5"
     }
   ],
   "insight": "Tracking ServiceNow (NOW)."

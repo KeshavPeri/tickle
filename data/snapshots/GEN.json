@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:18.365Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:48.105Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    29.790000915527344,
-    29.799999237060547,
     30.010000228881836,
     30.639999389648438,
     29.690000534057617,
@@ -24,11 +22,11 @@
     31.31999969482422,
     32.27000045776367,
     31.549999237060547,
-    32.810001373291016
+    32.810001373291016,
+    32.65999984741211,
+    32.209999084472656
   ],
   "6m": [
-    27.530000686645508,
-    26.5,
     26.520000457763672,
     26.280000686645508,
     25.860000610351562,
@@ -158,10 +156,11 @@
     31.31999969482422,
     32.27000045776367,
     31.549999237060547,
-    32.810001373291016
+    32.810001373291016,
+    32.65999984741211,
+    32.209999084472656
   ],
   "1y": [
-    27.139999389648438,
     27.530000686645508,
     27.780000686645508,
     27.670000076293945,
@@ -411,29 +410,31 @@
     31.31999969482422,
     32.27000045776367,
     31.549999237060547,
-    32.810001373291016
+    32.810001373291016,
+    32.65999984741211,
+    32.209999084472656
   ],
-  "lastClose": 32.810001373291016,
-  "oneYearReturn": 20.891680586423274,
+  "lastClose": 32.209999084472656,
+  "oneYearReturn": 16.999630516164,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Gen Digital (GEN) Stock Trades Below Fair Value on Earnings - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGR6YU9scXdrcUJ5ZjJNYjBLNG9VNGgyMDh0Sl9wLUlPYk9mb2hVeTNMemdMOWJJLWN1S0tfcVRqWXlKZjhPVnNSclB0OWNRMjBwckVlUnlzQ2NOQ19DTC0wWXRjSFdiSkk1cVkxZkpxS3l2bWhiTDVnZ3RPQklQWnRKNXVYTlQ2T24wR0V5LTM2cC1idmlHbA?oc=5"
-    },
-    {
-      "headline": "Gen Digital Inc. stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQekRlczlXQktkT3pOeWIzdW83V0k0VDN5bUVPanFhRjJjdGRJWV9yNXphWXpNYTZwaGJPUFRQdzNmYjhPRUUwTUNIM0M4MnNkaE4zOE8xMUZBQUx2cGsxeTd4ZUo2U1I3bGlhbmZHMGp4cEUtUzFYeVRCMnNqUlhCMzNTM2VHUXpzakcxMy1icU1rXzFfNGxaaU92OE5YZWpUWnVpV0ZnVzFTS1Brb0Rtb1RSbFE2cWlhLXVLclVWNFBoemtrdnB4aUwxaXpNMm5HYUF3SnlZYm1ocmJ6bXc?oc=5"
-    },
     {
       "headline": "Gen Digital (GEN) Launches Norton Executive, Does The Stock Look Fully Valued? - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLXpqRURwRDhiZDBEOXh6emQ0OThsamo2TEZFcVFLR1pBSUJ3bzJjNVVRQjJTbVVGWi11eFpjS0dMUFpRaHVkT29hRERzTVpIRHF4LWFwOWtLWUQwTnBRdDJUUmhWWHlpTjR4eDF3LTdxek1jRW9lamJqVzdZMC1fNWdWcEUxV08tSXBBbHJMeTRwSVNsMjV0c3Z0UWs?oc=5"
+    },
+    {
+      "headline": "Gen Digital Inc. stock underperforms Monday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOXhQSENLdTZiY1BEeW96R0FGdXpYeFMxcGhkTWQyVmNXTWllYkdVOFJXbXpiei03OExBQktqRkdHVXZqMUlQQ3ptUU5taUVlRjc2WVdvNXFNRnZJV0gxazZPWWNQdUl3ZDBXcW1ab2Q1THhJajBsRmpna21UTXRFM25XOXFNMzVIU014bE1HZzdnYThwdHpfZVFob05RT3hEYWxtbzhWUnZQR0Z0US1hYlphd2xsbDE3eldFZ1ZXSUJyRTVWUXVlVTlJWQ?oc=5"
+    },
+    {
+      "headline": "Gen Digital (GEN) Stock Trades Below Fair Value on Earnings - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGR6YU9scXdrcUJ5ZjJNYjBLNG9VNGgyMDh0Sl9wLUlPYk9mb2hVeTNMemdMOWJJLWN1S0tfcVRqWXlKZjhPVnNSclB0OWNRMjBwckVlUnlzQ2NOQ19DTC0wWXRjSFdiSkk1cVkxZkpxS3l2bWhiTDVnZ3RPQklQWnRKNXVYTlQ2T24wR0V5LTM2cC1idmlHbA?oc=5"
     }
   ],
   "insight": "Tracking Gen Digital (GEN)."

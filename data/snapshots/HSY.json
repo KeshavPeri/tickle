@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:23.693Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:51.438Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    178.0800018310547,
-    173.47999572753906,
     173.9499969482422,
     176.42999267578125,
     173.2899932861328,
@@ -24,11 +22,11 @@
     176.9600067138672,
     178.55999755859375,
     182.16000366210938,
-    183.55999755859375
+    183.55999755859375,
+    178.27999877929688,
+    175.1750030517578
   ],
   "6m": [
-    184.08999633789062,
-    183.1999969482422,
     182.7100067138672,
     184.5800018310547,
     175.89999389648438,
@@ -158,10 +156,11 @@
     176.9600067138672,
     178.55999755859375,
     182.16000366210938,
-    183.55999755859375
+    183.55999755859375,
+    178.27999877929688,
+    175.1750030517578
   ],
   "1y": [
-    178.77999877929688,
     180.05999755859375,
     181.5800018310547,
     181.8300018310547,
@@ -411,12 +410,20 @@
     176.9600067138672,
     178.55999755859375,
     182.16000366210938,
-    183.55999755859375
+    183.55999755859375,
+    178.27999877929688,
+    175.1750030517578
   ],
-  "lastClose": 183.55999755859375,
-  "oneYearReturn": 2.673676480554048,
+  "lastClose": 175.1750030517578,
+  "oneYearReturn": -2.7129815467459952,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Hershey (HSY) Crossed Above the 200-Day Moving Average: What That Means for Investors - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1hDTk9BSlhzX29OMUdIdm9vVVY0cWM3Y3ZOQXBLZGZXV05rSDY1RkphYzJIMl91SjNjaGpndXB2Y253M1JIcVAtTG15MGlBcE10dkp2TFduOHJuOHNnaFg2Q1pTVWZJenhpOGE0YWhucEw0SnZZalJ5ZEdKTVZVbGJhQTNwVUxEbGVHaGktT0VWb296ZGkwZ3FaandjcC1wLVNn?oc=5"
+    },
     {
       "headline": "Hershey (HSY) Beats Q3 Earnings and Revenue Estimates - Eastern Progress",
       "source": "Eastern Progress",
@@ -424,16 +431,10 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVzh3NTNIdW0wS2RDUzF4V2xhT2pydHpFeFRxdkMybFhMRnVXNkVtTGVOUEhfbG5oTWd3QnJhZFpvQk16Q28xdVVsdmkxeGdkY2pvUXlLZUV6RlEtbXR6RlV6VzRrVEhqZUFHdGxZOWR1S3FRR3lLa0Z3NHN2dnlzWUF6bWswdmE4RnZxT1hWcnkwRXFsSlRVVVh3ZHNxSEVpUHRtYXJEZHFXX0UzV2VjQnBxWnZUajI4LVMxUHc2dTZTUHZwdi1WTFJxZGduUQ?oc=5"
     },
     {
-      "headline": "Hershey (NYSE:HSY) Stock Forecast & Analyst Predictions - Simply Wall St",
-      "source": "Simply Wall St",
-      "when": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcHRESG40blBZdzlSMTI1R25qdlJEcUF6eWlieVJ5OGJkY3I1VDlZR1B4WkI1dk12aTA1YXlWN1Nuc3pycFBvX25kOU9MbEpSdlNFV2IxS0lRckxaVE5peC05T1NOc1NpTThxbGdSZ3BIMUw3MDVyR25Vc2hCdktRcWJQQQ?oc=5"
-    },
-    {
-      "headline": "Is Hershey Stock a Buy as Earnings Rebound but Valuation Stays High? - TradingView",
-      "source": "TradingView",
-      "when": "2026-08-26",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmJmcG1FSHlPTlVsQTR1aGJEdXF6dnJkcXYtQWYxbVJmUFFNbVh1ZWY1MTFsRFRDZGp0QjdQUVdSbEdPSEQxQzhzT2NUeDFSMUZmSEZRblI5RDBRVDVLRVRDNzZ0cWlhWVpTMXdZdGg0Ym1PUW9wbXkzWExWRGRhTnd1WkpKX2tadWZUV2xhYWRLUzNQTjJPcUhEeTJ4NzFfcC1kWW5JNzl6ay01NDBVU2Nham4ybGh6bjhPQ0ZPR3A?oc=5"
+      "headline": "Why Hershey (HSY) is a Top Momentum Stock for the Long-Term - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdjd2UW1iUFdVMWl1TmZuVFNIVmxhRzRKT0lneWdjYXYxOFl4OUVjTlVtaVlLLVVHcExvWkttdEtGeXhTU1ZPOHZXRzJFSkN4LUY1MlduanM4Vm1tWlF6LTNMQVFwbTFPbWRrOXBoZVZNc3djTWdVRTJ6Ylc2S05oaU9ldUg?oc=5"
     }
   ],
   "insight": "Tracking Hershey Company (The) (HSY)."

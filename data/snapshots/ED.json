@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:09.767Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:42.125Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    118.55999755859375,
-    118.38999938964844,
     119.27999877929688,
     119.19000244140625,
     119.3499984741211,
@@ -24,11 +22,11 @@
     120.38999938964844,
     121.69000244140625,
     121.1500015258789,
-    119.94999694824219
+    119.94999694824219,
+    118.88999938964844,
+    118.44000244140625
   ],
   "6m": [
-    103.79000091552734,
-    103.4800033569336,
     104.08000183105469,
     106.26000213623047,
     104.30999755859375,
@@ -158,10 +156,11 @@
     120.38999938964844,
     121.69000244140625,
     121.1500015258789,
-    119.94999694824219
+    119.94999694824219,
+    118.88999938964844,
+    118.44000244140625
   ],
   "1y": [
-    95.81999969482422,
     95.41000366210938,
     95.63999938964844,
     97.52999877929688,
@@ -411,11 +410,32 @@
     120.38999938964844,
     121.69000244140625,
     121.1500015258789,
-    119.94999694824219
+    119.94999694824219,
+    118.88999938964844,
+    118.44000244140625
   ],
-  "lastClose": 119.94999694824219,
-  "oneYearReturn": 25.182631319421063,
+  "lastClose": 118.44000244140625,
+  "oneYearReturn": 24.137928828570924,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "Consolidated Edison, Inc. (ED) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "source": "Yahoo! Finance Canada",
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rRW0tUk5RUHl0YUJlTkMycU84aTVYeFRFeGFVWjZjOXc4SWNPaDIyN25yVnRNSjRuYUlON0RKVmZESEVteExlblZ6VFBMZ00?oc=5"
+    },
+    {
+      "headline": "Consolidated Edison, Inc. (ED) stock price, news, quote and history - Yahoo Finance Australia",
+      "source": "Yahoo Finance Australia",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80WjEzMzY3ckIyZWRpRGtfYVJGY3E2MjJZMFg4LXVObU5kQ2NGTVNYcHozQVZlN3NxcGtqNFM1LUpYWWJSM3hjZ01KRUFFZUU?oc=5"
+    },
+    {
+      "headline": "Consolidated Edison Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRHZOZFlIV2tOMjY1Q3o0a012MWtlUHpTdndaa19FRTFCWkpHUVhnQ005WFdWNkV3eThJOENWdGNMY1RnS2kyNTNYTmc5LUx6dUJyOEdONTBoVTl0cnN6N0Judy1kLTE5dTJtemREUUJjRjM1TVFueDJ6UkF4TWxHbTNFRlBJdUg4VjZQQTh1QkRTaGFILW5vVVozbU53aDRKdUtTTlNRZWFiei16RzdzVzB1YzNZd2lSLS15ZkZHQlV0NENoLVJxaUJLaVhaSVhr?oc=5"
+    }
+  ],
   "insight": "Tracking Consolidated Edison (ED)."
 }

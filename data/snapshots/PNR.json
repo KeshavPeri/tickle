@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:36.116Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:32:04.166Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    68.12000274658203,
-    70.19999694824219,
     69.62999725341797,
     69.33000183105469,
     68.13999938964844,
@@ -24,11 +22,11 @@
     70.79000091552734,
     71.19999694824219,
     70.12999725341797,
-    69.31999969482422
+    69.31999969482422,
+    70.52999877929688,
+    68.36000061035156
   ],
   "6m": [
-    71.26000213623047,
-    71.44999694824219,
     72.8499984741211,
     73.1500015258789,
     72.72000122070312,
@@ -158,10 +156,11 @@
     70.79000091552734,
     71.19999694824219,
     70.12999725341797,
-    69.31999969482422
+    69.31999969482422,
+    70.52999877929688,
+    68.36000061035156
   ],
   "1y": [
-    101.86000061035156,
     105.25,
     105.88999938964844,
     106.01000213623047,
@@ -411,12 +410,20 @@
     70.79000091552734,
     71.19999694824219,
     70.12999725341797,
-    69.31999969482422
+    69.31999969482422,
+    70.52999877929688,
+    68.36000061035156
   ],
-  "lastClose": 69.31999969482422,
-  "oneYearReturn": -31.94580867911408,
+  "lastClose": 68.36000061035156,
+  "oneYearReturn": -35.049880655247925,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Pentair PLC stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQakwtaWtzblVTcmNjeTczVE9WRFF0em8wZEJubEpVbS1seU9qVHdqSlJBaDdKdk04N2QwS090WnRfU0sxZ3V2US1kUHZvZ2VHODAtU1FoTkRjV2FKOXBSdzBtMzMwUExLTE1uM3RPNjJEbFhSYXpKS0pEcnRMQVlRcHlhSDR5LVl5Z0lVcjFPQnoyNlVsTFN6d1ZOSVk0djVLVjV1d0dqLTBGWkVXMVlNMVBMR193LVNjV3REX3RqaXQ?oc=5"
+    },
     {
       "headline": "Pentair plc (PNR) stock price, news, quote and history - Yahoo Finance Singapore",
       "source": "Yahoo Finance Singapore",
@@ -424,16 +431,10 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04ZmpGMVhGcVg4My00TTR0ek8wN2FBTEZFYXU0UGt1NkcyUGdWdTZyTmJMeXlxREtNWUdCNnVVWjlnWTRuS1FUYVUyRk85MzZK?oc=5"
     },
     {
-      "headline": "Pentair PLC stock underperforms Tuesday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcTVUbzNLVnFKTGRudDRiYzhSUGhzZ2tQTkdERklGbGNzdFFndnhHZUh5QjZ3SFJJNDNUYU0yMkxvQkljbnd3UWo5NjFvU1g4Zzh4N3pvS0pmOWE2bjFSOVJOS1g3LVJ1RVBpb3IwQkJBcFkxWl81WnNjMkIxa05sajFjU05ITDhXcEF3NGNPV3ZrVkM3c1dLYkoyRUlodU81dzdmeTVocmNuRDd5V29CSXQyLVVKSENKeXlXZkozNXU1eWE2aEJmMmp3TkdqaHFocW56MVl5TjRiM1c5VVg0?oc=5"
-    },
-    {
-      "headline": "How Pentair Plc. (PNR) Affects Rotational Strategy Timing - Stock Traders Daily",
-      "source": "Stock Traders Daily",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcWNGSFB0YThodmZlMFZxQ0dtMElJU2xmZUlMMG9tUHBLaGJCbVlLQ2JfOUpSVlpHRFRlZW9xeWRxWVRvZ0pRLUZ5aUFrWk9XelJpWFZWUXVqaHlrb1RkN2NYQmRtMWRPUGV4eGVHWFF0Qk5taFdfa2ltNzEzbmh1UUJiZldYQTFyVXk5cG94U25rc3luUFIzVm1tb0xDcUcyUGdwWkZ6QzZWWU5kRUg4a1ptbF85SlA4d2U2dWFTcUNSS0gwY292ekt3M0VOWFha?oc=5"
+      "headline": "Why Pentair Stock Suddenly Plunged to a 52-Week Low This Week - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-07-17",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPejZKNHh4Wi15dU45ZUNrX1Q5WVdoOW9WM3dxYjVyb3pwYlZWWDRSNDV6UmRfazZWQ2w2T3pIeHYyaDNTNWpNNjFsc29XczZnWDdieGFxNU9Femw4WTRQWXRGbTlxcUpBZDB4YmJoWHpLX2VXbG96TmxSZXRvRkk1elU1MkJ3UWtfME40eWgzbUVtQklXNGdJ?oc=5"
     }
   ],
   "insight": "Tracking Pentair (PNR)."

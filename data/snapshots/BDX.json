@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T12:59:56.804Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:30.404Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    211.8800048828125,
-    215.25,
     212.61000061035156,
     214.52000427246094,
     215.7100067138672,
@@ -24,11 +22,11 @@
     215.1199951171875,
     217.5800018310547,
     219.91000366210938,
-    214.55999755859375
+    214.55999755859375,
+    211.50999450683594,
+    204.8699951171875
   ],
   "6m": [
-    144.42999267578125,
-    145.61000061035156,
     149.55999755859375,
     151.16000366210938,
     149.99000549316406,
@@ -158,10 +156,11 @@
     215.1199951171875,
     217.5800018310547,
     219.91000366210938,
-    214.55999755859375
+    214.55999755859375,
+    211.50999450683594,
+    204.8699951171875
   ],
   "1y": [
-    148.44338989257812,
     155.97483825683594,
     157.5707550048828,
     157.93238830566406,
@@ -411,29 +410,31 @@
     215.1199951171875,
     217.5800018310547,
     219.91000366210938,
-    214.55999755859375
+    214.55999755859375,
+    211.50999450683594,
+    204.8699951171875
   ],
-  "lastClose": 214.55999755859375,
-  "oneYearReturn": 44.539947325280885,
+  "lastClose": 204.8699951171875,
+  "oneYearReturn": 31.34810550650379,
   "marketCap": null,
   "topNews": [
     {
       "headline": "Becton, Dickinson and Company (BDX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "source": "Yahoo! Finance Canada",
-      "when": "2026-12-08",
+      "when": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Tc2d6MVl6dUpOelVPbDhScDE1Si1WNnA1VUJNQkxHY2VGUzQ1bXhfaHBYcEYwTU41amdadlZFTVNMZUlsTXNwdjc3VjJyVUpy?oc=5"
     },
     {
-      "headline": "Becton Dickinson & Co. stock underperforms Tuesday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYW4xOEZMdkhwM1ZaS2pOREl1bUN4MVREQ2ViSW90d3E2OVpGOWoxcFdVOTB4bVRDM1VvUmlfNDZIdTQzYmtsS3dCZ1B5bkZ4RjRsZzJrV0Y1UGhqcC1Mc1RTVWhWZTgxclhxRlRabnVXSWM4enBYQW9OOFBneXlUZ1owaW1IMElkb2ZES09fVWhOOHlaZTNXdFlweUtvNjBSS3VQd2Y5dVprVjcwdVJIUFlEcG5jb21XaDdDckJKMjhuRkxabmF2MU11N0ZvUVBHYkN4TTU2bFRveXQzV1ZmeXlSTWFjRE51Z1E?oc=5"
+      "headline": "Becton Dickinson (NYSE:BDX) Technical Breakout Setup Backed by Strong Ratings - ChartMill",
+      "source": "ChartMill",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSFQxeTJkdmMzVnY3TnJ1NkdRVDNCRzAwSWFOcWhtXzRVMUdMcjRXdnJvc2N4VHllam9qdTFnTzlnWVM3cXVNWTVrVzlfRnNValZrcjNMcWRRbWJLQnU2LXpwTldzSGZncnBBeDBtYVowWlM3Um1kSW9QVHdVSnBuLTJORzRxVTE3S2d3UjhoTHpBRGZGZ2hLelk3OE00dUxFVkVUSGpXS3NMRU1rbmNXejMzQTFma3pyNkZRaGFOc0NZQVE?oc=5"
     },
     {
-      "headline": "Becton, Dickinson draws new Buy at BTIG on growth prospects - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmY1TFJqQndjTkxPV0ktanZTNTNSMzVFNGQ0NUVmcDQ4RVNwZmZMb0ZMbGdERHBKT2NnZkpaXzV1SHdVczZDVUlKOG5hazB4cy1ZdDM0WlYtbVNMemU3TUc1YkZzSTM5Qk5EYk5EWHJVbUFMZ3lCUnhCLXVvRUlDTzI5NVRLQQ?oc=5"
+      "headline": "Becton Dickinson & Co. stock outperforms competitors despite losses on the day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPakpGZTI0cWRCQVgtVHl1dEdUZERDREN2T3BHZGtSWWtMV1NwRFlUOGNsSnpsXy10cWVvb296UVhNa1huY3FJQmlveFZfUWNUanBzS0YtbHRlNFdNdEFWT1pCUnY5X2RncEdKQnIya3c1OFBBOEpaenJrdUg0dmh5TF9nbGV2ZlFOMFlfU2c1WWhOTUFqRFl1bGFvWUtyb25RLXNRdkp1bXRNWEowVUdTajNZZjBYRmdXZlFldGs5aVpQQlhONEgxTEZkNDNBRXU3?oc=5"
     }
   ],
   "insight": "Tracking Becton Dickinson (BDX)."

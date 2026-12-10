@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:22.540Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:50.167Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    494.989990234375,
-    504.8900146484375,
     504.4200134277344,
     506.0400085449219,
     500.6600036621094,
@@ -24,11 +22,11 @@
     461.92999267578125,
     470.6300048828125,
     475.1199951171875,
-    466.82000732421875
+    466.82000732421875,
+    476.04998779296875,
+    475.07000732421875
   ],
   "6m": [
-    367.3500061035156,
-    363.2300109863281,
     361.8299865722656,
     372.1300048828125,
     361.32000732421875,
@@ -158,10 +156,11 @@
     461.92999267578125,
     470.6300048828125,
     475.1199951171875,
-    466.82000732421875
+    466.82000732421875,
+    476.04998779296875,
+    475.07000732421875
   ],
   "1y": [
-    488.5,
     468.7300109863281,
     482.3500061035156,
     484.7699890136719,
@@ -411,29 +410,31 @@
     461.92999267578125,
     470.6300048828125,
     475.1199951171875,
-    466.82000732421875
+    466.82000732421875,
+    476.04998779296875,
+    475.07000732421875
   ],
-  "lastClose": 466.82000732421875,
-  "oneYearReturn": -4.438074242739252,
+  "lastClose": 475.07000732421875,
+  "oneYearReturn": 1.352590230898518,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Is HCA Healthcare Stock Underperforming the Dow? - Yahoo Finance",
+      "headline": "HCA Healthcare Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTzFxeXpYY3QyX0JNVWNtaV9rMGJ0SkREem04QUQ5NmRyZXcyUVd4STNhRElmTFZyT2hZVUtsdno2NjdHUDBWSXhiRWFIdlE0eUNUV0YxeVJNSmNqZ1hEM3RuX2hLWUNmM2M3LWprSlA4WHh6ZWtIVVdmYzQ5R1gwdGM2VFNwM21peGRnVHBkbEV5LW1kR2U5QW9DSU9HX3o3RE52am9DaW4yMVRGbkppT0ZHaS1PRUIwZHB1ejNRRUFxb0xtd2pRZm9n?oc=5"
+    },
+    {
+      "headline": "HCA Healthcare (HCA) Stock Looks Stretched Despite A 45% Fair Value Gap - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-03",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUTVVa0kyV2VMMEVkVEQwWXdTUHVCMUZ3RzNuX2JLei10U2hHeUFDUlc4WTQ3U3Q2MkF0Zmp5allKQXNEQ0VaOFUwYndncVYtdktCYWtyYXNORkc3MWZQcDUwWlZSZnhWLVRRc2xjd1QzWERHVWxKWlVoRXJfY283dlkzS01LUzluMnd0cFhkSkN5X1QzWm5DQWlmdEZMVlo2NHFFbTRFX1o?oc=5"
+      "when": "2026-11-26",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQVhsZU81STZYWTJIVksweTNrZFhOYlM4ZlAtV015NWwydnFPVUQtMTc4WkttX3hzd2J4c2RWTWhGanZkNVZkcGJ1WW5HNEZnd2p4UmF1LVV5T3AtYnllcFRma0h4QnZCbTlfLVZtQW8xYjJkckRCb010a1llamJHT1JDRkZzS2k3UXFMR0k2VFp1YTRJRW5VLUFOUQ?oc=5"
     },
     {
       "headline": "HCA Healthcare Stock: 5 Straight Green Days, Up 8.8% - Trefis",
       "source": "Trefis",
       "when": "2026-11-28",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGhKd0xWTjNIUHlRV0EtMUI5YXplNThIYTNDQXBIX3VyUEE5MVdJM3hNSG92MklIQklZdmFrdXFDX0I4ZnRhZ3hMMmVtRW4tWDZjOXlNMTFKcnFicHoyeXYxX18wMFBaZkFjYXRTd0lGcVFJREpqQll3dmRJQlljN0hlMkgzaVJCUjF2YmlmRzNvczcwRWF5b2s3MjBuRTBPMW5iQ1NRYzJTU2pLQ0E?oc=5"
-    },
-    {
-      "headline": "HCA Healthcare Inc. stock outperforms competitors despite losses on the day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-11-18",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkMzTGUwY2Z0TVRRYm42WWtHWURuckVremhtbFVuWnhCdWp5aUk3dlREaHRhRWdKRDFOd29PQmdzblF0S3d4ajlsSWFzeDFGcm9PLWRGTkcwMWpnQWJJMjNwOERPUDNwWDFmNVdmY1BJcUdpU056dXdtb1BqZy1EWTJYVUtoMjBsa1ZHLWdQcHN5YjRGRWhNLTdhS2dzQjgzbmRDSC1KQTB1RVY1b0F4MVVweEZxVURmSlN4ZGZLdEZzeUd4S3lPMjByV2ZoODg?oc=5"
     }
   ],
   "insight": "Tracking HCA Healthcare (HCA)."

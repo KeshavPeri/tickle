@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:12.923Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:44.581Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    45.619998931884766,
-    45.650001525878906,
     45.529998779296875,
     45.61000061035156,
     45.630001068115234,
@@ -24,11 +22,11 @@
     46.2599983215332,
     45.959999084472656,
     45.959999084472656,
-    45.349998474121094
+    45.349998474121094,
+    45.15999984741211,
+    44.775001525878906
   ],
   "6m": [
-    45,
-    45.08000183105469,
     44.630001068115234,
     45.75,
     44.79999923706055,
@@ -158,10 +156,11 @@
     46.2599983215332,
     45.959999084472656,
     45.959999084472656,
-    45.349998474121094
+    45.349998474121094,
+    45.15999984741211,
+    44.775001525878906
   ],
   "1y": [
-    43.7599983215332,
     43.279998779296875,
     43.09000015258789,
     43.56999969482422,
@@ -411,11 +410,32 @@
     46.2599983215332,
     45.959999084472656,
     45.959999084472656,
-    45.349998474121094
+    45.349998474121094,
+    45.15999984741211,
+    44.775001525878906
   ],
-  "lastClose": 45.349998474121094,
-  "oneYearReturn": 3.6334556982957906,
+  "lastClose": 44.775001525878906,
+  "oneYearReturn": 3.45425782982501,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "Exelon Corporation (EXC) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "source": "Yahoo! Finance Canada",
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pVlNUX1pzd1hBYTVTMXB1UVE1QjV0RWxMTWNTRTBYMEFUMjNfSEVmbFhCaW1EemZhMVc2UkkxcWNQMWlCYjV5WTF6OUJZMElv?oc=5"
+    },
+    {
+      "headline": "Exelon Corporation (EXC) Stock Price and Data - Business Insider",
+      "source": "Business Insider",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LY0h1NTdrSlNNVy1GRnFBT2ZKeGxsLXRmOElvR29iZm45OGJCdEhNYVE4akN6VjRGY0NUMEd3czctRERmNzRlWWhvQ0NTNGx2MTA5b0drUkx0M0V2TDJrX0FpUlZjSkk?oc=5"
+    },
+    {
+      "headline": "Exelon Corp. stock outperforms competitors despite losses on the day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbW9jUU55MWxzQVVpUjc1UUdsR24tZTdydHpxUXBVTXVIeE1vWFJucExveU54Ql9EZXo5NmVNTnJQLTZHTU5QbVQtNU9CejN6NTFwUE0wdVF2RmgtNlZHYXBCNldjdXpYMVpEVjBteXlCSHJ4NE9wMlFuajNiZ056TzJaeVpRT20tYUdBanpiRVpiUTlqbnEwSGwzVG5reFVjaEozbGRxRzFUYkZtVV9Va0VyTGZhNm95TmpKVXpRYktzd3c3aFJKZ1Z5eEpqZlhvUHhPd2ZzUXl4U1FSQUE?oc=5"
+    }
+  ],
   "insight": "Tracking Exelon (EXC)."
 }

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:40.525Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:32:08.832Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    135.3000030517578,
-    138.1300048828125,
     136.9199981689453,
     136.44000244140625,
     135.97999572753906,
@@ -24,11 +22,11 @@
     137.52999877929688,
     138.8300018310547,
     137.27000427246094,
-    136.8699951171875
+    136.8699951171875,
+    137.61000061035156,
+    135.27999877929688
   ],
   "6m": [
-    153.69000244140625,
-    157.89999389648438,
     158.6300048828125,
     160.7100067138672,
     159.75,
@@ -158,10 +156,11 @@
     137.52999877929688,
     138.8300018310547,
     137.27000427246094,
-    136.8699951171875
+    136.8699951171875,
+    137.61000061035156,
+    135.27999877929688
   ],
   "1y": [
-    153.67999267578125,
     155.6699981689453,
     155.5800018310547,
     156.13999938964844,
@@ -411,12 +410,20 @@
     137.52999877929688,
     138.8300018310547,
     137.27000427246094,
-    136.8699951171875
+    136.8699951171875,
+    137.61000061035156,
+    135.27999877929688
   ],
-  "lastClose": 136.8699951171875,
-  "oneYearReturn": -10.938312311126804,
+  "lastClose": 135.27999877929688,
+  "oneYearReturn": -13.09822035683434,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "The TJX Companies, Inc. (TJX) is Attracting Investor Attention: Here is What You Should Know - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYkRYNGdyNTlsdUY4UmM5RVFJSHJvUWdIUHFyQUdsaGRIQUdxUTFwdlhEck5kaDl6V2NTbGtDbmZQN2lsVTA2ZFZkUnVCaEw2YUpfUXZ0WExEb2JmNGpaTlpQNmpnNDl5dnhHZDNKN2VTN3BVaUY2NlFPTmpDT1VubEhnUTVUdDlJZkI4Q3hzak1pOG5hWjY0VmNlSG9IZw?oc=5"
+    },
     {
       "headline": "Is TJX Companies Stock Underperforming the Nasdaq? - Barchart.com",
       "source": "Barchart.com",
@@ -424,16 +431,10 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdmtXSUdjVXlPVnBoaEJuZjNXMXhzQXdwNVZqLU5aX0hlSVlnc18xRHRzc2djbnR4NjB3WVF6UzlHVEVFTFN5Z3JzRVZZajlZbllwdkVfUUZHWkNQLXEyRnlZekRzdzZBTEhnaW1GMWpVeWNSVmYtcXY3SE9GNEZQZnlEalgyUFMxaG5BZ1lVWTlrODJjRm9hRA?oc=5"
     },
     {
-      "headline": "TJX Companies, Inc. (The) (TJX) Stock Price and Data - Business Insider",
-      "source": "Business Insider",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GZy1QVG5yZjNpX3RCSEZSRjJGVmtxQUFqdE5CcG5TblExYmE3Tk5wN2tvaWpwamVjYW94V3R6YTNscUlQcGJMY25MV3VweXpPWEJmaWo1WUJ5U1hrMUEzVnZ1ZjBIeTQ?oc=5"
-    },
-    {
-      "headline": "The Tjx Companies, Inc. Announces Quarterly Common Stock Dividend - TradingView",
-      "source": "TradingView",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd2JxX0YtbEZnZ3BCdW9MSlJCNmlvdXNNRlI1YndPdHV0cU9kVFFCb0RUc3dVcWJDOFpvY3lObmxVd0J5b1Q3dzRXRklEQWlrdkhFZ3VfblkyMHhwdmlfdTB2RGoyVzB0U1NGVmltWktjVXZEYUN3a2JVT01jbzVMQm9ROUNmZFk1VEJOUkd2czI0allWQmpsNFBzTDdjOVF6bG1QUjF5aGRWdnRKOF8zdmRKTHNodWpaZDN6VlNuWVhaQnN5bHdYMU9XMUQ0Zw?oc=5"
+      "headline": "The TJX Companies: The Business Is Still Solid And Stock Is Still Too Expensive (TJX) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNW91YmdLV202VDc5aHl3VU1IQlBFaHMxUnljWTgtSEJhZmtKbHF2b1F3dVhhNGZYR0NIQjFzOEZwZ1FHQThVOFRncWpPeFl6d3J5emhyVFlOZHdnZlVKcVVQRkFRX0syOTRqNkJjOWlXWEJMd3RaYUx6N3B0TVBzdDZScEhpb3lmaTZCRHJXSlRsekVwRThlTGRJeE5IT0ZFZ2FSRkhSNmIxZUE?oc=5"
     }
   ],
   "insight": "Tracking TJX Companies (TJX)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:05.973Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:38.819Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    87.19999694824219,
-    91.80000305175781,
     92.19999694824219,
     91.31999969482422,
     86.55000305175781,
@@ -24,11 +22,11 @@
     84,
     83.37999725341797,
     80.61000061035156,
-    79.44000244140625
+    79.44000244140625,
+    82.13999938964844,
+    81.41999816894531
   ],
   "6m": [
-    80.0199966430664,
-    78.77999877929688,
     79.51000213623047,
     79.41999816894531,
     78.20999908447266,
@@ -158,10 +156,11 @@
     84,
     83.37999725341797,
     80.61000061035156,
-    79.44000244140625
+    79.44000244140625,
+    82.13999938964844,
+    81.41999816894531
   ],
   "1y": [
-    67.41000366210938,
     69.93000030517578,
     70.55999755859375,
     69.80999755859375,
@@ -411,29 +410,31 @@
     84,
     83.37999725341797,
     80.61000061035156,
-    79.44000244140625
+    79.44000244140625,
+    82.13999938964844,
+    81.41999816894531
   ],
-  "lastClose": 79.44000244140625,
-  "oneYearReturn": 17.846014131073012,
+  "lastClose": 81.41999816894531,
+  "oneYearReturn": 16.430713304199877,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Delta Air Lines Inc. stock outperforms competitors despite losses on the day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQUkxdVVPVWQ0NXMtWHpBekR1UEVYWmZPN1NTelg1VVpfWGx6Z3h0T3lUTEFqN2Zqa2gycUhfeTByc2x5MFVGSE42NmtRWjM5XzFlVXFEQy15YmtLa1pfYVE0LTlfTVM3c0Y0MWUtZjhzY3cyZVYwRkFaRGJRSGdxRUlRVUowWjgyamI5c0lTUTZZVDJ2aENFUERYanBRTC1nODFMT0xmLUpIeW0tMTQ5QnBLNGdESWlIYmpndGs4Unh5Nng4dFJXSzE1ZWRCNkdEZTdkeS1TSWxOUDdXX2FsYTZyUFczV0w1?oc=5"
-    },
-    {
-      "headline": "Delta Air Lines (DAL) Beats Stock Market Upswing: What Investors Need to Know - Yahoo Finance",
+      "headline": "Delta Air Lines (DAL) Stock May Be A Bargain After AI Pricing Lawsuit - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-03",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSW1FNlhseGxsQWszdGFHWVh2YUhpdGdXNEFyNzh2N183UVNVbDhJY3R1M2ZuanVYSWJrTW5fT3NiYl9nQnU0c1ZmVDJEWndqWWNOb1IwZmdPWlVrMU1ob1haMzJxMk5KM0I3RFZmcjFpVW1ENlp4N01RWlJNV2pIQ203SlBoUzFMQ0p6aU0xUk9lMHY5?oc=5"
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObnd1eEpPX1BXTGVrVXZpWUNKc2hPSUtwd0NsRzFRQWxmX0tqaVlwR2FjLVJDUzVDN0NqUk43cW9ZeEZqbllCcDZ1VWRWeEVYQTVQaTRPTnZUQjYxRkJOOHhIa0pSR19WMnZBN2w0U2hsQ1R5X1BqMHM5VVZ3VDNWTWJKMWtNN1F3VmZIYlFsUURka3pk?oc=5"
     },
     {
-      "headline": "Cisco, F5, Delta Air Lines And More: CNBC’s ‘Final Trades’ - Benzinga",
-      "source": "Benzinga",
+      "headline": "Delta Air Lines Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
       "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMFJkTFY1YmhYNWhuVkphMjMxOU9wLTZlZTlfcjkyemxsQWdyZkVyTjlLNl9ma21Yal96cmdnSjBGNkRScUxpZC1iQmRGSWxBMEVLaVJKNmU2Q3hXMGU4T0x3QjM0VHREYmdPc0o5S0pzMG9XRnNqNjlJc0xra3VIbGtBYlB4OWhtaklub1BmYW5ZTW16ZERPZGVKTThoVWhzeGlkd1hTdm9wa1IwaHZ4bm00aEQ2RlE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUk5jSmFrdzdzWjhMbnZnN1NBcUJmc202QkFzTjhaUF9oN3ZFaENyWlYtR3d5ZHh6S240endYcFhRZElLUGlGQlJGSThrMUtFVzNmOW5ETXQxdF91dUIwZTNuV3ZGWjBOOUVZMDlHa084ZnhqZkU2RkdvMGZfeVNKTE0wR1FvWllqd0owSUJ4ck5vRHFOM1pxdnBLaHFRUFJVYWEtRWowTFlocVZfWXhjaVMtSl9feHpmZTlqTmphaHFZRjY3RWVOQzN4TzBnNnA0bFRIdlBxMldQeWpMZ1h3WWk2dw?oc=5"
+    },
+    {
+      "headline": "Warren Buffett Sold All of Berkshire's Airline Stocks in 2020. Berkshire Now Owns About $5.4 Billion of Delta Air Lines. - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSjBTMWgzMlhmcldDWmVUbVZnRTdhREJBVVZoelQ0U3p3bEhDRGMzVkJOTlVyVXZKQ0VQdnFpUktraWlWSnVDOG5sVVFPOUo1Y1hwZzltV3k0MkZRVnF6QlNGUHloTEIxQjJQQjRCdUJSWWNwWlIxU0FSazFlUk5CNDNBZHRidTZ3cDkyTkp4eTlFSGV5Vk9XRzV2RTFjZUt1ZTQxV3U5Q1Q2Z1ZqN3ZwZ1oxY0w3cEZlSVh0bUc3ckh0azBwbXFvTmpMUkFrUFlJek9OSkN5aGN5THFLYmhtNUFsVnNFdmFfdWQ3amFUUQ?oc=5"
     }
   ],
   "insight": "Tracking Delta Air Lines (DAL)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:10.367Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:42.390Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    110.05999755859375,
-    113.16000366210938,
     113.43000030517578,
     112.33000183105469,
     110.51000213623047,
@@ -24,11 +22,11 @@
     116.12999725341797,
     114.02999877929688,
     113.44000244140625,
-    115.18000030517578
+    115.18000030517578,
+    112.41999816894531,
+    107.77999877929688
   ],
   "6m": [
-    83.41000366210938,
-    82.05000305175781,
     82.9000015258789,
     83.48999786376953,
     84.63999938964844,
@@ -158,10 +156,11 @@
     116.12999725341797,
     114.02999877929688,
     113.44000244140625,
-    115.18000030517578
+    115.18000030517578,
+    112.41999816894531,
+    107.77999877929688
   ],
   "1y": [
-    102.63999938964844,
     107.27999877929688,
     105.55999755859375,
     104.0999984741211,
@@ -411,10 +410,12 @@
     116.12999725341797,
     114.02999877929688,
     113.44000244140625,
-    115.18000030517578
+    115.18000030517578,
+    112.41999816894531,
+    107.77999877929688
   ],
-  "lastClose": 115.18000030517578,
-  "oneYearReturn": 12.217460044911148,
+  "lastClose": 107.77999877929688,
+  "oneYearReturn": 0.4660701022458355,
   "marketCap": null,
   "topNews": [
     {
@@ -430,8 +431,8 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwcmhBV0tQVW5Sd2VqTUtLMjNVY08taGZiV09yQU5LcUZ1Ti0wT2Q0WFZRMjdTZVJvaEwxNXljZmhFclY4azJtS3FNMUlBX3RXcVFscDRqc20?oc=5"
     },
     {
-      "headline": "The Estée Lauder Companies Reports Fiscal 2026 Results - The Estée Lauder Companies Inc.",
-      "source": "The Estée Lauder Companies Inc.",
+      "headline": "The Estée Lauder Companies Reports Fiscal 2026 Results - The Estée Lauder Companies",
+      "source": "The Estée Lauder Companies",
       "when": "2026-08-19",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTEowY3o4Wm1Ed3A4eVB2TzlnOHBkX2t2RVRfTVRSb0c1Z2U5VF9uRDdkOE5jamUyUnZFa0JTMGV4c0YzUkFGOUpkclVlb2NOTG5UUWxwb1Y4cXlrUkN1WXpRcHpoaW42UlJoS0FzTEpEb0xoLWNMQ2w1M1R2eFpwbmZUZlVPQWRTZ3lEMURVYmRLVTQ1WGFtejViSQ?oc=5"
     }

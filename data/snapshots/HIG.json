@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:22.366Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:50.304Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    133.99000549316406,
-    134.86000061035156,
     137.8000030517578,
     137.17999267578125,
     136.89999389648438,
@@ -24,11 +22,11 @@
     134.14999389648438,
     134.47000122070312,
     134.3000030517578,
-    134.66000366210938
+    134.66000366210938,
+    133.3699951171875,
+    131.5749969482422
   ],
   "6m": [
-    127.16999816894531,
-    125.94000244140625,
     127.33000183105469,
     132.13999938964844,
     127.58999633789062,
@@ -158,10 +156,11 @@
     134.14999389648438,
     134.47000122070312,
     134.3000030517578,
-    134.66000366210938
+    134.66000366210938,
+    133.3699951171875,
+    131.5749969482422
   ],
   "1y": [
-    130.0399932861328,
     130.24000549316406,
     135.2899932861328,
     135.3000030517578,
@@ -411,11 +410,32 @@
     134.14999389648438,
     134.47000122070312,
     134.3000030517578,
-    134.66000366210938
+    134.66000366210938,
+    133.3699951171875,
+    131.5749969482422
   ],
-  "lastClose": 134.66000366210938,
-  "oneYearReturn": 3.552761161568924,
+  "lastClose": 131.5749969482422,
+  "oneYearReturn": 1.025024108393634,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "The Hartford Announces CEO Succession - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-09-30",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcDNHVElOSHo5UHhlV0tkallJWUFnVWgyalByeFFEbTNjeFZ0Z3plQUdvVW5zRWdQRzA2ZWVhLS1aRzVodHVNbVRRbkZtenJpSW54UlJOUzZ6c0k1T1hKdkY5SGZLbUpBMkpidzJVYXdQLWZMVko5TVpCazRNSHR3NmVFdzdZUjFyd1JCRmFvMjNObmpYLWxHcjZGSDZobzQ?oc=5"
+    },
+    {
+      "headline": "The Hartford: After Q2 Results, Insurer Still A Buy As Revenue Growth Outperforms (HIG) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-07-24",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEpJZkxYU3hPVFY2VUpoTU11Nl9KXzZPNl9nOTRhVW9TQnpNVDd2ZWlvQUdOV2c0NlFoWUVDcnFhd2RZX051NW8zbEg4am9yVnBkOTd4TlNaYkhNaVJKYnlWb09pXzNmWGVpY0xZZTRTM3Ewck1ET21fM0dPYmZTRHc3V1RscG9VbmlSMU9XTmRlNU5JbUhUVUxxUWMyNkhMcmtYWWxpeFRqb2ZPWkY4VkkzSVQtSjdYMExySQ?oc=5"
+    },
+    {
+      "headline": "CT high school renames food pantry in honor of student killed in Hartford shooting - CT Insider",
+      "source": "CT Insider",
+      "when": "2026-11-18",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU21nX1pnWUdyVmFpVlFVX0t1WlpRNEdLOUpJNnpFMHBucjZNaG04dU8ydmhuVzVZLXE0UXF4S0dQSHliZVM5YzNhX1VVWUhLMmNhb0Q3LXFkLWREaWcybFVLRDNCeDZBU1BzMGlMYlJpMmlmaE8tQmR5YU5JWG5NQVAwOXIxel8zSUN3c0ZmVHpFVDZ2dElueHg5UWoxb2dTeEEzUnJEMEdNN29qdmc?oc=5"
+    }
+  ],
   "insight": "Tracking Hartford (The) (HIG)."
 }

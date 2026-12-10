@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T12:59:56.268Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:29.920Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    49.41999816894531,
-    50.54999923706055,
     50.68000030517578,
     50.66999816894531,
     50.5099983215332,
@@ -24,11 +22,11 @@
     47.4900016784668,
     46.79999923706055,
     46.540000915527344,
-    46.540000915527344
+    46.540000915527344,
+    46.439998626708984,
+    45.875
   ],
   "6m": [
-    52.47999954223633,
-    52.400001525878906,
     54.16999816894531,
     53.83000183105469,
     53.630001068115234,
@@ -158,10 +156,11 @@
     47.4900016784668,
     46.79999923706055,
     46.540000915527344,
-    46.540000915527344
+    46.540000915527344,
+    46.439998626708984,
+    45.875
   ],
   "1y": [
-    53.540000915527344,
     54.08000183105469,
     54.560001373291016,
     55.13999938964844,
@@ -411,29 +410,31 @@
     47.4900016784668,
     46.79999923706055,
     46.540000915527344,
-    46.540000915527344
+    46.540000915527344,
+    46.439998626708984,
+    45.875
   ],
-  "lastClose": 46.540000915527344,
-  "oneYearReturn": -13.074336720771148,
+  "lastClose": 45.875,
+  "oneYearReturn": -15.171970327750763,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Why Some Investors Want Brian Moynihan Out as Bank of America Stock Lags Top Peers - Yahoo Finance",
+      "headline": "Bank of America CEO Brian Moynihan Faces Investor Pressure Over Lagging Stock Returns - Barron's",
+      "source": "Barron's",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb0NZU0Y1OXBXMFIwbkdjZUtLX0JEbFdFd2dGS1BrQ3ZFdzNVd2RHa2hGd1FJdnJwbmphaW53UDBDSFd2MGVfdXh2Xy13Y0thMEJra0VpUTI2YzA5MGxvOGloX2ZCS3RyaWwxTW91ZkFUekxSc0FhUUJ6cmU3aDIxOFk5TW5RWE5qX0hQMnFDRXJ1dw?oc=5"
+    },
+    {
+      "headline": "Bank of America (BAC) Draws Investor Fire Over Brian Moynihan’s Leadership - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa2MxTTRvWnVELWpMMFpZV1pBWURiSFBQTXV6RmJuTnZVaVVQaTF4QmE4MDdGb1N3eEpkYTVjRjNvR0o4VjA3RDZUQmN6QURnZ2YycU1zbms4Y19YendDRW8tRjJWTjNFcWtKcTNLYndQSEYzVmFtd1IyYkp4andnSk1mS2ZuT3pBeWJGbUVkdE1ZY19ZWk9xcEc1NXBwM3M?oc=5"
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN094bW8xcmRNNzgyUjUwOEg3ZzVleW5WVG5aTmlXZmNhQjlJUDJnbTVLUnptUklFRERBbVl0dTFkTC00cEh0ZGxLb0lLZ1RuWDlKbnlXVzB0UzF4b2UxbUotelJFQWVaQzlYdjRwTnZxUGUydTdjNXFyR0JkLWpOYWZSNUVaUzI0Y1V3RkpwVDZNNnRhRVVkdG9KVUM?oc=5"
     },
     {
-      "headline": "Bank of America stock hits 52-week low at 46.11 USD - Investing.com",
-      "source": "Investing.com",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVmNiS3R6b25GT25SWlIzaGk2X2h2TEplLXZzc0ZrVmFTWUVzd09fZGEyVEZ2eW00aXpsbXptLThzQ1JwZTRxNEthc01oYU96czRTX1l0VEd0dmFmOVpIeWloZTFEcHk5WWJCUk9fTVNCZU9lRkdhNUpPdXdzT2xwTmlzTUFXcmdCOXpGRVg3Qnc2ak1Vd1VPR0s4eHM4RU5wa042bERIclN5QQ?oc=5"
-    },
-    {
-      "headline": "Bank of America or First American Financial: The One Dividend Stock I’d Hold for the Next 20 Years - TIKR.com",
-      "source": "TIKR.com",
-      "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNGhJNGhGMWRROWg0c0E3S3dBVkdONHNOc0otLTJBSjdGN1BsZ0VER0dKNUZmTGM2TmJFVk9vVTlNQjFHMmE1VFFrUTFUNVBiVzduWlprWmthUmRfUEgyRk5IeVVxcU9aY1Q2eGtwLVlzU1BXLVZrZ0ptNnpNUVdlT3JvOHJJUl9KUkNOeG1OWUxjSGd5LWhmeVAxZjlQa1hxUUJrMTJxTkdwcGZEdkVLbk5HVEc0YW9URUxWMjBvTQ?oc=5"
+      "headline": "Bank of America vs. Goldman Sachs: Which Bank Stock Is a Better Buy for 2027? - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVkItVnYydEE1SWxscGc1TDVXaC1Wb0Z0ZWhFRzdSR1E5Q3BrUm9sMEtaSWRZZkFkQXJnRS1qUEM1bTZQMi1pQlNURFFVSDBCUnY1Yk5iSi1HbjdJSU9jckFGZ0hjVWp2VDh0Mkp6LWxrNTVHbzFNUmhQNXBvTVJOU1U1R0hVZ1l3Q1VLZ0g4elM4OXBNMEczSXNR?oc=5"
     }
   ],
   "insight": "Tracking Bank of America (BAC)."

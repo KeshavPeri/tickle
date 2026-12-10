@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:29.798Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:58.319Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    276.5199890136719,
-    281.44000244140625,
     282.1700134277344,
     274.79998779296875,
     273.6300048828125,
@@ -24,11 +22,11 @@
     281,
     284.6400146484375,
     284.07000732421875,
-    283.3500061035156
+    283.3500061035156,
+    282.29998779296875,
+    281.1000061035156
   ],
   "6m": [
-    276.3599853515625,
-    273.2900085449219,
     272.7200012207031,
     279.8399963378906,
     277.7799987792969,
@@ -158,10 +156,11 @@
     281,
     284.6400146484375,
     284.07000732421875,
-    283.3500061035156
+    283.3500061035156,
+    282.29998779296875,
+    281.1000061035156
   ],
   "1y": [
-    310.7900085449219,
     310.5299987792969,
     309.7099914550781,
     316.7200012207031,
@@ -411,12 +410,20 @@
     281,
     284.6400146484375,
     284.07000732421875,
-    283.3500061035156
+    283.3500061035156,
+    282.29998779296875,
+    281.1000061035156
   ],
-  "lastClose": 283.3500061035156,
-  "oneYearReturn": -8.829113448619777,
+  "lastClose": 281.1000061035156,
+  "oneYearReturn": -9.477342862677189,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Hershey vs. McDonald's: Which Stock Is a Better Buy for 2027? - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVV0cERjVzJPa0ZTQXJ6S3lrZDRsS2JvQWs0OXkyaHd4ekNMaS0tckVGU0pSVFBFeG1leU5QZ1h5aFhsenRWZGtqWXhLVHpkVVdudHl0YUpUNzhzWUt5OXZ4c3QzT2MxTnlxOXBXdHZLOFdxR01SRmlRNnFxbmY2NGlSNlgtbGR5cmxRUzRTV3JnalRDMy1KZmxfbFNmSlFfT1Rqcms4Q2RCekNVYjdR?oc=5"
+    },
     {
       "headline": "Is McDonald’s Stock a Good Fit For Your Portfolio Risk? - Trefis",
       "source": "Trefis",
@@ -424,16 +431,10 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd2t5ZmtvSWZYU2diV0Qwa2ZfdUJ2UWVpSUc0Z3VwMDZoOHExeEZSc1VYMkRIRlFxWHFLZ1JEV3NTdlNwcmR6QVJGdS1ITk1iSlB4WERjc2FSWktOY0lLSFFuRmpQSVFZdS1iWEVYZWxFUmoyLWRteGZxX3BvQ0gtWWJUQVJBS1B0V3p4SkprSEQ0c0JtQWN3UlZESmlQVU93TE8xRnlCeVEzSXJGMDJfb1BSYw?oc=5"
     },
     {
-      "headline": "Are Blue Chip Stocks Out Of Favor? Congressman Sells McDonald’s Stock - McDonald's (NYSE:MCD) - Benzinga",
-      "source": "Benzinga",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQndCRHBIVDltSFBDWklHd0NIaXpvMTNydjRSSDQyTTFlVEF4MXQxc1k4QmhsakpmWmpEV3lGcE5VdzFQQ1pzUGRJMGM1UTdrVVNCMFQyazZZOEtpdGUxbm80VG9IYjIxWUR4ZHhFU3FJM2VWaWMwX0dpY3NsSi1GckEwR2pXWll6cXZEbzFtcHFqMklyNWtXaDlXdUgtbWlwWml6Rms3dllwa0x4YkZHeV83cnExZFAxS0I5SFljNVZCd3g3dURnTjFrNjJtbTVF?oc=5"
-    },
-    {
-      "headline": "McDonald’s Stock: Still Serving Yesterday’s Growth (NYSE:MCD) - Seeking Alpha",
-      "source": "Seeking Alpha",
+      "headline": "MCD Stock’s Recovery Still Has Room to Run - Yahoo Finance",
+      "source": "Yahoo Finance",
       "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeGd0QW5aWXh5MUdiZnNaTGhZQk9VU2xFaXFodVRCWmdJV1JPUjdpU0k4ZTRBYU1ScjQwbmtxX2xpQy1aMDc0QjcwcUVFQUZDbFZFakJCRDdSU05lN0NmTWJVOE5NN0tLOVkwV3VZMFlPOU9YUHhST016NkhZYW1ZbGFsRlFhYWp5U212NzNQWTRTbWtKU3lyWERqZ3RnenNlekF6NXJ5U1RfRWM?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN25LN1pKalhleERkemN5dFp0SVozTDQtbkhBQk0yVzY3Rk5nWkREWDBHOWt5SE1PUGpkWWVBM01Kc2RpQ2YxOGY3Q1FVZkFRdFpxX3BHdjljSTd6RDhtdUpqbnVaRGluWURrS05IeVM2MU1XYWcwVmhsLUlYaDNIUW43bjIxZC1hUzJfTnAtSEpjUDFDblpPVWJ3?oc=5"
     }
   ],
   "insight": "Tracking McDonald's (MCD)."

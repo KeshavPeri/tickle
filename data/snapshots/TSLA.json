@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:41.579Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:32:09.720Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    358.2200012207031,
-    378.04998779296875,
     379.7799987792969,
     390.8399963378906,
     397.45001220703125,
@@ -24,11 +22,11 @@
     424.760009765625,
     410.6499938964844,
     368.1199951171875,
-    364.70001220703125
+    364.70001220703125,
+    349.0199890136719,
+    352.93499755859375
   ],
   "6m": [
-    423.739990234375,
-    423.70001220703125,
     418.45001220703125,
     391,
     408.95001220703125,
@@ -158,10 +156,11 @@
     424.760009765625,
     410.6499938964844,
     368.1199951171875,
-    364.70001220703125
+    364.70001220703125,
+    349.0199890136719,
+    352.93499755859375
   ],
   "1y": [
-    445.1700134277344,
     451.45001220703125,
     446.8900146484375,
     458.9599914550781,
@@ -411,29 +410,31 @@
     424.760009765625,
     410.6499938964844,
     368.1199951171875,
-    364.70001220703125
+    364.70001220703125,
+    349.0199890136719,
+    352.93499755859375
   ],
-  "lastClose": 364.70001220703125,
-  "oneYearReturn": -18.076240266296832,
+  "lastClose": 352.93499755859375,
+  "oneYearReturn": -21.82190984264706,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Tesla Futures Margins - CME Group",
-      "source": "CME Group",
-      "when": "2026-12-06",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5TVIwaXh0dC1DcURnNnZGbjFuSFgxVDNjOVBCOTQ5MHM5YUJvU09YVU5fSEd5Umo4cmZWUjNwSG9OUjlKZnpBRDdHLWRyRm5NVElmLUhlVGFDZHVvSUhpbDZ2VXEwZ2VQTVZRbUtHQ3B3YVhaWUl6dlRUYXdyZw?oc=5"
-    },
-    {
-      "headline": "Tesla & SpaceX Merger Collapses: Both Stocks Fall - What's Next? - Nasdaq",
-      "source": "Nasdaq",
+      "headline": "Tesla (TSLA) Shares Just Hit a Speed Bump. Here’s What Went Wrong - Yahoo Finance",
+      "source": "Yahoo Finance",
       "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWE42c2x0Y011d2ZDWW12V3ZWVUR2YVEwRGpzb3dZUkx1U0dTXzV0bVN5ckxrU1d1QXBkYmE2RFRnX0RDYjUxY28yLUZ4c3NGTmJMVWFmbW1jX1hMWTBFcVNyZW1CU2REMUhMcEhHbHdfTkpEd01qNEhtdTd1N2dXbmNpWXJHWmtwTmJlQVVtUWhWeTg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWJIbWZ6cjRnWE9qRlRIV0tKdExJZnJ2NGFsWVhoTGZQV2pGQzVRRFR2SF80UDNlQmlpYm12Y1FZcVhoVk92NkZPRXR4WFRSWjg3UmxORkRkUVZvTTB1NHZXa2tRR0FqT0cxYXdzbVh0Tkx6RWNTcXBacVVmOERxVFNZV2hlRmd2VlE3dDFaV2x6OG1UUXc?oc=5"
     },
     {
-      "headline": "Tesla Stock Risks 26% Drop as Analyst Says SpaceX Merger Collapse Removes ‘Blanketed' Valuation Support - Benzinga",
-      "source": "Benzinga",
+      "headline": "A 60-Year-Old Who Bought 1,000 Tesla Shares at $335 Just Watched It Fall 3% Despite Germany Signaling EU Approval for Musk's Self-Driving Tech. Here's What's Left of His $30,000 Gain - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
       "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMUU3MlZzVHlOQjF3cUQ5RUQ4Z1pLaEM2dzFjUXVxazJPUmJvOFg3ekNoMmVxaWpJMExIU0JRQXhlZHNYbkUtZ0FkZGFSRzFGOExIY0FPSjd1RGJOcjhiTEZRVVBUMEwxazRCWklBYW85SUpBVVItWWp0QXNVOVVkZUk5VDR2RjJwWkpEWVZnSHFjOG1XcmhXVFdkNjB3OE0wWWxqTlYxczN3WGQwcURZUllWbmpPVHdtVE1VamVqOW5Tbl8wbjF2TWU4S0ZxcVFFQUtDUW40VUx6TVpwclA5ajBBcGd4a0RYdEhSbGtPRWxKbEFsVDBubkJJMlF2Y3VRRFNB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOSmppMnh3NzBjOU1LcWc1TjJyRV93MjRaNldleWUzMzFFc2pnTWRwRUdtdnZEb2VHTUlXT3pxUDloaWZtVjBhWGxBN1dDZWdFNmg2Q1d6Vm1pbkJwQTl3TkstdUxmZkl6MVVUel9lZzhFVGxyQnRVRzc3NzIyQUQ0d3BFRHAwNmt0WlFCS0llQVBMTkFicDEwZmlhV2hXazI2bWNhZy1ocVlkdEZIUzFieXVjeXpjd2g0bF9NNFFVcDRDYUxZb0xaUjRqN0ZwOWQ0WWNCZU15UG1LbnE2dHRKbDRXVTVTeHFvSzVweXQ5UmJycjZtWS1yQWhCOGQ0QURDeUs3LVhXNTVXWDlHOU52SDFtVjVZb0xvWUh6aEkxa3dZSUp3dUxzUDlYMmNGQWdnU1lJRnVFNFRLSXdzYmc?oc=5"
+    },
+    {
+      "headline": "Nasdaq Down Over 300 Points; Tesla Shares Plummet - Benzinga",
+      "source": "Benzinga",
+      "when": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRnFBOWctREtLMmRlcjNDR3ZabUt4V2N6bkRVNjJSQmY3NDBUOV9oQW5WYkJ0b0NndW8zTVdwSXB2R2tZNkV4clRwWXJqNjZuTlZLSEJMY0o4Y2ZoREU2WEVKY0YtVXFoRFlaaWRnSFJIYWZYOGs5NGlHdHN0bjAyX0FwZFpwNmxJbW1yYy1DSnJqWnY2SDNQbEZ3UlJ6MkY0dVR1ZlhDUk9lUVFrTXNOSw?oc=5"
     }
   ],
   "insight": "Tracking Tesla, Inc. (TSLA)."

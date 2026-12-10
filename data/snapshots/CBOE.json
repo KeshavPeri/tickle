@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T12:59:59.238Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:32.989Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    353.2699890136719,
-    352.7799987792969,
     364.80999755859375,
     369.19000244140625,
     368.8900146484375,
@@ -24,11 +22,11 @@
     369.7300109863281,
     371.25,
     383.5199890136719,
-    388.739990234375
+    388.739990234375,
+    383.82000732421875,
+    377.8349914550781
   ],
   "6m": [
-    275.5899963378906,
-    285.1000061035156,
     286.0299987792969,
     281.9100036621094,
     280.32000732421875,
@@ -158,10 +156,11 @@
     369.7300109863281,
     371.25,
     383.5199890136719,
-    388.739990234375
+    388.739990234375,
+    383.82000732421875,
+    377.8349914550781
   ],
   "1y": [
-    253.02000427246094,
     249.05999755859375,
     251.10000610351562,
     253.02000427246094,
@@ -411,12 +410,20 @@
     369.7300109863281,
     371.25,
     383.5199890136719,
-    388.739990234375
+    388.739990234375,
+    383.82000732421875,
+    377.8349914550781
   ],
-  "lastClose": 388.739990234375,
-  "oneYearReturn": 53.640022002278506,
+  "lastClose": 377.8349914550781,
+  "oneYearReturn": 51.70440663245763,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Cboe Global Markets Inc. stock underperforms Wednesday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNM0IyTGFLaXd0S2FLT3ltb2dhNTU0ZWtIeU9xSHhxOHdfMDh3NGtfZjkyY1VnVDBGeW9yQUN4b2VNdDYyd0ltdHZZNmFlM3RFV0pFMDh6S3lnenBiNDZRYzhaRHVGOHh1Wk5FY1lYejZGUUdvMTZCTndVTC14RWRDdFhqRTFOSDRTOVJ0OEZxNlJtODFGdUh1NHQxTHVidFNwMk9Kd3JWUlJySlp5NHBmX0p1QWgtU0xkQnpnNnlUVVdid0NJdkhyYklSckthZnREMkVpN3prU2N2dw?oc=5"
+    },
     {
       "headline": "Cboe Global Markets Stock: 7 Straight Green Days, Up 11% - Trefis",
       "source": "Trefis",
@@ -424,16 +431,10 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUE9Kc2VQMXhON1A3bktkdlF5cE4wWVdIRkV3akdfb2pNZUgxXzVKU2VzdjNIaG5rTmpfMDV3VDJkSGQ5ZmJLYXdDTWJjdGdLQl9jd0t1VWhVb0Q0UTdrOHA5LUdvV2k1TURaajdBWm5OMXFTbEpzZk92dFRQQ1VIU3pVb2xGTkhOSGpaVzA4NW15blNicl9lY3c1Vk9SZy1TR3pHOHJGRlBhU0RaT1hqdFZKQ20?oc=5"
     },
     {
-      "headline": "Cboe Global Markets Inc. stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObVRramtncTZjclloTlBqczJVM000NEFsSEJIa1pWV0tHS25SbEZNakNvYU5UMmsyTWJpdmpuUHdqRXVpUVZtZVJNMVlrVmM5NnZBMzhlaUJaa2hib08xS2g0SnM5cmcxdm9qWmcyRHdzRU5rUWxCb09VQUExN1Vvd1E4WVRJX29JS1hpeTlBUm9va3VqQWE3TTEzN3N4eXFtRzJ5bW91bEJxdUZ5ZlRTN1FaWENDaUtLM0pObWNWRmdocmZlYlJQX2dseER6bVdG?oc=5"
-    },
-    {
-      "headline": "Cboe Global Markets, Inc. Elects Japan Mehta and Thomas Stoddard to Board of Directors, Increasing Board Size to 14 - Nasdaq",
-      "source": "Nasdaq",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWnNITWdjUTRBTkZGRi1iMWhzX29wbS1pZkFwdGs0bFNLYy1MUE5FejZWaElqVWp0OFlHenFKRjUxSGhUQ05rSVVZcTVIM2JpU2FmLTEteTFPZmdJR2E5VlJZOUxOVzVadWtYb2hYak1vTGNZYjlCTjhtWW9PREtRWVY2UVJzVG9CYi1tUTV2SG5HZWQzUmFyZDNwRnZJb0ZlNEoyckxrNC1jcXNwa3F3TTlGYmJBZ2I2am4xaGdR?oc=5"
+      "headline": "Ondo Finance and Cboe Global Markets Collaborate to Expand Global Access to Tokenized Stocks, ETFs, and Derivatives - Ondo Finance",
+      "source": "Ondo Finance",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NUkNRVWJCV2dmblFQZzl0bGo3dTRFbWxsREFiaHQwaF9peGV5YlMyOHRpM2tISFNhSmN2ZHBlaHFGY0NLTXdCdE41c2ltQ1UyWGhyT3d2YlZ3ZWxNSUdZMGFWU1RqMTJWcnpUQ0ZjNnlZdVR0ZTVaUjQ2RDd4NUE?oc=5"
     }
   ],
   "insight": "Tracking Cboe Global Markets (CBOE)."

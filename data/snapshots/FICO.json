@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:14.679Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:46.240Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    704.5499877929688,
-    723.760009765625,
     730.6599731445312,
     728.8499755859375,
     717.3800048828125,
@@ -24,11 +22,11 @@
     663.2000122070312,
     653.4600219726562,
     653.25,
-    644.1099853515625
+    644.1099853515625,
+    643.1699829101562,
+    626.1199951171875
   ],
   "6m": [
-    1251.6300048828125,
-    1174.6600341796875,
     1166.699951171875,
     1137.3299560546875,
     1207.3399658203125,
@@ -158,10 +156,11 @@
     663.2000122070312,
     653.4600219726562,
     653.25,
-    644.1099853515625
+    644.1099853515625,
+    643.1699829101562,
+    626.1199951171875
   ],
   "1y": [
-    1751.68994140625,
     1752.239990234375,
     1825.8299560546875,
     1844.97998046875,
@@ -411,29 +410,31 @@
     663.2000122070312,
     653.4600219726562,
     653.25,
-    644.1099853515625
+    644.1099853515625,
+    643.1699829101562,
+    626.1199951171875
   ],
-  "lastClose": 644.1099853515625,
-  "oneYearReturn": -63.22922395532662,
+  "lastClose": 626.1199951171875,
+  "oneYearReturn": -64.26745202673754,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Can Fair Isaac Stock Rally 50% After This Dip? - Yahoo Finance",
+      "headline": "Fair Isaac Stock Extends An 8-Day Losing Streak To A 9.2% Loss - Trefis",
+      "source": "Trefis",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMzdFbGdKQkU5VUFGWE14U0FkR29Nd2ZjMnl2TWZFZHFFSFFqaVRPSFZJSWU0a1plWU5XOFVZeldJS1BwQ0c2Y0pqZmhhbGJhRFlBejBfZVp2NGpCcktwSGY5MTlCR3N6Q1FvV2VoeEF4N0hWM2pZODQyNG9DOVBZVWxUcVV6VXNOMm9CZ3A3TGlWZGt1TmhvcFBpT1h6ZUlnLWZIM0xrRGFvQWNYY0dSQnRYdHJKQ1A5OXl2anVoSQ?oc=5"
+    },
+    {
+      "headline": "Fair Isaac Looks Fairly Valued After A 43% Drop (NYSE:FICO) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVGpQcHUzY3NuN2x5dzlVNDI0dTdESlNrYUtfWlk4MEtub0hMN3JUTnhrdW1ocFExLU0xQ0FTcndHZ2ZFZ2Zrd1pZSjhRdWhTd3hXaGxlY0lFbGs2d1p6ZzU1MkZJTW9WaGkwNzIxUm9lNl9vY1VSNW41Yy1mVC0tTnlNZFlyWEE3VkZVblZrbHlzek5ENzM3b29XS08zMHZ6QVMw?oc=5"
+    },
+    {
+      "headline": "Fair Isaac: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUW83VUtVZmhrSkVHcnZrVlVrWDBTcmVuYnBGRlZJTTlSNXU5Smplc1hOUWlTWlp2empxT2MwQmI3aXJabWhtSmYtZmpUUm1sWXdxWlNQNEd2TU05NWwtb3pJSEZiWjBZVHBVZ3ZjNkRyU3l5VVR3YzI5bzl5SEc5UUMxOTFVM3dmVHJNRnI2dGFDNnZC?oc=5"
-    },
-    {
-      "headline": "Fair Isaac(FICO.US) Officer Sells US$5.95 Million in Common Stock - Moomoo",
-      "source": "Moomoo",
-      "when": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVVZSR1p2S1dyQXB0Nmg5QjNCc0FDSjhjd3V1UGgzb1NycmJGUXJXc2lvQ0l5ZHkxR21hcHNhVkxtZERqbnI0ZDBrQ3R3S0RGakVGUGlLMGsxblowcTNlanNwa1BtQ2tJMU1SUWUyY1k0TmJXa1VBVWg4dnRGMTVVU0Z1VzUxMFZ5cE1iT01CTHppOC1HRjFvSFVR?oc=5"
-    },
-    {
-      "headline": "Fair Isaac (FICO) Down 6.3% Since Last Earnings Report: Can It Rebound? - Nasdaq",
-      "source": "Nasdaq",
-      "when": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ2V4bkpOYUlvVW1PS2ZOUGRfLTROc1ZLbk9Gekl4RzFmRnNmNnczMjlxMGxFcWFGX3FYSjVfbFJ4b1ZYMTZiSlc4RlpwWEhud3FYU0JJdTlobjJ6MDR3UXlrVHBOZktvcjBWNEJCSXZpSEdhTGdtWG5kd09wbTNEOGJ1VEJQSjBoQU5obHlocDFRSzBEeEE?oc=5"
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdkloemh0ZUYxNTM3VmpaT1JkNmNONWdVa2d5OHdBbkdyQlB1UU9jWVZmVks0RDB2bng5SVFfOVFJX081OWFJOVVtU3RWQkgtWVp6MHpBZS1ic3ZPZ3MyZEpMNUhvMlkzU3YxYm1Nd2NlZ3hKY2RrZWdLTHdRVF9KeXM3WGFaNVJwdFBGbE8xSkpkUnBuSkE?oc=5"
     }
   ],
   "insight": "Tracking Fair Isaac (FICO)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:08.620Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:41.033Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    226.35000610351562,
-    229.77000427246094,
     228.66000366210938,
     228.94000244140625,
     227.89999389648438,
@@ -24,11 +22,11 @@
     243.97999572753906,
     243.1300048828125,
     238.33999633789062,
-    239.60000610351562
+    239.60000610351562,
+    233.88999938964844,
+    232.1750030517578
   ],
   "6m": [
-    198.27000427246094,
-    198.27000427246094,
     193.4600067138672,
     198.1199951171875,
     196,
@@ -158,10 +156,11 @@
     243.97999572753906,
     243.1300048828125,
     238.33999633789062,
-    239.60000610351562
+    239.60000610351562,
+    233.88999938964844,
+    232.1750030517578
   ],
   "1y": [
-    177.14999389648438,
     179.1199951171875,
     183.3000030517578,
     182.27999877929688,
@@ -411,29 +410,31 @@
     243.97999572753906,
     243.1300048828125,
     238.33999633789062,
-    239.60000610351562
+    239.60000610351562,
+    233.88999938964844,
+    232.1750030517578
   ],
-  "lastClose": 239.60000610351562,
-  "oneYearReturn": 35.252618887203134,
+  "lastClose": 232.1750030517578,
+  "oneYearReturn": 29.61981318716517,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Darden Restaurants Inc. stock underperforms Wednesday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZk5QdzZuZE9rdEVuTzM5N1F1YUlpVk9LRFowTWs5VXFkWDczLWFiSGNtM2o4eGxfT01LbERHRkstVHFZbHRMNUtJTkxuWVg4V2IyczIwOXlaUEJZckYzT3lsZHJ3cGNPQTV3ck16OVQwaUZLTktHNWpLUFhVcnNVOFR5dW0zZnlyQi1QZW56UkFFc1BGVXdJaW5BbHB1dnY2RUI4SXpmMkt3NWE2RG8xLUdXb3gzU0FITUxnd2ZsUjVQSXc4VktQemNZOHZkT2t6NXVabHJybTI?oc=5"
+    },
+    {
+      "headline": "Darden Restaurants (NYSE:DRI) - Stock Analysis - Simply Wall St",
+      "source": "Simply Wall St",
+      "when": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVprUGNKeHp5QUxGTnBMdEY5R2lCWjhJTTNrV1hwSXJnNENZa1d2RURSUUo3UEpILVp4VllNX2Z2N2pSdmhmSkk3dVJVUWJrblJOV0Q1R2xlTTF4dU92T2RBb2xoS1pEWlhFcGduOUg1eFFPazVaRUwwUDV4UmVfcUZ6Zw?oc=5"
+    },
     {
       "headline": "Dear Darden Restaurant Stock Fans, Mark Your Calendars for December 18 - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-06",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2lQdnZ5NFZhS2FhdV8wa3dPS3ZhSDgwSEdFVXRadW5kVzVCMXlPSFBiS1BQSmFNdVEtajYyQndSejBQaUxCa2E0ZnA4a2JTREx2ZUVxb2JjS1ludVRPblFsdXVmYmNOT3E2VDJFdk9pRkxwdXE0TDhlQk81a2plWURFdk5kc1BvY3dBVUsydDhoSHVXS3ZHZEhERU5ZNWc?oc=5"
-    },
-    {
-      "headline": "Darden Restaurants (NYSE:DRI) - Stock Analysis - Simply Wall St",
-      "source": "Simply Wall St",
-      "when": "2026-12-05",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVprUGNKeHp5QUxGTnBMdEY5R2lCWjhJTTNrV1hwSXJnNENZa1d2RURSUUo3UEpILVp4VllNX2Z2N2pSdmhmSkk3dVJVUWJrblJOV0Q1R2xlTTF4dU92T2RBb2xoS1pEWlhFcGduOUg1eFFPazVaRUwwUDV4UmVfcUZ6Zw?oc=5"
-    },
-    {
-      "headline": "Darden Restaurants stock falls as Olive Garden reports slower growth - CNBC",
-      "source": "CNBC",
-      "when": "2026-09-24",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWEtXby1uYlR6aE5jV3NSQzlRTmRzc3RaWXRvcktZUnVCR0tYQ25reFFIRFptZUNMNHJOQmJzVmNnX1dDVXFfaE9ieUxoUnQ3ZHppMmt5a09tR25hbTh1WXVXWVVobDVneVRHZzF1UGFCV1p3cGVoNHRhcHV0Q3Itd3JR0gGHAUFVX3lxTE9JWUtRSjhJN0RTaF9XWUo2bWlISnB1LUNmODhGNkp6V1lZS1pOaC1xVVh0QkcxejhwcUtZREM0dHBYQzBZTXlYOU5IdnE3Nzh6M2VHSlk4Y2pabFZITk9WOVFFYnVLY0JTVVlfbzRhWFA3VC1ZejFYRTZfZGFBTG0ydGoyRjRTaw?oc=5"
     }
   ],
   "insight": "Tracking Darden Restaurants (DRI)."

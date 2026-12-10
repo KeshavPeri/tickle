@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:24.275Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:52.396Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    75.81999969482422,
-    77.56999969482422,
     77.58999633789062,
     82.48999786376953,
     81.33000183105469,
@@ -24,11 +22,11 @@
     77.1500015258789,
     75.04000091552734,
     75.76000213623047,
-    77.9800033569336
+    77.9800033569336,
+    79.7300033569336,
+    78.44999694824219
   ],
   "6m": [
-    88.72000122070312,
-    87.1500015258789,
     87.05999755859375,
     84.4000015258789,
     87.3499984741211,
@@ -158,10 +156,11 @@
     77.1500015258789,
     75.04000091552734,
     75.76000213623047,
-    77.9800033569336
+    77.9800033569336,
+    79.7300033569336,
+    78.44999694824219
   ],
   "1y": [
-    65.55999755859375,
     66.66999816894531,
     66.05999755859375,
     64.1500015258789,
@@ -411,29 +410,31 @@
     77.1500015258789,
     75.04000091552734,
     75.76000213623047,
-    77.9800033569336
+    77.9800033569336,
+    79.7300033569336,
+    78.44999694824219
   ],
-  "lastClose": 77.9800033569336,
-  "oneYearReturn": 18.944487890255882,
+  "lastClose": 78.44999694824219,
+  "oneYearReturn": 17.66911519848213,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Interactive Brokers (IBKR) Stock Could Be 39% Overvalued After Longer Trading Hours - Yahoo Finance",
+      "headline": "Interactive Brokers reveals a surprising shift in how Americans trade stocks - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObmkzX1lSSl9rS0F0R0xZZWJrenI1dVY2MnJrcFNOQ3BYb1UzMFNaYnhtNkkycXlTd0dLejlWOURXVUlhWGVjQmkwY3YxZVpQN0J4b2ZLLUxadTNtX0s2Mmh2SDdSdEVTYmRzVVN2REliVUQ0Tmg2N19EV2M2RGd6RHhuUzJtRkVBOHM5Nk9QM3hXNzBPSEo1VWtfeUZ1eHgxamJF?oc=5"
+      "when": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTjE0eXBadzJCVGFzMkEtc0kwRENHb090X2JBbTZlOURLU2EzSW1DRGJsTURLN3JxbW5FYjFCUFptZi1jUkVQWTJ1QjhkM0FaZHFPYWxsN09FeXB4YUM2cTJjelFpazFvV2FpMmxES1BhckRsRTZ3dzVPTnJ3X3NacnhHVjFNUHdZcmFheVVibndhWm9zbmZfTFVka1VWQTFubEVMdG16dmV3bFVYeGc?oc=5"
     },
     {
-      "headline": "Robinhood Markets vs. Interactive Brokers: Interactive Brokers Had Higher Revenue in Eight of Eight Quarters - The Motley Fool",
+      "headline": "Interactive Brokers Group vs. Upstart: Which Stock Is a Better Buy? - The Motley Fool",
       "source": "The Motley Fool",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVlRRNzBQZ0tfMDkxVlVBZmlnNE5wS2p0c3VrQ1RBS3dxdzR6SmFuRVFGTjY5eHV4aENnaklaeW9CVF9fclU4NDdrcGFOVVh5S2luVDJ1eEJZZG4tZThFQVNPWUs1RkRHcEFmbE5tQlZmVUFrT054b2NfZF9oM193U2xQdjI0eloyZmxEcGRBa2dFZUtqM1VENElyZlBtUnFLTmNNR0tiMnFBTy03N3VWX3hHSmFyVU9laS1lUnJfOXdfck4zeEtXbENtdjczdkNUNHlvVzl5cTFiS2MzZ3RiOXNCc1lzZzQ1R2hN?oc=5"
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0JKUTMzR2RVNUNfOV9ESThsbVB4eFNJdFo3Y1hVdS02aEhEc3ZmaGFINk12dmRIVDF1elRELUtOQUg2emhwTGFoblpDUXpOWnd5N0U1TlMtaWJqQXJETlB6M1Ita3JjZ2swRXRRVkJCRzZhQmtJOWMxOWt5aEw3VDBhbU54eHUyZDI3STlEcmxaOFBTQnEzODRYenlJVWtFeHJycnVDLWI0TXJvWlhqZnBCaXQxd0NZ?oc=5"
     },
     {
-      "headline": "Interactive Brokers connects to US exchanges for overnight trading hours - Securities Finance Times",
-      "source": "Securities Finance Times",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbFkwLVVDcThZamFsekQyV1UyOWtScXBjVW5KRVY2S1F3T3FueEt0d1E1UVlGQTJ0YVdDZU9PcjFsNEhnb1dwREQzMVhXcmRTcGFOSkhSSDljbkhpU0FUMmpzSW5ER3JpNmh0RE5BWXlsSmNYVzBjVFZQZWYzaDZ5ZXE1c29xck1lTGxSQ2c5d1BDSklMVm1IZGtmdXY1NjQ?oc=5"
+      "headline": "Why Interactive Brokers Group, Inc. (IBKR) Outpaced the Stock Market Today - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbzZSaDhzUEtZWXRuenJoWW9CTTRRRHZvVG9TYko2MzNucG55X1E0MkZETmZXckdGOWRVNlJhdzE0RlZoaVZVaS1BQ1luenVnZUZwMGJNX3pDZFFZdVp3aVR6ZUNuUXJZUG1sU1lIVXpSVFhYd3k1QUU5QnY1VWdLWTlZQzNmUHlNVjY1Q3l1V1dDc04zUlpJLWlscFBWV2hYTHc?oc=5"
     }
   ],
   "insight": "Tracking Interactive Brokers (IBKR)."

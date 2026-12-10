@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:20.064Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:45.611Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    308.1400146484375,
-    318.8399963378906,
     319.4800109863281,
     322.6300048828125,
     319.29998779296875,
@@ -24,11 +22,11 @@
     324.9100036621094,
     324.2799987792969,
     309.1499938964844,
-    308.0899963378906
+    308.0899963378906,
+    307.1600036621094,
+    297.5
   ],
   "6m": [
-    329,
-    324.4599914550781,
     328,
     331,
     330.2200012207031,
@@ -158,10 +156,11 @@
     324.9100036621094,
     324.2799987792969,
     309.1499938964844,
-    308.0899963378906
+    308.0899963378906,
+    307.1600036621094,
+    297.5
   ],
   "1y": [
-    221.7002410888672,
     229.09750366210938,
     229.47622680664062,
     229.12167358398438,
@@ -411,29 +410,31 @@
     324.9100036621094,
     324.2799987792969,
     309.1499938964844,
-    308.0899963378906
+    308.0899963378906,
+    307.1600036621094,
+    297.5
   ],
-  "lastClose": 308.0899963378906,
-  "oneYearReturn": 38.96691984849698,
+  "lastClose": 297.5,
+  "oneYearReturn": 29.857373059278675,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "symbol__ Stock Quote Price and Forecast - CNN",
-      "source": "CNN",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5VEVpQW9jal9zaXFNckJxc3BlUmo1WWlLTUFDR1Y2d1JGZHlzSEw5U1ZELURhcDdEaXd2elRBN1RNYnVKSUdTZE15bVNqYUo4?oc=5"
-    },
-    {
-      "headline": "FedEx Freight: Good First Report, Now Show Me 2027 - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOekJkRFZhaFo2LWNYaExBM2hfSVcxVnVqeWE3S3lNTmhuR2hTR0NMSU5wb3d0Wlg2T0xWUk1QMENhcThzT1M2Z1E0WURXVGxKX2RrYWM1WTY4eGhESDVBRmdYaG5OYUxKTmkwN28tV0drZVhaNWhONXFvTjl0OWE0SWhHMy01VVRHWTk1THJsbE5TUHM?oc=5"
-    },
-    {
-      "headline": "Are Wall Street Analysts Predicting FedEx Freight Stock Will Climb or Sink? - Yahoo Finance",
+      "headline": "Is FedEx Stock Outperforming the S&P 500? - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTlZTX01IZXdIMEtTamJjdG1VbEl3S0pBMlBFdDZpVHpjVVFsWTlrOUlCRnUxV1FFVmR6ZHNuUkozZUhQTzJHaTJxZjF6MWxCYmd3ZktBVFh5SEtKbFBjYW51MUoxdkVsdjVxNUw4c1oydURISWhQQjltMW5SWjFiOF8xYkRORTRZd0lpaFhRaHhlWUZWUFNNeWwwd25zeHFmWFUyYg?oc=5"
+      "when": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2gxbktmZXEzcG5WU1FHcS1CUmplTXJnLTJqdGNCdXhZQnBQMGxWeldCRTZXeW1kR1F5Z0pGYkRzNU4wS3FtaUQ5cGxsS01CRERUVERhbm1fX0I4RktDV3ZSRlQ1cndlQUJtZ3dNZVcwNEtzY185Mzh5bndsMFVlcThMMHdGQVJ6em4wUnpmUG5zWFNRMldEN3YzUk0?oc=5"
+    },
+    {
+      "headline": "FedEx Freight: The Recovery Is Mostly Diesel - Sell (NYSE:FDXF) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUERZTVhoRGZhRUJYWDBQaEgwQmtFTzI3SkR6dS1nOExKckZFd0liekY3bUJIWHRoZklmVVVKVjN0ak1DeDNoUElTSlNnU2h4QzN5cTVDdng2MjZvUU1oLURTMGVDQXplYVBhZTNWLXgyMExQb3JFVVB1MU5JZmZkdUR1bE9ZSlNqRnI4QXVtcnFoUQ?oc=5"
+    },
+    {
+      "headline": "FedEx Stock And Other Fuel Cost Winners Investors Should Watch - Simply Wall St",
+      "source": "Simply Wall St",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUmVSQUthSkFuYVZabmRvREI0eWtwZW1TSzU0bFFBdFRpUjJRRDFQejd2RmRJcWcwbmVCUXBnX0pCOTZnbTRLMk1xeXNkQnl3ckRrZjdCdGZmb3ZhblRsQTI4TG0zX01NVGxTd2c4SjlkZXd1bUtHVHVmWVJRajUtRlh6UmhINTFSc1BIUVc0Mkc3T0dIOG5mTk1nMHc4T290V253RVdhU25WQ0ZjV1FKcHY4cl9HdjYyZ25kd255YnF1R1FFcUZ6bjNabVBkMjlpMmN3b0dRUHV4OEk4REtZc1FoTFHSAeoBQVVfeXFMT3RQUUdyTjBQUTd3UVNCektXS1JaM0ZacGFLNGRsMWZUZE1NX0FONFBfNWhTS1B6ZFB1LTJkdjdhc0EwVnJ1RUhGUmtVdXJjODhxY2JKWDFmWkZtaWtrdGJvckxhSFItZVlNNXRwYWFsa1FXUkFXRDJwdUlXNVRUbG1WVkFZS2lScm42bDlrRjRCS3JjNnRwY0pBU1g2V1U3bjBDd2VuREl1Yk1IRkJ0bmVlZzlJVDJrRGpGMlAweFVLc2hGZzN5djJhV2UxVER0SHdxeDlaQ3YwSEs4RmNHTERZSkVkV2QtSlBn?oc=5"
     }
   ],
   "insight": "Tracking FedEx (FDX)."

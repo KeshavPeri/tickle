@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:34.173Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:32:02.223Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    26.389999389648438,
-    26.56999969482422,
     26.610000610351562,
     26.829999923706055,
     26.270000457763672,
@@ -24,11 +22,11 @@
     25.829999923706055,
     26.200000762939453,
     26.530000686645508,
-    27.059999465942383
+    27.059999465942383,
+    26.940000534057617,
+    26.290000915527344
   ],
   "6m": [
-    26.40999984741211,
-    26.049999237060547,
     26.84000015258789,
     27.260000228881836,
     27.059999465942383,
@@ -158,10 +156,11 @@
     25.829999923706055,
     26.200000762939453,
     26.530000686645508,
-    27.059999465942383
+    27.059999465942383,
+    26.940000534057617,
+    26.290000915527344
   ],
   "1y": [
-    25.950000762939453,
     26.1200008392334,
     26.100000381469727,
     26.219999313354492,
@@ -411,29 +410,31 @@
     25.829999923706055,
     26.200000762939453,
     26.530000686645508,
-    27.059999465942383
+    27.059999465942383,
+    26.940000534057617,
+    26.290000915527344
   ],
-  "lastClose": 27.059999465942383,
-  "oneYearReturn": 4.277451523578283,
+  "lastClose": 26.290000915527344,
+  "oneYearReturn": 0.6508425376411079,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Form 8K News Corp Class A For: 7 December By Investing.com - Investing.com Canada",
-      "source": "Investing.com Canada",
-      "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlNNcE1YdWVvOWFuLTA5M0RRVmtOLTg0OTMtRmpwMnBqRFRNQ2dkZDVKV1lXNkxyWFN0cm12OVlOSEctb2VhZlZoaDl3eWZaaV9tLWJCSmpReTI0VjlfNVBGTFExS1Q1dDV0Y3diZWE3c2o2NmVIUzlpenNYam1IT0c4R0JYd1c4Z0RTbW1UUkstWnB5cUp2cTBPblY0U2VRU2lF?oc=5"
-    },
-    {
-      "headline": "Murdoch trusts shift News Corp shares to LGC Holdco, concentrates voting power - Stock Titan",
-      "source": "Stock Titan",
-      "when": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2FQbU55NGgzYVN5Q0Y4R0ZWTGFqbTYxYk1JTlF6VkVvYXJQT0VFb0FoZVZLSk13WnFHVEN0SlNycTk5M1hMVWpOdUZIWmppdkloQjNkNkcwLVdhXzRWNmU4ZExfQldKZ19ha29kVHNhbFIwOXJQSXVVaE1pbkx3VXpWaTFTUkM4czlaY0RUZDhQRWdLeXZJREY0Mm1WYVpRdmNXbmhPMFIxLW42cm1fTWRvYXJpWmtnVVlB?oc=5"
+      "headline": "Form 8K News Corp Class A For: 10 December By Investing.com - Investing.com Nigeria",
+      "source": "Investing.com Nigeria",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWWZxMHlac0VaNnNEeGNUenEzZjhjNFNTTXBEM0dUOEhjbDdHWXFucjNiVi1JQjQxNmVHbGpkNXBiR2IyeUJIMW1YejQzTUFtanczbGVPODlPcGVsQU5XWEt3a3l2VE13NlNJMDNlNGx4VF9JemFkZmluNmlkcjhjTTdMUVBVX1lYLTJvUDJtdGc1c3VHUURDTmlaTnJNSDg0QUQ5Ug?oc=5"
     },
     {
       "headline": "News Corp (NASDAQ:NWSA) Beats Q3 Estimates on Digital Real Estate and Dow Jones Strength - ChartMill",
       "source": "ChartMill",
       "when": "2026-05-07",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZGJRb3I0N3Y5ZVpIT0NVNmpGZkExcHIzem4yaEFuODRsWWQzalM1THJOOTExeDh3SGxfeVA2RWN6NFdXdzdOSmlOM0dsMy0zQmVKRU9mejJYOUZhYnNzblJBdWhTNXh5cGVtemRvc2s4bnBiMGNoeURuUjFDSW93bXB4M2hRN1RPbXZyMWZNTlN4Tks5cWVwaEtreW5iMjNFcGhHZEk5UmRZNlRHVGx5YzU2LU9FcFh4eEg5UEM3aG1XMEJUMWRJUC1JWFMzZUZtck1z?oc=5"
+    },
+    {
+      "headline": "Starboard Calls on News Corp to Scrap Dual-Class Share Structure - WSJ",
+      "source": "WSJ",
+      "when": "2024-09-09",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOblU1aWtHWW1kd0lDdlhnRDVpUkJOeUFxa2N6eGstRjlsNWhFQXI0YmhFelZFTHAyN0lDd19HcnVsb2hmaHBxRTM5WUFpd2kteWZndmFRWnl2ZWltNEV5U01jaUdMN1AwR1dqVjItTUNrYkw1ZVVVc05icVFLUHRxYXFRODQ5S1VVSmY4Wk1jQmlpcnJzOURxSDhPM280TWZ0WGNXOEdBMFZMamZC?oc=5"
     }
   ],
   "insight": "Tracking News Corp (Class A) (NWSA)."

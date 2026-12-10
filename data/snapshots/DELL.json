@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:06.972Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:39.661Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    328.5299987792969,
-    346.30999755859375,
     334.3800048828125,
     373.67999267578125,
     371.1700134277344,
@@ -24,11 +22,11 @@
     376.17999267578125,
     355.1700134277344,
     334.1400146484375,
-    341.989990234375
+    341.989990234375,
+    354.010009765625,
+    345.5350036621094
   ],
   "6m": [
-    435.30999755859375,
-    421.0799865722656,
     422.04998779296875,
     394.3900146484375,
     400.7699890136719,
@@ -158,10 +156,11 @@
     376.17999267578125,
     355.1700134277344,
     334.1400146484375,
-    341.989990234375
+    341.989990234375,
+    354.010009765625,
+    345.5350036621094
   ],
   "1y": [
-    138.22000122070312,
     140.6300048828125,
     138.60000610351562,
     129.97999572753906,
@@ -411,29 +410,31 @@
     376.17999267578125,
     355.1700134277344,
     334.1400146484375,
-    341.989990234375
+    341.989990234375,
+    354.010009765625,
+    345.5350036621094
   ],
-  "lastClose": 341.989990234375,
-  "oneYearReturn": 147.42438664018073,
+  "lastClose": 345.5350036621094,
+  "oneYearReturn": 145.7050356714735,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Dell (DELL) Stock Looks Like A Bargain On Cash Flow - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1ktTVAxeEdVOTAxUWVSNHZiandFdlZtVEI5U0JDMXlIcFFud1lrNjh0djVfbThfRXA4UW1NRG5NenJlWkowTFVWVjRNN1pWcVJPdWItUWt2amZpOXIxY3haeVB0emI0azRaRmxxNVN4NHpKcmxqZlZ2RXp5NVMtdGlaa2JLNDlEbWlDaldTd2UtZjN3V0kyTE93?oc=5"
-    },
-    {
-      "headline": "Dell Technologies Inc. Cl C stock falls Monday, underperforms market - MarketWatch",
+      "headline": "Dell Technologies Inc. Cl C stock rises Wednesday, outperforms market - MarketWatch",
       "source": "MarketWatch",
-      "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSlUtbGtCUjBIaFZlM3JOanJVTGdxOFU5alBjb241dlllRmdUUlBodjRkcF9aa0lHSmtMY3pFYXhxN0xwQU9mQnNHd0JJUC1yTmszbFYyTno3cjFqTWNNWklCWGhaRkwwbTNMVzBZY040V2xGelR3dGdlQTNleldPOHBBbTMwUXJxVzFmSVFvOW9QemlPczJIRF9HOHNIMkxKNEVCc3ZialQwU1NsUDhEeGgyMGtQTXZVYW1OX3NFdEtKQ09h?oc=5"
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQm1neDQ4YXhPemJFV0pUZmlmbDIxdElzaGpuY2JabHk1YjY5cHdhYUo4a0VHMTZQTE1kMl9pSkJlMXU0endOdGRTZ052VTdXM2ctTlJ4RTdaOVhlMWRMb0M0NnpDRTFXMmVJSGdsSmoycjlVMC1ScGxsaHVjbTB5TFFsR3FWbl84SDNmMWRaVjRtcmVXM2tEbGZyT2FhOGE5VHNVSksybDFTa2ZDQ3E4Um83Z1hQaDFlZGlRN1FYVnNiZ2VQRWc?oc=5"
     },
     {
-      "headline": "Why is Dell Technologies stock sliding today? - Investing.com",
+      "headline": "Dell Technologies (DELL) Stock Fair Value Falls As Analysts Turn More Cautious On AI Valuation - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ2JKNFduQ1VCMWdzbnpTYWVpTDR0UnI3ODhjSTNaVFFYUFhHOUNpcFJmV1lnZkt6OEZ5YTBCWkQyYmFaQ2Y3QmFhLTVQSl9iVkNtVU9iMzJsRm1FTE9lRGdVdE1EMGJ5U0lrTGRHX0lsMTBQRWw0TXVrMTlqLXlXckxGai16dm1nclEwSHVDMXdHRkhLU3N2ZW1Mdm80Q00?oc=5"
+    },
+    {
+      "headline": "Why is Dell Technologies stock climbing today? - Investing.com",
       "source": "Investing.com",
-      "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU3hKdlpBLXBMcV9Kckhra0NCSXphRF9WOERMTjcyQTVtV2xHbGgxUXdqSjVLRm0xX2Q3VDYyel94OGV0dmRXa2hGVTNQR1Rla1RnSVNlUGU1Zy0xSG12MGJsbV9wcURWeDRCTlh5MURBTWxFZ2I0WG5uMHl1ZXJzSWtZUDNDMDV3cHJfX21VLXJUd0ZqamdrVjI1b3BqYjhxZXVNekliaHI0Zw?oc=5"
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ0lrYmFGTDJPd2VucldDdHNwaFlPTVZIS3dGeENQNHU5MEpCcWVMZzg4X3FwbXdQb0NzVVh0a0RPYko2d0VXdU8zSUJWX1BfbjRMOUhZSWV6dmwwVTNTNVNrSlBqLWxCR3M1WTJCWDFZck1fN28tbzBBeWc5OG0zUlY1c21YWHR0djRfOW9PQUY0dkg0bGg0NV94MUJ2ZU15VThKbG92c05kS0E?oc=5"
     }
   ],
   "insight": "Tracking Dell Technologies (DELL)."

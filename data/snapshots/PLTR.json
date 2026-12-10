@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:35.687Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:32:03.941Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    160.3800048828125,
-    169.1999969482422,
     168.82000732421875,
     172.39999389648438,
     171.5800018310547,
@@ -24,11 +22,11 @@
     181.77000427246094,
     177.9199981689453,
     177.55999755859375,
-    184.4199981689453
+    184.4199981689453,
+    188.41000366210938,
+    186.1199951171875
   ],
   "6m": [
-    152.1699981689453,
-    142.1999969482422,
     141.6999969482422,
     135.52999877929688,
     136.47000122070312,
@@ -158,10 +156,11 @@
     181.77000427246094,
     177.9199981689453,
     177.55999755859375,
-    184.4199981689453
+    184.4199981689453,
+    188.41000366210938,
+    186.1199951171875
   ],
   "1y": [
-    181.83999633789062,
     187.91000366210938,
     187.5399932861328,
     183.57000732421875,
@@ -411,29 +410,31 @@
     181.77000427246094,
     177.9199981689453,
     177.55999755859375,
-    184.4199981689453
+    184.4199981689453,
+    188.41000366210938,
+    186.1199951171875
   ],
-  "lastClose": 184.4199981689453,
-  "oneYearReturn": 1.4188307759644865,
+  "lastClose": 186.1199951171875,
+  "oneYearReturn": -0.9525882124618449,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Palantir (PLTR) Stock Looks Expensive Even With Strong Cash Flow Hopes - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeTdlZXJkdElaczFjeHRfV3VnM19QOWlKell1NFRSRWVST005ejZGS2Jyd213alhUcm5SNEdNRC0zMjkzalk4c1pMLU5rTS1UaU5XV3ZLQnJiQXZPMHF4akpwNmo4a0gxWHpUb19kdWVhejlsR1lwcmVPS3E1LXoxTExfYU41MlFsUi1ienJJZ2RsLU9SNTJKQ3kwaVhzWUhBVWc?oc=5"
-    },
-    {
-      "headline": "Palantir Technologies Tokenized Stock (Robinhood) price today, PLTR to USD live price, marketcap and chart - CoinMarketCap",
-      "source": "CoinMarketCap",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObUpxQXF0c1A1bU1GYW5RN1NwaDlKWjdDZ2pEWUxFbTBJcktnWS1wVWc2d2o3X0pzNm5xNHpJYjhCNi03UEVwSldlSkMzUmxQbGRzazdaVG1weGNIbzFEeWhoMkQ2T1J2NmE3Yk5jejZjaE95R3lSZUxNU2Z1Q0tqR2E3V2U3X1RVdTRudlZR?oc=5"
-    },
     {
       "headline": "Palantir Stock Slips in Overnight Trading After Tuesday's Rally - State Street SPDR S&P 500 ETF Trust (AR - Benzinga",
       "source": "Benzinga",
       "when": "2026-12-09",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZm05UUltT0Z2WmtqRWVtam9zcERoaHFGSktlWGMwOFZvZ3BvUW52MW9yNGRpckRPQmEzTmJKR2ZPcXpxXzM5NzVTWFVrUk9KbGFTclJ0Y2pBTTcwSVR4TTZFSXM4WWdQTlEwQkt4LVItQ3VHaWRzM2RCNlFTUUFPbUpYZFBMUFBjRV8zS2dTXy1oOW5PSWVuRUwwZjJMd25CTnB0emlR?oc=5"
+    },
+    {
+      "headline": "DocuSign vs. Palantir Technologies: If I Could Only Buy One Stock, It Would Be This. - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRjBLSjRvRTc1Sm9XUTRCa1BIamRHdGowT0lvZ2RYNi1uOUI5MlZXbkJZckgtOTRmNHlycExWdXVwWWNMeW5xdTJCY2lZcmVRTXBuOHd0U2Y1YVdjb0ozQzcydmhwMGswRW1JRURWa1JNczVQR2NkZVdiQ0VTUHJjYlg3Ni01LTd5aEc5S0xvNVdDV2VBaUdxWm1wQ2dWZmhaZENkSTFmWXJXNU1LWDFMMHRONUlNX3VOclNORFQtRnNacUlCUGtiMmx0NDhFUQ?oc=5"
+    },
+    {
+      "headline": "Palantir Stock Has Another 50% Rally Potential - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdlB2YlM2VkFXdDBLQ01yUnJ1UFZ3cFhkYTZTelQxRnFpRXMtdnNGVHVxTVNGSU90RFFDUFgxelJ3Y0lIdXk4WEtRbl9rUXRKZjZFT2paWGdrMkJZOFQtakZXUzMxeFA0NVVDMkhxbGtxbndseXR0bFpnQWNXcGd6eDJhWG9ldnU1elY2WEVJZU9aTjA?oc=5"
     }
   ],
   "insight": "Tracking Palantir Technologies (PLTR)."

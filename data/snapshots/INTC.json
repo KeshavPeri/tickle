@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:25.178Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:52.870Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    56.279998779296875,
-    59.369998931884766,
     58.130001068115234,
     62.5,
     61.20000076293945,
@@ -24,11 +22,11 @@
     63.060001373291016,
     58.5099983215332,
     55.63999938964844,
-    55.349998474121094
+    55.349998474121094,
+    57.54999923706055,
+    54.54010009765625
   ],
   "6m": [
-    107.93000030517578,
-    112.70999908447266,
     111.77999877929688,
     99.16999816894531,
     110.2699966430664,
@@ -158,10 +156,11 @@
     63.060001373291016,
     58.5099983215332,
     55.63999938964844,
-    55.349998474121094
+    55.349998474121094,
+    57.54999923706055,
+    54.54010009765625
   ],
   "1y": [
-    40.5,
     40.779998779296875,
     39.5099983215332,
     37.810001373291016,
@@ -411,29 +410,31 @@
     63.060001373291016,
     58.5099983215332,
     55.63999938964844,
-    55.349998474121094
+    55.349998474121094,
+    57.54999923706055,
+    54.54010009765625
   ],
-  "lastClose": 55.349998474121094,
-  "oneYearReturn": 36.66666289906443,
+  "lastClose": 54.54010009765625,
+  "oneYearReturn": 33.74227986820117,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Intel Stock (NASDAQ:INTC) Slips as New AI Strategy Takes Shape: Inference over Training - TipRanks",
-      "source": "TipRanks",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTUdCSEJDVTFpX0I3Sjl1SmthczI5V0wwa2VuZzl0NXpLeElra0VJYmxMaGt4cjZqOURqTlVWdkFvZmRMX2F3dFBTZXhKNkJpZXduXzNhZlZPM3FOaDhwcnBFeDRMZ2RpbXpodHdnR0FWTFRQa1JYZ0t1VlZiamsyV09ucDdyRnMycTBiVmY0V0cyNnRoM1JPMGdKX0RpV0trNmVHT3k0SC1TQ25GdkFzdlZVYw?oc=5"
-    },
-    {
-      "headline": "Can Intel Stock Hit $72? - Trefis",
-      "source": "Trefis",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPakwtQVV2OHFTN2F4Q0NIUW5ibGI1VmNULU5WSVBXMTk0MFpSbnNjT0owMGlCMWhjOWU1bW1MNHdMTzN0MGlhcG9CTzVoOS1DZ3JsajdNUGhTaDBjQVlIbTgzdzg3cXJKVUxfOWpmemYxcnlZVjRZcDdTRVdVWnFkekdLQmlnWVBLWE9N?oc=5"
-    },
-    {
-      "headline": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity - Yahoo Finance",
+      "headline": "Intel Stock Has Been Cut in Half From a Record High for the 5th Time Since 1980. History Says How Long the Other 4 Comebacks Took. - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSTNDQkpRcEJibVNnQWMtajhNc3Q5WHgxQW5YR2xTWlpwUjlMYzBrRkQ2djhwZHl1MkNZeXNRS2pOQ2o2Q25fWkRIT2ZLUHV2bnliQm1KT09mWlJyYVpHaEV0VklXeUdja1pkSjRGV0VWOVNIbTB6SFRBMjVOenhPNW1fVkwtQ2MxSE1fd0RUX3FaLWhDYlhaWVhNdWRDZFE?oc=5"
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDNyRUlORHhEQk11MlVuSmsyTGRJdWM5OG9JMWFiRlhNWGx6bkQ2ZDA4c3o5ZnU2VTMwV1FYN0dGZVZjWC1abkRsQ2Q5RWtncUNRODJ4ZkMyQllFWVlzQTdwMFY0cnU5cDdqbzRUWTlmVkFNamF5NHQtMUZpb2lab3RtdjAyUlFZTmNNZkVNMFVlSHlDV1Q4?oc=5"
+    },
+    {
+      "headline": "Is It Too Early To Buy Intel Stock? - Trefis",
+      "source": "Trefis",
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU0dyWElOOUJtTHIzZXJPYnBpRFJ1d1Bac091WG5IVk45Yi1FZ19HVXNTUE5xOXdzVEQwSXgwcmZaWUxHU3o3aDNhT3ZKdzA4ZHhQdUVGUTdRcVBzVjhDSjZYRl9mQ3lCb1JQTWk4c1lNSXFOVGxqWGZXU21ldjFQaUw3NUZBMF9WQXpveHRaVDlaLVFLTjVKNW00VQ?oc=5"
+    },
+    {
+      "headline": "Prediction: This Will Be Intel’s Stock Price by the End of 2027 - The Globe and Mail",
+      "source": "The Globe and Mail",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQUg5c2s1WnV1ZFdncXVYVEhYa1Zjbjh1c1VFWWRpd1BmV2NhR251OGlkbTAtWmdSNzFVXzN6VVU3SVhERHEyRkpoZ3F1bXppc2dqazVJWXkwVEROcWVzaEZWbjNyNzRRaXltQU44SmZ5cjRPYnd2cnhERnlTOXlDYmZNUGxsMVFZSEZLWFZXZ3pIWHdUajljOVZpVnIxYXl3cE8xNExoV0hyYlF6QUhLaUVmQTNmS1NmejdROVRhQUlId1dxS1c1eHZ5WW5yZUNIbEZEU0kwbw?oc=5"
     }
   ],
   "insight": "Tracking Intel (INTC)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:00.069Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:33.868Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    249.9499969482422,
-    276.0899963378906,
     267.760009765625,
     274.7300109863281,
     282.3999938964844,
@@ -24,11 +22,11 @@
     263.5,
     248.0500030517578,
     243.22999572753906,
-    240.1199951171875
+    240.1199951171875,
+    242.32000732421875,
+    237.80499267578125
   ],
   "6m": [
-    272.6499938964844,
-    267.239990234375,
     264.5899963378906,
     254.8300018310547,
     250.6699981689453,
@@ -158,10 +156,11 @@
     263.5,
     248.0500030517578,
     243.22999572753906,
-    240.1199951171875
+    240.1199951171875,
+    242.32000732421875,
+    237.80499267578125
   ],
   "1y": [
-    359.1499938964844,
     362.07000732421875,
     378.6000061035156,
     351.9800109863281,
@@ -411,12 +410,20 @@
     263.5,
     248.0500030517578,
     243.22999572753906,
-    240.1199951171875
+    240.1199951171875,
+    242.32000732421875,
+    237.80499267578125
   ],
-  "lastClose": 240.1199951171875,
-  "oneYearReturn": -33.142141389985426,
+  "lastClose": 237.80499267578125,
+  "oneYearReturn": -34.32071481611657,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Constellation Energy Sinks 12% in a Month as the AI Sell-Off Drags Power Stocks. Time to Load Up? - TIKR.com",
+      "source": "TIKR.com",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWTNGY2NhY25ib3dFaTNTOEJfZWM1WVN4YUZZQ0lxX3ROaEZVN2pYbzlPWVNiREFRekFkZTRNVkxOQ0JUM2IzQzA3c3NBQlpKVmVkYkpNTzNTMmZLRkxzZVBMU08tNG1KS2Q3SmNPbWZwTUNRd3hoV1h6cmJDNWtfeGFGMzhyRGRJYkRQWTd4LXYyekJzdkQ5QlROQUIwV19fa0ltWHNTLTg2ZERhWTZSSU1oUWxYSm9NTHdFaQ?oc=5"
+    },
     {
       "headline": "Bloom Energy vs. Constellation Energy: Which Energy Stock Is a Better Buy? - Nasdaq",
       "source": "Nasdaq",
@@ -424,16 +431,10 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM29XMTcyMFBtZkYzXzVTaGd0U3E5ZUNVbkxLWkZTTlJiN2hKQzFGWm10VkxLQ3hCaU1lNEJtVGtZTjJRTl9jV1JnT2traC1kcUhwTjBVSXJDT1ZnZ1BDSjg0NkFnZkZJci1Nd1VUTWNoMnBPZW9lVm10R0JaalJtaTZpX1dIb0Itd3VoMENZRGRMT2dUUXVsck45VjBDdDQ?oc=5"
     },
     {
-      "headline": "Constellation Energy Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - Yahoo Finance",
-      "source": "Yahoo Finance",
+      "headline": "Constellation Energy Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - The Motley Fool",
+      "source": "The Motley Fool",
       "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdU1nbGhLb1F2TllJUWpFdkN3bU1TRlVMcDVpVnFWUV9BSDZtTFFIX0ZxMzk0cGVQaVdBR2llYVZ6bkx0MmpNeEhhb2JfeTR5dFkwU01kRXdSbUhrd1FMWC1Vb2FHVy1WVGxUaHg3VTJZdXN5T1NNUEVQb0c1YUUwdlN5UG95QnVwc0ZYQnJNNm81cGx2d1laeFYyUGZISlk?oc=5"
-    },
-    {
-      "headline": "Constellation Energy Corp. stock falls Tuesday, underperforms market - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcW5IakxseUxudkRzTVdwSWdlTzF0QXVJMTdTUlJaTWI4VHhuYVNvTi1pTUZZemNNS05KbWZhMmpyNWNNcTlENF9lX294V3dBdFBzR2Q0anVWUmZueVhWbjlpb3ZVVDlTUHZIRDdVS3RtMjd0clcyd3I5ZFdOMGMtUWxMdUpVYTB4Nkdya1VJLVlYUWlCR19ycTdJUUNzMWp6UG84b2JoTlNFYTkyYWYtYWI4b1VCNlgyUEExMUwxVnJiSUp0emxtN2NkZUVreElFR2RLdWZOYXdndTcw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYU56aUg4N0NmX016amlXbTFGX19sV3lhQ1Y3THZvTGRHWHFnTkp6WnFTVGpsTmFWQ2xYekx6SDNyM2c1M2tQUFJLOFJ4V2VFZmVqbjFLLXIxcllheGJ3SVptbnFUaFFJYjgyTk1ZeEtPaWpRSndjZi1BeVNra3JzZkF6RkhsMnd4UjRVMmUzUXVMLVZUNklHT2pVRWgyQWJ2cVBLMTUwQmdfcC1EWUEtRVAzdmFnV2Vac1NQYUlTY3JLenp0UURNSzZUSDhsZ1hQQ3MyM2FwdHowZjFiZFdTNUdMUFY4ZURSaG1ZekhxY2lzc3BMVXc?oc=5"
     }
   ],
   "insight": "Tracking Constellation Energy (CEG)."

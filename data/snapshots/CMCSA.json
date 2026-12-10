@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T13:00:01.423Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:35.106Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    24.389999389648438,
-    24.510000228881836,
     24.75,
     25.020000457763672,
     24.799999237060547,
@@ -24,11 +22,11 @@
     24.90999984741211,
     24.450000762939453,
     25.15999984741211,
-    27.309999465942383
+    27.309999465942383,
+    27.170000076293945,
+    26.6200008392334
   ],
   "6m": [
-    24.850000381469727,
-    23.520000457763672,
     23.329999923706055,
     23.81999969482422,
     23.760000228881836,
@@ -158,10 +156,11 @@
     24.90999984741211,
     24.450000762939453,
     25.15999984741211,
-    27.309999465942383
+    27.309999465942383,
+    27.170000076293945,
+    26.6200008392334
   ],
   "1y": [
-    25.107778549194336,
     25.84817123413086,
     25.86691665649414,
     25.52014923095703,
@@ -411,29 +410,31 @@
     24.90999984741211,
     24.450000762939453,
     25.15999984741211,
-    27.309999465942383
+    27.309999465942383,
+    27.170000076293945,
+    26.6200008392334
   ],
-  "lastClose": 27.309999465942383,
-  "oneYearReturn": 8.77107033755765,
+  "lastClose": 26.6200008392334,
+  "oneYearReturn": 2.9860124266098462,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Comcast (CMCSA) Mirrors Telco Rally Amid M&A Buzz - Yahoo Finance",
+      "headline": "AT&T’s CEO Just Sparked a Rally in Comcast and Charter Stock - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYm1SZ1BKSmY0Uk5COHU1aGM0UmZOYzc4aGhXX1Zla0JoNzhKY0pUa2hBbGNaNFFrMEZJYzFkZnhlZ1ZLaDFTSFNrWmQyTTNUZUFsbzlJNkhuZ1F1MTdYSjlINlRtMHZCV2FCV3FlY0FqUmd1bjNSZ1FsQU55LTVqRGdOVFA0ejFXc2hEcGJUWXJLN0ZoTDhkZnp3UWRfOW8?oc=5"
-    },
-    {
-      "headline": "Stock Market Today, Dec. 8: Comcast Jumps on Wolfe Research Upgrade to Outperform - The Motley Fool",
-      "source": "The Motley Fool",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTXczYW44U28yNldwWEtmMGZCa2hiUGYyRGpfbW5idlRSZGp6SHdFVTc0ZnA5U0RVM2tSTDRDcXhzcHhJVmNWTGVVU2dPSHpmYWxrT0psdXlkRDlEeEtMbUdwVUJjVDhvSTg1RFI5U3lMalVZd1RSdTBGQ1Ewa0ZIa0lwWExNMGo1YnlmdnQ0aG81LWM5ZkJFU0RKVXZhS3B5RXRCcXY3RzExUjRUTHRqSHptY2M0VnhyWG5EVEo1VkhDVnl3dDgwU25BN1dKSEtnQjRHY3R3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTjhzR09pYjZjX05uWnYxQThtSFEwZWxIRlhNSkdwcUpPaWU5SWpMcW5KQmlRamtIaThqTmthM253NkZoQVBWUjNWOUh2ZzNwcHd2UEhyNzVwT1JneDBkR1dnSHYycnBYMXFFSy1NRXhVbnZtZGJtbVo0b3BtRktLWmEtTWxUbWhzbTFCeUYyWjlMTDQ?oc=5"
     },
     {
       "headline": "Comcast Stock Jumps as Wolfe Research Turns Bullish - Benzinga",
       "source": "Benzinga",
       "when": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWVFVEZtcWUyV1duMndmakhkY3huN3hDLWJaTFpKRnNKQThjTWtQOEVFMkZPbVB3M01HSnRsRC1NRjZoOHpDMFRDenVoQTh2Ml93NWVtXzViaXVWbUVUWTA5MVVuVXNfVmlpX2tNcVBVLTlMLTR4OXJseG9YbTExTV92T0ZOZlN0N2FEWF9jWVBNT0luRHYySDdNRmhoWDY3bmpFaHBXRURyRVotZ0Z0LTZR?oc=5"
+    },
+    {
+      "headline": "Charter’s stock is leading S&P 500 gainers, and Comcast’s isn’t far behind. Here’s why. - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRzV5MG11S2ZfS1I0dUZUZ1JTZF93bVNFeWJzdVlEbERxSU1LdkZfcl8zdjRJakxoVzVtcWI2TkR4VUpjRjFHc0QzQWJNR00zV1U4WjJXYlNmSVhxalY0UzUxQXpqVnNSUHo1LXJTeEFlZGtaUFVaNkR4V1hQOVpZVUxvQXpMQlZnQ0NnZWtBYi12TXZfZW9SNEFZX0JxaTBBNTg1OHhncVdyd1Nhb1N1eDgwcHZQMFVDdHFqaUg0NE4?oc=5"
     }
   ],
   "insight": "Tracking Comcast (CMCSA)."

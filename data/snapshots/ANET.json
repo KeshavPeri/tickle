@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-09T12:59:53.579Z",
-  "builtDateUTC": "2026-12-09",
+  "builtAt": "2026-12-10T15:31:27.376Z",
+  "builtDateUTC": "2026-12-10",
   "source": "yahoo-finance",
   "1m": [
-    170.8000030517578,
-    186.1699981689453,
     185.02000427246094,
     196.67999267578125,
     206.6300048828125,
@@ -24,11 +22,11 @@
     201.14999389648438,
     196.0500030517578,
     191.1999969482422,
-    193.6199951171875
+    193.6199951171875,
+    195,
+    194.17999267578125
   ],
   "6m": [
-    175.3300018310547,
-    174.3699951171875,
     166.00999450683594,
     154.27000427246094,
     156.39999389648438,
@@ -158,10 +156,11 @@
     201.14999389648438,
     196.0500030517578,
     191.1999969482422,
-    193.6199951171875
+    193.6199951171875,
+    195,
+    194.17999267578125
   ],
   "1y": [
-    130.0399932861328,
     132.36000061035156,
     134.38999938964844,
     124.76000213623047,
@@ -411,12 +410,20 @@
     201.14999389648438,
     196.0500030517578,
     191.1999969482422,
-    193.6199951171875
+    193.6199951171875,
+    195,
+    194.17999267578125
   ],
-  "lastClose": 193.6199951171875,
-  "oneYearReturn": 48.892652348233185,
+  "lastClose": 194.17999267578125,
+  "oneYearReturn": 46.705947250195834,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Adobe vs. Arista Networks: Which Stock Is a Better Buy for 2027? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLW9qc1Z0SWVfMlNmd01tZEY3eTNGZVl1WHdYd1JHRzlubzMtck9XS3k3YXFhV1RobWQ3Q2dCckJSSGgteGhSN1Z4MmNZUjNlQ2J3N2pPbWduQXVjMzBVY0xIOE5zYmdDbkRiRWZVbDZ3Q3Bhdmx4SEI0cEwzU0FPODFRSHp3NFh0b0RndFU4WXFsdzBzeFZsX3NqUQ?oc=5"
+    },
     {
       "headline": "Arista Networks Inc. stock outperforms competitors on strong trading day - MarketWatch",
       "source": "MarketWatch",
@@ -424,16 +431,10 @@
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX2NqYUQwTk9VRl95WGtndkM3dC1DWjczU2NSTC1LeHBCcS1HUmlCRFNEZ3BKR3NtWGJISHYtOE1JMWRVQ2liTGVvbk95ZHpaeU1sZm1BV1FXSmFTRlh0ZG05TmZaSVdZTnU2emFKVndlUHZpOXg4dTZuVmdZajBxdWJhUk5nWHpBVGtRNDIwaDRuQi1LOTZzR1IxV2MyT0YwUnBMWEhVdFV1ZFFFamQ2R0JhQlRvVVpyb3dMU0pRbWpRZXNlYjlvWjRiRXdMMkkzd2MwS2VYbDRzVm9PTW5fUXdHOA?oc=5"
     },
     {
-      "headline": "Does AI Networking Growth Change The Bull Case For Arista Networks Stock? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGFJWDc4VEdibXJhUjlhWVJ6em12NGdkcUZOYzluR2gwLXIyT0N2cmxKLVFYU2xGWXdkZHJJTmNodHByb3R5Yk81ZUh5bmFqYi1id0c5Y2h2MTBDckRqUDlUYU5hQWpQeWt2QTdEWUtuTkFSb0xwSWc3UXJWMkE5VGliazhCcUpYWFJmeXhOa3NWVFlUUTRyeUJLVGE?oc=5"
-    },
-    {
-      "headline": "TD Cowen Raises Its Arista Networks Target to $225. Is It Still Too Low? - TIKR.com",
-      "source": "TIKR.com",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZDJUZU5NSHdvejM5eDlPNktnTndUaE9id0pHWDB6ZXhHVEdfTTJibHdZemFTTDMyUlJzb2U2OU5hOVg2bkZIM1doek5ya1VHYm16ajE3SV9TMkZXdmFJRkF6Rnk0anlpNUtERjBJMWhHeFFCRmtTeHRUMFpmMGlNNHBUWmNpTnJkV3gxR1hhRUN0ekQteXlCRlpvOA?oc=5"
+      "headline": "Can Arista Networks Stock Hit $270? - Trefis",
+      "source": "Trefis",
+      "when": "2026-11-24",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdVdPTEV4aDNISVVXdklXazVpeXplNUZxVFpjUkNXdVBHclVnV2hvT01pMkNVMDhJX3ZHOEVZRUZheDZRemZwTU0yU1lpZmFMOHlmTGhMMXZiU3U4M2ltaFdNaE5Ocm0zYU1oMmFWSDBqcVh0dDlLRjZCVTg2dnphZF9EZlZuT1RaUGw1dWowWjRjREhQSGVNeTR3?oc=5"
     }
   ],
   "insight": "Tracking Arista Networks (ANET)."
