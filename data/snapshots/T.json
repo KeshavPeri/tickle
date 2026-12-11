@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-10T15:32:07.816Z",
-  "builtDateUTC": "2026-12-10",
+  "builtAt": "2026-12-11T16:39:30.810Z",
+  "builtDateUTC": "2026-12-11",
   "source": "yahoo-finance",
   "1m": [
-    21.940000534057617,
     22.260000228881836,
     22.18000030517578,
     22.18000030517578,
@@ -24,10 +23,10 @@
     22.979999542236328,
     22.889999389648438,
     22.329999923706055,
-    22.274999618530273
+    22.469999313354492,
+    22.775100708007812
   ],
   "6m": [
-    22.770000457763672,
     22.75,
     22.5,
     22.709999084472656,
@@ -158,10 +157,10 @@
     22.979999542236328,
     22.889999389648438,
     22.329999923706055,
-    22.274999618530273
+    22.469999313354492,
+    22.775100708007812
   ],
   "1y": [
-    24.389999389648438,
     24.299999237060547,
     24.579999923706055,
     24.309999465942383,
@@ -412,11 +411,31 @@
     22.979999542236328,
     22.889999389648438,
     22.329999923706055,
-    22.274999618530273
+    22.469999313354492,
+    22.775100708007812
   ],
-  "lastClose": 22.274999618530273,
-  "oneYearReturn": -8.671585994445776,
+  "lastClose": 22.775100708007812,
+  "oneYearReturn": -6.275302785718087,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "One Benchmark From AT&T Just Moved a Quantum Stock 20% - BeInCrypto",
+      "source": "BeInCrypto",
+      "when": "2026-07-28",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EZTRjakFoa2Z4Z0RQMXpSMTkyOUpaS1U2ZjZpb19rdVdSeHBYTzNhUzRSLXpGOTJ4RVljSW5KMkx6LUJvTzR0Yng0aU9zUVpoaXU4OXFCSmtJSFlpeGxrcmNJUXh0d1JkdW5KT1Nn?oc=5"
+    },
+    {
+      "headline": "AT&T beats estimates but stock falls premarket - StreetInsider",
+      "source": "StreetInsider",
+      "when": "2026-10-21",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYVhYNTBXZnBZT0FVcWpnYWlONzdwNkNnREd1Q1hVdkNRdktvczMwWUlvamhHNW12Q2xfbDh6TWRocmF2OGt0SXJ3SHVuZDdaOElhYzFSSjUxOTlycUFMcU8xb3l5dzhpcXVnc3k2ZUNKOXk5dTVwajByeG50RzJIS0JYN0tuVmhLWXlvQlJKQW1YS2lWUnZkV05JVkNQMW05WEhVQXRNMTZndzQ?oc=5"
+    },
+    {
+      "headline": "AT&T's stock is sinking under the weight of future litigation over toxic lead cables - qz.com",
+      "source": "qz.com",
+      "when": "2023-07-18",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOXdueUMtSVI0SkZhM0VtRndfTlEtcE1oQk9WeEVULWF0QzhlZFVBaEVfakZIYzBNQXhXMVExajVIQkkxMTlXUy1XSDFaaTJ4WXZzLUwxSllFbXJWZnBsbk9yalB6S2JCSkhZdFdybE1qS1BmczJ5RTZNZ0kwYnNxTG5SUWRZWTVF?oc=5"
+    }
+  ],
   "insight": "Tracking AT&amp;T (T)."
 }

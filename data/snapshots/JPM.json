@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-10T15:31:55.299Z",
-  "builtDateUTC": "2026-12-10",
+  "builtAt": "2026-12-11T16:39:20.510Z",
+  "builtDateUTC": "2026-12-11",
   "source": "yahoo-finance",
   "1m": [
-    342.07000732421875,
     343.3900146484375,
     342.82000732421875,
     346.19000244140625,
@@ -24,10 +23,10 @@
     314.7799987792969,
     311.5299987792969,
     312.69000244140625,
-    307.760009765625
+    303.17999267578125,
+    305.9649963378906
   ],
   "6m": [
-    310.8900146484375,
     312.3699951171875,
     311.1099853515625,
     312.70001220703125,
@@ -158,10 +157,10 @@
     314.7799987792969,
     311.5299987792969,
     312.69000244140625,
-    307.760009765625
+    303.17999267578125,
+    305.9649963378906
   ],
   "1y": [
-    310.1099853515625,
     317.3800048828125,
     318.5199890136719,
     320.0199890136719,
@@ -412,12 +411,19 @@
     314.7799987792969,
     311.5299987792969,
     312.69000244140625,
-    307.760009765625
+    303.17999267578125,
+    305.9649963378906
   ],
-  "lastClose": 307.760009765625,
-  "oneYearReturn": -0.7577877839932831,
+  "lastClose": 305.9649963378906,
+  "oneYearReturn": -3.5966375856401807,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "JPMorgan Chase: Preferred Yields Now Rival Common Stock Earnings Yields - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMkFLMXRxMVVub1lZQTRteVA2LTVUbTZFbHVEN05udU1vWXpkZG9feFJXSEdUdGlCaWNiZnhKbGFJZlhTRU5YR1Q4R2d0eHBpZ1AxSzRQN3N0am5rQzlyTzdUTDF3WFNJSGVPeDhtdlNKWEVoSHhhMHVScXhvQUJONS1NOXpvcTJZUDVJNHIwQXpUNkMwamFnZkpJNVZIbU1sZHZlM0R6WDNEcVNwcENtbA?oc=5"
+    },
     {
       "headline": "JPMorgan Stock Has Stalled While the Bank Keeps Winning. Buy, Sell or Hold? - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -425,16 +431,10 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORGhua3BSNG5yZHNmSmJKUmh1cXFsd3Zkem1aaHpHN09udmktLW5WNHItcTY5d1Z3VWVyelgxSnJNbERBS2lGZUVCTGliUmdGaXVrelhjREhkcHV4VUJyM01BLU1vNFczNGk0YkNaUUkyZTIxMXFvb3pzcjc2SXdsVmlVTkdPVi1sM3RyVHVGV2JJdU1xczAzM2JVYlhxZDA?oc=5"
     },
     {
-      "headline": "Goldman Sachs vs. JPMorgan Chase: Which Financial Stock Is a Better Buy for 2027? - Nasdaq",
-      "source": "Nasdaq",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUHRFT3ZXYTc2aTRnQUVBUFVRTHc5QVJ1dmZDQXI0eXROMDFhSGF5RFBDd0lCeElMTkxTMHE1cUJtb0xtUHJPYjZUT1psYW5PQW16bG4tbU9qUHVxclVfN2JyRVJ1OU4ycHVVMjF3X3E4eFNWV1pmY1ZFek1hS3VtSTk0dk9rckg5UURITDhYYXVoaVRZN0pGOXpZY1lhRXZ3MEtz?oc=5"
-    },
-    {
-      "headline": "JPMorgan Shares Quickly Fall to Session Low Leading Banks Lower - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUI2VHRreGpuUFE5bUdlbVVWZVdfbk40QU9uY3dvNi1iWmNxblBQWmtxbzEtb05LQkE3RlZMak9CR3NMLUJ4YzJVTkI1TmZGOGgyVUpfWEwtR3ktYnNiTmVQQzdZQ2J3WkdkcXJPdzJsRzZLekx2dHE2Si02LTM3VHB6ZzdSc3JJV0FQbmgyaUQwUUFNdkdISHkxU2p0NjR1dWNJZVlOYjdEaDhyakRxTmFnelI?oc=5"
+      "headline": "JPMorgan Short Interest Rises After Third-Quarter Earnings - Benzinga",
+      "source": "Benzinga",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSld4UGR5d05QWVFOMWhpek9SNHZPTS13V3lsX1VQY0w4N2hnUHpFZXBRbEVUY04xcmRNTFJtRHNFd2pRUHpMLThURm04ZzBuVktJZHJGWlZXVDN1LXhKQUFEVFFJbjJpN2xrZzFtQW9wdnY4QUlkLWV5akRwZGhKRER1emFlWnN0MVZTXy1OWERJWkEyaDUwUlMwbFV5NTRXM0wza0NJQk1YRHo1Mm9CRjA0OHVPSHN4TmVhbVgxdWx2Zw?oc=5"
     }
   ],
   "insight": "Tracking JPMorgan Chase (JPM)."

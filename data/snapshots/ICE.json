@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-10T15:31:52.420Z",
-  "builtDateUTC": "2026-12-10",
+  "builtAt": "2026-12-11T16:39:18.280Z",
+  "builtDateUTC": "2026-12-11",
   "source": "yahoo-finance",
   "1m": [
-    176.36000061035156,
     180.58999633789062,
     177.86000061035156,
     178.50999450683594,
@@ -24,10 +23,10 @@
     178.00999450683594,
     181.10000610351562,
     184.08999633789062,
-    181.44500732421875
+    181.10000610351562,
+    181.2899932861328
   ],
   "6m": [
-    142.05999755859375,
     141.5,
     139.0500030517578,
     141.55999755859375,
@@ -158,10 +157,10 @@
     178.00999450683594,
     181.10000610351562,
     184.08999633789062,
-    181.44500732421875
+    181.10000610351562,
+    181.2899932861328
   ],
   "1y": [
-    160.3800048828125,
     163.10000610351562,
     163.2100067138672,
     161.39999389648438,
@@ -412,29 +411,30 @@
     178.00999450683594,
     181.10000610351562,
     184.08999633789062,
-    181.44500732421875
+    181.10000610351562,
+    181.2899932861328
   ],
-  "lastClose": 181.44500732421875,
-  "oneYearReturn": 13.134431849405518,
+  "lastClose": 181.2899932861328,
+  "oneYearReturn": 11.152658799456109,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Intercontinental Exchange (ICE) Stock Gets Fair Value Bump As Analyst Targets Shift - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbVNCQWUxekt0UkJPaHRMMnhBSzg2WTByNlpzMEphX0pPTEJiV1hjeFVMVC1xMmM4bXY3dUVzdlZZUHFwS1FaaG5JYko4LVZGZzBfVkVmb0dqdS0yZkFUVlJKYTg3NVFTWDdtOWxLczhiTXNiQU5UbUNiVmZZNy1hSTRKZnN0TWx5NUtGN1lXenVoOHIyTnNvOG53OFpuRXpBdXFBcHQ0M3k?oc=5"
-    },
-    {
-      "headline": "Intercontinental Exchange (ICE) Stock Could Be 23% Overvalued Following USDC Collateral News - Simply Wall St",
-      "source": "Simply Wall St",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbHpwYUlhVGdHUTF2OS14dDhuNEYtNG9RYkd4OW9CMEVBUllWUFZiem9YLWUyUGFIR21Wd2FlSUtteWJVX3Q1b0tCQjhLYlJNRDlrcFh1bjJJajVNX0JEUFprbk1jYTNFVnREdXZQUkt0OWtQRjg5MzNlQ3V2VnhWRjNpM0VBem9VQ2hNbDdraVc5dlJSeUdhRWJoNU1QbWtKY3ZhckMzVkxjWGd6emY2SzF5Znc2OGdQT1JQQlBPdXZ2dWZLdFR1NEpyajQxd0hWU3ZhWGdrLVhCLXZHOWkyUDBuQmdxcXI4NEtJ0gHwAUFVX3lxTE5UQUNuUFlnYWc2N05ob0RHVXBlczdXaWltaFZWQ3Q1VHUzYmM2Z2pfa1BWLWhORE4waFFMYWRiVWtfWDQ0YVNIVTdBald2VVNhWlFwY3JWYm9ncVNhYjZkdW1kUWtIVU9KU21DSS1lZklTWmVfdlJfd2tiNlFUM01pazlWX2YzLVVIWnEwT1R1Snp0UEVOc08tOFNBM2c0Xy1vUHpWS1d1Y2FscXZzVTN6d0xsTXpSbUFlcFpOQlhJbHlRdE9Eb1YzdUxIWlZKNk95QTNuaGNLOUhKa2M2UXVtZWdiT0lFR0gzaVlEbWJGQg?oc=5"
-    },
     {
       "headline": "Intercontinental Exchange (ICE) Stock Could Be 23% Overvalued On USDC Margin News - Yahoo Finance UK",
       "source": "Yahoo Finance UK",
       "when": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWmRteUNWbk1sNWROSk5uSjlVUzZ0dlU1UmJvRG9FUkc1VHhrZEZQekgxTTFNTERLcmFTTW1XM1Zqa0xpaDhLeDQzZmkxTmJ4ajZGSkFGZDVsT1VvdEk2YTBmRHVBR2htMmhOT3lCOXVEcExobFh0UDdFQUdMRUtzLVdMY3FLZTBvckVEYm1PXy1feHV3?oc=5"
+    },
+    {
+      "headline": "Intercontinental Exchange chooses Clear Street as clearing broker for NYSE Digital ATS - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNzJJX3ljcDdnX3dLUGZIeEhBMWtSeHB4T2NUSzJhN1RWS3Z5RXVXcUZ5LWx2UU1ZOFJta3ItQ2d2OFpHTm44M1ZkYzhEMG5vbWlUV2RyOWlIeFlWbXp6cUUyblMzTEY3MkhnQmxiaWxHY1hNUUtCbFRCVVFfZVRCeG42QjVEVGd3Y0RrMkR1alVFV0JtZ1ZOckJrd21wMXpTRWNSU2lpZ3hSY1duS3daUzZuWkZRdjZXOW9ZVy1RVmJjUQ?oc=5"
+    },
+    {
+      "headline": "Intercontinental Exchange Inc. Stock 12‑Month Price Target Raised to $199, Implies 12% Upside - TradingView",
+      "source": "TradingView",
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVmhyQ29aWHdxcUFzRjA1dS1NUzNDVWZpVTF2Q3hadFpLcFpVejJ3aXIzc2Z6MGlaN0FKeEFRWGIxYVkwSnNUcjZ5UnFMd0R1V0NZcTBhcHZfTTVRakdlWG41ZFdaOXhXM2pyX3diS0s3X094bUpfU3oxS1JoWkhYVmVGdWJxTldrLTF3d3A0bER2LWRKV0VPVUNXN2diaERBTlliT2dRbkxwZzAteFZWTVFfemFrNk5GeWtTeXg4Nm44anp1SkZ4NUF0dTljaUlCelU3bnQ1TXNranhkc3BVeUl5RlFCdw?oc=5"
     }
   ],
   "insight": "Tracking Intercontinental Exchange (ICE)."

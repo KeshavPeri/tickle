@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-10T15:32:12.232Z",
-  "builtDateUTC": "2026-12-10",
+  "builtAt": "2026-12-11T16:39:34.736Z",
+  "builtDateUTC": "2026-12-11",
   "source": "yahoo-finance",
   "1m": [
-    85.76000213623047,
     85.80000305175781,
     85.76000213623047,
     86.05000305175781,
@@ -24,10 +23,10 @@
     79.8499984741211,
     79.4000015258789,
     79.37000274658203,
-    77.9749984741211
+    76.80999755859375,
+    76.83000183105469
   ],
   "6m": [
-    81.62000274658203,
     81.94000244140625,
     80.95999908447266,
     82,
@@ -158,10 +157,10 @@
     79.8499984741211,
     79.4000015258789,
     79.37000274658203,
-    77.9749984741211
+    76.80999755859375,
+    76.83000183105469
   ],
   "1y": [
-    90.69000244140625,
     92.58999633789062,
     92.76000213623047,
     92.9000015258789,
@@ -412,29 +411,30 @@
     79.8499984741211,
     79.4000015258789,
     79.37000274658203,
-    77.9749984741211
+    76.80999755859375,
+    76.83000183105469
   ],
-  "lastClose": 77.9749984741211,
-  "oneYearReturn": -14.020292893365143,
+  "lastClose": 76.83000183105469,
+  "oneYearReturn": -17.021271336184803,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Wells Fargo Sees More Stock Selling Until S&P 500 Crosses 7,400 - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWXpwX2JwZWNJQl9ySTB4dDFBeXhqbkRBMGM5U1BpSlo4eVRXem5Bb0k5X2dqWnZGRnFvX05ReENEVElsUHBOdjhMVTlNdzdTY3BxTktUWHJPeVN0anN0Z29NUERja2dvLXpvVnJaYlZ3LTd6MXJ4T0JzUXdKU2N6ai12bXlKNFZFbWE0bjdlNWpvUk5DMDBubU1RSVhQOGhRNFNXc0RlWU1Fc0l2YWowLThDdkw?oc=5"
+    },
+    {
+      "headline": "Wells Fargo & Co. (WFC) Stock Price and Data - Business Insider",
+      "source": "Business Insider",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00QjY2SEFDbFhDSG9MYXJvaW5BUGxaQXRoYWNGZEV2VEZIR19mVk5FeU45R25MWDJHT1JJOXdmaFVmdm9qamtBS3drTDMydXpicHkwSzBZQTdTXzVmWTZCaFptMG1qSmc?oc=5"
+    },
     {
       "headline": "Wells Fargo (WFC) Stock Dips While Market Gains: Key Facts - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaFg5WUFSb1doS05KdG91NWlWVFE1TDFMR2lHQzRCYjVMTmUxR0lOZDd0QzhlcGsya2RTVGNmQXdLNVhEWmVQNzhKN29sV3hyZDNmSWMwUkVUTnJ2bU43Y19mZm13Y3pibDlicXU2anIxRHlwTHhwOG8tWVJEWEd5cjhPU19mN2NlTm1GSFdOVVg3dlZRb2c?oc=5"
-    },
-    {
-      "headline": "Wells Fargo Investment Institute Sees Earnings Driving Stock Market Gains in 2027 - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM25pYlpVWnlqRG9ES0hRQy1fLW5xdktpeUxVZFNWQ1VxX3Y3SHE1SWZhYlUyVzZ3NklwWmNWbjJOZTZEcjl1NE1GVkJzOUwwekZSVEt1dWsxbFpzX29RckE1alFhemt6NnFXVF9YbXdJcmtDa0ZiNGUyeGswTTNjcEtGRHdILTRjczZIRW1TUnZIbm0tTnUtaDRNdGFrUzc0UFQtbXhXSkJDdThSTzdicmJmQ3lXVlJhMmFfWGVNUkRxSFVLM1p6cg?oc=5"
-    },
-    {
-      "headline": "NVIDIA stock rating reiterated by Wells Fargo after 10-Q filing reveals export control review - Investing.com",
-      "source": "Investing.com",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNERHWXRTRndGZU82WHdoM0o2QmVlWDQ4QlJnQzFka1E4c0F1dXZ1ZUgwYWpURkhHampFLXo3MUo0V3RPRVZ0S3gyUVYzbm1pand0c2VBVHVaTEktNWQ4V2piX3NKd09saWpsbDE4Z3RUWjZYSVRRTXhVcnd2SlV2N0lhS1UxSHR4TXY5VURnVkZIa1I5UGFMRnhIY0cyb2JBalVKMjZXaXNPdm15MVNFR2lQdXNTTU5LajdpS3duNENaVk1QaWFnSEdsMUhQX3N4ampITWpmbGh4aS1vYUlORjBiS0pDR3c?oc=5"
     }
   ],
   "insight": "Tracking Wells Fargo (WFC)."

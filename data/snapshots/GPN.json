@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-10T15:31:49.267Z",
-  "builtDateUTC": "2026-12-10",
+  "builtAt": "2026-12-11T16:39:15.573Z",
+  "builtDateUTC": "2026-12-11",
   "source": "yahoo-finance",
   "1m": [
-    101.58999633789062,
     100.2300033569336,
     88.19000244140625,
     91.9000015258789,
@@ -24,10 +23,10 @@
     93.75,
     93.29000091552734,
     92.43000030517578,
-    86.95999908447266
+    86.4800033569336,
+    87.5199966430664
   ],
   "6m": [
-    67.80999755859375,
     66.31999969482422,
     64.5,
     63.810001373291016,
@@ -158,10 +157,10 @@
     93.75,
     93.29000091552734,
     92.43000030517578,
-    86.95999908447266
+    86.4800033569336,
+    87.5199966430664
   ],
   "1y": [
-    80.33999633789062,
     81.91999816894531,
     82.05000305175781,
     81.62999725341797,
@@ -412,18 +411,13 @@
     93.75,
     93.29000091552734,
     92.43000030517578,
-    86.95999908447266
+    86.4800033569336,
+    87.5199966430664
   ],
-  "lastClose": 86.95999908447266,
-  "oneYearReturn": 8.239983878938578,
+  "lastClose": 87.5199966430664,
+  "oneYearReturn": 6.835935790149922,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Global Payments Has a $650 Million Cost-Savings Goal. Will It Be Enough? - The Motley Fool",
-      "source": "The Motley Fool",
-      "when": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkVmT0Q1anE4MEhFdjRNVmhmOWlweFpQeDZUdDF2NlNuYVh0NkpzRWxHV2RCY0hXMUZFeWF6NUpPS3k5MGlvdVpuYmRkeUVqd21BM2duWWR4UmZQT1FZZnBRRGZBVXpNOEJOSEVKd0J4eUR1MDZPd3VmaEFSM3RkY1dzOXZkMWhDbzVycmF3TnFZUFdlWGthaFE1d2RBa3FvU1lnbERoNWhoZGFfWnVfMEZjX28?oc=5"
-    },
     {
       "headline": "Global Payments (GPN) Stock May Be Undervalued After Its 30% Rise - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -431,10 +425,16 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUS05RDJmT0V6Vng0aEtlZjNzbEJnb1NvY0t4UFRXbGJSRHFyWDBPRVlQbndRczZwVDd4OGZOMVAwd0FaeWJGTzBzanpwRmI5TW81S3VMOUg2NnBCc0FPR3c2bDc4dDJMZkxwbjByOWp1WVN0bnBwb2hhejhUWTg4UXlxZVl4SnNSOHJ3b01LSzhoRVdzbzR4cjFB?oc=5"
     },
     {
-      "headline": "EXCLUSIVE: Blackstone, Warburg Pincus, Apollo in talks to back GTCR's $50 billion Global Payments deal, sources say - Reuters",
-      "source": "Reuters",
-      "when": "2026-11-24",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSXNDTlRtNHJfMUNUdUFuQ2xzOXF0MlBuS19YR3JGZ0F6UTRUTU1BTU42WFdVT0FaTzUzUWFjUl9LT3JDOGMzdENrVVV6RUVCMUViQjFTSGNsc19NNTU5amx3VGZsUWtsMTdJU3JzcWFrT0ozUEJMRGZWUHdSZEdRSjNZdGdaaWlDMklRRlJHMVFaUzhrV3VQelc4dEZZbUFHOEhDaFphcjViOEg1NEtrU3M2OVd1Z1N4Z19GMmxScXNpVm51WmhxeDZBbjg?oc=5"
+      "headline": "Global Payments Has a $650 Million Cost-Savings Goal. Will It Be Enough? - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-11-26",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkVmT0Q1anE4MEhFdjRNVmhmOWlweFpQeDZUdDF2NlNuYVh0NkpzRWxHV2RCY0hXMUZFeWF6NUpPS3k5MGlvdVpuYmRkeUVqd21BM2duWWR4UmZQT1FZZnBRRGZBVXpNOEJOSEVKd0J4eUR1MDZPd3VmaEFSM3RkY1dzOXZkMWhDbzVycmF3TnFZUFdlWGthaFE1d2RBa3FvU1lnbERoNWhoZGFfWnVfMEZjX28?oc=5"
+    },
+    {
+      "headline": "Why Is Global Payments Stock Rising Monday? - Global Payments (NYSE:GPN) - Benzinga",
+      "source": "Benzinga",
+      "when": "2026-11-23",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcDBlSjFkR3VySnJiemNSWjNBX0JqYU5ldXJLNUtnVFhLbktHMFplOF92VXJ2aTg0Zk1zLWhkVzU5amhNVlVZR0tUNjN0d21jMUFyNkhwZDJnajRhSlc3aGpnOFdPUTVHM1hMYnotYldMY0VER1hoZEo2WU5BX2FscGZpQzJWcnhfNjduUkU4Zw?oc=5"
     }
   ],
   "insight": "Tracking Global Payments (GPN)."

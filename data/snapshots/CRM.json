@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-10T15:31:37.404Z",
-  "builtDateUTC": "2026-12-10",
+  "builtAt": "2026-12-11T16:39:04.845Z",
+  "builtDateUTC": "2026-12-11",
   "source": "yahoo-finance",
   "1m": [
-    213.47999572753906,
     218.00999450683594,
     217.57000732421875,
     217.83999633789062,
@@ -24,10 +23,10 @@
     180.2100067138672,
     183.3800048828125,
     174.77000427246094,
-    170.27999877929688
+    169.4199981689453,
+    168.4499969482422
   ],
   "6m": [
-    188.75,
     185.66000366210938,
     182.5500030517578,
     175.35000610351562,
@@ -158,10 +157,10 @@
     180.2100067138672,
     183.3800048828125,
     174.77000427246094,
-    170.27999877929688
+    169.4199981689453,
+    168.4499969482422
   ],
   "1y": [
-    264.20001220703125,
     262.3500061035156,
     262.2300109863281,
     254.5800018310547,
@@ -412,18 +411,13 @@
     180.2100067138672,
     183.3800048828125,
     174.77000427246094,
-    170.27999877929688
+    169.4199981689453,
+    168.4499969482422
   ],
-  "lastClose": 170.27999877929688,
-  "oneYearReturn": -35.54883008640332,
+  "lastClose": 168.4499969482422,
+  "oneYearReturn": -35.7918837319269,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Why Is Salesforce Stock Falling on Wednesday? - Benzinga",
-      "source": "Benzinga",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbnUtOGt4YTBSVnp1eU5vOVZOUDIwXzZXWk5Bdkc4N29VSHFia0pQaDlaazc5dnZha2plZjlUeWF1THhCWGRteW1lOUY5c3ZmOXZQT1J2S01uaVpUMWw4YXc3ejg1c21uakVGU3hQNTZPNG4zM0ktQUtpcFVvLU5RSmtzZXE1b1MxZnB1bktzSEhnZW5hbWUxbDg0eExRb0h5aTJrOUNLY28wUUU?oc=5"
-    },
     {
       "headline": "Salesforce Earnings Review: Shares Fell 5% as Weak Guidance Overshadowed Solid Quarter - Morningstar",
       "source": "Morningstar",
@@ -431,10 +425,16 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQUZEY0JRamJKTHNwc25PWm96bE41OHNkbXUya2lUcjRYM2JMOTZmMlBEWlZaVnlDZjR6VjkzeTRESE1zcmFEbGlNTnZuLVR0RzVCR0pjSWsxT1ViMkRXZk9GU1haWTY0aGIyM0ZNeS12NkVPaFQyYUotXzlaWmM2alVpOUFDcTdSVkNpTlc2Mk1pNS1rLXozTGhzQjd4QmZ1Rlh3T3JRSlJqVXdLVlhuVkZSX1lYT0E?oc=5"
     },
     {
-      "headline": "ServiceNow Is Priced Below Salesforce On 2029 Numbers - Breaking The Pair (NYSE:NOW) - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRXFFQTJ3SmR4NnEwYXhBVkItQ0ZnZ0lDY3VZM1NhLWpUakRQcHNseDlnTm5hM0xZMVRFWkFWelJHUllQMkJ2Q1JHM2dOWG1lLVVzZWFKTWcyVU5LYnY0Q1kycV9aXzBoMFJwUzRLNVZWTTVnaTdWbXpMWWlGQ1F4WmVXSl9oWnJIRGNuUExjeUIxcnJfSE13Q1JmVHBhS0FDLW1SVlBURTU3d0dCRTg0MXUtTHRlWEg3RGpUcnNnbE51UUZMc3VYT1NBRQ?oc=5"
+      "headline": "Why Is Salesforce Stock Falling on Wednesday? - Benzinga",
+      "source": "Benzinga",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbnUtOGt4YTBSVnp1eU5vOVZOUDIwXzZXWk5Bdkc4N29VSHFia0pQaDlaazc5dnZha2plZjlUeWF1THhCWGRteW1lOUY5c3ZmOXZQT1J2S01uaVpUMWw4YXc3ejg1c21uakVGU3hQNTZPNG4zM0ktQUtpcFVvLU5RSmtzZXE1b1MxZnB1bktzSEhnZW5hbWUxbDg0eExRb0h5aTJrOUNLY28wUUU?oc=5"
+    },
+    {
+      "headline": "Salesforce stock sinks 10% on weak earnings and revenue forecast - CNBC",
+      "source": "CNBC",
+      "when": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLTUzR01IcmZ2eVJQSEpzRFZta0xkZGtHTEVmMXFmNThkcnVtVWFyV1BmRWlPTE9KbkNuY2xfbEhfMlBlcGFaMFZQN1ZKRVBoaGF1Z3ZLdEJrZ0VhMkFTamc4TFpVa1JkUmh3RmZ1ZUNoZTJyOXVIcFMwVC1mYzMxNdIBhgFBVV95cUxObENDTTgxSDlmNVo4cFVzWnF5bVBhd0NzeW1XQ3JvN3pBMzViZjg3ZnNqLTZibl91aTl5cS1PY2xWYjd1bF9NZTJ2REEwelVmS3BTX0cwa29lMk9sUnBWOC0weDJoZ0NWOTJHZzRxSkJ3U2JSWno5NTRmYm9sUmFVZ1FwRm9CQQ?oc=5"
     }
   ],
   "insight": "Tracking Salesforce (CRM)."

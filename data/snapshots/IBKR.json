@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-10T15:31:52.396Z",
-  "builtDateUTC": "2026-12-10",
+  "builtAt": "2026-12-11T16:39:18.311Z",
+  "builtDateUTC": "2026-12-11",
   "source": "yahoo-finance",
   "1m": [
-    77.58999633789062,
     82.48999786376953,
     81.33000183105469,
     81.79000091552734,
@@ -24,10 +23,10 @@
     75.76000213623047,
     77.9800033569336,
     79.7300033569336,
-    78.44999694824219
+    77.33000183105469,
+    77.3949966430664
   ],
   "6m": [
-    87.05999755859375,
     84.4000015258789,
     87.3499984741211,
     86.33000183105469,
@@ -158,10 +157,10 @@
     75.76000213623047,
     77.9800033569336,
     79.7300033569336,
-    78.44999694824219
+    77.33000183105469,
+    77.3949966430664
   ],
   "1y": [
-    66.66999816894531,
     66.05999755859375,
     64.1500015258789,
     62.869998931884766,
@@ -412,29 +411,30 @@
     75.76000213623047,
     77.9800033569336,
     79.7300033569336,
-    78.44999694824219
+    77.33000183105469,
+    77.3949966430664
   ],
-  "lastClose": 78.44999694824219,
-  "oneYearReturn": 17.66911519848213,
+  "lastClose": 77.3949966430664,
+  "oneYearReturn": 17.158642905517464,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Interactive Brokers reveals a surprising shift in how Americans trade stocks - Yahoo Finance",
+      "headline": "Interactive Brokers (IBKR) Stock Could Be 39% Overvalued After Longer Trading Hours - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTjE0eXBadzJCVGFzMkEtc0kwRENHb090X2JBbTZlOURLU2EzSW1DRGJsTURLN3JxbW5FYjFCUFptZi1jUkVQWTJ1QjhkM0FaZHFPYWxsN09FeXB4YUM2cTJjelFpazFvV2FpMmxES1BhckRsRTZ3dzVPTnJ3X3NacnhHVjFNUHdZcmFheVVibndhWm9zbmZfTFVka1VWQTFubEVMdG16dmV3bFVYeGc?oc=5"
-    },
-    {
-      "headline": "Interactive Brokers Group vs. Upstart: Which Stock Is a Better Buy? - The Motley Fool",
-      "source": "The Motley Fool",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0JKUTMzR2RVNUNfOV9ESThsbVB4eFNJdFo3Y1hVdS02aEhEc3ZmaGFINk12dmRIVDF1elRELUtOQUg2emhwTGFoblpDUXpOWnd5N0U1TlMtaWJqQXJETlB6M1Ita3JjZ2swRXRRVkJCRzZhQmtJOWMxOWt5aEw3VDBhbU54eHUyZDI3STlEcmxaOFBTQnEzODRYenlJVWtFeHJycnVDLWI0TXJvWlhqZnBCaXQxd0NZ?oc=5"
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObmkzX1lSSl9rS0F0R0xZZWJrenI1dVY2MnJrcFNOQ3BYb1UzMFNaYnhtNkkycXlTd0dLejlWOURXVUlhWGVjQmkwY3YxZVpQN0J4b2ZLLUxadTNtX0s2Mmh2SDdSdEVTYmRzVVN2REliVUQ0Tmg2N19EV2M2RGd6RHhuUzJtRkVBOHM5Nk9QM3hXNzBPSEo1VWtfeUZ1eHgxamJF?oc=5"
     },
     {
       "headline": "Why Interactive Brokers Group, Inc. (IBKR) Outpaced the Stock Market Today - Nasdaq",
       "source": "Nasdaq",
       "when": "2026-12-09",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbzZSaDhzUEtZWXRuenJoWW9CTTRRRHZvVG9TYko2MzNucG55X1E0MkZETmZXckdGOWRVNlJhdzE0RlZoaVZVaS1BQ1luenVnZUZwMGJNX3pDZFFZdVp3aVR6ZUNuUXJZUG1sU1lIVXpSVFhYd3k1QUU5QnY1VWdLWTlZQzNmUHlNVjY1Q3l1V1dDc04zUlpJLWlscFBWV2hYTHc?oc=5"
+    },
+    {
+      "headline": "Interactive Brokers Group vs. Upstart: Which Stock Is a Better Buy? - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0JKUTMzR2RVNUNfOV9ESThsbVB4eFNJdFo3Y1hVdS02aEhEc3ZmaGFINk12dmRIVDF1elRELUtOQUg2emhwTGFoblpDUXpOWnd5N0U1TlMtaWJqQXJETlB6M1Ita3JjZ2swRXRRVkJCRzZhQmtJOWMxOWt5aEw3VDBhbU54eHUyZDI3STlEcmxaOFBTQnEzODRYenlJVWtFeHJycnVDLWI0TXJvWlhqZnBCaXQxd0NZ?oc=5"
     }
   ],
   "insight": "Tracking Interactive Brokers (IBKR)."

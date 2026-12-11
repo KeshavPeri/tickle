@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-10T15:32:04.727Z",
-  "builtDateUTC": "2026-12-10",
+  "builtAt": "2026-12-11T16:39:28.456Z",
+  "builtDateUTC": "2026-12-11",
   "source": "yahoo-finance",
   "1m": [
-    58.779998779296875,
     59.47999954223633,
     58.29999923706055,
     59.279998779296875,
@@ -24,10 +23,10 @@
     57.84000015258789,
     57.11000061035156,
     56.810001373291016,
-    54.70000076293945
+    54.560001373291016,
+    55.63999938964844
   ],
   "6m": [
-    42.75,
     41.290000915527344,
     41.2599983215332,
     41.459999084472656,
@@ -158,10 +157,10 @@
     57.84000015258789,
     57.11000061035156,
     56.810001373291016,
-    54.70000076293945
+    54.560001373291016,
+    55.63999938964844
   ],
   "1y": [
-    61.15999984741211,
     61.689998626708984,
     61.65999984741211,
     60.7400016784668,
@@ -412,12 +411,19 @@
     57.84000015258789,
     57.11000061035156,
     56.810001373291016,
-    54.70000076293945
+    54.560001373291016,
+    55.63999938964844
   ],
-  "lastClose": 54.70000076293945,
-  "oneYearReturn": -10.562457653024342,
+  "lastClose": 55.63999938964844,
+  "oneYearReturn": -9.80709899779633,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "PayPal Stock (PYPL) Could Benefit from Higher Margins in 2027 - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSjlkMTFxUmJUNVNCS1B6aVllbkNiTFNrUXM4aUcxZlNjUTZ0aFNmeVluQkN0c2RnLTctTzBMZ0pNY213Y3Z5QnVvRXh0TFZjUXlqckVqTmUtSW9WR2RLOW5rVF9pUEd6dDlNbUtiLUhaTWs3Y0I4akV4dXhiOW1SaHZnUFdJQTVHYXRaOGRXcG1vSFFBaDVvVi1wN2w?oc=5"
+    },
     {
       "headline": "PayPal Holdings, Inc. Common Stock (PYPL) Stock Price and Data - Business Insider",
       "source": "Business Insider",
@@ -425,16 +431,10 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04VnhJMUZNeXdhOHlSbFUtbGtTOTJIdU5wYmdaUnRjNUFyR2g5WlJUNmdtSVdrTzYtZUFwcVFZcVNvdF9qUjdTV0lPQXFsUEJxdXp5VjUydHk2THhRTHFZLTFhUEZQTi1o?oc=5"
     },
     {
-      "headline": "PayPal Stock (PYPL) Could Benefit from Higher Margins in 2027 - The Globe and Mail",
-      "source": "The Globe and Mail",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSUg3d01nSmJKY0dDUWNaaHV5Z1YyMlhfcm9wTUVUR2hyZ2VDNjZ5OVk0dnBYcF8wZXRNS1had2NhM2ZHT2RGMnR3TkJfWmVtd3FfUW5DRFNOMTBnZ2xoN2FKZk5DQ1pyRzIyMDRLZW85NUVjVFhlVGFlU05mRy1DLWIyNzFFTUtjWWE4ZVltZjNoeTdJd2huSEpwLWxSS1ZxV0ktUzJucmdxRW1PcGpONlBOQWJEck1yV2U5TUI0UVV6V09iTFhxZjZXMWhJV2NYa0pYcllzcw?oc=5"
-    },
-    {
-      "headline": "Coinbase, PayPal among crypto firms pledging to publish quantum security roadmaps - CoinDesk",
-      "source": "CoinDesk",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUU5wUmZQMjNDQm9sdXNLaGlCN2ZGc1VINmdzQXZ4MU5HOUxjcHhHQWotSnI4cmxxbzBMcE5vWmtiYkppNW4xUko5eUdwcE1hMXA3cXBjWl9TRm9WdmdaM3ByQWoySkxwVGNFVzBxQkFGTE1FMnp1NENQcWoxX0ttR3hPTTBOWkJ1YmtTdFR6NDRJV3lrU1JfYmRkazc1S1NJWFMwVTZnT1hGTndkQ1hrMXRzUEpFYkZxdW1BUy1kVDVROXc?oc=5"
+      "headline": "What Could Stop PayPal Stock Over The Next Six Months? - Trefis",
+      "source": "Trefis",
+      "when": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcThGNWpNeE5Nd0IyUFB4OEwtYmFCbElvVDFIeUMyTGJ0cWFubk5PMmlha3JBYVkxYWxfYlFRQjNPeUZ6NjF6SG13THNsbDFoTElVZTJIbjJQTE9pZXhsZFEwcGdBUTRtTmU3eE5INW9ZaHhnRldjRVUyMHQzOElpc2RXZmhLZVg5RldoMlcxTFFGVFBLMmFLZnJHRE16QTQ3MDd0M0Rqb1NVa2VkVzNMNU05ZU4?oc=5"
     }
   ],
   "insight": "Tracking PayPal (PYPL)."

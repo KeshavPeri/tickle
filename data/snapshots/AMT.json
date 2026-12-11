@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-10T15:31:27.206Z",
-  "builtDateUTC": "2026-12-10",
+  "builtAt": "2026-12-11T16:38:55.572Z",
+  "builtDateUTC": "2026-12-11",
   "source": "yahoo-finance",
   "1m": [
-    190.3699951171875,
     190.24000549316406,
     189.7899932861328,
     191.63999938964844,
@@ -24,10 +23,10 @@
     188.83999633789062,
     186.75999450683594,
     190.64999389648438,
-    188.80999755859375
+    188.02000427246094,
+    190.3000030517578
   ],
   "6m": [
-    193.91000366210938,
     194.1199951171875,
     189.10000610351562,
     190.8300018310547,
@@ -158,10 +157,10 @@
     188.83999633789062,
     186.75999450683594,
     190.64999389648438,
-    188.80999755859375
+    188.02000427246094,
+    190.3000030517578
   ],
   "1y": [
-    180.25999450683594,
     181.7100067138672,
     180.6999969482422,
     180.25999450683594,
@@ -412,12 +411,19 @@
     188.83999633789062,
     186.75999450683594,
     190.64999389648438,
-    188.80999755859375
+    188.02000427246094,
+    190.3000030517578
   ],
-  "lastClose": 188.80999755859375,
-  "oneYearReturn": 4.743150622604492,
+  "lastClose": 190.3000030517578,
+  "oneYearReturn": 4.727310561061731,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "American Tower REIT stock underperforms Thursday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWFhmOS1zU2RxZE9sT0hacm1HcnhJNnU5ZmFWbFI3THBKMmJNNlYzU2lQbzZFWnR0bXFFRG14V01uNjg0TDRzN0Z3MERpd01YdExrd3h4MnNMRnQ1NTdfNEdYTEduQ0dGMTl2Yi13NG80Q2hJM24yWFFFdWxmUlo4RzFlTUZGNjdiZ0MyTzluUkkxdHAteTBVNjVFSFhTOHpWUGo4SnJxc0poV0xRQXBzb3NuSEo3ajBCakJ4cVN3TEo1ajR6enZpU0hOREdvSEpCSy1B?oc=5"
+    },
     {
       "headline": "American Tower Has More Than 3 Times SBA’s Communications Sites, but Bigger Isn’t Necessarily Better - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -425,16 +431,10 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdl9NNTU1dnRTNURBR2RmUVRYREZuaHlmMXZEbG1VQmZMR3FmbFEzNXFjN1VyQkhUQkRST3hwV0tpekhCRXVVd016ZEFNVnhHZ2FaekpXZHNTWXRYWldVN0duTV8xWkw1TG5DcDBiemVWZTlHMkpGcXJmM2dpdHRpTG5tZEYwRlU3MmpnOV9VZFRPa1E?oc=5"
     },
     {
-      "headline": "Is American Tower Stock Underperforming the S&P 500? - Barchart.com",
-      "source": "Barchart.com",
-      "when": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONVpHOVJLS0RJQ1hNMnFzNkZzekFaa29EVHloeW53M04ySGFfYXNfZ05mb294eXJjbTQ5NGlyMXBrbXFlNDR1T1NjUnJpemZrTlN5TFFPck5LSTRodnVvVHVwbmFGQmZna0R1TmhhTWJxUnZrNWZPNUZrU3FsVHcwby1jWHN6MTBDYWJjVW9hdWlQdDYtQ19raWk0QQ?oc=5"
-    },
-    {
-      "headline": "American Tower REIT stock underperforms Friday when compared to competitors despite daily gains - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX3BydVV4cjJ0a19CQzZ5NXdwQlpNc0xFOER1OXpoa053WmpDejlHUjZNLXFFNmx4WnAtN21FcUp1ZWN5OVUzUU9aYmtBbnotbHpzeXRCRm8xS0ZrV3kxUmxybXIxRWJrcWJUUm1UVk8zXzVZRDBTSk52LW9pWUtPNHBlbXRsYVNHZFRPQUVHN0Q1eDBQTjVVYmduT0lzelFhaUV1ZThGZDR5YnF4Z0F4UnF2c3czSGtjM2pyWW5QMkJFNkw0MXRwejVvWkVZQjZRSmJzd19CN21WRmlIUVBNei14dDRoTDBIR3ZN?oc=5"
+      "headline": "American Tower CEO expects faster growth in 2027, eyes opportunities from SpaceX and AI (AMT:NYSE) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYzU0emt4N3dWZlVYRklYazhqR2oycG5CNUprWE11OXVMSzJ0S0w3ZG1RdmVFUExfa3NmOVByN2tJU0FIY3NFVy1WR1Q0cGdxVUN3ekxwcnpwNkV6dzNhRzMyRURBajloV25TdXktb0Zxa0hGamhQQXJWMEdxYnJwTVgtcEZfUTh5OGNwdEtvSDhVOEVHNVR0Zm0yZzRrVkt6NGY2Nkd6NVlWSFR0V2JtcHE4R3pJMElrWFF1ekJTeHhJUQ?oc=5"
     }
   ],
   "insight": "Tracking American Tower (AMT)."

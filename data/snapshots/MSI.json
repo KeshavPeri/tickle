@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-10T15:32:00.461Z",
-  "builtDateUTC": "2026-12-10",
+  "builtAt": "2026-12-11T16:39:24.719Z",
+  "builtDateUTC": "2026-12-11",
   "source": "yahoo-finance",
   "1m": [
-    527.3800048828125,
     535.219970703125,
     530.4000244140625,
     531.2000122070312,
@@ -24,10 +23,10 @@
     554.72998046875,
     553.3300170898438,
     550.510009765625,
-    548.3200073242188
+    544.6599731445312,
+    550.75
   ],
   "6m": [
-    410.7200012207031,
     410.3399963378906,
     406.79998779296875,
     414.07000732421875,
@@ -158,10 +157,10 @@
     554.72998046875,
     553.3300170898438,
     550.510009765625,
-    548.3200073242188
+    544.6599731445312,
+    550.75
   ],
   "1y": [
-    370.7300109863281,
     368.04998779296875,
     364.70001220703125,
     364.8399963378906,
@@ -412,12 +411,19 @@
     554.72998046875,
     553.3300170898438,
     550.510009765625,
-    548.3200073242188
+    544.6599731445312,
+    550.75
   ],
-  "lastClose": 548.3200073242188,
-  "oneYearReturn": 47.90278398703466,
+  "lastClose": 550.75,
+  "oneYearReturn": 49.63999952903179,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Motorola Solutions Stock Is Up Nearly 48% This Year and Its Dividend Just Got an 11% Raise - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNVlOWTY0WTkzUXozOW1KUkVoY0Utek5iOWVJREZiRDQtdE5TMkZST1JmNEhGQnJpVG5NZFFRS3UxUmc4X2Izd2EzQ04tVF90WVFFTmtjSUtLbGlwMlk2bTVUci1vQ1RfMGxUdFZiY0JmSnVSM0pmZnNxdTd2azk3MnQ1b2M5WE9BX1poTEhnVFRBZlBQX2ZKNE9KSFFaVGZl?oc=5"
+    },
     {
       "headline": "Can Motorola Solutions Stock Keep Climbing After Its Raise? - Trefis",
       "source": "Trefis",
@@ -425,16 +431,10 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSVJlNTFwdFlkSFVXQkNjV2daQk85VmR6N3VYOGVoRXJ5WjBseEdEUTU0OHNrMHpON25UT0otcFd5bEFHMGZoLWtvN2pxb1RUWnlyRkRtdlZZTUh5N0FFY0J0ei11MHV0a29JN1owOWpiV3MzRGVUQUNPM2lKY250NU5BcVdETkM1R2pmZURKVkdxV2xBOHRGMUxObXhYR244Y1VYbl9TdTM4MnFZTzVsNjA5SC1INHJXSUE?oc=5"
     },
     {
-      "headline": "How Is Motorola Solutions’ Stock Performance Compared to Other Telecommunication Stocks - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUGM3c3pXQ1JVeDZGTnBYVnNydHo2b2FfVGNTRkktdjRQVG55bmVMcmN0Xy0ydW5IUTA1YUVwUkphTGtJZjJxUVpLN0dCRGx6YWE3N2N4RmlwTk9kb0d6MUZMeENxbnMwaHY2Q3RTX1RNWFhjamhlSHo5TXFXM2FoZDdVVVBUeUFHcUhUVVBuM09sSW9TWTlDQzhFV0VyVk52QTZsRXl2VjJFNHc2LU9v?oc=5"
-    },
-    {
-      "headline": "Motorola Solutions Stock Is Up Nearly 48% This Year and Its Dividend Just Got an 11% Raise - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNkg3WkJZQlhrV0xzYXBhckMxcEpZVERpN3l4bFpHV3h6VE9yOUUxZjMxaU96Qy1FZUNOZnNKTnBWdG43b3hUQ2o5WHJGcTFQNXRMc3JFd1BmTXNmSzVpbTZicHRqaTFhTjdPZ3lLWDJ6OU14bFNKLVhUUG9WSlc3MkhBdXNfMU9zQmlkRUlidlBDUzFPSFptQlBlNHJ1V2tlOFVsOHRuU2NITmRjclFDRi1oMVczc090NnBienlVcHdSX3Q0X3NHelgzWnk?oc=5"
+      "headline": "Motorola Solutions Inc. stock underperforms Thursday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTU9oU0p6bXRsQkpQbDBPOVQ1bXpiWFBiS3NKWGNyaUlUVVpXSEpUYTVGZEQ5bFJRTGM2OXBlSEg4TzF0bjlyOEdJMFN2UjhuUjZXVy1QSDdNblh3bzUtbk1FSkVWV0d5cFp6ZTdFbVpMd1RocUtNQW0xcDhkd01VVnd2dkxYTUJoZ0thRmtKLVppRk1mWGNUNG5GRlk1QVZBUndyM2R2ZktQZnc1QkNhRE9MXy1qMXRCWGNaVVprNXkzSGpGMk5XNFZmdHJxdjdLOVF0Zi00dw?oc=5"
     }
   ],
   "insight": "Tracking Motorola Solutions (MSI)."

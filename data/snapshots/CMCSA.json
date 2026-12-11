@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-10T15:31:35.106Z",
-  "builtDateUTC": "2026-12-10",
+  "builtAt": "2026-12-11T16:39:02.722Z",
+  "builtDateUTC": "2026-12-11",
   "source": "yahoo-finance",
   "1m": [
-    24.75,
     25.020000457763672,
     24.799999237060547,
     25.15999984741211,
@@ -24,10 +23,10 @@
     25.15999984741211,
     27.309999465942383,
     27.170000076293945,
-    26.6200008392334
+    26.280000686645508,
+    26.842599868774414
   ],
   "6m": [
-    23.329999923706055,
     23.81999969482422,
     23.760000228881836,
     23.850000381469727,
@@ -158,10 +157,10 @@
     25.15999984741211,
     27.309999465942383,
     27.170000076293945,
-    26.6200008392334
+    26.280000686645508,
+    26.842599868774414
   ],
   "1y": [
-    25.84817123413086,
     25.86691665649414,
     25.52014923095703,
     26.438613891601562,
@@ -412,29 +411,30 @@
     25.15999984741211,
     27.309999465942383,
     27.170000076293945,
-    26.6200008392334
+    26.280000686645508,
+    26.842599868774414
   ],
-  "lastClose": 26.6200008392334,
-  "oneYearReturn": 2.9860124266098462,
+  "lastClose": 26.842599868774414,
+  "oneYearReturn": 3.7719347274245716,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "AT&T’s CEO Just Sparked a Rally in Comcast and Charter Stock - Yahoo Finance",
+      "headline": "Investors Should Avoid Comcast Stock Because 2 Mediocre (at Best) Companies Isn’t Better Than 1 - Barchart.com",
+      "source": "Barchart.com",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaTdOUTJsell4Q19WT1ZpckZQeU90SUZYQ3JqYWF3TVNseS1RRWFudUYwUV81ZWZmQ21USDBBcGxTUk11RHdYMjNmX2ozRkptTFlhZXI3NEkwWTlXSnBBRTFOX09FaEZGaGFOTjR0WnFvdC1RakhQYndtSVR2QUpvdEs5Ty1LdFJaZEFTUE1zUjl1Wlg4MU5GeTk5bGdvMThKTDQzSmlDajdTU1ZnTXdFaWk5dnNZcVhCYzJVVEpwRnNmUGRMM2dBS0hmTXpxeFJfQkE?oc=5"
+    },
+    {
+      "headline": "Comcast (CMCSA) Mirrors Telco Rally Amid M&A Buzz - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTjhzR09pYjZjX05uWnYxQThtSFEwZWxIRlhNSkdwcUpPaWU5SWpMcW5KQmlRamtIaThqTmthM253NkZoQVBWUjNWOUh2ZzNwcHd2UEhyNzVwT1JneDBkR1dnSHYycnBYMXFFSy1NRXhVbnZtZGJtbVo0b3BtRktLWmEtTWxUbWhzbTFCeUYyWjlMTDQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYm1SZ1BKSmY0Uk5COHU1aGM0UmZOYzc4aGhXX1Zla0JoNzhKY0pUa2hBbGNaNFFrMEZJYzFkZnhlZ1ZLaDFTSFNrWmQyTTNUZUFsbzlJNkhuZ1F1MTdYSjlINlRtMHZCV2FCV3FlY0FqUmd1bjNSZ1FsQU55LTVqRGdOVFA0ejFXc2hEcGJUWXJLN0ZoTDhkZnp3UWRfOW8?oc=5"
     },
     {
-      "headline": "Comcast Stock Jumps as Wolfe Research Turns Bullish - Benzinga",
-      "source": "Benzinga",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWVFVEZtcWUyV1duMndmakhkY3huN3hDLWJaTFpKRnNKQThjTWtQOEVFMkZPbVB3M01HSnRsRC1NRjZoOHpDMFRDenVoQTh2Ml93NWVtXzViaXVWbUVUWTA5MVVuVXNfVmlpX2tNcVBVLTlMLTR4OXJseG9YbTExTV92T0ZOZlN0N2FEWF9jWVBNT0luRHYySDdNRmhoWDY3bmpFaHBXRURyRVotZ0Z0LTZR?oc=5"
-    },
-    {
-      "headline": "Charter’s stock is leading S&P 500 gainers, and Comcast’s isn’t far behind. Here’s why. - MarketWatch",
+      "headline": "Comcast Corp. Cl A stock underperforms Thursday when compared to competitors - MarketWatch",
       "source": "MarketWatch",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRzV5MG11S2ZfS1I0dUZUZ1JTZF93bVNFeWJzdVlEbERxSU1LdkZfcl8zdjRJakxoVzVtcWI2TkR4VUpjRjFHc0QzQWJNR00zV1U4WjJXYlNmSVhxalY0UzUxQXpqVnNSUHo1LXJTeEFlZGtaUFVaNkR4V1hQOVpZVUxvQXpMQlZnQ0NnZWtBYi12TXZfZW9SNEFZX0JxaTBBNTg1OHhncVdyd1Nhb1N1eDgwcHZQMFVDdHFqaUg0NE4?oc=5"
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdl83QlYybF9Jcjk2dHJuT0JSY3lNTVFmYm5sYkZGWkhCZDMtQWxlejFuckI0TGctRjh5LXJBbVlEdUJ2UEdnYjVTT2FoZVNVZE9FRGd5RFc0LUhtamR4TVdOcm9JWXRNcUlRM0JvNU1PT0xYTEQ5ZGFCS3VFNjFhZXdpd1N3TUl6cHZxaGhoenF5RGJoZ3lzWnN0aElYaUt5bkw4S1N0eDkxd2cwZUl0MTFEbVBjbUFkeDJMdkpmSThfV1NNYWstUXdJTGpQS2li?oc=5"
     }
   ],
   "insight": "Tracking Comcast (CMCSA)."

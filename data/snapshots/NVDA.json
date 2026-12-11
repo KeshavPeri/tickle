@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-10T15:32:01.809Z",
-  "builtDateUTC": "2026-12-10",
+  "builtAt": "2026-12-11T16:39:25.790Z",
+  "builtDateUTC": "2026-12-11",
   "source": "yahoo-finance",
   "1m": [
-    168.88999938964844,
     173.72999572753906,
     166.19000244140625,
     162.85000610351562,
@@ -24,10 +23,10 @@
     130.8699951171875,
     129.86000061035156,
     132.82000732421875,
-    127.83000183105469
+    125.56999969482422,
+    126.53060150146484
   ],
   "6m": [
-    218.66000366210938,
     205.10000610351562,
     208.63999938964844,
     208.19000244140625,
@@ -158,10 +157,10 @@
     130.8699951171875,
     129.86000061035156,
     132.82000732421875,
-    127.83000183105469
+    125.56999969482422,
+    126.53060150146484
   ],
   "1y": [
-    183.77999877929688,
     180.92999267578125,
     175.02000427246094,
     176.2899932861328,
@@ -412,11 +411,31 @@
     130.8699951171875,
     129.86000061035156,
     132.82000732421875,
-    127.83000183105469
+    125.56999969482422,
+    126.53060150146484
   ],
-  "lastClose": 127.83000183105469,
-  "oneYearReturn": -30.44400768303033,
+  "lastClose": 126.53060150146484,
+  "oneYearReturn": -30.066541411847492,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008 - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdWltTW9fV201REpzYzB0SmQwSDFtVmNoQTZjZjF3MFB4emdZSTV4dFVlVmhoLXlydl9ucExTLTZjRnFSRmQwQkE4cXpNZThfS24zNEUtSmtfRmI3aWxZaDVLblhZR1pVUXU3Zm93WE1MbVg5bjhlVDAxdXg2VHhUc21wVkIxbDFiV1FldjBReHZ6S0QxQW9hWVNnR1FERjlWNEtzejRwSGxydnJReUhqcFVQdUR6Q2xKbVNWNDhfdzBkZU04?oc=5"
+    },
+    {
+      "headline": "Nvidia Stock Has Almost Erased Its Huang Bump. What Happens Next. - Barron's",
+      "source": "Barron's",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42bTBON3JMTlZuZk5KUzUyQTdvYkxHQTcyLTY2cVZmVzRiLWdkYWF6QnlIUWYwSE5aeUNKZV84MVhsb3BZa1Q3MVJBQnZ4ZHVwbDNrQ29VckxMeDI4RjdIaEpmWVRaT2FQRUdnWkdmMzdDNjQz?oc=5"
+    },
+    {
+      "headline": "Oklo, Nvidia, and Los Alamos Are Teaming Up on Nuclear Fuel. Here's What It Means for Oklo Stock. - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU00zcmZzbm5oZXNSamVFVzNZb0RIVkJfal9SQVA1akFiZ05DU2tySWZReTZVZ0FoYUl4V2M4TE10Nk5PUWU3QUtzMFBGTVppdDR3VEljcjU0U2ljQWRtM1pYZksxdk1Kdlk4UTVtZWhSbk1uMG1lODhzaUo1aV9XMHN6dlRlb2wySmhZU1ItRGFab2JXUHlVcUxtRnlteWpJS1NOOW5lVWVuUmpLWkpXVURDcy1ROUhzMDVkRUtGZmNMLUlMMkdmX0dBUk1nMDJh?oc=5"
+    }
+  ],
   "insight": "Tracking Nvidia (NVDA)."
 }

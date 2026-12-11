@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-10T15:31:34.485Z",
-  "builtDateUTC": "2026-12-10",
+  "builtAt": "2026-12-11T16:39:02.015Z",
+  "builtDateUTC": "2026-12-11",
   "source": "yahoo-finance",
   "1m": [
-    128.99000549316406,
     133.75999450683594,
     134.38999938964844,
     134.4600067138672,
@@ -24,10 +23,10 @@
     146.99000549316406,
     145,
     146.50999450683594,
-    139.97000122070312
+    139.92999267578125,
+    144.1199951171875
   ],
   "6m": [
-    184.58999633789062,
     184.08999633789062,
     188.13999938964844,
     191.64999389648438,
@@ -158,10 +157,10 @@
     146.99000549316406,
     145,
     146.50999450683594,
-    139.97000122070312
+    139.92999267578125,
+    144.1199951171875
   ],
   "1y": [
-    158.33999633789062,
     159.8000030517578,
     157.08999633789062,
     157.61000061035156,
@@ -412,11 +411,31 @@
     146.99000549316406,
     145,
     146.50999450683594,
-    139.97000122070312
+    139.92999267578125,
+    144.1199951171875
   ],
-  "lastClose": 139.97000122070312,
-  "oneYearReturn": -11.60161395860256,
+  "lastClose": 144.1199951171875,
+  "oneYearReturn": -9.812270109589232,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "FedEx Stock and Other Logistics Shares Riding Rerouted Trade - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1BZVHNIemNNYm1GSWhNQktIUFQxUkR2NVF6MXN2WVRzeG1SOEtHMHBPY3dRbnU3RExWakpzb21pTnJZcjZPMTNUM0NpVVphUUxCdE51UGZsRFNiOWdwVkFkcks2VGtjYmNYR2NwM2luZWRXcmRMTDBwajN2S19XSTlJcEhwRmVEeU5NTU1jV3YtaWxuZmI2N3V1X002UDk5?oc=5"
+    },
+    {
+      "headline": "Why C.H. Robinson Worldwide (CHRW) Stock Is Down Today - Quiver Quantitative",
+      "source": "Quiver Quantitative",
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZEsxVzBLdEpyZTNwZ0tWd25PTUg5U0dmVDFpZzYzSlBqdkVNeFpWMU1pUld1Rm96OXVoQ1Jwel9GeE5SU2M1UHNzdS1Ga3Jjb0FMXzlmWnY3RHp3NGliRWN4QkpOOEE3bHBnamhEZm0tbVhhSUdzaGhfQkhyZkFYYkIyLS15ZHdYekRhMVZHVnVXR2F5RFE?oc=5"
+    },
+    {
+      "headline": "Why C.H Robinson Stock Was Tumbling Today - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-10-05",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDlPdEl2VV93QldIX0tKeUQ4b1A4RFBtUGNzWWFBbGlCalBkQTF5WWtqRXQyYUhsd0U1QU5ONk84Wk9YWlplZXRHT0dNRWRyeUZUZjRDb2JhTllPNkJ6Mm9Nb0VTQmhLSGhUSWhwZlpiT3BYNXVDQzYwZXNzZWcyNGNFMklQQlNhVzJfUw?oc=5"
+    }
+  ],
   "insight": "Tracking C.H. Robinson (CHRW)."
 }

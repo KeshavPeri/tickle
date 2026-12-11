@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-10T15:32:03.151Z",
-  "builtDateUTC": "2026-12-10",
+  "builtAt": "2026-12-11T16:39:26.918Z",
+  "builtDateUTC": "2026-12-11",
   "source": "yahoo-finance",
   "1m": [
-    89.38999938964844,
     90.54000091552734,
     91.55999755859375,
     92.19000244140625,
@@ -24,10 +23,10 @@
     92.31999969482422,
     90.06999969482422,
     91.13999938964844,
-    90.66999816894531
+    90.94999694824219,
+    91.51010131835938
   ],
   "6m": [
-    88.4000015258789,
     90.33000183105469,
     89.0199966430664,
     89.48999786376953,
@@ -158,10 +157,10 @@
     92.31999969482422,
     90.06999969482422,
     91.13999938964844,
-    90.66999816894531
+    90.94999694824219,
+    91.51010131835938
   ],
   "1y": [
-    93.62999725341797,
     93.95999908447266,
     94.11000061035156,
     95.13999938964844,
@@ -412,17 +411,18 @@
     92.31999969482422,
     90.06999969482422,
     91.13999938964844,
-    90.66999816894531
+    90.94999694824219,
+    91.51010131835938
   ],
-  "lastClose": 90.66999816894531,
-  "oneYearReturn": -3.161379014527955,
+  "lastClose": 91.51010131835938,
+  "oneYearReturn": -2.6073837696728317,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "O'Reilly Automotive (ORLY) Could Be 16% Below Fair Value As Sales Impress - Yahoo Finance",
+      "headline": "Is O'Reilly Automotive Stock Underperforming the S&P 500? - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdXFNWnpGUnhOSzZoZTlqREQ4VUhBb3FYcGZGdUVwbGlGQzJ4TmJvaWtSNHZnbXlxa3BwWm9kU0hFNkZlN3o0b2U3aWh0THhpU3d0dUhURWZ1akFHM0p1VGN3Z2FReDJ2VFJYWHhRZXV3VEhYdFliRW1IMFZqTlVjYWU2N0Fkd1FvcXBKbHNzM1BDU1ZSUXg4UldaWTZqUQ?oc=5"
+      "when": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTERjd0k0T1hiZ0ZwZ3hPMHNvZmxheUdTLW1sY281NDM2VFU0akxyMVQ4V3JfOWp2Sk41MkdXY2RBcXFEdDZfZ3pTWGR4dTBNM0NXdzRkUng5OFloVzlpZlBBejRkVXdfZ24xZzBfWHpLMGxmQ2JKeEtqTy1xOWtpekNVZlVCaEx0dTRHNDg2VzJOMkdfeGRMNElsUmRDME4xOEdJTW9RTkZTWHc?oc=5"
     },
     {
       "headline": "5 Big Funds Bought O’Reilly Automotive Last Quarter, While 7 Sold. Who’s Right? - TIKR.com",
@@ -431,10 +431,10 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTXZlRVhEZWRSNmtXVkRocTZMY3l1YjZEb19zVnU3bTQtZkwxNnJUQkFZVnVteUwwQWFMcnkwaU0wSWN0M2dKLXBDYWV6ZEZacmpWa1d2SFpqVm9FSWd2QXluWkdGSUgteEcwRXdBR3VRblIwWjNFM2JnUWNGcm9XbnJuTWVZbzg0OTdOb1JURW4zZw?oc=5"
     },
     {
-      "headline": "Is O'Reilly Automotive (ORLY) Above Fair Value on Earnings? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX0hUNklxbjhGcUdyV1cxcEVCX0QzNnJpb2tmT3IxMzFrNXhjRnF4VHJLU2ppWElVQzFNUldTN3FtMWZjdnFUNXNyc0ZsNGVvRTdvQzF5ZnU5N1FXM2JsckR3Y2tCUUNUOTJCYlJIS1dMNFFfSTFPRDVqUWVoc1BxdDFOQ2VMT3BSdWFfNnRzQm1wOWlKOG9MbnRZVkNkVTRB?oc=5"
+      "headline": "O'Reilly Automotive Inc. stock underperforms Wednesday when compared to competitors despite daily gains - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSkxxbmhId1M4VEVMWXlwNmItR0xLZENwN1psQ0hENC1TUFZGRURBSDNaMWtkWXFJMjBMWGsyemtIYXNidTlFR0FHV25rZmNpZTR3dVA0SVRpNFZqZXo1aU84Vk9lbGdHMzJmeUlUSC1WRjVoZmd1NTFTV0xSRU1SZml2YVJtWnNnZDNaTEQ5anJuYWhsY0RuZ3YzY1lvLWliSWlmYnFxNXkxdGtQZkdsT2RCRUk0QjhtY2ROak4yWVB0cmhfTEJzOGdkTUZxOXFFQzNqQm9od1k5RkpyVXUwaW1xWTlnNFBGdWRfTElBLXlMLTBN?oc=5"
     }
   ],
   "insight": "Tracking O’Reilly Automotive (ORLY)."

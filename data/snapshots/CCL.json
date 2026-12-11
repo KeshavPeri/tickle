@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-10T15:31:33.534Z",
-  "builtDateUTC": "2026-12-10",
+  "builtAt": "2026-12-11T16:39:00.974Z",
+  "builtDateUTC": "2026-12-11",
   "source": "yahoo-finance",
   "1m": [
-    30.739999771118164,
     30.68000030517578,
     29.34000015258789,
     29.229999542236328,
@@ -24,10 +23,10 @@
     28.420000076293945,
     29.010000228881836,
     29.799999237060547,
-    29.229999542236328
+    29.110000610351562,
+    30.31999969482422
   ],
   "6m": [
-    27.850000381469727,
     27.40999984741211,
     27.010000228881836,
     27.729999542236328,
@@ -158,10 +157,10 @@
     28.420000076293945,
     29.010000228881836,
     29.799999237060547,
-    29.229999542236328
+    29.110000610351562,
+    30.31999969482422
   ],
   "1y": [
-    26.280000686645508,
     27.84000015258789,
     27.6200008392334,
     28.600000381469727,
@@ -412,29 +411,30 @@
     28.420000076293945,
     29.010000228881836,
     29.799999237060547,
-    29.229999542236328
+    29.110000610351562,
+    30.31999969482422
   ],
-  "lastClose": 29.229999542236328,
-  "oneYearReturn": 11.22526171428107,
+  "lastClose": 30.31999969482422,
+  "oneYearReturn": 8.908044283921448,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Carnival (CCL) Stock Still Looks Reasonable With 42% Upside - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa1dKdVhXVlg2V2hBV0paVHNQNDlwT0c4MmhreGtZbTEyWERMdlExVUk5bHVYLUtndWwzRVc0Wi1zN1Z3MEJUV0MyX0tUMnZnN3dEd3RpeE80QnhvTUVKN1ZINmdOSG1ta1piaWZjdmxDNHB6dTg5WXYtZ1hfMG9CMHE4WlBDSEhydk1UOTNfaDVucDg1by1BWFBiWQ?oc=5"
+      "headline": "Carnival (CCL) Expected to Beat Earnings Estimates: Can the Stock Move Higher? - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLW9xRjRKdWpjMjN5cUNyS3pNWHp3UWtXYjZXUjB6V1RMbzBXMm5faUNrTTZTcnVHWXhkVmdpcTBzT3gxczQxQ3J0WVJHbmVQSkl1UDNDaFp2TkxuS1U1b3BnS0Q2UzNKM0tkakhRUWlmU21rbmo3WTMzbVk3S1JxZGNrVThHVmVkUUZEa0hzSEtiUXJvbzJleF9KUnZzWWE2?oc=5"
     },
     {
-      "headline": "Why Has Carnival Stock Trailed Hilton? - Trefis",
-      "source": "Trefis",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWEctV2pWYmF1ODg0RjBwTm1QZVVHSTRuQUp2eWZobEQxNWZDOUF1WXJXOUxrVHBIMWdianZFV0R5WlBYR25DTWpXbWlBM2xvUUdTZ2YzZG1Ccy1oejJBaWFOM0FUREs1dE9RRVdpdE9KUXg5MHZlNDVrQzRnQjBLekJEbmFzZndQdV9qb0VUVWtHU2FlbnJabng0SXI2Zw?oc=5"
+      "headline": "Why Is Carnival Stock Gaining Friday? - Benzinga",
+      "source": "Benzinga",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLUZwYkVHMDBCYVJpWUdmam15UU9HMS1kczJCZ2lUTXgteXBwTDZUQWg4dXhadW00by1VV2p3clk5ZHNoMGxqQVMxcW15Wk9aTVNIXzdQSzdWSFd3eGRvVnRmcDNrMF84cllDWE5ocmdUWnJGdnhEaUtMdXU1cXp6U0tCMmU4NXZidDFLRlRGRy1xTHE3OEt1bzRnM3J0UQ?oc=5"
     },
     {
-      "headline": "Stock Island Lighted Boat Parade and Carnival returns Dec. 13 - keysnews.com",
-      "source": "keysnews.com",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdm9qSjZaS2hwN3NtR3YzcUVDd2VVY0RmRXRxa0tzUWowUEJIR3MtWm9jamp3VEdqbDVZQ1ZjOE9NdlRFU1RyeXREMG53b2hlZUoyakVOU0lCbUtYa0I3UHNkTHpzUUpIYkYtMlN5M3NKdHlQS2U3MjhSNlY4NkJMWEZZRXVmTWNqQ3RZdXJLblhLYzRJMGwzbjVINU4wME50a0ZUSXZrVHY1VlVwUGpSUkMxZnFxTGNmRVpiY3Y1ZXpodHZLZFJiNmlhaEtVeXNGZk44RktDUFhmZjFlcG1nQkZPQ2RpSTZLR3QzYzRLNA?oc=5"
+      "headline": "Why is Carnival stock rallying today? - Investing.com",
+      "source": "Investing.com",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ01YQ2hhbzF0VTZJV0VJbHNJb3VfbTE4MlhESG9NSDk0NzNfTjBPdnZtaG51cGdQR3VnaGhSUTdXbTlhd0F6NUpHWHk4a3JGZmNoSkJXV2g0cDBsU0dGOVhGSEc1REZtdXRINjVXZWdBcVo0WGprOUlvRURwWm4ydFQwU2g4azBOcVkzd0l2b1NXOFdFbmFyM21ZTEZNdW8?oc=5"
     }
   ],
   "insight": "Tracking Carnival (CCL)."
