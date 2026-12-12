@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-11T16:39:02.306Z",
-  "builtDateUTC": "2026-12-11",
+  "builtAt": "2026-12-12T15:43:35.846Z",
+  "builtDateUTC": "2026-12-12",
   "source": "yahoo-finance",
   "1m": [
     301.45001220703125,
@@ -24,7 +24,7 @@
     267.6000061035156,
     268.19000244140625,
     265.2900085449219,
-    263.67999267578125
+    258.95001220703125
   ],
   "6m": [
     289.4800109863281,
@@ -158,10 +158,9 @@
     267.6000061035156,
     268.19000244140625,
     265.2900085449219,
-    263.67999267578125
+    258.95001220703125
   ],
   "1y": [
-    272.260009765625,
     274.70001220703125,
     277.1499938964844,
     276.1099853515625,
@@ -412,18 +411,12 @@
     267.6000061035156,
     268.19000244140625,
     265.2900085449219,
-    263.67999267578125
+    258.95001220703125
   ],
-  "lastClose": 263.67999267578125,
-  "oneYearReturn": -3.1514055616283336,
+  "lastClose": 258.95001220703125,
+  "oneYearReturn": -5.733527229743917,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Cigna Expects to Reaffirm Full-Year 2026 Adjusted Earnings Guidance of at Least $30.60 per Share - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONC1LQ2lFajdUa1daT05GSVBQUWJ3aHVuWVpYQ1Utcy1ydm5jTTZtTFBrNzV0SFIwbWFQTkVJNUdETmZhdWZsZF9XenAzTng0eVYtQXdDODBBcmxvOGoxRlNzSEdtWXdJUWVWeHZ6c2tCbm1oUFVpSFVLdlBENHN0eXJsRGEyaFBuUXhEV0NvdkR6ckppRUEzbA?oc=5"
-    },
     {
       "headline": "Cigna Group stock outperforms competitors despite losses on the day - MarketWatch",
       "source": "MarketWatch",
@@ -431,10 +424,16 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdjRfM2cwVFBuZ2xLMjBKTHNTLVFKWlJLODM3ekotNnpLWHJGdjhrY0NMOVFSNnpXbS1OR1pmN05fUXh6TlBLVzdWS3hJcnZyWUllU0Z4NURKdzc2aGREOUN1NjlpM24yYjQ4R1FFX243RlkwTGZtRjJPWlpBS3dmOFlJVFlZM2N0X1VMS19qNklWUWJETTlyS1V0WmV2T1BPNTBDbHI0cHhOdktXSnd5elRRUXQ1WEgtZWZ5NzFQaFg1M2tlWkE?oc=5"
     },
     {
-      "headline": "Cigna Group Reaffirms 2026 Adjusted Income Outlook of at Least $30.60 Per Share - TradingView",
+      "headline": "Is Cigna Stock Underperforming the S&P 500? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkIyamQwbzh2VTd2aFRFcFN0SGV2TWY0dzhjQmIxV3pvNkpVUlNYWHFiT3FTUlFVMHRqUnNCOXFOOUFJZ254cFNxOGNhcUtMREV4NndWc2ozN3BYVGN3REoxekhMSFM1ZTdNTE1heUZpM0xycHdBWHFjQmYzOHVKVEZzd3l5XzE4YUVqSnRPSVQ5NWFaTE1KQUFwWl9RU1k?oc=5"
+    },
+    {
+      "headline": "The Cigna Group Stock 12‑Month Price Target Cut to $342.13, Implies 27% Upside - TradingView",
       "source": "TradingView",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRWJ5Z2M4UF9jZ0tGZFZ5Rkd1ZE5mdWFDa190czJiTjQ2YVhOTmFxclVnMlU4RzZSMjVkQWdJN3RwbkRkeGNKMjJfZzNOc1RUdUExeGI1NFRMSEF0bDM2eHAzLTNpRkthYWZSbWw5VHI0cE9lVzI4YzFRbG16WHBtSmxxQ1h5aGxxZTBQQ0xvOGlqZVB0Yjl2ZTV5RFZXcjExbGNDVjNGQ1hZbGI4bGxpdkFaMnZVUjZvRjNGejUtWGNEd3d5a2hzN1hnWmtKVDVnV2gzSFlqNA?oc=5"
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMVJYNmJBTWhiRDBsZnA2ZG9HOHE2UU8yeUx0bi1pWkJOYVRmUWV5M09oVmNvQklhUVRKZFVraWl0WnQyOHFIZ05BY2dyX2NQVzlKOXFfY1ptR3FwNUVXNWFVQW8tNHpNa0xkeVhzQ2wtc0xabldXekFsbFZGb0RfdldiN3BaeGN4RXYtQ3poenNtLVNfZEI3R09NUzZrYWphY1lJbHE4VmxHYkRJNnpCc2FfOWJ2b1VSTmNQSElkSmZuR0xKZGxwdFc5UUkwa2dxcHFr?oc=5"
     }
   ],
   "insight": "Tracking Cigna (CI)."
