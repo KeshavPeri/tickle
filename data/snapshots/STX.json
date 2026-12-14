@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-13T14:37:10.135Z",
-  "builtDateUTC": "2026-12-13",
+  "builtAt": "2026-12-14T15:55:55.000Z",
+  "builtDateUTC": "2026-12-14",
   "source": "yahoo-finance",
   "1m": [
-    551.719970703125,
     545.1400146484375,
     528.2899780273438,
     499,
@@ -24,10 +23,10 @@
     513.7899780273438,
     537.9199829101562,
     504.57000732421875,
-    509.5400085449219
+    509.5400085449219,
+    541.5
   ],
   "6m": [
-    847.469970703125,
     876.77001953125,
     846.010009765625,
     815.989990234375,
@@ -158,10 +157,10 @@
     513.7899780273438,
     537.9199829101562,
     504.57000732421875,
-    509.5400085449219
+    509.5400085449219,
+    541.5
   ],
   "1y": [
-    287.6400146484375,
     285.5799865722656,
     288.1300048828125,
     277.6499938964844,
@@ -411,29 +410,30 @@
     513.7899780273438,
     537.9199829101562,
     504.57000732421875,
-    509.5400085449219
+    509.5400085449219,
+    541.5
   ],
-  "lastClose": 509.5400085449219,
-  "oneYearReturn": 77.14503636348977,
+  "lastClose": 541.5,
+  "oneYearReturn": 89.61412755125757,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Seagate Technology Hldgs (STX) Stock Price, Quote, News & History - Benzinga",
-      "source": "Benzinga",
-      "when": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1NWXhqZUVFa00wc3ZFeERqb0dKOTB0VF9MNjJhaV8zd01NY193MEdrd0txT0NncV91cWdvSy1hTlpnOUZIZ080d2lR?oc=5"
-    },
-    {
-      "headline": "Seagate Technology Stock Is Down Nearly 55% from Its Highs. Here’s How You Should Play STX Now. - Barchart.com",
-      "source": "Barchart.com",
+      "headline": "Seagate Technology Stock Is Down Nearly 55% from Its Highs. Here’s How You Should Play STX Now. - Yahoo Finance",
+      "source": "Yahoo Finance",
       "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTU55RVFzUWo5WEhLSXNtWlFmWkkzZ1hCTExsUE4taTNVYnpxMThRRXBBTjFUY0lzcF9zc2tZQjl6RlZfNWlNanp6WGZSVWVWdDdQeTF1QjVZeUtQSTExR1YxT0VLdkhiVHhvbnZwSWtKOHBWLXRuQ2ZqZkk4emMwcHB3THdpM3Y4bnBqaDFSeUhaOS1oUENDMC02S3VjTGR1bDVBSmtOWGphZ0h0T25fX3QtT0ZyajdjSDcwY3FoOFBaeEpycjZGa2hZc09EM080?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWkZXYUIxbHNkQkdvRHhCN3Q5dG5DMHFGTWZNOVBKTUl4WG9ZbThKeXFBeW1WaW1Pamp3bkVoX2xpQnZkR3BmNXhnNEhvQUlVbUk1LXZvaUNsZ1R0V1NySnhvY1gxUG9qajdYbzZkVFFKeDNYZDZ0SW9RUmZ2QlEydndGTEFndGYyTlhaSVAtUlg3eVhTV01CV0o4RXFJdU5lSlZj?oc=5"
     },
     {
       "headline": "How Did Seagate Stock Leave Its Industry Behind? - Trefis",
       "source": "Trefis",
       "when": "2026-12-11",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaVdpVndjWXIwd2pONTZvcURhR2UydDE5RUdIODFraVE2VDlQUy05UmRCSzBaN1FQTEFIUnVXMTRGRW02cVhERjdIdE40RjBOb1FQVTAybzg0U0gtbHJ5ajdidjhZWHhjZEQ2aDlmT2E5cVdyczFYRFBEU3pVZWo0RWJZZmhkc0I0UXNXTDJtV3NsSmZVcFJrZnlqUG1nTGVOWlNwZk0wUXZENWs?oc=5"
+    },
+    {
+      "headline": "Learn Why The Bull Case For Seagate Stock Could Change Following 2027 Output Sellout - Simply Wall St",
+      "source": "Simply Wall St",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcG5vdzhNTHZ3NmRnMVI5ZmJOYUNIVTV4ZVREX2FzYm1NcGZEQVJJZDNKNzFUMy11TmVfWDdSb2ZnWXN3WDFOcFNwV1lMSHJxSEZZN25jeENVWXN6VmJha2tnX1ljYS1JREpxM2pUdUhXTjlLa3gxcEZqZDZLZnhUZVdMYVFhcTJjM013eFZWb2VBek9fTjRXXzNRcktqUGg3ckpybk1ocjF0bkVJMzZSVzltVHlxVzJ0UnppeTQwTzFxSmVCOWxRNFVBQ242ZkZnMGk5UjdkMU56b1HSAeABQVVfeXFMUGt6VVBmMFM4dENGRklld25MOUtmX3ZBdVFOdjdZek15OXcySGg2LXliWGRtWE9jWXlRbGk1TUJLRHpPQl9sSWpJeWFGTDRGNkM1VllhRDhERUw3TWJ0R3ZIQWhhQjBIMEd6WnhpNWhpYWh0RnZfVlBSQnNaVk9NTHR2eF9UdUtBU18wLXJGT25oVllXZGN6TU11WlV6WEVsMkhadmFrZkVxZG14eW4wTHRoSmJEWWRMbGI2Rks0VnlIVW1nWEs1Q1pMSjBpQldkR0F2OUNtVnlIR1g0amhsVWg?oc=5"
     }
   ],
   "insight": "Tracking Seagate Technology (STX)."

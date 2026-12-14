@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-13T14:36:33.231Z",
-  "builtDateUTC": "2026-12-13",
+  "builtAt": "2026-12-14T15:55:16.147Z",
+  "builtDateUTC": "2026-12-14",
   "source": "yahoo-finance",
   "1m": [
-    62.90999984741211,
     62.31999969482422,
     63.43000030517578,
     62.93000030517578,
@@ -24,10 +23,10 @@
     62.08000183105469,
     62.349998474121094,
     61,
-    59.900001525878906
+    59.900001525878906,
+    54.625
   ],
   "6m": [
-    57.27000045776367,
     55.56999969482422,
     56.47999954223633,
     55.599998474121094,
@@ -158,10 +157,10 @@
     62.08000183105469,
     62.349998474121094,
     61,
-    59.900001525878906
+    59.900001525878906,
+    54.625
   ],
   "1y": [
-    52.40999984741211,
     54.290000915527344,
     54.22999954223633,
     53.54999923706055,
@@ -411,29 +410,30 @@
     62.08000183105469,
     62.349998474121094,
     61,
-    59.900001525878906
+    59.900001525878906,
+    54.625
   ],
-  "lastClose": 59.900001525878906,
-  "oneYearReturn": 14.291169052229327,
+  "lastClose": 54.625,
+  "oneYearReturn": 0.6170548513968509,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Bristol Myers Squibb (BMY) Stock Is Trending After Hours: What's Going On? - Benzinga",
-      "source": "Benzinga",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOGp4N2pUWmcyQTV3YXhuemhEaUd3aENmNVVwdlJ4c3V2eGRlYjdnbDdacDFoQXowQ2RteVlaTUVLbC1VcHdWVmkwQ0RJdGtjdTR4c3RMUnlKT2ZRZm5jbHpGbHhGN2tvbFEwTEt5MHVkSG1jS3FFRElHUXFFbkRxOVJHYTE4MkZoV3lzdFloYTJqN05CZTFVc3MyNmVkYnJMY3F0cmJRMW51MDU2a0RjVXFOZXFrSld2aklv?oc=5"
+      "headline": "Bristol Myers Crashes 7% On A 'Stunning' Failure - Investor's Business Daily",
+      "source": "Investor's Business Daily",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVUFFcHNKRVhTTEVvUnk1TVFvNElzaXBHbkxvbnIwYktXbEZzTkwzTjc5QS1ZeUlfU2JOZlFITm1PNEdDSEpBMDRnZUxJSmlWNFl5X0t3Uk81M2luRUlnUEU2R3NUcE9YZ283N1VfUU9NV2YyYk1PWk8ySE5sbEY5eWVJX3NBUndISFplU1JUYWNfbktyQzcxMjdxVXg0QWJrSzlhLVV4dk5pYzg?oc=5"
     },
     {
-      "headline": "Amgen vs. Bristol Myers Squibb: Which Drugmaker Stock Is a Better Buy for 2027? - Nasdaq",
-      "source": "Nasdaq",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTWFFTGNzcXQyS2FMQkZ5NllLS1RsSzV1cXJCQTJKZkd2dmdxQ1oxMUJhTXR2d09KaEJQU0lIYUIzVUdTN0tQYjF2blh0dkxnWHZNbVpyNldsRnJvLXFXb0VyQk1zbzE5eTZXcjVINkc4SGpGWjZ4c21DUFA5SUhNWWlvdEg4TDAxdTBlZlJyai1WZVFfSFJ0cTlHRlpqX3Aw?oc=5"
+      "headline": "Why Is Bristol-Myers Squibb Stock Tumbling Today? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeGhWaWlHS01ldlQtU2QxUGhRN0JLRVNZSHd4Z1hvcGpIallDb01ZZ2ZCZXBKSWVWN2JIVmpWSDhxN3RnT1RsMExDaXg2YmV0ZHVYVDBzZUV5dm83NGQ4X2pfRm9aVGEyN1V3azZKanBmSy1XTlJCZDEwcFFrNEwya1AtUW5MRWFXMUJvSTJSNVhWazlfM2pJYVVobw?oc=5"
     },
     {
-      "headline": "Bristol Myers Squibb Co. stock outperforms competitors despite losses on the day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSnNVSE1ITGdPTFNCWElTV1Z4MjJJZ1loMlFyY2hDdGhwTGtZUi1uWlF1V1JveFNqd3ZkRFdNd1FhSUcxS0c5TEw3ZGYtdDByUjNrQk9GU0I4ajJtT29uOVVya1pZbExXRXpDLUtqMERTYVRmdGJzODlka3ZWMlotVmJIdVpIaERHbHF4cDUyX1NKakxoT1FEcEw4VTlmZ0Rsem42UHIwcmJPMDVwVGpEU196LWdDcHVZUnB1ODQ1c3FNakJtNEtxSFJ5MUdLT1R3RFpKWUZaY3VaVm9mX3ZNSUpXWTEzZF9EQWFQOVl3?oc=5"
+      "headline": "Why is Bristol-Myers Squibb stock tumbling today? - Investing.com",
+      "source": "Investing.com",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZHJJS3BaNmpJQlNoRnhNVy1hMnBsbER5SmRSX2lSbTU3ZW9NcjBYOHZOUjBzQmtXQ0poSFBNLWIycGFscU53YkdUVkJobndmNHV6REhiMWRXd0xZTk4zZTdNVjhyRkdSQkF6V1Z3ZlFBZXpteEhiQkczdkVPQ1BVRTdpV0VPeWFZNTNlOC1Ucmd0WGpEOFhJN1pjazVtNHVLV3Jiazd0WmJEX085U2c?oc=5"
     }
   ],
   "insight": "Tracking Bristol Myers Squibb (BMY)."

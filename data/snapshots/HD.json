@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-13T14:36:53.021Z",
-  "builtDateUTC": "2026-12-13",
+  "builtAt": "2026-12-14T15:55:37.391Z",
+  "builtDateUTC": "2026-12-14",
   "source": "yahoo-finance",
   "1m": [
-    351.30999755859375,
     348.260009765625,
     348.69000244140625,
     347.510009765625,
@@ -24,10 +23,10 @@
     348.42999267578125,
     350.6199951171875,
     345.1499938964844,
-    346.0199890136719
+    346.0199890136719,
+    344.0400085449219
   ],
   "6m": [
-    310.7799987792969,
     309.7099914550781,
     321.3299865722656,
     318.9200134277344,
@@ -158,10 +157,10 @@
     348.42999267578125,
     350.6199951171875,
     345.1499938964844,
-    346.0199890136719
+    346.0199890136719,
+    344.0400085449219
   ],
   "1y": [
-    359.6499938964844,
     356.989990234375,
     352.67999267578125,
     356.75,
@@ -411,12 +410,19 @@
     348.42999267578125,
     350.6199951171875,
     345.1499938964844,
-    346.0199890136719
+    346.0199890136719,
+    344.0400085449219
   ],
-  "lastClose": 346.0199890136719,
-  "oneYearReturn": -3.7897970566170875,
+  "lastClose": 344.0400085449219,
+  "oneYearReturn": -3.6275475625944194,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Home Depot vs. Walmart: Which Stock Is the Better Buy in December? - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaWdvZDlDdm5OdHBDX043MlBaSkhsbzl5VENqenRtSUtHNU1GRmo1YjkyZEgtbV93dW1LMEZDRzFtRDJsMC1mSzEyU1AydW55d2szYWl0MFlYY1N0bXVLUkpMZWFXLXR0R1JvNFZEVEZBd1pac290bURZdE9ZV21xdjFTLUlGWmtGMXBhZTJyU3ZnYXBuVFloVG1Jd0R2Mk5zcVQ3T2FVYkhXUQ?oc=5"
+    },
     {
       "headline": "Jim Cramer Just Sold Home Depot Stock at a 12% Loss - 24/7 Wall St.",
       "source": "24/7 Wall St.",
@@ -424,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONjJabmgtNW93SVlWUDJVN2s5NGNNRl9ZSnVtTzZVcTM5UEV6Q0VFZzZXelhUam5KcDEwMnA0QmQ1ampjU0hnZFA0MkxlVnc0aGg4MHNueTVKS2ZpU1ZyM1hYdHRKYS1GWjhtdnFPNDJXSGhYcHdra01FcUo1OXVZWFVIVGVCeHhpTEh5VTJMWWVFQ05oeS1TbUhR?oc=5"
     },
     {
-      "headline": "Cautious Guidance Might Change The Case For Investing In Home Depot Stock (HD) - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOejhBbWx5b3pscXFrOEpTZUF1dFUzWnpqVnhWNFlVZURPcXoyb0lZRGNhcDRTN0pzbS15cU1fSE1ta3ctck16QVdYd0pNeDRrN0lWcUlkRGJRSFMzU1RHM0p3Ni1zTWlxRG1qdWlraXhMdWhfTGllemJON3JRUW1SeEVCY0FXUDRTR08ybGRFa0NwMUFxTTNsdVVvWUpFNF9yeHc?oc=5"
-    },
-    {
-      "headline": "Booking Holdings vs. Home Depot: Which Stock Is a Better Buy for 2027? - The Motley Fool",
-      "source": "The Motley Fool",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNkVQdUlscDVhUjhBX0ZfTDBBT29DcVZ1LVdZbk9XLTVadElCanBpVjJTR08zSE5ZVlZ5RHVOQ3hIcEc5LURvN2p0U2ViWUxnRzFlMGRHMERHa3NoeHkyNzVLN0lyY0hNdWVBcTFNMEQ2XzhndldsOFBJRWRBSFdVb2E4WGdva21UdkdYaURrY2VjUGNhMFFLM0Q3U0NXdlV3WEwxMzZuS184emo4LTdTbnV1a01POHZ6ZXEyUQ?oc=5"
+      "headline": "Home Depot vs. Lowe's: Which stock has the edge and our support after earnings - CNBC",
+      "source": "CNBC",
+      "when": "2026-11-20",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOENhQ1cxNEhlWTlYMkxNUS1WdC1oUWFNd3k4LV96RHYyS1lucWUyYnRDWnd1RzFURUtkVFlFa3ZaN2N4c29feExvTGxVRXJPWUJKVGxXcmJUbnhZZkJmTmVLazR2U3NtRTVUTWw2Y1lhRm84WE8yMDVJUlZDOWhxbWF1aFBybUR4V3FzM1FBQklyQnFESnB0aVQxMlQtN0Ftc2lCbWJEYnhjYUlaSDRDN01B?oc=5"
     }
   ],
   "insight": "Tracking Home Depot (The) (HD)."
