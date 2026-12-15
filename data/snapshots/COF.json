@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:21.132Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:29:35.879Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    193.60000610351562,
     195.0800018310547,
     193.22000122070312,
     186.77999877929688,
@@ -24,10 +23,10 @@
     173.66000366210938,
     170,
     169.6699981689453,
-    170.7899932861328
+    168.13999938964844,
+    164.89999389648438
   ],
   "6m": [
-    180.38999938964844,
     183.35000610351562,
     177.6300048828125,
     182.0399932861328,
@@ -158,7 +157,8 @@
     173.66000366210938,
     170,
     169.6699981689453,
-    170.7899932861328
+    168.13999938964844,
+    164.89999389648438
   ],
   "1y": [
     239.80999755859375,
@@ -411,10 +411,11 @@
     173.66000366210938,
     170,
     169.6699981689453,
-    170.7899932861328
+    168.13999938964844,
+    164.89999389648438
   ],
-  "lastClose": 170.7899932861328,
-  "oneYearReturn": -28.78112045999959,
+  "lastClose": 164.89999389648438,
+  "oneYearReturn": -31.237231318434215,
   "marketCap": null,
   "topNews": [
     {
@@ -424,16 +425,16 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVUY1MkFoWjBPZ1hudE5na1poSENvZXpJQnd1NnhmZ0xxQlFPcW40cmRjUHF0ZlJoYnNHeS1SU01Ma3VSdV9pdGJtMlFjc2pwazlIbjF3d0tOX1FyMXFLMkNMV1lOeGJGWVROUnhUa3RxRWF3Nl9pVGhMYXBQRV82eS1WOVFNZTdDVzRTN3ZfNjh1ZWNQ?oc=5"
     },
     {
-      "headline": "Capital One Financial Corp. stock outperforms competitors despite losses on the day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTkJDSUZYYWFrVF9OdkljTnAzeTJMLWNwczNlZEtCUWM0YklRUUVQalg5T0dqOEhZZ2ZFakxKb2owaXRwWEt2U0FxSVphNnVvZGJPLXV1aWVXOEc4eWxFQmtLb19MOTlXd3Zrejd3UmFOd0xqTzZGTDNZMWFMUElFcVV2SklEbFAwaU9JdmdlMTZWdHJieDQyejAxb1MwbkJ3V1duUjBTZl9tTWdvZkdlLWJaN3R6WW9TcFFybTRYcDN3STNBTTJXQ3dZWld2RmY3OHlQZi1sSFFuR2ZhQlRsXzJvNnJLaXowajQ0TVJlNDVqUQ?oc=5"
+      "headline": "Capital One stock hits 52-week low at 163.79 USD - Investing.com",
+      "source": "Investing.com",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ29SQlhLRXRiNHJyQkN0bWdEeXVuTUNCQXRkNzNCX1hGc0dSMmNRU1lnUkUyZFYxbnFmaUVYSDdtVVhiTWFZZTVwSGlIY3Brd2VoZzR4SGNtdzJJRkF0UDlzdlBIalZjZmZFNHpOb3RqZ0lqQTRSWkhSSE5TU3VzRktDUzZBb3FzbVd2Q1o1aWRMcW5XazNDbGcxN0p6STRZMldiLW5n?oc=5"
     },
     {
-      "headline": "Capital One Financial (COF), What Is Behind The Fresh Attention? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUXlVTXlGQjBuXzhMSmpQZ0F5YzJqSGN5SXFNejdNUzVOZnVOZFM1VUhWb1Vzd1MtblNGZEM5ZlR2WDlvcWhwQVBmZkRSbTM0VVdqX3gyZ0h1S1IxSEN0NVhPTHdUbTdRbDJyYk9lMTBLTDRPRHFIOWxtemVRZTc0WlVTTThDUXdyRHVmeVFRTF9WaXRTQU9KUjc4T1FNUQ?oc=5"
+      "headline": "Zacks Industry Outlook Highlights Capital One Financial, Enova International and Encore Capital - TradingView",
+      "source": "TradingView",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYjBkOU5na3B5YTBLX25jRUlDVjU5NmtUNXZITnVJZ281a0ZUOTdDcUxOWlNucUN1MjFjNVUxNUV3UWgxclYwbXFIOGRlN1VPQVQ5REJ3Mkg0OVNRUnNTN0lUY3MzT2QxYnAtc0N0UDV0RllsQTlteHZkWUhvS3c5UXhxYVJTY1ZqVkRFazgxOTV4MWhKTXhXeVJrQVl2TkluMmU0MkxuZkt3cFNnYXpTZWFZbHcxX21LSzdmb0dWWXVzd2IzTGFSTjh1Zkdwc2VJQlplN3FCb2t0OEdPR0tveHV3RUM?oc=5"
     }
   ],
   "insight": "Tracking Capital One (COF)."

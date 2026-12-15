@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:54.813Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:30:10.253Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    233.61000061035156,
     232.97000122070312,
     232.77999877929688,
     230.24000549316406,
@@ -24,10 +23,10 @@
     231.85000610351562,
     226.16000366210938,
     227.77999877929688,
-    228.2899932861328
+    225.9600067138672,
+    221.25
   ],
   "6m": [
-    207.33999633789062,
     211.88999938964844,
     212.82000732421875,
     214.86000061035156,
@@ -158,7 +157,8 @@
     231.85000610351562,
     226.16000366210938,
     227.77999877929688,
-    228.2899932861328
+    225.9600067138672,
+    221.25
   ],
   "1y": [
     184.1699981689453,
@@ -411,18 +411,13 @@
     231.85000610351562,
     226.16000366210938,
     227.77999877929688,
-    228.2899932861328
+    225.9600067138672,
+    221.25
   ],
-  "lastClose": 228.2899932861328,
-  "oneYearReturn": 23.956125077828773,
+  "lastClose": 221.25,
+  "oneYearReturn": 20.13357343742815,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Simon Property Group Sees Strong Retail Demand as New Lease Rates Jump 17% - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSk0wWU1GTkhjQl9GeDRQR05CZFJZQkV1Q1RHcU5LbTAwbzhJZHBrYlFHMV9vM0YtNWk3dmtSTW5JNnBEOEJ3OUxYTFhkOXkzRnJrUndOUlVuV0Y5VXF4b3ZaZWQwOUEta1BrM1EtUXA4T1FkSUdnLUZRNlNkRVVrTU9jUUw5d29DV3B4VjBoRnlidllOYm1oa3FR?oc=5"
-    },
     {
       "headline": "Simon Property Group (SPG) Stock Is Trending After Hours: Here's Why - Benzinga",
       "source": "Benzinga",
@@ -430,10 +425,16 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY3VicGZ5NWpSeTRRQ29Jd21rakJOVFB1dmI0YzQ3ekFEbFM0MXoxTWwyY29xYWUzek13ODJwMTlZZ2xqM1B0RDJsOE9lT3lhUjM4eGZvYUtLNzlPZnhRcjc3YzlXSzRxTDRzMUVLR2JPNGFHODhXUnZQRk9PNlFjYWZXQnplT2xuNnZRM3Y1dlV2TUxUaTVkUk0wWkpzRTAtb2Z4a2k0SkZEOUtuejM2RmZ4RERlb1E?oc=5"
     },
     {
-      "headline": "Simon Property Group Inc. stock underperforms Thursday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY2JOTXZRWmI0LWM5R1lXVVpWZDFTekJueDVpT0wzLTJYbXh4eGVRVUJ5R0dzYm1kNU96bms1T2V5ekhtOF9RZ05CTFNmeDQ5aEZ3N2dManVfbXZHUldWM0VXNUF6RTNLbjhVSW1KNnlMWUNPbmtDUS1OTVRRQkFrOHZIaGNZdXJvZFZhaXVkOHVhRVF2Yk5RMlg2NGo3RmpKZGVvUlNHT2FsSnE3TE41aWhWVjRkejU3OEc5WFdSX2ZsTkJ6ZUdYaERpWktGZmNGNVdHNjFadU5hdw?oc=5"
+      "headline": "How Does Simon Property Group (NYSE:SPG) Generate a 141.54% Return on Equity Alongside Heavy Debt? - kalkine.ca",
+      "source": "kalkine.ca",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzZrSGhDTVNkekhkamdldkE0S3M3Rm1Sbi1qN1lvbTZJNDZwRDBuTDFESk1lUC1Bd3pITE1QM3N0ME1ZdFBYVkJEU0lmUW1FQ1JsVXNVTTBWa3Z4d0hGZWtIQ3ZrZWVGTzJ3VmZmNy1XY3RocVdvSFRpeFNhY0hBR0NmOHlhMGg1VVJNUUctejVTQkQyc2djWjBTTVlxcTlySDZLemR4QVJGem9IZ3h1LU4zTXl2R0hreUlmSFRvc1NsOGJ3eFdF?oc=5"
+    },
+    {
+      "headline": "Simon Property Group (SPG) Stock Could Be A Bargain Based On Cash Flow - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1ZzRmFNdG12NXIwUzlibnd5aVZmbWRCdWV5ZVVUbFJFRjNzQy1EWVoxZ3BkWlkzeHlmTWpBUTl1SXo5MDlZdUg2TmNrNFF2SktRUDlqTUdxc0ppQ0pZMHZvMWFzZFNwdDF0MWdITk05bkRsWDFIWlU4OEFtamROd19XNS1wZ0NWNmxVS2FWOG51bFp1VWdSc2pvUQ?oc=5"
     }
   ],
   "insight": "Tracking Simon Property Group (SPG)."

@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:44.342Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:29:58.956Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    83.58000183105469,
     83.61000061035156,
     83.79000091552734,
     82.33999633789062,
@@ -24,10 +23,10 @@
     79.22000122070312,
     75.83999633789062,
     75.91000366210938,
-    75.68000030517578
+    72.87999725341797,
+    72.4000015258789
   ],
   "6m": [
-    90.73999786376953,
     92.55999755859375,
     89.8499984741211,
     94.94999694824219,
@@ -158,7 +157,8 @@
     79.22000122070312,
     75.83999633789062,
     75.91000366210938,
-    75.68000030517578
+    72.87999725341797,
+    72.4000015258789
   ],
   "1y": [
     119.7300033569336,
@@ -411,29 +411,30 @@
     79.22000122070312,
     75.83999633789062,
     75.91000366210938,
-    75.68000030517578
+    72.87999725341797,
+    72.4000015258789
   ],
-  "lastClose": 75.68000030517578,
-  "oneYearReturn": -36.79111485567904,
+  "lastClose": 72.4000015258789,
+  "oneYearReturn": -39.530610961361674,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Is Lennar Stock Underperforming the Nasdaq? - Yahoo Finance",
+      "headline": "Lennar stock hits 52-week low at $71.74 - Investing.com",
+      "source": "Investing.com",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUtrVVFhS0VTVzJtZWRoMDhjOGNqek1rR2hEWXNFcWZkNDFKTW9FR08wdzVaVVRMQzJEUURTNzVVell5ek5oR0RqaF9JREU0T2w2YmtWVURqLU1vMGl2WWZjWXBQSFd0RlRGeGt5UWlwYmFNeE01bF83TjB3cS1rUnhjUDhvU1U5dGRRYmZOR1ZkQzJNWnR6eg?oc=5"
+    },
+    {
+      "headline": "Lennar: Berkshire Hathaway Sees Opportunity in This Undervalued Stock. So Do We - Morningstar",
+      "source": "Morningstar",
+      "when": "2026-11-23",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR1Z2bDM4U2puSnFGMVdjQ1ZkX0tsR0Rqa1FiUWhTLWlFYVhuYk1TZjRRTTRYY01HUTVuN3lLOTFhd1ltSmZnM2hpUkVUOFlqNXVuR1ZZcEE4OTIzdi00eXFKVGtYemRMNmRwQVI1aVRTRFU1d3F6OHJqdmM4aUpGVW5BNGpBb0JJT2tCZlo4a1pERUlhY3EyQTVhWUsxOVFDWnFPOA?oc=5"
+    },
+    {
+      "headline": "Lennar to Report Q4 Earnings: Here's What to Expect This Season - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3hYeWFVMTltUGlHUXItcHAzY3R0SjY3UWhLaFFpS2htTVhvLW9iZ2N0d2hnMG1DMG1FWXFacldCU2F1ODFkcmpobHpEMERGZlgtNDZOanNJYk9UM205V21MMUpCeEo5eks3NkgxNElrdE82dVBiVlN2a1dHUWptbmJEMERLZjJPUnRYSVpBNXkyREs2V1k4MTVPMnVVRnFzemc?oc=5"
-    },
-    {
-      "headline": "Lennar (LEN) Q4 Earnings Preview: What You Should Know Beyond the Headline Estimates - Nasdaq",
-      "source": "Nasdaq",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1Z2N0d0SXYyZS1hMVUzaGUwa28wck9iYkUyZFN6OHIxR2EtdU9mUndwbk9fdkNXb3huWFFOdHFHQzVTbjJUUHRhOU5PS1FNNjdpTXFONC1uWnNGNERidHpOV1c1UDVfbk5iRHZVX1ZwYzhjek1BTnlObGtOcnZOR2VyUEptUVBSUzJzTVkydktuNDBBcVBOT1pYVUdnM3BNSU5Sc0lHU09FOVZ4T2c?oc=5"
-    },
-    {
-      "headline": "Lennar Corp. Cl A stock underperforms Thursday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR0ZyQXVRajNNa3pPaElLSHQzajE1NDRsNlNaX1JVcVBHRW8tbUVxcEZETm5VTzVBY1l3OENrOFlJUDZ1eVlTaWVHUUFNVXBLWDU2aEJFUTZKRl9BbHVhZVF2anJKOVZVQU9HbXFCR1VIUUZpLUtNdHlucDFsQXFGSTdUUFJVOFl2R1Jqdlk3UEZyMWEwLUQzSXRsSWl5UmY1Ry0zdHg0T1VuWTh3WDdNVUZNREVwV1VSRUxZXzZPbHRyZDg5OGw1MWpqSlhmRFU?oc=5"
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSExVcWlueGhMcjk1a1pkdnI1cS1GVm0wWHNGSnhQR3pqVklidlk1cU9hRGwyelpnQUFDVFhuS0JpRTdoZEM5WGZnU0J6am8yS3phT0ozMnBzalBheEEwS1JnZWp6SHEwUXVPejBTNFhfSk81emNMRnRIQkpfT0pZcTgxUHZlTVVNeFpBWnk4M0RaM3BnT2FzMExlR1A?oc=5"
     }
   ],
   "insight": "Tracking Lennar (LEN)."

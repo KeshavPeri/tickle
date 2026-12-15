@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:20.465Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:29:35.193Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    35.16999816894531,
     35.279998779296875,
     35.939998626708984,
     35.83000183105469,
@@ -24,10 +23,10 @@
     40.79999923706055,
     39.400001525878906,
     40.0099983215332,
-    37.02050018310547
+    37.689998626708984,
+    37.16999816894531
   ],
   "6m": [
-    29.270000457763672,
     29.8799991607666,
     30.420000076293945,
     31.25,
@@ -158,7 +157,8 @@
     40.79999923706055,
     39.400001525878906,
     40.0099983215332,
-    37.02050018310547
+    37.689998626708984,
+    37.16999816894531
   ],
   "1y": [
     35.939998626708984,
@@ -411,29 +411,30 @@
     40.79999923706055,
     39.400001525878906,
     40.0099983215332,
-    37.02050018310547
+    37.689998626708984,
+    37.16999816894531
   ],
-  "lastClose": 37.02050018310547,
-  "oneYearReturn": 3.0064040002313868,
+  "lastClose": 37.16999816894531,
+  "oneYearReturn": 3.422369474778577,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Why is Chipotle Mexican Grill stock sliding today? - Investing.com",
-      "source": "Investing.com",
+      "headline": "CMG Stock Tanks Nearly 6%, Loses $3.5 Billion in Value Amid Nonstick Grill Backlash — Chipotle Says ‘What - Benzinga",
+      "source": "Benzinga",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPRlF5TW9lWHdzUWczV3ZsYXJjU2VBOXA0RV8zYVc5dGNWcXJhZnJ6eElvQjFWX1ZoVEE1Q3NOcjZpMjNfMEtPVElMRTBVUWhKYjhpVjFHRmVxR0hPT3gxQzJibzh0OTJHVm16Zm5XdUVESTlQRlRhY3VEcnc0TmlHUW9UMDQzZHdRYXlIajRSSkhUUGM3NkYxTUdNRHZqTGpEaGV2Q3VjcHFDWkhpUDd3MHJVc3c1ekFTcXBwVVBrOWNsTG5SS3FYX0oyblpmUTUzSnc2c0xjWmh3VVo0bm1lZ3ljUk92MXF5X05RNkNzSFU2dXc5SmQ5VkMwQXZ6dkVEVksyUUV5V0hhRktrSjE4?oc=5"
+    },
+    {
+      "headline": "What Moved Chipotle Stock On Monday? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPby1VbW5IcEZTWG4yNWRyMXVfUXNmc0lrVUJkWkY1U2FDRl9BSWNSaFNCVi14cXAzLWtrSmVJQjBZRTAteGVUdzlGaTJjWnZUUFI2dU9xWEMxcVhFU1JPaUhVVWFoUjJvYnpTRzNiSFJNVkJaQUliYW5JbmF5bHNUSjd1bVhwSEdnUGJpX19LR1RYWWkwbklr?oc=5"
+    },
+    {
+      "headline": "Chipotle Mexican Grill Inc. stock underperforms Monday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
       "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWnVUTnZFMW1iRzNUY05NdDh3WUdkZkRqVnAzaFpkZUF4UHl0SjVJb2xGekFXVmJvRW13NXVYX0tpaVBfcUVNQU5TSVRBNUkzVGxCYjJLbU1WZUUzOXRENzN4cUd6TUwyemUxWjhOVVkyeHpPZlRfNEtTT1M4NkxJMzJJbU9Ja0FFeDdBTkJKanI1ZnpCTmRjd05jSld2SlNHSzktWVhudGlGSXplTDMxaA?oc=5"
-    },
-    {
-      "headline": "Chipotle Mexican Grill, Inc. (CMG) Stock Price and Data - Business Insider",
-      "source": "Business Insider",
-      "when": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02OVFCRlBzZ3hjSnc2Z2hwOVZWUlREZXkzN0hURlVqZW5RZlNyaS1OTDBWd2xWcUhnakNIWmxvZ19lZUVyNlNpd2V0MzZBYVVBSTUxekdSa2luNjF0QjFTMm1KTERVSEE?oc=5"
-    },
-    {
-      "headline": "Chipotle Mexican Grill (CMG) Laps the Stock Market: Here's Why - Yahoo Finance Singapore",
-      "source": "Yahoo Finance Singapore",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcjVybEU0Q3d1elFnaEZybG9IUG1UY3Y0WXpZT3FzV3pBNFlWZlZpSVFGZEtkcmdVX1NnQ2tUbnVSd1pac21ocThwclVkV0oxVUtIQjh3azBJNi1oa0c2Vk9mbkhNeFp0UFBTX21lbzFkVHZBc25feTRrb3BCWTR2b0xBRU5YM1E?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR2dVNnBGY3pvM29VOWx5R2hlbzU0WFUzZDQ5SWhpWldQdFMyc3k4dU1ZVWVrcnNsTl9xRFZDYjhtczh5TWJQT0pmWV9tSDFEaHBMQXZjeUd0Yl90V19xb3ZKc2NsYkVwdHo3d2p1dXNYRF9GUlp5Wm1jTXRCbXY0MTdQMTY5XzFNQV8tOXBXTG15RWJxV1p3anVxbzB3RVVYLUZJbFJsZXZxOWwyWU1IaGJwenpaVFV6RUp3T2VsSzVJR1RJZmVzWkx2SUpUUmZUa0lPdGFVNVhrZw?oc=5"
     }
   ],
   "insight": "Tracking Chipotle Mexican Grill (CMG)."

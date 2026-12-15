@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:13.879Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:29:29.178Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    3252.18994140625,
     3259.699951171875,
     3269.780029296875,
     3279.1201171875,
@@ -24,10 +23,10 @@
     3080.5,
     3162.050048828125,
     3165.590087890625,
-    3138.60498046875
+    3132.81005859375,
+    2992.110107421875
   ],
   "6m": [
-    3074.0400390625,
     3137.75,
     3110.050048828125,
     3081.6201171875,
@@ -158,7 +157,8 @@
     3080.5,
     3162.050048828125,
     3165.590087890625,
-    3138.60498046875
+    3132.81005859375,
+    2992.110107421875
   ],
   "1y": [
     3488.7099609375,
@@ -411,29 +411,30 @@
     3080.5,
     3162.050048828125,
     3165.590087890625,
-    3138.60498046875
+    3132.81005859375,
+    2992.110107421875
   ],
-  "lastClose": 3138.60498046875,
-  "oneYearReturn": -10.035370792895273,
+  "lastClose": 2992.110107421875,
+  "oneYearReturn": -14.234483779849006,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "AutoZone Stock Earnings Beat Raises Questions About Costs And Guidance - Yahoo Finance",
+      "headline": "AutoZone (AZO) Stock May Be Fairly Priced On Cash Flow - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdEItd0FfSDVFTTY5U2tXQ2R2cnBLb01Fd01xNmUxUXRGU1JxaW5pblRHb0g1NG53cE9YM0hEN1YtQlphXzN4eWl0UGVRT2YxR3prVGJUWG5USlJ0QnRxd1k4ZXlnZ0NNeW5GYzVRbUsteGFrdkdoblE2VXFITVJPRm5weG94WFNpZ1dCbEIydHp1aEY0MklEM2Vmb1o3a01GcFE?oc=5"
+      "when": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRW1nNHBrM21yMlZnSjhWQndHeHA4YWJGYUUxaXVURl9vNmt2S0pNWWhGU2ZKNVNUX0Q4QThhM3pFY3hOZ0Z2TFFyV3pic2JIWm12SXpvM0E4SURMMVE5UXpYU0szaWhvRkphUVJKQXRlOVUtTmc5LWlYWWlRQ2NvZWNJUk9qN0ZvaW9LU3p6aWtVSU5ac1QzME9R?oc=5"
     },
     {
-      "headline": "AutoZone Inc. stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNGxWclo0MFVqcGdoMkxJQlRFY203ZU8zUlJTXzl0UGlrQ0ZvVVVHR25YdWw0b0VVSlBuR01pRGl0RV9kc1ZIY3Q0aFNHemszTU9VaVotWXczczdKWXNxUUZIMGM1RzNJYl9pXzNTSHVNRjVQTXZRQVZpWW9NYl8xRGJialkwdXRFSi16NDJ1ekpwVl9rOHJQZXVFT1dubVFReDdqUXJDWmZYZkxNaS11eFRDeElrb2dGMU1CMlpETnhTbDd0SlZLR2hobThFa0VuT0h6ZUdzZVV6UQ?oc=5"
+      "headline": "Can Cheap AutoZone Stock Rise 30% From Here? - Trefis",
+      "source": "Trefis",
+      "when": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmY3S1lvVVBYQkgxaXl2cEtiZkNOMU13NlBzeVZHYlhzcU92d211aXVoeVR2d2FUZ2hlNTFBSy1FSV95YWd1NDU2RFlkM0taMWJHMzZaUjdiYUcxQnFEWmtjRlRmQlZGLUhYcEhVcHctYlJ4c2JERnJ0MmdUTWtMNTNfZXdpczJ6RkxhWnJhakNkQUdzcTdaTGNvN1hEaTZHRGctMQ?oc=5"
     },
     {
-      "headline": "AutoZone, Inc.(NYSE: AZO) added to Russell Midcap Value Benchmark - www.marketscreener.com",
-      "source": "www.marketscreener.com",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQUjJNcktxWXFWcVMxZzB2Z0xnZ2l0bUo2cVdiSjcyZ3RBN2dGVVRsdEtjUGZRRjZXMlk3bGZPUDA1NkFUWHB0OExoZW8yOHJZWEFtaDF6SGdyQ0hkVmVSWXBkbDNXQ2Z2Mk9La2x2VGYzaVI0bC1TamVxZ1lkWjZWYk91bjVuQU9yRFpWN21jaTNLcHV6NEhaa28tQ2t3OHh1U1JESXJibVVLY2JtaGlhbnlNY01pZGtNQ2JEVWJHTGFLRDRuX2JzcDNMYy1vOG15d25GV3o5SGg0U3p5MXoyMlFjODVoRUcwNUFIb05aOHpjZ0FNdEhFa2cxbHcyVno4WjY1bjhfekVvQk5BQVk1OUhBNXlkcXpfRkNmNkxoTF81QQ?oc=5"
+      "headline": "AutoZone stock price prediction: Sideways movement likely unless $2,904 support breaks - Traders Union",
+      "source": "Traders Union",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ3ZxS2hnWURsUXpTTlhHZ2xCWS1ZN1JRQXJIMmFPMTB6blRXMlgtVUZaMmp4MDd3aWRzMFdPWTZNYzcybjc4dWYtSDZValBaLW1mWUNER0tqUmtfdmRvcDRWV0MzQXdmcnlFdDZfOXNJYUNjaUtMdXZNWDBXWDdPcVJrZ0llMlV4ZE1XU3JEUnhXSmc?oc=5"
     }
   ],
   "insight": "Tracking AutoZone (AZO)."

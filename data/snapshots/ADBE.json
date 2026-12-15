@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:07.852Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:29:23.560Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    238.5399932861328,
     243.0800018310547,
     246,
     235.5500030517578,
@@ -24,10 +23,10 @@
     208.10000610351562,
     204.02000427246094,
     207.88999938964844,
-    209.2050018310547
+    204.92999267578125,
+    198.55999755859375
   ],
   "6m": [
-    244.99000549316406,
     237.8800048828125,
     233.3800048828125,
     218.8000030517578,
@@ -158,7 +157,8 @@
     208.10000610351562,
     204.02000427246094,
     207.88999938964844,
-    209.2050018310547
+    204.92999267578125,
+    198.55999755859375
   ],
   "1y": [
     351.1499938964844,
@@ -411,29 +411,30 @@
     208.10000610351562,
     204.02000427246094,
     207.88999938964844,
-    209.2050018310547
+    204.92999267578125,
+    198.55999755859375
   ],
-  "lastClose": 209.2050018310547,
-  "oneYearReturn": -40.42289464122095,
+  "lastClose": 198.55999755859375,
+  "oneYearReturn": -43.45436394422171,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Adobe Inc. Q4 2026 Earnings Call: Live Updates of $ADBE Earnings, Stock Forecast - Yahoo Finance",
+      "headline": "Adobe Inc. stock outperforms competitors despite losses on the day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTFlzV05mVkN5aGxDQjl4MGlRRVF0ZXZWaFNkaDRfc1ZUS0RLd2t4V0o3bEd1ZFBRdHREVm1uZUlCQjhNT2tTQ01oR2tPaFBXVkRpc0FxVTZhSjFJdDdPckV1bWFadlJVZ2s5czU1cXg4NGVYRWFuZTNJZks1ODIwOVlaWUNSRVBLUVZXSkpkdTgwR08wOExqSWc1TDMybk95QnhkZ2IzUXh6MTRRN0lFSmxIdk5idzdNRlYwMzZJeHVGRnJzSHBLT243elpFRl9Vc2tOMHFaMl9oUTA?oc=5"
+    },
+    {
+      "headline": "Adobe beats on Q4 earnings, but 2027 forecast disappoints as AI disruption worries linger - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQXzhZSGRqeDl5X1BVMG9ha3FUTHlJSHNNUUFzRk1WOVFyQWhpRmd4S1d0eHVvWEd1MkxiV1psdjFCUXRoR1dxa3QyYlZRU3pTSWI4dzQ3eE5BUXZEcTh4S19UWEFwRGdSWXVWeXZuWE5PZjJKLVZtRkxuZUlwZjJFODJPSG14TVQzWER5N3ZqUGV4RzZMcGc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX2F6VkVlUmZ6dEpSVjhKd0NBNzFKUkpsTGxTckNEWXRERUZlWjFTTFpPRFUwanI2VkoyT1Y2Z21zS2dFRUFQN2pxQnVNeW5ORFI4WUNsVUpjV3hycDItSEpBVWRESS1xa1RYWGJuWW5HVEtZRWRfeFpaZGNkT0lrMHJmYS1iTTc0NXJRbVVlbWJJTHlnQlBjaXUxNjVZam9iMW1tOV9aYUU0T3JodWRzZDBoaHRiWFBsSHNmcHdwN3E4Ti1IRHV6WUZkZ3ZIelYxQnJFeDVkcUdRR2g4RGpyTA?oc=5"
     },
     {
-      "headline": "Adobe Inc. stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX1p0bkFQdUZXUTh4am9pclZiZkJNLUhpcDhMbk9obmxzSlJ0d3RNaDJZbGlZWWk2c1M5a3RWU2JsMWVUdVdla0FDTkRJYVl5dWdWanhoOVJmOEQxWlhPc2dzcG1yUjNDVVBWc0p2Zll1WkFFYkJOQk9sbUNPa2FuVlRMY2JRUlJ6MC10RFpCMjNlODVpZWlzZm4wdzU4YXhhaENaQ0h0aDhaME81MF9pS2V5TzJSU0tuU1Q1Wk5n?oc=5"
-    },
-    {
-      "headline": "Adobe Inc. Stock 12‑Month Price Target Cut to $232.23, Implies 12% Upside - TradingView",
-      "source": "TradingView",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObXNNU3B4eV84ZUVYTEZIRkZ2VElMb0V0M0dNLXJ1ZkVCa0pKOVI3aGV1TlVnQng3TVJZYlFBSS1kaXNZVlNtdVVhLXNtVU1FYWNfdEFRM2xHSlR2YWhRVEFtTXlhSDJmWjgyQ0NJcm5sNlFUclAxSWVnNm5JN0o5eER6czktSmREc09qUEl6S2JqVkVIcTRMd25MLWw5ejhsVjZTeEdNb1NYdUdmWVdZajFTSGRNcEQzMl9xYzJlUUdHelNmaVZwR2dENA?oc=5"
+      "headline": "Adobe: The Market Cropped Too Much - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KZHo5enZ4UVBwOFl2OEJod085aDdFT1lsSWFPQmFXcENXOTZzVlBPQkZudjJYX2w5OF9sakxFZXVsbnExMWVZY2Z3eWFzVEEyZUpoLWIzRHRWQk5vZmFwRTBtb0QybEl2eHlZX1BFV05BX2NCNER6X2QyN2p6b1k?oc=5"
     }
   ],
   "insight": "Tracking Adobe Inc. (ADBE)."

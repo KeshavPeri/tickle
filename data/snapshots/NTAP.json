@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:49.312Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:30:03.980Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    186.0800018310547,
     181.3699951171875,
     177.85000610351562,
     173.0399932861328,
@@ -24,10 +23,10 @@
     180.82000732421875,
     172.75,
     164.1300048828125,
-    167.1199951171875
+    164.91000366210938,
+    170.3800048828125
   ],
   "6m": [
-    170.30999755859375,
     165,
     160.66000366210938,
     160.47000122070312,
@@ -158,7 +157,8 @@
     180.82000732421875,
     172.75,
     164.1300048828125,
-    167.1199951171875
+    164.91000366210938,
+    170.3800048828125
   ],
   "1y": [
     114.11000061035156,
@@ -411,29 +411,30 @@
     180.82000732421875,
     172.75,
     164.1300048828125,
-    167.1199951171875
+    164.91000366210938,
+    170.3800048828125
   ],
-  "lastClose": 167.1199951171875,
-  "oneYearReturn": 46.455169768903765,
+  "lastClose": 170.3800048828125,
+  "oneYearReturn": 49.31207078387867,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "How Is NetApp’s Stock Performance Compared to Other Tech Software Stocks - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT3pmaVdpQUVMdWRpQ0t5SVlNUVQ4VVl5VC1tLVl0bktXLUM5LXVKQnZyZEtGY1NkRXRSdUxvRFN6bnUzWWtoQk84emxzT0pMeWtRbnpmSmpka1N6emhwRDBteGlTTnpCOFhoNHktRFZGMG5kaXpUT285Umk0MHpmM01rTDdsSlNBc0JBRlhTc3lIUjlrMkJvWGdKMi1HLW1DVFgyX0dxOA?oc=5"
+    },
+    {
+      "headline": "NetApp (NASDAQ:NTAP) Fits Dividend Quality Screen With Strong Profitability and Adequate Financial Health - ChartMill",
+      "source": "ChartMill",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObDlVSFVxYkdWOHJnWXQ1ay1Xci1Ma1R4RnpNY3dYWDAxX2t3SkFQbHFURVFLYTE0bENRbEtzLVQtQmM0aU5JSjBXbzU4NWE0ZEtYTjRZYVBUM3I0LU4xX2ZBUjJWQ3VERDZIRWpQeTZ6cTJ4a096TDRqTFREcXhzSklLWktlYjg2eGFrQW9hN3B0QTZFc293RVV1b1FZYzktbGJkbkJ0UmRjSzFFdXZsWWQ5WDYtZnJmZk95b0EtWDY4V0hUUFByX0VYMG1vdGNVZHlHbWx1ZkR3amdoSlBGeTUzXzhwdjZvU0E?oc=5"
+    },
     {
       "headline": "NetApp: Memory Prices Are Doing Much Of The Heavy Lifting - Seeking Alpha",
       "source": "Seeking Alpha",
       "when": "2026-12-12",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM2RxSnJyZThySjJVcm1OdGYzMzJSYUxBWEtPanlyYXVhZzNXR05MWDNNMTZEREtVOFhFLTlkQ2s4TGE0b3RmWW1WOGRodC1NUWxId2o3c29ZWHNtWXAycTExaFFORlNEMF90Uk81aDI3eWkwWHY5VzFGblZsMGZhakVHakdVQV9CTnNmeFZLMk9KQzJ6TEViR1pQaDJWQQ?oc=5"
-    },
-    {
-      "headline": "NetApp Inc. stock outperforms competitors despite losses on the day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaldkY3U0VDVXeGZiWmFzLVY5bkFvaTZac0VYdndiaGtpYlZHaEVwQTdqMXZKdHc5Uk9NbTdqZ25YcmxrcTA1VFdGaG5VaUxldXNtMGZod2o5VklkWHVpc09yaHZ2QzB5eV9CLVhrZ0NjUXBJbzRfZDZTODlkRktWcHpjYURkVzBwbnQ3T3kyaU4waHZfN1YxaEtEeUZEMjFjOUd2Sm84V01vZWJFdTlDRWZqNmE1eDF3N25OTnFiMGhkNFJk?oc=5"
-    },
-    {
-      "headline": "NetApp reports second quarter of fiscal year 2027 results - Zawya",
-      "source": "Zawya",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTk5ZN2M5SmNBWWRlcUtLaWtOMm1iVXFDczNqWEh4S2pLQWZELVpmNFlBU3pmblVlMjQ2dWJ5QnJVbWNMLWJOMlV5RUJxeWg1bWxJZTQ0UlFOMEotWlAwWFhzWDNVcDVxd1hROUFVQVJtRjNNWG5vSGN5SEZGNjhGRkFhaGk3MExmMXlCSGRjVEF4cHdaMm9HeGFaTk9OenNtWE00aFRyQUlxLWRpaThjejdTR3E4MDM0cDVR?oc=5"
     }
   ],
   "insight": "Tracking NetApp (NTAP)."

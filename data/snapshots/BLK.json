@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:15.747Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:29:30.952Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    1216.6099853515625,
     1222.9100341796875,
     1197.969970703125,
     1180.6700439453125,
@@ -24,10 +23,10 @@
     1139.510009765625,
     1091.06005859375,
     1087.1199951171875,
-    1096.030029296875
+    1072.260009765625,
+    1068.0875244140625
   ],
   "6m": [
-    994.77001953125,
     1011.9600219726562,
     1010.6799926757812,
     1016.5800170898438,
@@ -158,7 +157,8 @@
     1139.510009765625,
     1091.06005859375,
     1087.1199951171875,
-    1096.030029296875
+    1072.260009765625,
+    1068.0875244140625
   ],
   "1y": [
     1082.1600341796875,
@@ -411,11 +411,31 @@
     1139.510009765625,
     1091.06005859375,
     1087.1199951171875,
-    1096.030029296875
+    1072.260009765625,
+    1068.0875244140625
   ],
-  "lastClose": 1096.030029296875,
-  "oneYearReturn": 1.2816953758324117,
+  "lastClose": 1068.0875244140625,
+  "oneYearReturn": -1.300409303721184,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "Weekly market commentary - BlackRock",
+      "source": "BlackRock",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5"
+    },
+    {
+      "headline": "Corgi Undercuts Vanguard, BlackRock With 0.01% Stock ETF - AdvisorHub",
+      "source": "AdvisorHub",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWRXV1B1cTdHVW9GcUYxa3J3aXFHcmUxaTVRbWZLSExQQngzd0tncVNwTFpvM2NTNUZtMHIyQXRKa2U0R3pSN3BpNktRdlZveFpaMDltbktmREhNNk16TUEwUXV0YnRITHg2ODRoeXNBSUYwdlpYVzFHVy11UV80Zl9oU1VtZUFDTFE?oc=5"
+    },
+    {
+      "headline": "BlackRock Emerging Markets Fund Q3 2026 Commentary - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSjE1OW95NWl6NmthczNnTm83ckJNMHIzalcwMWU3dEtrY241cTVsOGlQQXM5bnJyQ3pOdWtZaEhBXzlxNmQ0VGdOQ0xOazdTZkpKdjlOZXJyMnh6Z09NaG1fcGpnNmlVc1NKWEYtc0pGb3N6WWtoVjd5OGtJeVFfSTNORVdzRnJnWkV5RFhicUs2WF9YZGc?oc=5"
+    }
+  ],
   "insight": "Tracking BlackRock (BLK)."
 }

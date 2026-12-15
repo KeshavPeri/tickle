@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:31.931Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:29:47.084Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    331.7099914550781,
     332.69000244140625,
     332.1700134277344,
     316.1000061035156,
@@ -24,10 +23,10 @@
     330.4599914550781,
     315.5799865722656,
     308.1400146484375,
-    303.30999755859375
+    299.9700012207031,
+    290.9549865722656
   ],
   "6m": [
-    246.3800048828125,
     246.07000732421875,
     249.0800018310547,
     236.63999938964844,
@@ -158,7 +157,8 @@
     330.4599914550781,
     315.5799865722656,
     308.1400146484375,
-    303.30999755859375
+    299.9700012207031,
+    290.9549865722656
   ],
   "1y": [
     292.0299987792969,
@@ -411,29 +411,30 @@
     330.4599914550781,
     315.5799865722656,
     308.1400146484375,
-    303.30999755859375
+    299.9700012207031,
+    290.9549865722656
   ],
-  "lastClose": 303.30999755859375,
-  "oneYearReturn": 3.8626164525726656,
+  "lastClose": 290.9549865722656,
+  "oneYearReturn": -0.368117046716045,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Should Record ASV Growth Require Action From FactSet Stock Investors? - Yahoo Finance",
+      "headline": "Earnings Flash (ORCL) Oracle Corporation Posts Q2 Adjusted EPS $2.04 per Share, vs. FactSet Est of $1.89 - marketscreener.com",
+      "source": "marketscreener.com",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZzNPQTlkUzhTaXpoSVVMWFFqYzNQTHVXWHU5aS01cDQ3Y2NMR0tkdGd2ci16TWhRN05uS1B6eVIxMEw3eEhxU1I2eGJpU3ZCbUw4UWNSY2dNUE1HZlBNYnhEaWRScTZocVBUZWNyS1lsa0xtUTkyVkJvZi1VRzFVREczaVhpYmdFbG51WU5VSlBxWjQtTDJPdEJvYV9EOFZiQW9vRFlQUkR3MVdZZHZvLUkzTXhZWUV6S3NGR2xjcFBMWUpjc2Y1ZVk4cHJ5cDR1dkpTVzVuSGhhc0RBZHdLSQ?oc=5"
+    },
+    {
+      "headline": "Insights Into FactSet (FDS) Q1: Wall Street Projections for Key Metrics - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT2Y4Vm1MS2hrMlc1SHktWkstTzh4M2RBS2xMalh1dEJPV2VBa0RlMFNFeEJla1hrSWRnZW50V2RYaHBEV1JOakNlaUZTa2ZGSXNjMDlGeEltaUdlemtYVGFXUTR1RDNtcXNnbGEzTTRPT1U4T3E0RWNpTUJ4OV90WlZJRUgwTTZLR1NMMXhIbldrelV3dGliNXBGcGZkQQ?oc=5"
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb29GV3lCSy05dVVGM0x6WUVjS2tob3dBMU5FcTFNdHVSTV9KeG5nck9PS1VGZkNfTWVXZEUzX2tlVVlRcjhwQmxOOHMwanItY3pacmVNdXZTQ213OEJwVjNxcDdtLVkxS3VVMUNDM25ST1l0QXdTWlBJMjJYc3d2RDlsZVdIOFVoNjg0OE1XTTBkVGE3S0hyNQ?oc=5"
     },
     {
-      "headline": "FactSet Research Systems Inc. stock underperforms Thursday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQM2ZIakVLT1NPNTRlalMyeDAwM2JqZHBDUkhvamc0cE5ycWltczkzTG1WRFlaeEpuZzFQby12OElOeGdkUVJlSTBJNUJmeE5vd1ZVdXI4TzVlcTF4UGdHQmNNMGljOXhST0E4b2RhTG8wWDBhMnF5RFNDM2dfTGxuX1dkT2lNeEp0bU1nZ3ZMLVk0QXR6VUdXUEg5Z3FHekxGbFhzVXpMVTRYZkFoaENzMFpCdTFaWmk2OUNRN25tTENUNUVFdFdCdG1JMFhkUVJDYlNEbVJ3dWZra3FvaUpJ?oc=5"
-    },
-    {
-      "headline": "Here's Why Investors Should Retain FactSet Stock in Their Portfolios - TradingView",
-      "source": "TradingView",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVzU3UWo2RmhnV1czMUV4bkFSQmdLNW4zSE45enVDX0hxM0NMbkJoNnN6UjM5UjdmWURSbnNSdXpPaGcxZFBaYmQ2eG0xYjVjQ2QyRnoxUndicnBhM21wLXgwLWZxeVB0OElQME1yZzV6OFhvdy1kTk53N3ZhYlAzMzdRLUMxTXppdzJnbU5GTl9tMVlrSEVLcTZUaXJpVjBWaHo4aWJ2aTBSQWFKVDBrYXhpb1dEaVllMjRIVUI5X05ZZw?oc=5"
+      "headline": "FactSet Research Is Not Undervalued Anymore, But A Business Worth Holding (NYSE:FDS) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaTB2blJLTVdEVXltbUhrT0w1Qk00c21FNWIwXzItMVRUQ1RwTC1Mc1ZnY0RCaXlBUHZrQ1Vzc1M2NkwxalNVUnZTbC10U1BqZDdpOHZiY3lEdHB4Umo0SHFLZkNsUzh1ZDlCZGRVRE5FRkVvdU9HeWE5aGU5OVBqOUZXbDViLWlkS2E0V3JBMzlNSV9HeHhZcWdLMEJweS1RNTV6c0luSmhXdGRFWWxaTkZDcw?oc=5"
     }
   ],
   "insight": "Tracking FactSet (FDS)."

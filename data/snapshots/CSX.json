@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:23.321Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:29:37.923Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    52.400001525878906,
     52.04999923706055,
     52.029998779296875,
     51.13999938964844,
@@ -24,10 +23,10 @@
     49.70000076293945,
     48.209999084472656,
     48.369998931884766,
-    48.30500030517578
+    47.869998931884766,
+    47.20989990234375
   ],
   "6m": [
-    47.11000061035156,
     47.279998779296875,
     46.40999984741211,
     47.369998931884766,
@@ -158,7 +157,8 @@
     49.70000076293945,
     48.209999084472656,
     48.369998931884766,
-    48.30500030517578
+    47.869998931884766,
+    47.20989990234375
   ],
   "1y": [
     37.18000030517578,
@@ -411,11 +411,31 @@
     49.70000076293945,
     48.209999084472656,
     48.369998931884766,
-    48.30500030517578
+    47.869998931884766,
+    47.20989990234375
   ],
-  "lastClose": 48.30500030517578,
-  "oneYearReturn": 29.922000830245565,
+  "lastClose": 47.20989990234375,
+  "oneYearReturn": 26.976599017864235,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "CSX Corporation (CSX) stock price, news, quote and history - Yahoo Finance Singapore",
+      "source": "Yahoo Finance Singapore",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03NS1DZGZkTWRTbVVnaTl3ZG4zUzcxOTRLQ1dvX2ZrUzc0SFl4OElabVRLY1VDNlRaRUp0UHBlOU9tYWtJdm9VQVluXzVOb0VD?oc=5"
+    },
+    {
+      "headline": "CSX Corporation (CSX) Stock Price and Data - Business Insider",
+      "source": "Business Insider",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZS0k4Y0xFa3NtU1RPeXBBNW9wQm1HWVQ3VjVDYmNUTHBsVldNWEgxTWUwS0ZBMTZVcGdNaEIxUUhSVll4UWR5Y01iQkNFcDhTTTN3OFNrb043TDFiMlU1ZDJJems4dk0?oc=5"
+    },
+    {
+      "headline": "Why You Should See CSX Stock Differently Now? - Trefis",
+      "source": "Trefis",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZzVNYWRpTEpHaGUzd3ZUMjlwbnlTMVlsem1DMGJ0Y05ZMWJTYnlRT2pzRjZaRi1pS3F4V0pIWmhUdjdsSy0xcEgwSzRBTGpwWHZ0VjgxT3ZQcWJZYm9pVllIejB2N0NTQ0dpczMyN1ZtZXZqTGh6d1NXcXNNNUZteFpfMmFDUHhyY3ZaX0FJMzFGc2RCWGowbm1nY1VseU9YYjlObnJpbw?oc=5"
+    }
+  ],
   "insight": "Tracking CSX Corporation (CSX)."
 }

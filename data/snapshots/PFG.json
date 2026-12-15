@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:51.095Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:30:05.864Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    112.97000122070312,
     113.55000305175781,
     112.2699966430664,
     111.3499984741211,
@@ -24,10 +23,10 @@
     107.47000122070312,
     98.11000061035156,
     89.63999938964844,
-    91.7699966430664
+    94.12000274658203,
+    94.0999984741211
   ],
   "6m": [
-    105.02999877929688,
     106.66000366210938,
     109.20999908447266,
     109.69000244140625,
@@ -158,7 +157,8 @@
     107.47000122070312,
     98.11000061035156,
     89.63999938964844,
-    91.7699966430664
+    94.12000274658203,
+    94.0999984741211
   ],
   "1y": [
     90.62999725341797,
@@ -411,29 +411,30 @@
     107.47000122070312,
     98.11000061035156,
     89.63999938964844,
-    91.7699966430664
+    94.12000274658203,
+    94.0999984741211
   ],
-  "lastClose": 91.7699966430664,
-  "oneYearReturn": 1.2578609998859336,
+  "lastClose": 94.0999984741211,
+  "oneYearReturn": 3.828755738566746,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Principal Financial Group Stock Is Down 8.3% What's Changed After Retirement System Outage - Yahoo Finance",
+      "headline": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV28zVExGdlJPZUJncVBoakl2RlQ4SnJXU2NRMjU3SElLbjR0OWE4R0JUV0Q2UmxJVXNVbnNTOW1Bd0xfR1NRMkpYNjB1ZDVUeFJhUXFFUTZDRndGanp0dHk4Q05nbTJPb3RJa1dVclVjWU02MHFHS3J2TjJHTXpzcGl3aUw0clJnMUQxLWdWa3dscDRzZWNfQlBfaXFQd0x1R0lj?oc=5"
-    },
-    {
-      "headline": "Principal Financial Group outage update: Stock sinks, lawsuit filed as 401(k) disruption drags on - Fast Company",
-      "source": "Fast Company",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT1FLeFdVS2pLckVrVVV4VWNwZjM0Q2dJUE5yd0c2YTA3NkZiMldHYzlFTTJucHhjcFRIMmVBaU9XQTlwYlZnN1NTUzRSRk83X1I3LWt2VmJNSDBiVHh4REZ0R2VHN2FpOER3OGhDXzJFSlZXbkpvRHIzQXQwTG5xaEZxa0twdEVDUjhTeUY3c0g5U3U5ejc5clYwXzZjbk0yVjBvVFNLaDExcDhIUS1nMTNNR1dXS3Y4T0tpS3pzZTE4akVPU0Y0UEhR?oc=5"
-    },
-    {
-      "headline": "Principal shares rebound as cyber outage enters 12th day, 401(k) blackouts grow - Investing.com",
-      "source": "Investing.com",
       "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR1N0QXpqMVhtLXl5VmRSVkx4WmhVengyUHZYU3MtS3BDOFRRLUNQaWVNeWZhbTFvc0VoTHI5ZzZKX3ozTDA4Z19IaFg1MmlfR1RBVXpjaEpzOFdOc2lCT1FMbms4NTRDelNVdmg2RWhUNVVVeUZOM0MzRkVSUms1aEFYNGZFem1UTUdOVGNXZzgyc08zeEtEa2RJc1FfYTdFRnF3YVJHVHJIRmZ1ZWxDTXdxbC1ldHlnZFlWb3Nud2NEc0VKVkxxazhxZzA0Zw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZjdSWmJ5Z1F0RTNqV2RwTnlkczc4UHVpNVpzRlZjYWNKUk5FVFhQV0pDckFRLUt3ejJMRlllU2JxX0lQZFl3TzFZVkhuZjB0cWRCbGhGeVM0eUcySDNGWGUzd0c3YjJfS2V1c2lTcUYyM0hybkliSXoySlplNjJIZTZlbE9DTXQ0MkVZS1QzMndsYVVSVklvUHZZTHRRSE4yNFB2dWozMmZHTF9CR1Vrbkk0WTdPRUZnbUl6VDUwMVE3OEhkbllaaFpNSE03M2J3SlhOd05SNXE0SzZWZXlz?oc=5"
+    },
+    {
+      "headline": "Principal Financial Stock Rises as Outage Enters 12th Day - WSJ",
+      "source": "WSJ",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQzRlOTd6c2FNSlY5a25pYTRrOXRITEFVbThwNjBFXzUxa3pCMUNONjJzTFFhYXk5QXBNM1lMdGNIbEM5bUhHVWRObmxUM1F6MWNtZGVSU3NreEpnRzV4VWYzWXc0d2lGaEFWMHVCQ25WSWtfYm9mUFpYT2NJV2lsMWdwX3RnM29tZGhCaEthTG1YTnVKakQtY3c5UE9EeW1tYkdmOE85OGZHQzlheFFpQnFxM2lseXhrNmtIUG4zbmNaS0lNV0prMzRqMjZnZUg1cE4xTnVIV0htZVhDUDdLU0Jkbw?oc=5"
+    },
+    {
+      "headline": "Principal stock gains after unfreezing retirement accounts (updated) (PFG) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43R2RfYVRPekhlMHoybkQxS3oyWElqU05hcW5ZcWhFeU5rTWhuSV9fVzVuSGtpM0RyWFRHUWhZbFpOZTY1TUlmQ211aVlzM3RQVUFwcw?oc=5"
     }
   ],
   "insight": "Tracking Principal Financial Group (PFG)."

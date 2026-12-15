@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:46.160Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:30:01.186Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    623.6099853515625,
     641.6900024414062,
     626.4099731445312,
     618.8699951171875,
@@ -24,10 +23,10 @@
     651.1699829101562,
     649.3400268554688,
     687.3400268554688,
-    677.260009765625
+    659.1400146484375,
+    664.6500244140625
   ],
   "6m": [
-    585.3900146484375,
     584.5900268554688,
     570.97998046875,
     568.4299926757812,
@@ -158,7 +157,8 @@
     651.1699829101562,
     649.3400268554688,
     687.3400268554688,
-    677.260009765625
+    659.1400146484375,
+    664.6500244140625
   ],
   "1y": [
     647.510009765625,
@@ -411,18 +411,13 @@
     651.1699829101562,
     649.3400268554688,
     687.3400268554688,
-    677.260009765625
+    659.1400146484375,
+    664.6500244140625
   ],
-  "lastClose": 677.260009765625,
-  "oneYearReturn": 4.594523567406844,
+  "lastClose": 664.6500244140625,
+  "oneYearReturn": 2.6470655881662064,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Meta Platforms (META) Draws UK Antitrust Probe As Muse Rolls Across Services - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX3NGOXBhOGh3UWNLWEN1bjZLUFJVY0JsTXRLYjBTSEp3UGFfZ0RtT045alEtLTYxUFdlMFNmU1A4WHp1V3haVkZFY3ktUlhVeGkxaGphTFE2NVUxMjg4anFob2l0YzdMdHFrVnJDalQtZU5lVHlmMksxZlJUM0FzNzFLRWZWTHlaLU1paHdnTnlNcmhOeWlV?oc=5"
-    },
     {
       "headline": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
       "source": "The Motley Fool",
@@ -430,10 +425,16 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdW5KdjFFaHFpTmpGdkc3YndQV2NQTGFrWjZFX3k2OWtpeDZUVTNzSm9FZmJvMWtyRXZfaXdhUUZHcXBUdDItaGpoSzR6ck1CWl95Q1pOVWt0WmV2OXNZRGYxeW8wV0xCNWRwekFrRlJyTTJSOTNrRDJhOWh3VjNXNGRMNjJhOGltcmtpTXByMVN2cWJjUURreklUc2FuU25xcUp0VklxOGl0QWFubFJjMVBVbllBWlFIQlRlYlkxWE5KdkpNcnYtOVJXWUxUcUZKbVNpa0lzYw?oc=5"
     },
     {
-      "headline": "Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying. - The Motley Fool",
-      "source": "The Motley Fool",
-      "when": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbF96WWdKYmdnWlFTM1R2YlBJTEFSWVc5VVhZOV83NjRRUkNWSFIyb2dDWDR5akpIY25MSzdMZ2xKZ3JVU2NOWEV6V3AySDd4MW5HVEtsQkM2bW90UnBzc1lOa0hES2xoaGFHYjRiZEk1bHhYRUpDakJGd2hvZ2tycjl3RVRnaldFUEV5QVFUVjhoai1VaFk3V0FwX01NRGROVkRQRUJBcjNVeF9SbENWWDl2WEJ1eDl4MlE?oc=5"
+      "headline": "Meta Platforms Stock (META) Drops as Company Says Outages Are ‘Not a Cyber Attack’ - TipRanks",
+      "source": "TipRanks",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzQySVF4OVVRN1dDbW9DOThfRnJEYmJ0eWNmRDkzQUFBQXlFTmhqNTd5YVlSNndPU0xoN2NqRlZ1X2VMSU82MnhTbnVHbWVWSWVVSEF2WEJsYzZFVjE3SHV5X1cyRGF4S2MxSmlvQkFUU2tzWHZFaDF0SG1JZWx6RWJwakdZNGhnejFkTzlmQUtvcDdpS014NjFqaUpWTzBYMm5wdzN3OFplVDV0?oc=5"
+    },
+    {
+      "headline": "Zacks Investment Ideas feature highlights: Palantir Technologies, Zeta Global and Meta Platforms - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTHhGbU9VSy1nVndERkdNYkJ3VnRoZDRteVA3ODF6Rk5KYzEydDdOMWxkTk5sVlFfX0VINkhLS3E2NDNkdUFURE5IdGRUdGxYUkNHYWJiakFta3pmbGtJRXN6Ri1CY3hrT1R6el92bEZ4VUJTaktqTzBHcXB5bkktdVo1SWZ4TU5SY0pOQXUteHIxOXNmNU5aTW9DSVI3Y2Q5U05BWFNSTzRwdw?oc=5"
     }
   ],
   "insight": "Tracking Meta Platforms (META)."

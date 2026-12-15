@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:25.974Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:29:40.609Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    183.47000122070312,
     179.99000549316406,
     178.77000427246094,
     176.52999877929688,
@@ -24,10 +23,10 @@
     170.55999755859375,
     161.8000030517578,
     162.64999389648438,
-    164.0500030517578
+    160.8800048828125,
+    166.08999633789062
   ],
   "6m": [
-    182.14999389648438,
     184.92999267578125,
     180.77999877929688,
     182.83999633789062,
@@ -158,7 +157,8 @@
     170.55999755859375,
     161.8000030517578,
     162.64999389648438,
-    164.0500030517578
+    160.8800048828125,
+    166.08999633789062
   ],
   "1y": [
     152.88999938964844,
@@ -411,29 +411,30 @@
     170.55999755859375,
     161.8000030517578,
     162.64999389648438,
-    164.0500030517578
+    160.8800048828125,
+    166.08999633789062
   ],
-  "lastClose": 164.0500030517578,
-  "oneYearReturn": 7.299367981333757,
+  "lastClose": 166.08999633789062,
+  "oneYearReturn": 8.633656224042019,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Digital Realty Secures $600M APG Commitment for Data Center Strategy - TradingView",
+      "source": "TradingView",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWnBGYUhFMVRWQkd3OEt4U1kyV0lXaElXY1VVaV9VcW9QaUxzOXRqRi1kLWVVV3pDSkNTUFZaMHhvaXZQNjllazZ0YzBNT0ZhRV80MVg1M0twcW5iMG9iSW0xZkhScEZUN094RE9NUzZmQlQ1TFFjWVFZMWNZVDRLYWl3aXd4WFpGeGdCNXIxRlZ2UEhHZnA4X29lRHVFb3NKekFkX25GWEx3UEVtVGVOWGlOXzQybGJZTEZGRTBYSmM?oc=5"
+    },
+    {
+      "headline": "Digital Realty Trust Inc. stock underperforms Monday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN2g3YlBaM3luV2RwLWp0Q1dMRUY1enNDdzBValBWTEw3TFlHc0h1TFpzUlJfaV9PbWtLZTlVN1lyeGxDazFpRTlScUJKY294X3hpNVhmR1hIWTBybTA5X3JtRXRvSzk1TlBFc0M3RjJoSXRZZjlYT0E4LTdtSi1vaWVyRDFfUUNQSlFLMVpMNTZ6dV9FQlJQdlhSWE93RTFuRzNEVF91QU1xSENSVFVjMkMtUFY3aWlabVlCNTFpdEx6Nnl6a3JBVzhmS1pPWi1GRVFJUTR3cw?oc=5"
+    },
     {
       "headline": "Is Digital Realty Trust Stock Underperforming the S&P 500? - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-09",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQU8zT3drMEp0VUhpZjZ5M3FPMXdMc3RPRnlzVmxzZ3ZPVkx6d3JHeXBjbjVLdzdWMVdURmlLT2l2QXoteXdiMWJWMi11TjVKaGp6VnAyNXItOXJ5TDA1bGhwRzMzSzF6SURXSTFVVWJYWmhQQVNWWVVQZ3lMbDhLMGZkV1VPTnpnY2RqWndfd2dhN3J5UnM3eFZnV0gzMzhZSE9HX0NtQTVFVVU?oc=5"
-    },
-    {
-      "headline": "Ex-Div Reminder for Digital Realty Trust (DLR) - Nasdaq",
-      "source": "Nasdaq",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xaGl5NVdnNWRLYktsTjNVbjROVi1CUEk0UTA4czROMHBRVE5QLUY0VEdwa0JNZjlrNUpMWHpMbWFxTXlUY0QtRi1QdFdFRVpsaDg5WVFfMS1BMnkybzdyT0hmbERSdG43dUZneXpudlBNQjlqWkVyclZ0MjQ?oc=5"
-    },
-    {
-      "headline": "Digital Realty stock price target cut to $195 by Mizuho on AI narrative headwinds - Investing.com",
-      "source": "Investing.com",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdVJMMlZwdjF3Z1c4SVhQX0VmV1lzbXl6X0h6MEV0SUFacE5KUmRocFpIQV8zSWJPZjZlaEhVdDIzR0RWZGR0UG1JWnQ3NjZNU01uRnBXTVJJXzQ4Ry03c2NUZlhtbnE0MklyUU5FUDk1cnB3YnNGLTJfZmpVRlcyZGw1Wk5BZmdZSUltTnNtNnpnUGNnZWF6QVhsam1oTFpJenUzdUt5b2t4Q1Fkamp5WHBGLU4tWWhSdlhCRHF6QWFfM1FPWExxb0kwelkxYkVLSTVMejlaYw?oc=5"
     }
   ],
   "insight": "Tracking Digital Realty (DLR)."

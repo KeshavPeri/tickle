@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:39.502Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:29:54.164Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    223.11000061035156,
     220.82000732421875,
     212.85000610351562,
     215.3000030517578,
@@ -24,10 +23,10 @@
     233.1699981689453,
     222.00999450683594,
     234.27000427246094,
-    238.15499877929688
+    237.61000061035156,
+    235.7949981689453
   ],
   "6m": [
-    246.5500030517578,
     257.1600036621094,
     249.49000549316406,
     264.6000061035156,
@@ -158,7 +157,8 @@
     233.1699981689453,
     222.00999450683594,
     234.27000427246094,
-    238.15499877929688
+    237.61000061035156,
+    235.7949981689453
   ],
   "1y": [
     197.24000549316406,
@@ -411,29 +411,30 @@
     233.1699981689453,
     222.00999450683594,
     234.27000427246094,
-    238.15499877929688
+    237.61000061035156,
+    235.7949981689453
   ],
-  "lastClose": 238.15499877929688,
-  "oneYearReturn": 20.743759960780796,
+  "lastClose": 235.7949981689453,
+  "oneYearReturn": 19.54724782093838,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Howmet Aerospace (HWM) Lifts Cash Flow Outlook, Is The Stock Still Cheap? - Yahoo Finance",
+      "headline": "Howmet Aerospace (HWM) Sells Parts That Wear Out. That Is the Investment Case - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOEoyUHctX2xwbUpuVzNVazRBdDNhcUZkZ1AyWXNTYkltRGRCcG43M1NJclIteEVzenZxdU51VXk5am04WUNFVHZRODRZU0pTQ3A0a09WVVFodkJVMF91RHJaMGxGTDlYYjE3aUU4cF9ILVg4aU1qNmpmSGRLSW85WDVNOVNyQ3ozZ29nLWU5VkNQRWlTbWFDSjlUQWU?oc=5"
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTRHNmhpR0VYc0pBeDVRNG1MZ2FweVozNDNuTEwwSDk2U1lqZ2pzNWpFVHctSEZKNG9EclhjQi1fMFdYcjdhZTMzeFpVSHRTVDZkaHpadnJRMi15VzF2SHU1SGVMOFU1Slh4QVZQdmkyS3VrbHk1TE1qSkEyNVozSVpSMTRMV3g5Z2EwOG5GMVp2VW92MndYMTFDM2h1Zw?oc=5"
+    },
+    {
+      "headline": "Howmet Aerospace Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY3VLbFZNRDZFYWZacm1QcXZIeWJRRUZELXlaS2xIWURld1VjSXlRMThFRmRaM2oxVVpETl9ZYzc2ODNVZWxsM3NGWjNYYkljbVRXWVpORFhJemN5dEhPVGtuaXVVYUk4b3F6YTJVY2RpUWp3X2IxOUxPSmR6aFV0XzdVUjlnbXJSVnFGeVc3d1lFUlZ0dHJQYjM3MFBuelVZVXR0bzhyNVBfa0tFZGNxTDJPTE1MTHpUc01TQnpnRkNCaWI0cl9Bc3djNW8?oc=5"
     },
     {
       "headline": "Why Howmet Aerospace Soared Almost 6% Skyward on Friday - Nasdaq",
       "source": "Nasdaq",
       "when": "2026-12-12",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMUxkeHc0dlM4SFBNRzRZQjY0X2haR0RsMTNndTcydnk1aWQ2TDZOQ0lPMDAtdzZNOEJqZGNDcDFQekg2emtDS245XzdPY0lxUVJZTkUxWG95YU9Bbm5iSWpDNF9VQkF0SVpmcmVsOGd2TXhzYnZrTEVUTFdEcllSaU82dkVhN0tHVU9B?oc=5"
-    },
-    {
-      "headline": "Why Howmet Aerospace Stock Is In Focus After Raised Cash Flow Outlook - Simply Wall St",
-      "source": "Simply Wall St",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcC1HaGFJZEVkQmF1Ny1NczhKTW51RlZjdEtFTHcyVVNNVE5KYnRnT2NSZXZWc1g1aGVrZ2VsZENRc0Y5TTNaNnhuUVNSOFdudHNJOTdhN3Y2b1ZEQ0lFRGtyempPTmtKQWpDZW44RWwyWmJXMTBNY3JYeUlPMktzeUcwV2h0ZlVQU2piU1VwX0ttZWEzS2U5SUhMdVBzTHQwY1AzWkFhWUhkWXFHN1ROSGVXZ1pzNElicHhXdm9mazJNRmdJQWh5MC1heGF5SmhrSVpR0gHYAUFVX3lxTE5ZanJPUGhxMnJDTjYzZUNoSXJiZ0REU29mSVVaWHdpOUpIYW4wVmkxSm45R0R4UkhpVlB5TkRWSUhHbDBVUzQ3cTFIMXpYYjlTMmYyeUY3QnkzWWFwMUNaaExfWWxPYW9KR1JSX2FKdFdENmppYWdZMWw0M3kwcm1tSy1Nak9HcVpKdC1TN2JKekh1S3E0cjFBTXBWYkFMY0FEaTEwcGlJLUh3RHhWMW96QlBMSUNBYVRLaHM2Z1BWT2lpeUpTS3NjUmNxcUVuTkhoYzFOVXU1NQ?oc=5"
     }
   ],
   "insight": "Tracking Howmet Aerospace (HWM)."

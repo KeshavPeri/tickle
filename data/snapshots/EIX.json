@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:28.287Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:29:42.993Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    59.9900016784668,
     60.18000030517578,
     61.970001220703125,
     62.369998931884766,
@@ -24,10 +23,10 @@
     63.72999954223633,
     62.56999969482422,
     60.619998931884766,
-    62.82500076293945
+    62.880001068115234,
+    63.310001373291016
   ],
   "6m": [
-    70.83999633789062,
     71.26000213623047,
     71.5,
     72.33999633789062,
@@ -158,7 +157,8 @@
     63.72999954223633,
     62.56999969482422,
     60.619998931884766,
-    62.82500076293945
+    62.880001068115234,
+    63.310001373291016
   ],
   "1y": [
     59.09000015258789,
@@ -411,29 +411,30 @@
     63.72999954223633,
     62.56999969482422,
     60.619998931884766,
-    62.82500076293945
+    62.880001068115234,
+    63.310001373291016
   ],
-  "lastClose": 62.82500076293945,
-  "oneYearReturn": 6.320867491465027,
+  "lastClose": 63.310001373291016,
+  "oneYearReturn": 7.141650380446491,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "symbol__ Stock Quote Price and Forecast - CNN",
+      "source": "CNN",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Pb2RpUndqVEdHYWVwcDJYVXJ1NWk5V3BzLVlmRVBHVDRHRFpXbmZoSmZ5WUZKZ1VpaXRqQkhnTWxERy1TQ1lPWk9JOTVWd2s?oc=5"
+    },
     {
       "headline": "Is Edison International Stock Outperforming the S&P 500? - Barchart.com",
       "source": "Barchart.com",
       "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZXRSQWJuMzlsT2pUS1lBaEU3bThKbVlnYm52VGpzVjN1OFJXWEJmWTFybmxTQno3UUJmZEtWLXZhTGdMTmVMNTJmMGFrSnd5QVNBSmRQODBvaEhhbm1EanAxMGVDb2pfeG95OU5DS1FYanJKWFc4aE5XTDJ6aHVQSFhOVkZId0tlckFhdlNfTGlNTlUzNkV1Y0R4SWdSZnhl?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUGtiUV9xODZDZFMzYXpaNUJOWklTaDNJTkduN0dfSTliZTFQdVZKYXA1VzZlYk5FcHNKN2FReFhDeEVpdHItTlhaRU9Wd21USnR1MExXZmRwNWpQR1VtSDRKbDNlYmt3dHVBR3R5aU5zTGVWMU1yZmZTUHlBTFVWN0RlOURYUDBjTGpwazJ3UFZMLTNGNHp3WEpTblctNTQ?oc=5"
     },
     {
-      "headline": "Edison International Raises Common Stock Dividend 6%; 23rd Consecutive Annual Increase - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa3NjbTFwaXFobXcxSGJxVm41bzNUb2EzM2w4a2NDWV82YkVFV1ZGNFBQcC1jV1JlN1NYdk14dGVqS291eEswUlNZd1Bfb1puRkY1V045VFZsTEZYMm94Y1JBYWNaazQ4a1ZwMVVMVUlpV1ViTmJsX2UtS2psbERvYTZ0dUEzRm1paDZTN2J5MmRNTXdyOThUbGZCMkk1V2Rxd29sWThnc3c?oc=5"
-    },
-    {
-      "headline": "Is Edison Stock A Real Bargain? - Trefis",
-      "source": "Trefis",
+      "headline": "Edison International stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
       "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWUR0XzZtX0IxcVh2QzhGNmVMZ0p2NTBNT20yWURtU1M0Qk5GVXBDX1hHdGc5blVWb2JqcmdwdlJDVjlWTTh2LVlCVWczQjFCN3VGWXNxT0ltT3NvWXRhMTUxcFR2enVTM1l5dEF4UERTOWZ6MnZzZWUxTDdVaXBoTUw5aG0xWVVqS2ZKOHVCSHdZWFRs?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVkJwQTBHckk2eU9VeXFYNXJWRDVfZWJLbnpRTDJuNGN1UVRDTG1qajktNG5DaU5Nc1hzd19BNl9UM0lSMXAwdm1BRzdVZDB2SlNlaG5RVWNsYWVEMjNiUWlXcFR2OS05TFBLRkdYdXV1OVFPbmdYeGNVbWYtNlZZWkpBWWFuNUNhb0Z3MzJ1QUxiUmY4M2gyOXhBLTROTW04cDRZb3dVUURnT0xHc0JtUExxSkVWOGJuTngyejkwLVFzNDdybE02Q2RnQzk?oc=5"
     }
   ],
   "insight": "Tracking Edison International (EIX)."

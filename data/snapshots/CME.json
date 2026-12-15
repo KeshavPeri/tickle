@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:20.120Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:29:35.410Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    315.5,
     317.9700012207031,
     319.3699951171875,
     311.55999755859375,
@@ -24,10 +23,10 @@
     323.3599853515625,
     320.42999267578125,
     314.6300048828125,
-    313.506103515625
+    315.010009765625,
+    313.9700012207031
   ],
   "6m": [
-    252.02999877929688,
     255.94000244140625,
     263.79998779296875,
     262.17999267578125,
@@ -158,7 +157,8 @@
     323.3599853515625,
     320.42999267578125,
     314.6300048828125,
-    313.506103515625
+    315.010009765625,
+    313.9700012207031
   ],
   "1y": [
     272.17999267578125,
@@ -411,29 +411,30 @@
     323.3599853515625,
     320.42999267578125,
     314.6300048828125,
-    313.506103515625
+    315.010009765625,
+    313.9700012207031
   ],
-  "lastClose": 313.506103515625,
-  "oneYearReturn": 15.183375689583142,
+  "lastClose": 313.9700012207031,
+  "oneYearReturn": 15.353813531291339,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "JPMorgan Chase Futures - CME Group",
+      "headline": "E-mini S&P 500 Futures - CME Group",
       "source": "CME Group",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xWEJSUmxNNlg4ZmpIdzM0eUZFVzNWbDJHOU5RQkU4cnR0VkI4TkFZaWZUMGU4a3hDNXJnZ2pMTUpSWHB2RHJSLTNyR25sVzJnLUJVX1V6cTF3aFQzWmJvX3lXcXljZWNvV3NLdA?oc=5"
+    },
+    {
+      "headline": "CME Group Inc. (CME) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "source": "Yahoo! Finance Canada",
       "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HczV0UVYwVlZJWTRiYXRKcTF2SGJhbm9mYlVMczljUkRoVWY3OE9pZDNBR3JrZmstaDAzTlR1ZVRub3pyRjBjOVVyY3M1dDZvNXppOGlCdFlhb3c3eUhpQVB2bXl0OXNJZFdIS3VlcVZYY0pDT080Rg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wLVV1LU1naURaR2NXbDdjeGNiTU1aeGRodGRsSERTVlhxRHRrNmhYOW5zeS1vYW53UkZDRUNudUotcFRVakpWSkJvaFFsNkNn?oc=5"
     },
     {
-      "headline": "CME Group Inc. Cl A stock underperforms Friday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWGVaeWMyREtndmcxU1YxcUhaUzRBSVdDQTdNdXVCeDJNUWZpZHZTb1U3cWNDdVYwWmRMdmtaRWFULThrdkE2RnpJQ0E0V0lhMVAzMzBrRlFXNzJ3Yzh3eHpFS18tUS15SUJ4M3hQWGo2LTNyUmNlTWxNb1BhQWltT0tCd05wZ0NTejQ3ZFB6c1RzTDdDQmNVT1kxTkRjMm9zd21fMkpjTUNSYUdJdzhTT1o2NzRsb1hoTHpoeWRtNEp3UGlaOTBUYnh0cDJMUVE?oc=5"
-    },
-    {
-      "headline": "Tesla Futures Margins - CME Group",
-      "source": "CME Group",
-      "when": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52VDIyX3VnOFk3ajl6OFRBdm1Fd1hSQnVzSk13Sm9pQ0tHMnEwcHB2MWR5ZkFBRFYyYjV5T0o5RFVOVXhpb0hPRlUyMTR6dFdMVVpUNm1hSmxPb203bDlaMlpFSzBBczUtZVFEWXJ1Y1JJcXVUa21R?oc=5"
+      "headline": "CME Stock Quote Price and Forecast - CNN",
+      "source": "CNN",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hdUZqWndZUGVXLWdGQVlkbHRVT01VaF9hSUZhS25YVjg5dWlHLTkwYnNJOFVhdDVzVmZRZnFjYTdnMEhpMlJybElBeXNlek0?oc=5"
     }
   ],
   "insight": "Tracking CME Group (CME)."

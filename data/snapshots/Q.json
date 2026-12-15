@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:52.499Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:30:07.341Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    122.69000244140625,
     118.36000061035156,
     114.95999908447266,
     114.48999786376953,
@@ -24,10 +23,10 @@
     111.05000305175781,
     103.37999725341797,
     106.2300033569336,
-    106.63500213623047
+    102.7699966430664,
+    103.41999816894531
   ],
   "6m": [
-    144.4499969482422,
     144.6999969482422,
     139.74000549316406,
     149.1199951171875,
@@ -158,7 +157,8 @@
     111.05000305175781,
     103.37999725341797,
     106.2300033569336,
-    106.63500213623047
+    102.7699966430664,
+    103.41999816894531
   ],
   "1y": [
     76.62999725341797,
@@ -411,23 +411,24 @@
     111.05000305175781,
     103.37999725341797,
     106.2300033569336,
-    106.63500213623047
+    102.7699966430664,
+    103.41999816894531
   ],
-  "lastClose": 106.63500213623047,
-  "oneYearReturn": 39.155690928168696,
+  "lastClose": 103.41999816894531,
+  "oneYearReturn": 34.96020080352073,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Qnity Electronics, Inc. (Q) Stock Price and Data - Business Insider",
-      "source": "Business Insider",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LUW14QUxBNFkxTkNYTmlxZE9nbVFIUkUwXzBxeVcyYlJPS3pxcUJOMXM2aDdldE1PTmk2QXNvVUdlVXVxb2ZnZHZDNUZjOVlmbDJGV2RGR1JOSWVIWS13WVRYQ2Q?oc=5"
-    },
     {
       "headline": "Qnity Electronics (Q) Stock Could Be 34% Above Fair Value Despite Acquisition News - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-11-24",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkJVakFycXhpS2hzOTExQzJObDdpSVRLeVBmcGZwQTBmaGJqMGM4c0FqYTkyenROdTlhMDNyUDZ6WWtnVEM0RzROVnJLM3FZQ0tuM1pYUHgtRV9QMFZqSEJtQWZOZl9qUjlUc2h0UHdyZFo3UTZ6ZjR4ajlJWE1PeldkOThEdGtoamVWdEUxMU8tamhpTy1VZWlkT18?oc=5"
+    },
+    {
+      "headline": "Qnity Electronics, Inc. (Q) Stock Price and Data - Business Insider",
+      "source": "Business Insider",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LUW14QUxBNFkxTkNYTmlxZE9nbVFIUkUwXzBxeVcyYlJPS3pxcUJOMXM2aDdldE1PTmk2QXNvVUdlVXVxb2ZnZHZDNUZjOVlmbDJGV2RGR1JOSWVIWS13WVRYQ2Q?oc=5"
     },
     {
       "headline": "Qnity Electronics (NYSE:Q) Stock Forecast & Analyst Predictions - Simply Wall St",

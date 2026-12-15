@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:55:19.951Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:29:34.707Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    108.19999694824219,
     109.45999908447266,
     110.16999816894531,
     106.69999694824219,
@@ -24,10 +23,10 @@
     114.94000244140625,
     112.37000274658203,
     113.38999938964844,
-    113.19999694824219
+    111.18000030517578,
+    110.50080108642578
   ],
   "6m": [
-    95.16000366210938,
     98.4800033569336,
     99.31999969482422,
     98.30000305175781,
@@ -158,7 +157,8 @@
     114.94000244140625,
     112.37000274658203,
     113.38999938964844,
-    113.19999694824219
+    111.18000030517578,
+    110.50080108642578
   ],
   "1y": [
     101.72000122070312,
@@ -411,12 +411,19 @@
     114.94000244140625,
     112.37000274658203,
     113.38999938964844,
-    113.19999694824219
+    111.18000030517578,
+    110.50080108642578
   ],
-  "lastClose": 113.19999694824219,
-  "oneYearReturn": 11.285878479917413,
+  "lastClose": 110.50080108642578,
+  "oneYearReturn": 8.632323791140003,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Clorox Co. stock underperforms Monday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdEJUVHA0UUsyUUV5bFhKT2xpX3Npaklsa3JsTFd4ZFRIVGFQck00cVM3UU9PTlZUMlFBM1loNHd0dzRZZFg0cHJ1ZDRWZGdVRGszOXZVU2FmeUxWVHpsWmJieGc3UjBUZEpBZE9wb0RPLVFMRzk4V0N6NzBWeHotQ29SNWwyMlhNTFNrYkRzcmxYX2E3MmQ4QTM2Nm1LMmF2MXp5bEd6QmhmTEcyeUhGT1AxSUx3VXUxZkRyeW81aDNFNkdUa005WDN2RlhmN21uZExxdTJlTGo5Mm8?oc=5"
+    },
     {
       "headline": "Clorox: Improving Market Share And Earnings Recovery Potential Make It A Buy - Seeking Alpha",
       "source": "Seeking Alpha",
@@ -424,16 +431,10 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWHkyVkFWQjI3RDQ2NzRURzhqbGRzb3lkS2JDb3R4YzNvbThGU0dRWTFiNVFmdEhvVlZwMVprc01SejN1Ni1nNGlTeGFla0RSZkNiRXpUVnhmR0NrYmx5Q2pjX05VTUtwZFJmdC1WQVJuTVprZlRwZUZpaG0xOU9FNC0xd3hPN3huRklIUzFHWnhQRC1uVG1vVGR2VEo0cnBFLW12YXViNDNmc3pnTmZWWmtR?oc=5"
     },
     {
-      "headline": "The Maker of WD-40 Just Raised Its Dividend 5%, but Its Stock Doesn’t Come Cheap - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZGs2a1VUVFhsa0NzLUVoNVdJQ184anNlY3RDZi1menhla1JmSWY5ZnpGbkk1bFo4RHdFSHQ4NVBWVG05Y0tENjlxd2J2UENyVEVyREhyVUFManA2NWNVR3JlM2EtaGRjbXhZTi1haTFuSGd6WDBGVk15b19IOXUzVEExRl83V2NGdkZJM2hrTTFScGJ3NEZaYnh4V0lNbHNtUFM3MUQ3Rkx1czU3aVV0dEhCaENxanE1RWQ2bXpR?oc=5"
-    },
-    {
-      "headline": "The Clorox Company Announces Retirement of Kirsten Marriner - Nasdaq",
-      "source": "Nasdaq",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLVJJRTJSNkZRNkMyYm1iSmNqRGdtR0k4NGdTYjNDRlNJekh0Vk9hUzhya2NkWllBNC1KWk1fWG1iNU95TUhpNXFWOTVJVnBCbEZMdXprc1pOZHN6R1lEc1lUUU9lTmlva210R1A1T0dRU1NRdGVFbWdfUU5lZDVjdjFSOHVZeDZOdDEtVg?oc=5"
+      "headline": "If You'd Invested $1,000 in Clorox (CLX) Stock 3 Years Ago, Here's What You'd Have Today - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUk4bVZEaVctMXVGcnpQcUZOSXNNZGFBVHo4VzRMTjZpdWx4X0VqT19HY1JOemZVZXMxclRyMVpETXRDZ2dUUk5JeF9sdmRzWGp0dmtVSVNSRGRkalhXVG9MZjIxSmtmZ2YzR3BYUEtaYVNiUEVPRm5LelMwdXJKTkg2OUV1S2xfTlNJNm1ZZlZWZ1dZSnc?oc=5"
     }
   ],
   "insight": "Tracking Clorox (CLX)."
