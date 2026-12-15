@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-14T15:56:00.358Z",
-  "builtDateUTC": "2026-12-14",
+  "builtAt": "2026-12-15T20:18:08.169Z",
+  "builtDateUTC": "2026-12-15",
   "source": "yahoo-finance",
   "1m": [
-    85.76000213623047,
     86.05000305175781,
     84.83999633789062,
     82.69000244140625,
@@ -24,10 +23,10 @@
     79.37000274658203,
     76.80999755859375,
     75.61000061035156,
-    74.80000305175781
+    73.94000244140625,
+    73.69999694824219
   ],
   "6m": [
-    80.95999908447266,
     82,
     81.97000122070312,
     82.4000015258789,
@@ -158,7 +157,8 @@
     79.37000274658203,
     76.80999755859375,
     75.61000061035156,
-    74.80000305175781
+    73.94000244140625,
+    73.69999694824219
   ],
   "1y": [
     92.9000015258789,
@@ -411,29 +411,30 @@
     79.37000274658203,
     76.80999755859375,
     75.61000061035156,
-    74.80000305175781
+    73.94000244140625,
+    73.69999694824219
   ],
-  "lastClose": 74.80000305175781,
-  "oneYearReturn": -19.483313430386787,
+  "lastClose": 73.69999694824219,
+  "oneYearReturn": -20.667388872203865,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Wells Fargo Stock Is Down 18% in a Year, Pushing Its Dividend Yield to 2.65% - Yahoo Finance",
+      "headline": "Wells Fargo sends clear message to SpaceX stock investors - TheStreet",
+      "source": "TheStreet",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMlExa1FuSlJRLUJuTkY5QmFJZmtJZ1NQV3JTcDdvYWZoc2M1bzlwWWRPdzlGSjQyY2drZkhwNzc0NEZuQk5ITXJCRk9QaXFKWTBMaFItTDdOV0RzU1pUVUtkdFJtN29ldEszaFE4cXZmZEcteHgzYnA5bG11Rlk3cERhbXZvUVBNcU1rMzB0SlMzd1k?oc=5"
+    },
+    {
+      "headline": "Wells Fargo Is More Comfortable With Alphabet (GOOG). Here’s Why. - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlJUbEVyYTQ4MnJ3Y2pkRElRX01nakN4WExJVkdqckpyTU4zR3h2YmU3SDlmdjRieDV4UnFtUXVCNHZLR2Y3MDhmbF94S3hzejFhN2w4VkV1LXd5c3lQeEYybXQ0Mi1VVWhGN0JFUUpJSmU5blJiZzVKbENldDgzT0pDTkxMdzliR3UxLWc4azNyYWoxT0hVMUE3UTZ2TE9nNlBEbw?oc=5"
+    },
+    {
+      "headline": "Jim Cramer Is Getting Out of Wells Fargo Stock - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPekJOU2hZd2pPaEFTMkJTelhZME55MjVwNnQxcGpzZ3J3WWxkZy12cUhZNWxyREVVMWtBRHdvdWJxYllLR3R6dEo4YlNObnNPZ0lLaDBwdHBPdFpieldYc0wzZGg3WGZsc3JTek1KeGZzanliVjlqdjNfa0Z6QkZiVFpmNlJ2VmhmNUhQeUhwemNpbmpY?oc=5"
-    },
-    {
-      "headline": "Jim Cramer Is Getting Out of Wells Fargo Stock - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRkI4X1pLamZpYzFic1VCS0JXanlTVW9IdHJpNnZhQjJ1THZnaHR6b1pzZGpjWjM2OUgyeUhiYU5RVk1MT3dWaEJjcnZXMzNzOGFQOUEtby1Vb0hEU2I4ekVtdFBXTW9JSjFrTXNmcW1DQ2xCR0xVczBNTDFwWlNnekpFQTdCMkR4TVowWWhXdHBhci1n?oc=5"
-    },
-    {
-      "headline": "Wells Fargo & Co. (WFC) Stock Price and Data - Business Insider",
-      "source": "Business Insider",
-      "when": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00QjY2SEFDbFhDSG9MYXJvaW5BUGxaQXRoYWNGZEV2VEZIR19mVk5FeU45R25MWDJHT1JJOXdmaFVmdm9qamtBS3drTDMydXpicHkwSzBZQTdTXzVmWTZCaFptMG1qSmc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeDhMc2RhRngzeW9jWTg4ckdIMG56RExJeENGUTlIRFd2M21ZSUV0REpGOHkxMWxFaXptU25sNTJ6M21JUWVLZ0VSSTdCQ0xBU0tSMzlJQjBva29KR0tKQk9uaHY1OWRrY0tDVnZrS1Vlbk56aW9rWlV6SklZX3ROUVVRZ0NqbUFyd01DTFZrMGdST1kwUW9BUlpoOA?oc=5"
     }
   ],
   "insight": "Tracking Wells Fargo (WFC)."
