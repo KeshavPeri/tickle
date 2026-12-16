@@ -1,8 +1,9 @@
 {
-  "builtAt": "2026-12-15T20:29:30.937Z",
-  "builtDateUTC": "2026-12-15",
+  "builtAt": "2026-12-16T12:35:41.891Z",
+  "builtDateUTC": "2026-12-16",
   "source": "yahoo-finance",
   "1m": [
+    48.86000061035156,
     49.439998626708984,
     47.939998626708984,
     47.459999084472656,
@@ -23,10 +24,10 @@
     48.720001220703125,
     46.720001220703125,
     46.38999938964844,
-    44.619998931884766,
-    43.560001373291016
+    44.619998931884766
   ],
   "6m": [
+    64.83999633789062,
     63.54999923706055,
     63.02000045776367,
     63.47999954223633,
@@ -157,11 +158,9 @@
     48.720001220703125,
     46.720001220703125,
     46.38999938964844,
-    44.619998931884766,
-    43.560001373291016
+    44.619998931884766
   ],
   "1y": [
-    46.88999938964844,
     45.02000045776367,
     45.290000915527344,
     44.470001220703125,
@@ -411,30 +410,29 @@
     48.720001220703125,
     46.720001220703125,
     46.38999938964844,
-    44.619998931884766,
-    43.560001373291016
+    44.619998931884766
   ],
-  "lastClose": 43.560001373291016,
-  "oneYearReturn": -7.101723309240565,
+  "lastClose": 44.619998931884766,
+  "oneYearReturn": -0.8884973829668771,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Baker Hughes stock hits 52-week low at 44.24 USD - Investing.com",
-      "source": "Investing.com",
+      "headline": "Baker Hughes Co. stock underperforms Tuesday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
       "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUDYzenZJZjZpTXJ0RVkwQS0xYkJLRmh0b1pIWnE4MjMtTDAyX2FINEZ1cExiTGJDZDQ3aVdEbV9rRWFJdVB6SGt0Z1J2WEF1MWtpQkI2am5ieWJnakxmZXJid2pBQmNBVUVjTFRlQ1VjVHVlZ0FUOFZwMGpzUklYNzhtWFMzSDhHTW9CVGRXNU5CWlNOOWNwWHZFU3Z5MUg5X0tOMUxR?oc=5"
-    },
-    {
-      "headline": "Expro's $3.5 Billion Subsea Deal Would Give Baker Hughes A 47% Stake (NYSE:XPRO) - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSGJLTzNGbnVsOTJ4TUpOeGlmZ25mXzNHWVJsSHlnTm1waFQzODcwcU9ubGRiV3o2dTh3a29RVEZrOFRtT1pSLUl2TVR6MkNLS2l6bnRUeDJfd2tYdjlldEQ2TDhFVWdyNzZVTU1iczk1bFYxOEpmalROY2x6bWE0TjE3VVI1OXJ1Y3QwM3FER2RPN2cwQmJFYkVxeVFQc2hva19vbWpOZkJtdWVrdXhBSXNhVQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVjVDSzB4dGQtMXhpdWZxMlFMdDJ4aGxMRU8yTmlPWnl4SVJYZzJXME9vdWtNb0tnUHk5WS12eF9fVlNqWVlxVkV0dUFDVC1WbWxPQlhYM0FzbDVZZmgyZEd1eVQ3d2FCdmpPQ3dTSV9TUlJhb1VoV3lfYTRZVzloSXYyeEt6U1d3NWFZcFpWNG5mQURCMFlQUjVoVTFLTGdzcV9LNncxN2xqMFhENzdhODJTdDJBTDkzRDY3dUV4Qm9zOElkbEI4bGtSbVhTczl5VGowTEZmdGJneklfVnhkNlZLMTI?oc=5"
     },
     {
       "headline": "Baker Hughes Stock: Is BKR Underperforming the Energy Sector? - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-11",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYUd5YUxucG1UOTBreG5wNnRROU0xWll1WGItSXU1Z0xxelhhNmJOcVpZeHNGZHhzS3QxUlROenJkZGthNjROeTF0alFCZ25YNmVCa01RcEJLV05TeWNZVjFuYnA0Wk9XSlZxcWhLZlNOaFlnUEdJMHNpMmlqLWhKeWRfOFdDekdhR2J6Zkgyd0dTUFFmM25MdGNVTQ?oc=5"
+    },
+    {
+      "headline": "Baker Hughes stock hits 52-week low at 44.24 USD - Investing.com",
+      "source": "Investing.com",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUDYzenZJZjZpTXJ0RVkwQS0xYkJLRmh0b1pIWnE4MjMtTDAyX2FINEZ1cExiTGJDZDQ3aVdEbV9rRWFJdVB6SGt0Z1J2WEF1MWtpQkI2am5ieWJnakxmZXJid2pBQmNBVUVjTFRlQ1VjVHVlZ0FUOFZwMGpzUklYNzhtWFMzSDhHTW9CVGRXNU5CWlNOOWNwWHZFU3Z5MUg5X0tOMUxR?oc=5"
     }
   ],
   "insight": "Tracking Baker Hughes (BKR)."

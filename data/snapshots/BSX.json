@@ -1,8 +1,9 @@
 {
-  "builtAt": "2026-12-15T20:29:31.705Z",
-  "builtDateUTC": "2026-12-15",
+  "builtAt": "2026-12-16T12:35:42.635Z",
+  "builtDateUTC": "2026-12-16",
   "source": "yahoo-finance",
   "1m": [
+    44.20000076293945,
     44.34000015258789,
     43.689998626708984,
     43.029998779296875,
@@ -23,10 +24,10 @@
     43.869998931884766,
     42.720001220703125,
     43.959999084472656,
-    45.15999984741211,
-    45.685001373291016
+    45.15999984741211
   ],
   "6m": [
+    48.70000076293945,
     48.959999084472656,
     48.34000015258789,
     47.16999816894531,
@@ -157,11 +158,9 @@
     43.869998931884766,
     42.720001220703125,
     43.959999084472656,
-    45.15999984741211,
-    45.685001373291016
+    45.15999984741211
   ],
   "1y": [
-    92.19000244140625,
     92.94999694824219,
     94.4800033569336,
     96.11000061035156,
@@ -411,30 +410,29 @@
     43.869998931884766,
     42.720001220703125,
     43.959999084472656,
-    45.15999984741211,
-    45.685001373291016
+    45.15999984741211
   ],
-  "lastClose": 45.685001373291016,
-  "oneYearReturn": -50.44473352484473,
+  "lastClose": 45.15999984741211,
+  "oneYearReturn": -51.41473767604449,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Boston Scientific (BSX) Stock Moves -2.62%: What You Should Know - Yahoo Finance",
+      "headline": "Boston Scientific Stock Is Down 55%. Is It Time to Buy the Dip? - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORHV2TklLWDlsbFpaemt2QjkyT0RILThNS1lzMUIxYmQ4V21NRUNxOUNuN0cwQmdPNGdiN1RWbzlqWjBjeXVPNEtSc003eVQ2ZDhMazU1MWJUMHQ0aXpCVXBlLS1hRUR3VWZQSHl3Qjl1cXdDRGpkTF9senBndThfU0JkUmZsRUw2U3pfdHBHVTJQMlJiTnA5TkhyQlVpOEE?oc=5"
-    },
-    {
-      "headline": "Boston Scientific Stock Is Down 55%. Is It Time to Buy the Dip? - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
       "when": "2026-12-05",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaU5wU1E4ZDR5OUJkdnhwd1B1ZXpYTmpfbFdsRUh2YXVMUnllVThMbTlDQlZxYllrNUp5RTg5VVp6VGwybUNqWXZhcHo3SkpscVVuTDhFQWpJZnBPTEh3VUNHVFpUU19lN2p3Q0FuWERSUU5wS3VHbmpNdDZsQnNFaC1OaVVPRjBvQ3pjdGJNcnp5MDFOMUxmNGFVTHpkM2h6S1Z1Z281VQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdDJQQmdVVXJVc05yZUNWbmczT2x6MXdaQUx2NXNteWpBMHcwc2VxQUlGbmNZZVlFcVNncjdlODJuUEZNZ29pLTFBeWZhcklubXFRb1c0ZmY3UUJkOEhjZFVlcFl3dDQ1R0ZUVDROcjFuY1MtQ0M2QS1UOVl3ZzdtTGtOTlVNMV9pRWZPaE1JaTktemJ6TzJYVnRQTW4?oc=5"
     },
     {
       "headline": "Boston Scientific Corp. stock outperforms competitors on strong trading day - MarketWatch",
       "source": "MarketWatch",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbHAtMmd6ejYzTU9BZ3ByVURMcXp4MXJ1RHRmTHRaVzQ2QTdHUS13LXJmbkJOSWthMV9nWno2Uk1qa3lXZ1NkeVhodVJDUDdodk5lcUZpbVEwbHN2T2MxQlB3bUJYcWd6LWd1NFQyNE9EZEJXWFNCdXF0WC1qcUhBUUFVNXdsRWtpR3FhY2lxbUhHbjFqTF9VS01OWlN5b3BDUm9HNlVLcXM2dnVoMGRDdW1qczlwQi1welNSOFhyUHRPNmY0Q0c2aDZpU0dpYVBfV0FaSkZrTGZQTW9WWmh5a1dQR2pjRW8?oc=5"
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOXZTVk02alRVTmNiWWoycXRDRUlRZFlTY25UQmZHNzdMeFJ3dEhjVm00eVFKRWgtSXI1SjR0b0QzaGoxcUw2bWRSeW4zc2V5d3VOeTVyZENMcWpHVkZEVHBqX1dkc2tiWjhVNnVCV2FqbFFKMTlRWEpoVDlDZDVOM05qYUdlODZyTHRwREJGX3c5VGZ5STdsSkVlbVlldUxiWVp2OTY3MzRsb2pUUVU5WDdLOXo3S1dvdGlsQlBuRG4xWmY3UGZkTTQ5WnUyNlk?oc=5"
+    },
+    {
+      "headline": "What Has The Market Missed In Boston Scientific Stock’s Drop? - Trefis",
+      "source": "Trefis",
+      "when": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWnYyenFIc0drOXlWVk1ndEt0SWhIRjlNMjYwSnUzbm9zcmpGMjJxcU5jVEtZNFlIWWEtcmpWNWVsOEphRHY0UEpvS3I0cW5Ea2xzUXMwa1NnMWlxdW1zM1lQTTBnV3JLai1EZXIzby1mZTcxS1p4eVlsVWlxbExhN1phUjVxYWhCejgzekxTNlFxRFY3V0pBR1JCTXFlT3dUV2RkRmVoZlBoV3pNNVlFWElUYUdEUnk2SFo4ZA?oc=5"
     }
   ],
   "insight": "Tracking Boston Scientific (BSX)."

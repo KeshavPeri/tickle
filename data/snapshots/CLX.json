@@ -1,8 +1,9 @@
 {
-  "builtAt": "2026-12-15T20:29:34.707Z",
-  "builtDateUTC": "2026-12-15",
+  "builtAt": "2026-12-16T12:35:45.668Z",
+  "builtDateUTC": "2026-12-16",
   "source": "yahoo-finance",
   "1m": [
+    108.19999694824219,
     109.45999908447266,
     110.16999816894531,
     106.69999694824219,
@@ -23,10 +24,10 @@
     114.94000244140625,
     112.37000274658203,
     113.38999938964844,
-    111.18000030517578,
-    110.50080108642578
+    111.18000030517578
   ],
   "6m": [
+    95.16000366210938,
     98.4800033569336,
     99.31999969482422,
     98.30000305175781,
@@ -157,11 +158,9 @@
     114.94000244140625,
     112.37000274658203,
     113.38999938964844,
-    111.18000030517578,
-    110.50080108642578
+    111.18000030517578
   ],
   "1y": [
-    101.72000122070312,
     99.81999969482422,
     101.5199966430664,
     99.38999938964844,
@@ -411,13 +410,18 @@
     114.94000244140625,
     112.37000274658203,
     113.38999938964844,
-    111.18000030517578,
-    110.50080108642578
+    111.18000030517578
   ],
-  "lastClose": 110.50080108642578,
-  "oneYearReturn": 8.632323791140003,
+  "lastClose": 111.18000030517578,
+  "oneYearReturn": 11.380485519016277,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "If You'd Invested $1,000 in Clorox (CLX) Stock 3 Years Ago, Here's What You'd Have Today - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUk4bVZEaVctMXVGcnpQcUZOSXNNZGFBVHo4VzRMTjZpdWx4X0VqT19HY1JOemZVZXMxclRyMVpETXRDZ2dUUk5JeF9sdmRzWGp0dmtVSVNSRGRkalhXVG9MZjIxSmtmZ2YzR3BYUEtaYVNiUEVPRm5LelMwdXJKTkg2OUV1S2xfTlNJNm1ZZlZWZ1dZSnc?oc=5"
+    },
     {
       "headline": "Clorox Co. stock underperforms Monday when compared to competitors - MarketWatch",
       "source": "MarketWatch",
@@ -425,16 +429,10 @@
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdEJUVHA0UUsyUUV5bFhKT2xpX3Npaklsa3JsTFd4ZFRIVGFQck00cVM3UU9PTlZUMlFBM1loNHd0dzRZZFg0cHJ1ZDRWZGdVRGszOXZVU2FmeUxWVHpsWmJieGc3UjBUZEpBZE9wb0RPLVFMRzk4V0N6NzBWeHotQ29SNWwyMlhNTFNrYkRzcmxYX2E3MmQ4QTM2Nm1LMmF2MXp5bEd6QmhmTEcyeUhGT1AxSUx3VXUxZkRyeW81aDNFNkdUa005WDN2RlhmN21uZExxdTJlTGo5Mm8?oc=5"
     },
     {
-      "headline": "Clorox: Improving Market Share And Earnings Recovery Potential Make It A Buy - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWHkyVkFWQjI3RDQ2NzRURzhqbGRzb3lkS2JDb3R4YzNvbThGU0dRWTFiNVFmdEhvVlZwMVprc01SejN1Ni1nNGlTeGFla0RSZkNiRXpUVnhmR0NrYmx5Q2pjX05VTUtwZFJmdC1WQVJuTVprZlRwZUZpaG0xOU9FNC0xd3hPN3huRklIUzFHWnhQRC1uVG1vVGR2VEo0cnBFLW12YXViNDNmc3pnTmZWWmtR?oc=5"
-    },
-    {
-      "headline": "If You'd Invested $1,000 in Clorox (CLX) Stock 3 Years Ago, Here's What You'd Have Today - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUk4bVZEaVctMXVGcnpQcUZOSXNNZGFBVHo4VzRMTjZpdWx4X0VqT19HY1JOemZVZXMxclRyMVpETXRDZ2dUUk5JeF9sdmRzWGp0dmtVSVNSRGRkalhXVG9MZjIxSmtmZ2YzR3BYUEtaYVNiUEVPRm5LelMwdXJKTkg2OUV1S2xfTlNJNm1ZZlZWZ1dZSnc?oc=5"
+      "headline": "Citigroup Adjusts Price Target on Clorox Company to $118 From $95 - marketscreener.com",
+      "source": "marketscreener.com",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU2tWRnR0d3YxRjNJZ3MtTjBXSGdaczNreF90eVdzdmZXWTJ0bGIxV1I1alNHRFFBY1V0c3VrajI3aUNqWnlSZ2dNZHplNmJNb2xad1dNY2tNdTFraUxTUlUxX1FEX1RQZjFKMGR4RlAzLUZFOW9kb3gtMnNFVzJDWmhkRUpJX20xeF9TaTFiQ0JNYTJnTlRwTWpGb1FtRWtuN0NQWXZqMEFoWFJ2a0lrcFR1amlXdHc?oc=5"
     }
   ],
   "insight": "Tracking Clorox (CLX)."

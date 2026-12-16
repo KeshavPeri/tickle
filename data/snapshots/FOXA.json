@@ -1,8 +1,9 @@
 {
-  "builtAt": "2026-12-15T20:29:48.514Z",
-  "builtDateUTC": "2026-12-15",
+  "builtAt": "2026-12-16T12:35:59.230Z",
+  "builtDateUTC": "2026-12-16",
   "source": "yahoo-finance",
   "1m": [
+    65.70999908447266,
     68.41999816894531,
     67.94999694824219,
     66.66000366210938,
@@ -23,10 +24,10 @@
     71.02999877929688,
     70.79000091552734,
     70.47000122070312,
-    69.58999633789062,
-    69.86000061035156
+    69.58999633789062
   ],
   "6m": [
+    67.44000244140625,
     68.31999969482422,
     68,
     68.30000305175781,
@@ -157,11 +158,9 @@
     71.02999877929688,
     70.79000091552734,
     70.47000122070312,
-    69.58999633789062,
-    69.86000061035156
+    69.58999633789062
   ],
   "1y": [
-    71.2300033569336,
     70.36000061035156,
     71.16999816894531,
     71.26000213623047,
@@ -411,24 +410,23 @@
     71.02999877929688,
     70.79000091552734,
     70.47000122070312,
-    69.58999633789062,
-    69.86000061035156
+    69.58999633789062
   ],
-  "lastClose": 69.86000061035156,
-  "oneYearReturn": -1.9233506696847207,
+  "lastClose": 69.58999633789062,
+  "oneYearReturn": -1.0943778649536458,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Fox Corporation Class A Common Stock (FOXA) Stock Price and Data - Business Insider",
-      "source": "Business Insider",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aZGpBVE1QOWtsdzFBanl5djJwQ3RSNmExT3FGVzlOcjVteGhRTGh1cUxZSXZUS0J4MVFLSWVFdkJFUzZ2UEFRN1lxSFhQcDBJWXkwWGhhWXFGY2RQNHhPVTRadkQtc2dB?oc=5"
-    },
     {
       "headline": "Fox Now Owns Roku After Completing Its Purchase - StockTitan",
       "source": "StockTitan",
       "when": "2026-11-06",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV201ODJETVBuSEhIcmxJb1BiRzlWVTBkLWxNZnBqNlJ5WkhJUG5BVVJVYXJWRXFwalFCMS1HQ1I3NVd3ZWhIRThWTnE3bUpQWUl6MklQVXR3Tm9aaHFpbnF5TGVtTGRZcWFTb0NDUHpxZTVKZVZmYnhPdmNxRG01dVVnV0lKbzBaQkd4NmF5RmxFSlczNm00bHNOYTg?oc=5"
+    },
+    {
+      "headline": "symbol__ Stock Quote Price and Forecast - CNN",
+      "source": "CNN",
+      "when": "2024-01-12",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJQTlUZnJOV1RnR2I3d3Q2NTM4LXpNMHEwX0xtbW9STDMtX2lJSTZEbExoNkdKeGdsZi1aUU9vbG9tbDVOWFhfYVRKWXhZRV92?oc=5"
     },
     {
       "headline": "Execution Risk and Heavy Termination Fees Threaten Fox Corporation–Roku Merger Outcomes - TipRanks",

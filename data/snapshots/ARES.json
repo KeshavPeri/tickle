@@ -1,8 +1,9 @@
 {
-  "builtAt": "2026-12-15T20:29:28.223Z",
-  "builtDateUTC": "2026-12-15",
+  "builtAt": "2026-12-16T12:35:39.467Z",
+  "builtDateUTC": "2026-12-16",
   "source": "yahoo-finance",
   "1m": [
+    133.2899932861328,
     134.61000061035156,
     130.19000244140625,
     127.73999786376953,
@@ -23,10 +24,10 @@
     134.47000122070312,
     128.25,
     129.74000549316406,
-    124.63999938964844,
-    122.9800033569336
+    124.63999938964844
   ],
   "6m": [
+    126.87000274658203,
     130.61000061035156,
     128.30999755859375,
     132.82000732421875,
@@ -157,11 +158,9 @@
     134.47000122070312,
     128.25,
     129.74000549316406,
-    124.63999938964844,
-    122.9800033569336
+    124.63999938964844
   ],
   "1y": [
-    172.67999267578125,
     173.61000061035156,
     168.50999450683594,
     166.66000366210938,
@@ -411,19 +410,12 @@
     134.47000122070312,
     128.25,
     129.74000549316406,
-    124.63999938964844,
-    122.9800033569336
+    124.63999938964844
   ],
-  "lastClose": 122.9800033569336,
-  "oneYearReturn": -28.78155630465126,
+  "lastClose": 124.63999938964844,
+  "oneYearReturn": -28.20690112812733,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Billionaire Tony Ressler’s Ares Management Reported a $2.1 Billion 13F Portfolio, Down 10%, With Savers Value Village Still on Top - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUtJOHliaWlLT25ubnNWQnZYdzFzZU1BanRQMTVSSHNkS3ZXZXdiOS1BMklFMmZMYndoZ3VsNDlWV0J4WlpNVjFmQ0pKT1NyZ0ItS3RhbENneGZqZXpmVllDNFZZdGhhUm5nZDhpemtIUC1XVTJjSklDS1ZGM0tKdkRDdzN0c092R0VQT1UxLUdIeHZWSEJtMDhVVU1fclFZdm1jcGkyR2w?oc=5"
-    },
     {
       "headline": "Ares Management Corporation Class A Common Stock (ARES) Stock Price and Data - Business Insider",
       "source": "Business Insider",
@@ -431,10 +423,16 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwdHRyekJmdjNST2ZqaXFRY1B6Wmtzc3plOE5JREhoOEVpY1lLR2o1MkRnOXJGcG9TZDdzbG5RZ1NmUXltR0Y4NEZ2bzl2QjZzWkE0bjZGVDhRRTNlRFM4aHRlNzQ0Vms2?oc=5"
     },
     {
-      "headline": "How Nvidia Backed AI Financing Could Shape KKR Stock, Ares Management And TPG - Yahoo Finance",
+      "headline": "Ares Management (ARES) Stock May Be 11% Overvalued Following Cary Group Financing - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVndlM05KcThldUVBNzNPNEFUdXI5aUNZeXUtV0FZZ1lzbUdjcTlCQU1tY2xFUTF1QkxSZU9oaUVkS3liWFJJQlQwRkdjeGZlNWZlQTZLbTRJMFNMVTdCUHhJSndXbVR4NnBSdnhVOWg0OGVCMHBhZThVbTZzZVphemd1NDVob0FuSFZPR01sVjRPSHVwcEtVSTVZSDg?oc=5"
+      "when": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWkFBNUVlZnpOTEpyZS16YzFITnFqTmk1cDQ2VTZRWktaeE56RnVCS1pSM1RyaExqMWRvYTFEUFRYTXNMa3BDU0JodWVvc2lNVHlsWXdPOGw0U0lyOGkydXBrMzNPaTg1ZmJYY3ZBa0ptMTZhTlM2SlRzcmJXZ1VYMkY0UE0xOXlqaFVuMFQ2MWJ3X3dkV0pDOXJUWQ?oc=5"
+    },
+    {
+      "headline": "Billionaire Tony Ressler’s Ares Management Reported a $2.1 Billion 13F Portfolio, Down 10%, With Savers Value Village Still on Top - The Globe and Mail",
+      "source": "The Globe and Mail",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOdzhlc19mRkctd29TWUFOQzhBSDZHX25XMFp5ZWdDcXhGVFdOdXlEaTlQc1pnaHBlLTdHXzlYcW9VU0ptVkEyOFZxSDViRDlfOTREcEtqYzdYbGdUQXlLbUFqSXdveGZ3VlYwV2Y1UzZPSUctd1JWQjlWbEhSS2dXSXdtWW1CaF9STG4xTTg3TnByRU9WMm5CcXhmOFdCT3J2M0hieEQ1dElyUHRJaDYxV2E2cXRWXzNWbGJuc28wbmZ4Rmo2OUJXNzlsYVBRdkRoN09oOTE5Zy13VktXOUhOU29WcVpoQzlvZW12VUZ0azgzMV9EOV9kN0hOT0piTUVOalYzaXpDR2Z4SEcxZV9sQ1MzRkVMYzJZWUF6TmtiVlJmaS1qMDVfcEE1Tk5KUlNhM2ZF?oc=5"
     }
   ],
   "insight": "Tracking Ares Management (ARES)."

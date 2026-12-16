@@ -1,8 +1,9 @@
 {
-  "builtAt": "2026-12-15T20:29:43.644Z",
-  "builtDateUTC": "2026-12-15",
+  "builtAt": "2026-12-16T12:35:54.689Z",
+  "builtDateUTC": "2026-12-16",
   "source": "yahoo-finance",
   "1m": [
+    429.8999938964844,
     429.69000244140625,
     446.2799987792969,
     433.92999267578125,
@@ -23,10 +24,10 @@
     387.7300109863281,
     377.6300048828125,
     369.67999267578125,
-    364.9700012207031,
-    357.42999267578125
+    364.9700012207031
   ],
   "6m": [
+    418.1499938964844,
     424.42999267578125,
     404.55999755859375,
     399.17999267578125,
@@ -157,11 +158,9 @@
     387.7300109863281,
     377.6300048828125,
     369.67999267578125,
-    364.9700012207031,
-    357.42999267578125
+    364.9700012207031
   ],
   "1y": [
-    360.6700134277344,
     351.8999938964844,
     345.9599914550781,
     344.6000061035156,
@@ -411,13 +410,18 @@
     387.7300109863281,
     377.6300048828125,
     369.67999267578125,
-    364.9700012207031,
-    357.42999267578125
+    364.9700012207031
   ],
-  "lastClose": 357.42999267578125,
-  "oneYearReturn": -0.8983338318482947,
+  "lastClose": 364.9700012207031,
+  "oneYearReturn": 3.714125476246371,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Elevance Health Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ2xiUFlhZ1YwaEFRdHE1djdNVlBDakhEckdqeHlVdllIZG5zQkRZQ0FwWVFhNlNza2FLRUNUUDhScUNrTHMxUExhbE5MT3BraTBoSmliM3kyVURrcWMzMzNmTDIzT2pROFFpNFBkc2pZMmFHZmFudjVFbjVYYUtyZXpVOHBzSjVvVXo2NmVMQ2lSdEc2OXpPX1pyZ3FzRUpkSkEteW5ha1owbHU0dmdCbVVXZ2Vqa3NUdy1xUXJSYnYyMG9hZDk3dG9qNVJ3MGlHUHhxQ3JJTGtyVnZDa1BBXzlONjV2UTU2YkE?oc=5"
+    },
     {
       "headline": "Is Elevance Health Stock A Buy After Its Slide? - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -425,16 +429,10 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWxLQ0pfNzBYaUV5dkl0ODRZUkZsZUxQekpkQVdlTlZ2RkNwUWJ3Y1Y4TGhaTXlqSlhSMkRFd1RrNEFFYUM2MjJsdGMyOUhJQTFLSi1SMzN0OERZSWdiLVh3WFZwMlp4Z2JXb2J3N0t2dTlVV09BMmtNWTJweUpQbnpiZVBoS194LU1Ka0YwbF9kekxHbGJ0TXVkS1A?oc=5"
     },
     {
-      "headline": "Elevance Health Inc. stock underperforms Monday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZlVVQ1RoRzRWX29pZUhGRTRYdndSMzN4d2I2ZE5vN1NmY0lScDZYQjFjRmNVRnB4V0xBNk5FZFRpTkRwWThOWk5SZmFWbXhYVWx4b0EtMmNBZnNZYjEtdjJ2UElGbDBQYy1OM0JDV0VDZmpoTWZiR080WU1JTWlYQ1JKOS1aWFZZZU5KdjB4Uld6N0J0MlFoVDVwam5vajBNdjNYMXJ2MlhhX1FfZk5iTTlKVkNndzA4S0VUd2tmSEdtU1VhQjVROUQ0eUM1YVZR?oc=5"
-    },
-    {
-      "headline": "What Is Behind The Move In Elevance Health Stock? - Trefis",
-      "source": "Trefis",
-      "when": "2026-11-19",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcDB1LUZZQUl3XzVwX3YxSjBsZXFkMnpIWnQzTDlkODNRWGI4a3ZqUW9yQnVRVXRtN1czaHVteURrRlRoelVMYm52anZ4VWJXLWhOelYyUjVEYXRKcmhQdWIzVmotLVhkLVQ0YTlBVWtmckdTSkdxa1NYLUxsakpHbUNwYW9ZaFBJNjdOb0ZVVHNRazFkeUp2R3luOUpUbHBBMVZXVWpfWDF1Q3RM?oc=5"
+      "headline": "Do Wall Street Analysts Like Elevance Health Stock? - Barchart.com",
+      "source": "Barchart.com",
+      "when": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWFFSLUgwSkxPV2hCamtENE5pWXcza0lkM2xaZFA4anlXTnhHNUxwN1dkajBsUy1oOGllLXNpWmxORjBKTWRXQkpOTHFXeGxBTEtyVGpsSkxORTNKZkdmTEhwOEduWXlnWEpVX3FSeS10RTh5bzA5ckhQWkhrWmdiUEM2R3FTTjBMWXdwV2EwV0w2WWVsZHNpTUZ3?oc=5"
     }
   ],
   "insight": "Tracking Elevance Health (ELV)."

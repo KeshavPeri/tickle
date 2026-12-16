@@ -1,8 +1,9 @@
 {
-  "builtAt": "2026-12-15T20:29:58.890Z",
-  "builtDateUTC": "2026-12-15",
+  "builtAt": "2026-12-16T12:36:09.898Z",
+  "builtDateUTC": "2026-12-16",
   "source": "yahoo-finance",
   "1m": [
+    233.77999877929688,
     225.9199981689453,
     210.8300018310547,
     210.69000244140625,
@@ -23,10 +24,10 @@
     191.72000122070312,
     177.8699951171875,
     182.14999389648438,
-    174.49000549316406,
-    173.27000427246094
+    174.49000549316406
   ],
   "6m": [
+    324.45001220703125,
     327.1600036621094,
     321.79998779296875,
     362.5199890136719,
@@ -157,11 +158,9 @@
     191.72000122070312,
     177.8699951171875,
     182.14999389648438,
-    174.49000549316406,
-    173.27000427246094
+    174.49000549316406
   ],
   "1y": [
-    164.3000030517578,
     163.25999450683594,
     154.97999572753906,
     164.6999969482422,
@@ -411,30 +410,29 @@
     191.72000122070312,
     177.8699951171875,
     182.14999389648438,
-    174.49000549316406,
-    173.27000427246094
+    174.49000549316406
   ],
-  "lastClose": 173.27000427246094,
-  "oneYearReturn": 5.459525900238354,
+  "lastClose": 174.49000549316406,
+  "oneYearReturn": 6.878605515240237,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China - Yahoo Finance",
+      "headline": "What Are Lam Research Stock Investors Betting On? - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS2o4SFdLS0F2ODFVdXJLanY2QXZaVFNhWHpYMXBtNE9XNDBCSHl2NWt1V2t5elpibmtjdVlJZmEzLVBtSUlabUlOaHhnQURybjF0VHZSLXFHelcxWXR6OFdyWWRDSmEtT0JqcGpSa0FaaGNQN1lhRkNQaTBBcHlzV0RScE9hZWVmUmc5OFlUUWc3dTg?oc=5"
-    },
-    {
-      "headline": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSFRNeDFrTG1NMnlDNWhUSnZEMWxPM2Q2Yy1RN1h3N3FOczZpT1IydDAzaVFSeS1hSVZyM1RiRWxaUjc4UjVyM0FjVVZuVkJ2OTRBZTI3bmhzczk2Q3NqTk1EajJKYWhFbzllWW1zNk1HbW5JNzgySVlUc3A2eTE4aVJCVnpwNkFXMkdNbF9hbzhvYV9oeEhQc2pDQVVmc3RqVGFGQ1VLZHpYalJpYTBCSkdLZTNScnFfUUdvNzJpQVZIdmF5cklXMXdBWHE?oc=5"
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTE9hZnVpdFZFQjJ4dGpnTEhLbHBPLXc0M0lFall4ZlUxOV9NdUhIbTc0R3oteWsxaWR6d0dRRkNrYTZYWVJIZ3NhMlFudEYwVGxKZ1NUVXBYSk01U1R0aFNiRlBubTNqaHduSFpNUVJUSXJuLUJpRldhNmROOGs2a1pyYUdxcWw5Y3dkd2c0Q05xTmhvY1VUemlHWkRBeW5sY25n?oc=5"
     },
     {
       "headline": "Lam Research Corp (LRCX) Stock Price and Data - Business Insider",
       "source": "Business Insider",
       "when": "2026-12-11",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04czg2c2t4RUhJYjRMNnhMX1BRRVpOOWZTbVRDc3FuTGdKWUVuQXQ3UWcyNy14S0w3WkFTYnZLLXJfcmpmSHZQM0R4ODUyZVBsRjNGdExJSWNOSEIyMUlYamhLMzU3bXJV?oc=5"
+    },
+    {
+      "headline": "Lam Research Corp. stock underperforms Tuesday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOY2prbHRkdHlPYTU4bi1fZzFGN2h0VENWXzVFemVRT2w1UkdDT3JLbmF5RGZhVGRfaWVWZmRvWjZNdHhkX05sdG0wZEw4M2NLLTRtR1JzS3A1Um5NQkZUMksxWXk2d0R2UXA2VDhpWTdWaTFsTU1tTXVUUm93d1kyVURPYzduRFh6a1V4SjM2UF84QWhlbExIZ1FXTTZNdk5HdVpxS0x4R1p1SGNfQ2p2aTY3cEV6U3ZmSFVObWF4RlRkakNCMUxTR3gyNVFVU1FhTEJ1Z3ZkWXVHSldVZmpJSThmMWV2Y3c?oc=5"
     }
   ],
   "insight": "Tracking Lam Research (LRCX)."

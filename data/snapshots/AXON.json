@@ -1,8 +1,9 @@
 {
-  "builtAt": "2026-12-15T20:29:28.995Z",
-  "builtDateUTC": "2026-12-15",
+  "builtAt": "2026-12-16T12:35:39.962Z",
+  "builtDateUTC": "2026-12-16",
   "source": "yahoo-finance",
   "1m": [
+    307.1099853515625,
     315.42999267578125,
     306.44000244140625,
     298.5899963378906,
@@ -23,10 +24,10 @@
     409.8999938964844,
     385.30999755859375,
     394.0799865722656,
-    392.0899963378906,
-    392.7550048828125
+    392.0899963378906
   ],
   "6m": [
+    471.05999755859375,
     452.510009765625,
     447.5899963378906,
     446.20001220703125,
@@ -157,11 +158,9 @@
     409.8999938964844,
     385.30999755859375,
     394.0799865722656,
-    392.0899963378906,
-    392.7550048828125
+    392.0899963378906
   ],
   "1y": [
-    551.7899780273438,
     555.0599975585938,
     550,
     563.280029296875,
@@ -411,18 +410,17 @@
     409.8999938964844,
     385.30999755859375,
     394.0799865722656,
-    392.0899963378906,
-    392.7550048828125
+    392.0899963378906
   ],
-  "lastClose": 392.7550048828125,
-  "oneYearReturn": -28.821649445878545,
+  "lastClose": 392.0899963378906,
+  "oneYearReturn": -29.360790173588313,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Axon Enterprise vs. Fastly: Which Stock Is a Better Buy for 2027? - Nasdaq",
-      "source": "Nasdaq",
+      "headline": "Axon Enterprise vs. Fastly: Which Stock Is a Better Buy for 2027? - The Motley Fool",
+      "source": "The Motley Fool",
       "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS0I0MHpjM1FoZ3Bhdmd2cHVkbE1RNXV4a05GSnpyT01DVGVfZmt2YmRBc0RuN0dHcWk3T1NFT2ViNDJkbzc2SWRJNUpkQzVIc1EyRmJlQmpZSVRSMWQzN0d1SFlMQjZGNTdpMm1Kc21CaV9ZbnUyWDRBNF9JMTBseFF0SkxhUHE1Mlp0RFdR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeDBPc2REdFVmUWJaTVBXNkxTQWtTRmt2eVh3NjM0eHBTdTFybzVUWFh2eVYtOWNISTMzanZVLVQ0MVpBcnRoZmwtWDNBZXRWbWQxWHhjd2NxbFVOYXRBbFRxSkQ4WE5zUlNheHJaUGJzTmo1VFVudUtzWmd1YzFIUWE2VHY0SmVFWDBxUkhQc1Q2OWJhRG84eWREVDVDRjJyV18tX1gzNS1RYnpxZTBmU2tydDNSQQ?oc=5"
     },
     {
       "headline": "Can Axon Enterprise Stock Hit $540? - Yahoo Finance",
@@ -431,10 +429,10 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRnc5S3N5MjljeVgxcGVORnQxLXV2ZG13MmxGVjZ3elR5OU9ka0hEd3lwS2ZlREZrdkpTam90ci1zUnZLeXUyVkxqLVVjMkZkRTlhaXRRXzUzeGZuYjZwT05JSm9IcldXYl95SmFmbjRkMVJxb3NZQkV3VWdwX3RQY29jbDV2MUJ4VjFUaG1nSzRyVk8waUtxYWl3?oc=5"
     },
     {
-      "headline": "Axon Enterprise Stock Rides A 6-Day Winning Streak To A 17% Gain - Trefis",
-      "source": "Trefis",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeVc4VWZQdDFNdk9RLW9maEFaTHI0Zml0OWFzNUFOQXQxY1g3cHVpdlE1MHJ5ZzZucFQ3Vko3ZUVXbmkyQUlOVVltcFlpYkk1LVgxQUNTMUFpbV9ra3Rad1NWT0FPaW5wNzJUQjE0dDMtQmhQdUxudzRsV0FUOHdDUDZQRF9Gdl9RTzhmRU1iSmZJb0pILWUxeFJMcFJHNHFsM3FLdFBzWlhmZTBRWWZ2ZU56ZmJnTGFlaFhwQlZ5N013dw?oc=5"
+      "headline": "Axon Enterprise Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQjA2cmM2M3p4YkFSYk5WbTJqVWo5UXR4c3Q0VnNmTnAzZUJ2VzZ0MzdnTzJ4WEI1bkRPZWJhVzI2dm92MDNrQ3RJWVpsNkUwM3NEZlBBa2p1SE0xeWE2MlFpQ1JWaGRJUXZGVlN4T0wtcnRMd0NSVzB4T3dtNUdhMFZmbTZVeFV4Z0dJWlc2UVp4Z2ExLW5xNDU5N1BycXR0LW9sYU84ODZ1UU91YlpRV1ZZam9hQUNTNGZ4Zldxd1JSWklWWHpCYW1HZVBhVm9HQWlXZWhOMUx0RS1ZZWQ1UF9XOA?oc=5"
     }
   ],
   "insight": "Tracking Axon Enterprise (AXON)."
