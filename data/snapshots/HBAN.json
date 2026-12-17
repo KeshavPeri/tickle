@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:02.659Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:13:32.914Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    15.729999542236328,
-    15.819999694824219,
     15.630000114440918,
     15.199999809265137,
     14.9399995803833,
@@ -24,11 +22,11 @@
     14.020000457763672,
     13.539999961853027,
     12.640000343322754,
-    12.829999923706055
+    12.829999923706055,
+    12.630000114440918,
+    12.84000015258789
   ],
   "6m": [
-    16.489999771118164,
-    16.81999969482422,
     16.84000015258789,
     17.209999084472656,
     17.520000457763672,
@@ -158,10 +156,11 @@
     14.020000457763672,
     13.539999961853027,
     12.640000343322754,
-    12.829999923706055
+    12.829999923706055,
+    12.630000114440918,
+    12.84000015258789
   ],
   "1y": [
-    17.6299991607666,
     17.75,
     17.59000015258789,
     17.690000534057617,
@@ -410,18 +409,14 @@
     14.020000457763672,
     13.539999961853027,
     12.640000343322754,
-    12.829999923706055
+    12.829999923706055,
+    12.630000114440918,
+    12.84000015258789
   ],
-  "lastClose": 12.829999923706055,
-  "oneYearReturn": -27.22631574335157,
+  "lastClose": 12.84000015258789,
+  "oneYearReturn": -27.661970971335826,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Huntington Bancshares Incorporated Declares Cash Dividend On Its Series I Preferred Stock - Nasdaq",
-      "source": "Nasdaq",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeF9JUE1BTExjdUdkTWo4Z25LNHZtUzk4cTNMczZOaEZyaDQ0N0QteExrQ1lCQVFsakY0N3UySWJkem5YY2FzYUJDUENhVkpIbmFkTEM3ZzJiUmlKXzJfc1BZVFQxODBaT1BpUjgxN1pMZGNYdTV4d204RjVLeDNVQmlQbFVQTV9ncUoyNDFXby1RUkpPaVVKNWpUcnltd2dBamE4NU9tTXU3ZzhYMXR4M3NmMUpmYnNROGc?oc=5"
-    },
     {
       "headline": "Huntington Bancshares Stock Drops After Reported Hack - ThinkAdvisor",
       "source": "ThinkAdvisor",
@@ -429,10 +424,16 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcGk4cWZEcklBci00TFhhajZ1Mmhybl8ycVNxdW9GRUhGWk9vOGVNVnRwV2tOYWd4WUVJdjlQVUhkYXktbHh1dE5fLTFBRjBDZ3lGQTZ0ZjNQVUxjcHlEQXNlUTFmbktqTmRtX2pUUE9wN0doTkVxeThqalAzckpwcm5CeGNrb2h4WENLQ3RodnNzNDlHY1E?oc=5"
     },
     {
-      "headline": "Huntington Bancshares Incorpora (HBAN) Stock Forecasts - Yahoo! Finance Canada",
-      "source": "Yahoo! Finance Canada",
+      "headline": "Huntington Bancshares Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
       "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOUw3UU80RGh0MTNXb1RYbHVmZ29LQmRIenMtOGJEWHJvd3dWeUlwem5aVU9ibWlfTFJxR2JKanZWV0ZTUWh6bnNsZzJ6aWRrMGN4RDl4bloxTFdpZzdKclZFVnJ2Qm1ZUTVZSmRYWDVnX19tSGRDUlloZXFJLUI1Q081TzdBa0ppdlZCb205MXo?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMVVYUG1Jam00U2gwS3JseDR6ZXFrWUFVLUxod201alBuZjB5eW1zdFRTaDJIaUNFRTVEQlFJdUk1blpNeC16SV8yNDhQbGhZZjAxa1hxT0h5YXhFZGpYLTBhSkNvSGlyNDVWNUJNVWl5dE1MYmVZa3ZIWVg5Q2Y3VUhSaVUyeUJVclpWUGJmUDZ6UU9ob0p4ZlhSbnZSa2Nobm1qcFE5T2ZnYVBpR1RKTUhJVlFwOE4ycE9uVmZQdlo5QXY0Y1FoV016MXBCaUtBaEVr?oc=5"
+    },
+    {
+      "headline": "Huntington Bancshares Incorporated Declares Cash Dividend On Its Series I Preferred Stock - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeF9JUE1BTExjdUdkTWo4Z25LNHZtUzk4cTNMczZOaEZyaDQ0N0QteExrQ1lCQVFsakY0N3UySWJkem5YY2FzYUJDUENhVkpIbmFkTEM3ZzJiUmlKXzJfc1BZVFQxODBaT1BpUjgxN1pMZGNYdTV4d204RjVLeDNVQmlQbFVQTV9ncUoyNDFXby1RUkpPaVVKNWpUcnltd2dBamE4NU9tTXU3ZzhYMXR4M3NmMUpmYnNROGc?oc=5"
     }
   ],
   "insight": "Tracking Huntington Bancshares (HBAN)."
