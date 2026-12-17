@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:50.319Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:52.840Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    216.35000610351562,
-    219.88999938964844,
     217.13999938964844,
     216.1300048828125,
     205.8800048828125,
@@ -24,11 +22,11 @@
     212.3699951171875,
     210.0800018310547,
     198.47000122070312,
-    196.8800048828125
+    196.8800048828125,
+    191.4199981689453,
+    192.80999755859375
   ],
   "6m": [
-    189.24000549316406,
-    186.75999450683594,
     189.8000030517578,
     185.82000732421875,
     187.22000122070312,
@@ -158,10 +156,11 @@
     212.3699951171875,
     210.0800018310547,
     198.47000122070312,
-    196.8800048828125
+    196.8800048828125,
+    191.4199981689453,
+    192.80999755859375
   ],
   "1y": [
-    146.75,
     149.52000427246094,
     147.69000244140625,
     147.75,
@@ -410,29 +409,31 @@
     212.3699951171875,
     210.0800018310547,
     198.47000122070312,
-    196.8800048828125
+    196.8800048828125,
+    191.4199981689453,
+    192.80999755859375
   ],
-  "lastClose": 196.8800048828125,
-  "oneYearReturn": 34.16013961350085,
+  "lastClose": 192.80999755859375,
+  "oneYearReturn": 28.9526431575324,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Chevron Corporation (CVX) Is a Trending Stock: Facts to Know Before Betting on It - Yahoo Finance",
+      "headline": "Chevron wins approval from Texas regulator for Microsoft data center power plant (CVX:NYSE) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb21JOVVRSWJWWUxnYWd5T1o1T0FmS3N5TTZYZTFJcTRuMmxsQWJMSk5aZzVQbVF0dXVwaW1nZlEyTi1lbFE5VnlHSG5aZXdqZVNiM3lEdm5mX25jRG1Rc3h6Rkk4ZmhsSnJLUUdUMWtSU2JyNklRV2JWdDhYaUhqZDRrS25HNGQyZ2dJRGZULVpWQUF3N2VJU2dfYXpablNrVmlRNFdZRGpxSmN5TE5xRGlWWHNrVl9CRmc?oc=5"
+    },
+    {
+      "headline": "Chevron (CVX) Stock Moves -1.04%: What You Should Know - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHk0eUZ3MVJTOXVkSjYzT25yOW95ZHp2N1AzcVcwS1M5LXVKa2ozd1g2bVpNUldqZ2szWGdsNWtPYXR2WkRLRm5LQnhLczF6VldnZW5KNC1jc1QyVm9mbzBCbzJhTFVNNmhNNWF1aFRoc1FfaGR2QUV1NWIzRjVLdVZvRU5zVlBhT2N4RVBLMHJVbUxjTldxRi15N0l4TUZHUmZZQVhR?oc=5"
+      "when": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYTVFa3RwU1dLcEZaUW5ibGJzNEE0aGc4NG9NZ3VjZFI2LXRVV2gwX2p3Z183RlpfQnVQRmNmVkVZSUY3ME1RNjd6X3VHeWFSVHdwY0NGN3l1RWo3amU4YnJuSmktYWkxMnY2cy0yZndpM294bnBZU2kxbW5ydnBlMDZ4azh3UFpUcHB6UXh6Y2lJeHVu?oc=5"
     },
     {
       "headline": "What's Going On With Chevron Stock On Tuesday? - Benzinga",
       "source": "Benzinga",
       "when": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdUNMRHljUFo0MWhXd0xhSlI0MU5lM1ExdllSdnVLejdJN2h0Wlh6aDE0WmdzUGo2MUVzOW5qLWI3X3BsTTVfUEJSdUNUYkh4M0FDT21PUHVyQWxPQTQwN1ZXQlB1TzE2MTJEZDBicW90NHlGRGlVcHgwcTRwcnM4U3FHWWRITWdZQzNkX2VhQ2oyT1JtQ0VUWDZjWnI4WHhuUlJDUw?oc=5"
-    },
-    {
-      "headline": "Chevron Advances Iraq Oilfield Talks: What's Next for the Stock? - The Globe and Mail",
-      "source": "The Globe and Mail",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNXzBHdGVrcXU3ZW5TbjEyd0NfdmNSNkZES01mekc2cDRmNDBUWG1KREpobzc2QW43UWY1OThfdTZnZnV3bmNLVl82ZnN0YmhZMkNTcmxwTDUtcWV3aGl4RW9EZ1c2bzBIYzVwN0VPbGlZVVJxTDlnU0FsMF9wVHhXRmswdmMzT1A3X01VUHctSEs0UlZDR1hDd3IyVVY2UjN6T3Q2TzhOdWdOUHBlMWdfLTlyRXhyODJwalEtVm1IRzNsdFZQTkhFdDFnLUJPMWJyWHBibUpCSkl3SlpQeTlCekpn?oc=5"
     }
   ],
   "insight": "Tracking Chevron Corporation (CVX)."

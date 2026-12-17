@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:15.865Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:15.859Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    127.11000061035156,
-    125.3499984741211,
     119.08999633789062,
     115,
     113.88999938964844,
@@ -24,11 +22,11 @@
     99.3499984741211,
     96.76000213623047,
     97.18000030517578,
-    98.5999984741211
+    98.5999984741211,
+    108.31999969482422,
+    112.41999816894531
   ],
   "6m": [
-    211.82000732421875,
-    205.80999755859375,
     201.25999450683594,
     184.10000610351562,
     184.1300048828125,
@@ -158,10 +156,11 @@
     99.3499984741211,
     96.76000213623047,
     97.18000030517578,
-    98.5999984741211
+    98.5999984741211,
+    108.31999969482422,
+    112.41999816894531
   ],
   "1y": [
-    188.64999389648438,
     178.4600067138672,
     180.02999877929688,
     191.97000122070312,
@@ -410,29 +409,31 @@
     99.3499984741211,
     96.76000213623047,
     97.18000030517578,
-    98.5999984741211
+    98.5999984741211,
+    108.31999969482422,
+    112.41999816894531
   ],
-  "lastClose": 98.5999984741211,
-  "oneYearReturn": -47.73389787214906,
+  "lastClose": 112.41999816894531,
+  "oneYearReturn": -37.005494822605684,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Oracle Stock Jumps 5% as Larry Ellison’s Company Says AI Expansion Fully Funded Through 2030 - Benzinga",
-      "source": "Benzinga",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVGtUcFQ4UjQtc19scWhrRWcxaktVMi10SzV3UTIybzkzLVhNX21HS2UyQ2t3OWdnekxaR3VwOThhM09nTFc4V1lhaWRsR1k4OXNOZ0F1TlRjLVlMU01BZVc5NnQ4VUZMcDRiSzhZNzI4SHlXNFlsYWFScjZxeS1HNTBpc0tMUFB6TjBSVWtkbUVxaEJscmpDanhtRElqSE0?oc=5"
-    },
-    {
-      "headline": "Oracle stock pops on earnings as company completes 1GW Abilene data center - Austin American-Statesman",
-      "source": "Austin American-Statesman",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORnVzVjExazN5QXlzeFZMdHJSVDdMS0t4VUdBZEFsNVhhcDlpdS1Ed1ZQTWNwWHBsdlpiYXZSdkZHanI2NlF6M1ZScWo4ek5zem5mak81N3p0MFd1Q3dOLWdXcXdoTFA2QUdGS3JOZ285aUJ1UkNmNkhnZldueUFKUGtKazA1ZGhJSE1YREtkdXBhYldxQ3A4RFZNbEJuMGRGZjJGX3VhOXJPdGs?oc=5"
-    },
-    {
-      "headline": "Oracle Corporation (ORCL) Stock Price, News, Quote & History - Yahoo Finance",
+      "headline": "Oracle Corp. Q2 2027 Earnings Call: Live Updates of $ORCL Earnings, Stock Forecast - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqODdvTG9KQlJMMHJQR05abkZkTzJMRTBpS3l4Y2hUSHJRSk5GdzM5QllBS0JiYnRUMVJ3a0diNmxrb3NFcmdSWTI0Q3JmUQ?oc=5"
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTDk0eDMwVWF1N25NSlFFaHJzSnRJMVU2cWxSNlg3eVlGN0VJOGlxNExJRkkwcjE0OTc0MTNORjRwMTN6dWtZNFE0RTY2UWQ4Mk45QjFZRE9jZnliME5yNDZ3T3ZnTGpxOG9IVTFrY3Y5dTUzamd3aGNpeVNGb0NTRkU1bDhSSmk3VlBZMTZ5dTRkV1FSNENBWg?oc=5"
+    },
+    {
+      "headline": "Has Oracle Stock Finally Hit Bottom? What the Charts Tell Us. - Barron's",
+      "source": "Barron's",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1lvcEdmMmI5R2FfZjBmUXJwZkxqUXhlODF3T1YtWmJFbGg0RkYzOFdJVTk0LTdJZ0tFd2tnY28yRGtHVWwxYjJ4Ymt3TnJqRUJ1MWVObHVCV0QxTzZJQ1BnYUFwekQwdkoxaUtobHlTX1p6YXp0bHJCVEt2aXBmY2pMTjg1dw?oc=5"
+    },
+    {
+      "headline": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion - Oracle - Investor Relations",
+      "source": "Oracle - Investor Relations",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZjlLY1g3VnBfYkZJUUIzNVNTMnhHamNyeHRWSW9pX3Azd2RkRFBTdXVHd2NJMW5WeGl4a1BRWU1wcVotajk0clk4U2h5S3R4T0hGYks5QU9ibG1BWGhmeEVLOWFLMHRXVEwtR2N5aXdpR3V3MXNVa0pma1NHaldsSXN2aHNFemVCOGh0VWFkTmFxeUdBWE51S0hjNEpvWHpURWRaU3VwZm9WcllEbk9zY2lzeEV3cVhEYjBhd0FIbXpVY3JLS0VBM2tQYmFrZnN5RkIzRW9OdlFWbUdpZkN4X2VmVE4zSHM?oc=5"
     }
   ],
   "insight": "Tracking Oracle Corporation (ORCL)."

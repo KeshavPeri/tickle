@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:51.126Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:53.710Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    371.1700134277344,
-    344.5299987792969,
     320.54998779296875,
     322.7900085449219,
     313.1099853515625,
@@ -24,11 +22,11 @@
     354.010009765625,
     329.989990234375,
     300.79998779296875,
-    298.6099853515625
+    298.6099853515625,
+    298.29998779296875,
+    322.70001220703125
   ],
   "6m": [
-    400.7699890136719,
-    381.7799987792969,
     369.8299865722656,
     391.45001220703125,
     395.57000732421875,
@@ -158,10 +156,11 @@
     354.010009765625,
     329.989990234375,
     300.79998779296875,
-    298.6099853515625
+    298.6099853515625,
+    298.29998779296875,
+    322.70001220703125
   ],
   "1y": [
-    133.75,
     127.88999938964844,
     122.94000244140625,
     126.41999816894531,
@@ -410,29 +409,31 @@
     354.010009765625,
     329.989990234375,
     300.79998779296875,
-    298.6099853515625
+    298.6099853515625,
+    298.29998779296875,
+    322.70001220703125
   ],
-  "lastClose": 298.6099853515625,
-  "oneYearReturn": 123.25980213200936,
+  "lastClose": 322.70001220703125,
+  "oneYearReturn": 152.32622859262517,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Dell Technologies Stock Could Rebound Off Bullish Trendline - Schaeffer's Investment Research",
-      "source": "Schaeffer's Investment Research",
+      "headline": "Dell Technologies (DELL): AI Server Sales Double as Full-Year Revenue Guidance Boosted by $25 Billion - Yahoo Finance",
+      "source": "Yahoo Finance",
       "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcm44Qi1GSmVTb1dKcDJNaVBVUnhPX3ZKQWxrQ1cxdUhrQVdSdk9rblMyMFFWUnQySUM4NERKMW9JdERqNGN4ZGtzRHdpTUU2b2luWXhvaFhvQjZacWwtbC1XbHNKV3BnSUNGOXNGdlM1NVFKZDVOVEdXd1lWS3V2U1dtTWo0TzFILWRsSXF5d0tscXZGQU91LU02aUc4Z1VnSVo5aVhpamstWnNGSkxzVE1EN3NJYUFFbnFZYWhoUQ?oc=5"
-    },
-    {
-      "headline": "Dell Technologies Inc. (DELL) Stock Price and Data - Business Insider",
-      "source": "Business Insider",
-      "when": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KQ3A1U25fZ2xkb1puVXF1RnJHX1RYYlh0RkNVbzMwMUdtUWZ6ak4zbFZXbWl0aXFIVG5Gc1lyd2hNR2NPSUVnQkJua1YxeG9fX0FkQ3V2YmlRSWV5REM5aGFLZU1pdFls?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQXk1U2lXaXRUdmwzVUlQSlN0QnlueWlTeE9hajljbWVqcWRtSGJGQmJUc1o2aEhDTjhJaXZudDZzUnA3d0gxMTNFTnE5NmhSbUhsR2FHRHduTmgzMzRGbnFReXdfVmNiR2N4RXN1cG5HWjZ1d3A3YmxKWnVIb1M3MG13UjZ6SjZ0cXNoNFNuQnd3NHB2c1BCTHhsRWs?oc=5"
     },
     {
       "headline": "Dell Technologies vs. Marvell Technology: Which Tech Stock Is a Better Buy for 2027? - The Motley Fool",
       "source": "The Motley Fool",
       "when": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSERianJTNUx0Wm9KTXFHeHlNQi1wU01UYzh4SG9mYnJsWjI4Mm1ZSlktYU1MazhlUVVmRjBEOUIyQm4yT1pHZlk5eC1pbWJFYVF3MGlDbFZOQjMyVjk4aWdrOE5MSWVtVFNqWnRkcmhKdDA3bnhYQkNQVnJLOWhkZzQtYjVTNXNiZi1jMzNRYjhaejIzOTlkZFQ0RTdOOU9ZLW1UaVIxRU1VNWJBOHdxcXEwN05XWGNHZjBLRDlrMDdaWXotN25BQUhDZ2FfOUk?oc=5"
+    },
+    {
+      "headline": "Could You Have Seen Dell Stock’s Run Coming? - Trefis",
+      "source": "Trefis",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbThlSlJxUGRuVTRoaFhUSHp5cG00QTB6WEF4cmVUQWkxeGNQdzhydzFaTDNOZHZFRks4R2NwLWJONnJIV2hBWkpSa0MyNTJKUW9LLUdQZG1rQnlFTThObzBzeVhxTW9xb2RFM1pHaDhWYlkwRW4wQ2hzZUxDN3lNcmNzMlNjUFdWVDB2SlhxSnk3aXFJeUljSFpibGZfWlFMaTBmX2tyUQ?oc=5"
     }
   ],
   "insight": "Tracking Dell Technologies (DELL)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:12.023Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:12.441Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    33.2400016784668,
-    33.4900016784668,
     33.22999954223633,
     33.349998474121094,
     33.7400016784668,
@@ -24,11 +22,11 @@
     33.29999923706055,
     32.959999084472656,
     33.2599983215332,
-    32.880001068115234
+    32.880001068115234,
+    32.63999938964844,
+    32.560001373291016
   ],
   "6m": [
-    47.2599983215332,
-    47.150001525878906,
     46.90999984741211,
     47.220001220703125,
     48.970001220703125,
@@ -158,10 +156,11 @@
     33.29999923706055,
     32.959999084472656,
     33.2599983215332,
-    32.880001068115234
+    32.880001068115234,
+    32.63999938964844,
+    32.560001373291016
   ],
   "1y": [
-    36.84000015258789,
     36.20000076293945,
     36.77000045776367,
     37.29999923706055,
@@ -410,11 +409,32 @@
     33.29999923706055,
     32.959999084472656,
     33.2599983215332,
-    32.880001068115234
+    32.880001068115234,
+    32.63999938964844,
+    32.560001373291016
   ],
-  "lastClose": 32.880001068115234,
-  "oneYearReturn": -10.749183138085517,
+  "lastClose": 32.560001373291016,
+  "oneYearReturn": -10.055246720809373,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "MGM Resorts International (NYSE:MGM) Share Price, Forecast & Analysis - Stocks Down Under",
+      "source": "Stocks Down Under",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ycU5QYmdqeGZsa25VVlA1T2lETVRQUzUzZlBYeWo2dVA2am9wTzFoU05DT1c4NVhrb19JajAwZzJYQ2xHRFNOLS00VHZTb21ZUFE?oc=5"
+    },
+    {
+      "headline": "MGM Resorts (MGM) Stock Looks Below Fair Value On Cash Flow - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0pTZVVJSHZXLTd6SUdqSnRNM2QySjB0UUNYak5iaHJBcFg5TUpzT2VYVEQyOWRZckxuVkxZdTJfWVJmSVY5VGFTU1VvQ3BJaHVpMHZZZWxuemI5UXhodXNPWTgxQXBlXy1sdjhKb2x5X1ViNGtCaHluMFBPWjNjVWwyTnBlYmZUS2tEbkw0QmZNNXZvVEZ3?oc=5"
+    },
+    {
+      "headline": "MGM Resorts: The Buyer Walked Away, Not The Business (NYSE:MGM) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-10-13",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdXZjZGRYNGtxbERpY0U0ZkNxcUdDVXFWN1lDRk5zV2h3c3ZXTjZTM2pGRXlaYWV0aUhHWlVLMUZzcG0tSnNqRTNPRk1VQUY3X0c2VEZTaTc4U1B5RllLb3hWWmNVbnI0MG1hYnhiaU5VLWpVcy1lR21LbGpibUhkeVIxWUk2Wm1CbXFBMWlTQVlrZDdCUVE?oc=5"
+    }
+  ],
   "insight": "Tracking MGM Resorts (MGM)."
 }

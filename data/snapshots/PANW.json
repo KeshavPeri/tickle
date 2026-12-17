@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:16.177Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:15.830Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    322.6600036621094,
-    322.239990234375,
     316.0899963378906,
     309.2900085449219,
     339.9200134277344,
@@ -24,11 +22,11 @@
     455.8699951171875,
     439.1199951171875,
     439.82000732421875,
-    430.1300048828125
+    430.1300048828125,
+    439.6400146484375,
+    455.2699890136719
   ],
   "6m": [
-    266.3299865722656,
-    260.5199890136719,
     263.2200012207031,
     279.5299987792969,
     279.6199951171875,
@@ -158,10 +156,11 @@
     455.8699951171875,
     439.1199951171875,
     439.82000732421875,
-    430.1300048828125
+    430.1300048828125,
+    439.6400146484375,
+    455.2699890136719
   ],
   "1y": [
-    187.08999633789062,
     183.44000244140625,
     185.8800048828125,
     186.8800048828125,
@@ -410,29 +409,31 @@
     455.8699951171875,
     439.1199951171875,
     439.82000732421875,
-    430.1300048828125
+    430.1300048828125,
+    439.6400146484375,
+    455.2699890136719
   ],
-  "lastClose": 430.1300048828125,
-  "oneYearReturn": 129.90540023635668,
+  "lastClose": 455.2699890136719,
+  "oneYearReturn": 148.18468325036824,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Michael Burry Takes Aim at Palo Alto Networks Due to Its Rich Valuation, But PANW Stock Still Is a Good Buy Here - Barchart.com",
-      "source": "Barchart.com",
-      "when": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSkgzUmxiazVxWEUzSWdvdk43WnRTdTAtSmZCV0tXUVZta200YjFwVFZ1dXZsYS1UenBsNmU5REZLbXNsNHFIUzdLYmRDWG14VHYwOEgxTlpXSV9JYmNpNmo4SFdyWEZfV1AzdXBOdVJnZGNYZnNUdHBfTm54MGs4bC1qZjVDQkg5S3BUYzdlVDQwTG02c2JMeUhRemlkRU9wQ052Qm5HdnQ4NHNJY0tHRkl2bmI0MEUyVG1VanBQZFQyWU9xbjM5YU5xUHZvN05FS3ZveDNjLS14M1VUTkRYZ1pxQWY4WUc2aFpN?oc=5"
-    },
-    {
-      "headline": "Palo Alto Networks vs. CrowdStrike: Which Cybersecurity Stock Is the Better Buy for 2027? - The Motley Fool",
-      "source": "The Motley Fool",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVktTLU9IcVI1b2VNcWdYeDllNnVXOEdQc0ZLMlF4NWl3eHBhSG5zQmRfV29hUTBkd21KS2c1MXZoUy1BWjZqTWQ3MGpPZUNIX0V4UmtUcDIxQUJ4T2tNRHhrdzVRZy1KWVNubm9xUFZBNWk2WGUzVS1NV0toS0pndWw1ZnNBUWNUOVBPZzZMeXVwSmhZY1VfRE1WT1VlTFdjNlItUGtid3NUdzlVY1FnalhReDczeFY4V2pmRzRNOEw5RndMLTBzWQ?oc=5"
-    },
-    {
-      "headline": "PANW vs. FTNT: Which Cybersecurity Stock Has an Edge Right Now? - Yahoo Finance",
+      "headline": "Palo Alto Networks vs. CrowdStrike: Which Cybersecurity Stock Is the Better Buy for 2027? - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc0dncWdXTmw5WDZNTDhjbHJJMHZ5TnQ1ajNROTJLVlhDTGJDRTdfM3RLckhqMEhIVUJPeHVmMGRyMjBYYWZrV25OZ1BmWTNnMGRnWGlJYjREeHg3Wi1GdHBDSWFUWDIzUGZVajk3UDNUR3FnNjdTZllXSnhSb1F5Yjl5dzd3aE9SazNUMFhVb09sUnhTdGVfdQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWng2WnNFRWpMYjJucW9nQ3pqQ1BmdkJ5YkhPbTlBTF9sMDVWX3pnWjJkd1ZSUVo0ekdwcnplSUpKVTQ1MW45TUNhakJ3OUY0dnJyeXJoYlhRcW9rOGxlampVYThkLWE3SDRwcHRYMmEtNEVTMTZRTmFBNmFIMmF5ZXJ5OWpZNmg5c1FxZFVNUl8zY1VNQWZIdHpuN3RoS2c?oc=5"
+    },
+    {
+      "headline": "Rep. Jonathan Jackson Adds To Palo Alto Networks Position Again, Buying Up To $100,000 Of PANW - Benzinga",
+      "source": "Benzinga",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMmhNZ3NWeS15RkhXTlVMLXRLcWhJNjhnaHdOZ1YzaF9XUHFoelhFSkp6SWc4T2dqZS1tUTdoMWxCdVVXNGMyMU5RcDVPTTBOMGh3QlNrN1FlNlg3WDBMemxaTUs2Tk9GbGhudExFR0xhTVREM3BWWlA2eWtqLWw2SS1WenFoUnhUMGNwVlVwTUpJdkRXcHFxNzJZM0tpZS1sWXVIc3RuLXZ6ZDh2RmRPbkJ5LTVuZV9meXlUbTlsNXN6b0xWMHZ6eGxKSmg4d3ZvOGZLazl2RndrRUVi?oc=5"
+    },
+    {
+      "headline": "Palo Alto Networks price target raised to $510 from $415 at Stifel - TipRanks",
+      "source": "TipRanks",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd292N0hVZVdpQVhaSmZjOXJkWjgtN045WXE2bzVPelZwTXhNVDhQVkJoYVZQdjg1ZXpPR3g4WVNRclVqNG1BZXRCMVpBcjVzSGZ6ckNQMlRlOUI5dWpfaDdZMGpiOE91dmhoU3FBVGNUUnN2Zkx6WVZ5STQ2WjBCcXdNWHRDbmY4QUp4SFU3MDRFY3JCd1JybjNxX2lXQVR1MXZHNTRMTmpSa0NaOXh2MWIwWWI?oc=5"
     }
   ],
   "insight": "Tracking Palo Alto Networks (PANW)."

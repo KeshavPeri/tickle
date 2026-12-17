@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:25.555Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:23.714Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    190.63999938964844,
-    196.4499969482422,
     194.05999755859375,
     182.8000030517578,
     177.4499969482422,
@@ -24,11 +22,11 @@
     172.24000549316406,
     166.35000610351562,
     163.99000549316406,
-    163.13999938964844
+    163.13999938964844,
+    161.22000122070312,
+    160.30999755859375
   ],
   "6m": [
-    143.75999450683594,
-    140.22999572753906,
     137.47000122070312,
     130.52999877929688,
     130.8000030517578,
@@ -158,10 +156,11 @@
     172.24000549316406,
     166.35000610351562,
     163.99000549316406,
-    163.13999938964844
+    163.13999938964844,
+    161.22000122070312,
+    160.30999755859375
   ],
   "1y": [
-    216.11000061035156,
     216,
     218.0800018310547,
     218.6300048828125,
@@ -410,17 +409,19 @@
     172.24000549316406,
     166.35000610351562,
     163.99000549316406,
-    163.13999938964844
+    163.13999938964844,
+    161.22000122070312,
+    160.30999755859375
   ],
-  "lastClose": 163.13999938964844,
-  "oneYearReturn": -24.51066636023409,
+  "lastClose": 160.30999755859375,
+  "oneYearReturn": -25.782408537688077,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Workday, Inc. (WDAY) Stock Forecasts - Yahoo! Finance Canada",
-      "source": "Yahoo! Finance Canada",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORXlRRlRTTjZxTHgxR0swVkZzN0I1c3dPWTRqaHRvSU5CQ0VFeGpfNmYtSGVyZHROdHpjSC1taEJTN0VxZ19FaTY0dlBfRWJBVlFvQmhqWEUteDNxVTRkdzRmTGJlUld6eVctOHpodXpIOVhHR1ZkaFlBUWE4Tl8zN1BnNzNueEJ2bHBXY3VMS0x1Znc?oc=5"
+      "headline": "Workday, Inc. (WDAY) Stock Forecasts - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeVNxOXRUMlhLWGFFUlNBQTVkQTNRZTJjZVo4b1NhRXhuaW4xMVRLc2tGdEZ5ZjRHMURadTNmN1hSMGtrWjlvVlNtczE4MVNyamVqVlFMRUIwTFU3UW9qVDZXUXYxS0xseGNfa0trejFnTmRHNXNwTXBwbnRKdG0xMWdXMDlOMk5OX3dlOWhCTQ?oc=5"
     },
     {
       "headline": "Workday, Inc. Class A Common Stock (WDAY) Stock Price and Data - Business Insider",
@@ -429,10 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkLWVXQUZMYWFZV0hrdnotUW5Sdm5hcFZQbEJESHJFMUxkclNVQzI2ZmJBdkpiMXprTEdRbzdaSVBuLTNiVGMwWXhINEtPdVlmN3lZWWN2NHhZdXpqaHAySkpQU1hSb1Bn?oc=5"
     },
     {
-      "headline": "Workday: AI Starts Generating Revenue But Growth Slows (Rating Downgrade) - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeEJYbk1yVFk4VWRmWHR3UWJ6MVFlc2RDbG9QU3hURE9GdmxLX1ZhSk1PdEt1YjVXcmxyTVoxVTBxbm9HRDJhOVo0Y3kzVV9QZmVIODVvNlplTlYtU3BWaGdJSThOcFk1WHNmaVY3VnRmM2JEUlZ5NXJ3aG5BUkdfWDVMckQ4SjYwU3hkd1M1ODJlVDFINzlYNVhiWWpld09LYTVGSjJIMWpqQWJYR2pSY3pNaUhfdlBC?oc=5"
+      "headline": "Birchstreet Systems, Inc. Partners with Workday, Inc. to Unify Hospitality Finance and Property Operations - www.marketscreener.com",
+      "source": "www.marketscreener.com",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOTWZtazA1b2FpdjRsX1NNcmR5Skk1OEplb01mNTZual9Xd25QOEoyRldGeVBnYUN6Nk9HdlU0NW9YV1VaUzAzVDlQSUNjR1dzQ21oSHVPdmhmdDgwNHNMRnk0ZXh2U2JpdmtxX19Yd3hrM0FLQUNadC15MjBsTFZYV0Y3U1J4ZkVNWEUtN1h1ZFBZSW9yVndZUGcyd2c3UWpIajJ1WkV5a1ZPd3dvMEJBRjd2VVM0Q2l3VFBFcGU5c1A3YVVxWGdrUTNkS3pGbEJXNEhvQXZBYVJZZWl3WmE3TDVQUHlUYzg4eGx0c0h5dzFkbjh5bGdXOGVqLTdiNUstQ2EtYk1pY2ZfblAxN3AtaWlrcVF1dXlrbXVOOGNHYmVWZjF3NnBPTEs5RWVRc3pxMmhzZUVWWjh2ajN1VmJFU1Y5VmxJUW1lNG12RHFad1Q1dWc?oc=5"
     }
   ],
   "insight": "Tracking Workday, Inc. (WDAY)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:12.284Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:12.586Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    77.91999816894531,
-    78.63999938964844,
     78.9000015258789,
     77.45999908447266,
     76.26000213623047,
@@ -24,11 +22,11 @@
     78.55999755859375,
     77.31999969482422,
     75.41000366210938,
-    75.9000015258789
+    75.9000015258789,
+    73.62999725341797,
+    74.72000122070312
   ],
   "6m": [
-    71.29000091552734,
-    71.55999755859375,
     73.12999725341797,
     71.41000366210938,
     71.94000244140625,
@@ -158,10 +156,11 @@
     78.55999755859375,
     77.31999969482422,
     75.41000366210938,
-    75.9000015258789
+    75.9000015258789,
+    73.62999725341797,
+    74.72000122070312
   ],
   "1y": [
-    59.33000183105469,
     59.18000030517578,
     58.38999938964844,
     58.06999969482422,
@@ -410,29 +409,31 @@
     78.55999755859375,
     77.31999969482422,
     75.41000366210938,
-    75.9000015258789
+    75.9000015258789,
+    73.62999725341797,
+    74.72000122070312
   ],
-  "lastClose": 75.9000015258789,
-  "oneYearReturn": 27.928533934666255,
+  "lastClose": 74.72000122070312,
+  "oneYearReturn": 26.258872651895278,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report - WSJ",
+      "headline": "Altria, Japan Tobacco sweeten Imperial bid to $36.4 billion after two rejections - Reuters",
+      "source": "Reuters",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTFZod3c2NGFnWkFCd0p2Rzllem1pVHMzVXRNQ1lfNG9UeUpQNVdMSWdHbWtEX3FJNGNKekl1SE9XU3czb2xGYWxZdEtXTXh6UGg0VWFrZkFQd1NLVmdnVld1YTFNMVo0MFBTUnVyNXZtSGQxbTFYRm9pa01IRnZpTjdCZ2JLQWhEempGZEV3eHRYYWtqRFpmNjdVVkpISVNMSWdwN0NCaVVwT2Q3N2Z2UVRkbw?oc=5"
+    },
+    {
+      "headline": "Marlboro Maker Altria, Japan Tobacco Make $37 Billion Move for Britain’s Imperial Brands - WSJ",
       "source": "WSJ",
       "when": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekVJSEk0cEV2UWxObzQxX19FM0YwQ3RuTklaTzdOT3lEc0FpWmFNcmdnbzJlQmM3LXRONnJkVEJDWTlkeENsU0NQaVp4RGZfV1ZKR3JKcWoteVVCeXp5S055WVJrR2VUY0hHVnRfMWdMX215cThSWThVM0h6S0h3WUhTN1pLdUlFVTRJSFNobDNRZXRCLVFqclJKMVNMNGNQUFhRUlZSX3B5NnZsUDRYUk9FWElBLTNxeFlF?oc=5"
     },
     {
-      "headline": "Altria Group (MO) Could Be 1% Below Fair Value As Imperial Brands Bid Rumors Swirl - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWVNRYmZYNTVnY2dJVjV0aGFOUWRyN2pZWW1KcF96TTlwX01KVU5waUg5ZUk5R1BmeGd5UTFXWjlVT2lHX2lnZTRscFkwdjhscUttdjBrOGowcU1aYUVzSFhubkV5TTg5NkpFRzUxTGJJYkxFM3hUNldIRDgyT1RfRlBjZFNNUmFxTHFGdnFrRzV1UQ?oc=5"
-    },
-    {
-      "headline": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says - Reuters",
-      "source": "Reuters",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5"
+      "headline": "Altria, Japan Tobacco Sweeten Imperial Bid to £28.5 Billion - Bloomberg",
+      "source": "Bloomberg",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNm5HbWwwZXhQUXplVGcwUmwtZXNySlV6N1cwaGZxUEk1UXFtVFJkclZySGRrTmpudVlQMlUxUUdTNWs5UlBZZmJyTS1HS29tQVhkdmxOMTBnRWRudjlUeVd2ZTdsMzJtRHlvMmVXcllyd25CTldNMUJqY1d4OEtNemFDeGxLdVFVZm1UTFNWUlYzOHBZSDhWTzRFeGFSM2VSMGVIQ3dYenltZ2lkdm5r?oc=5"
     }
   ],
   "insight": "Tracking Altria (MO)."

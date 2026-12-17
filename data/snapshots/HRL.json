@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:04.118Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:05.085Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    21.829999923706055,
-    22.09000015258789,
     22.709999084472656,
     22.579999923706055,
     23.149999618530273,
@@ -24,11 +22,11 @@
     19.40999984741211,
     19.059999465942383,
     18.6200008392334,
-    18.809999465942383
+    18.809999465942383,
+    18.75,
+    18.200000762939453
   ],
   "6m": [
-    23.639999389648438,
-    23.979999542236328,
     24.290000915527344,
     24.440000534057617,
     24.75,
@@ -158,10 +156,11 @@
     19.40999984741211,
     19.059999465942383,
     18.6200008392334,
-    18.809999465942383
+    18.809999465942383,
+    18.75,
+    18.200000762939453
   ],
   "1y": [
-    23.65999984741211,
     23.989999771118164,
     24,
     23.670000076293945,
@@ -410,11 +409,32 @@
     19.40999984741211,
     19.059999465942383,
     18.6200008392334,
-    18.809999465942383
+    18.809999465942383,
+    18.75,
+    18.200000762939453
   ],
-  "lastClose": 18.809999465942383,
-  "oneYearReturn": -20.498733781691936,
+  "lastClose": 18.200000762939453,
+  "oneYearReturn": -24.135052369401674,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "Hormel Foods (HRL) Dropped, What Is Behind The Fresh Attention? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTXJsNktRSGlGeHU4eWNwaTJnNFhCRHB4ODJZVFJOQnJ4V01ZSjd5aG5vZXJhcEdCRUJqVDVlcFpCVnRCUjZKdjVSblVsN1BUVjhoaHI2NExpTTktVXptZGdidk5QdzEySzJCQV9zS2hnSHUwSk4zdUJNZGVfRWF4QXk2Y21RN2hnVmpmOS1xRGd2REJfS1hqYl9XLTM?oc=5"
+    },
+    {
+      "headline": "Hormel Foods Corp. stock underperforms Wednesday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUmwtTXlyOFdxVFlXRDdYeXdFN0Vmcm1RVVZ3TFplMkFfMXFWaHpHLU9NaGl3VHk1bmhtNGd1RDhYZ2RONlhTZ0VZWlQzMjNMMnhLcXlyLXJDeHhhWmpaeGg4S042ZmxzeW9VSmVpZTF3OTVQVW5ZNnFoUUdxVk9vbllUR2NlZjVhc1NiQzN2NUpZSklLQWFzY2ZtcG1BUHZFMUFKWnAweDhadTd2YkctT0ZlODR1U1ZYbjZRSWphNFdadU5SdXVHelU3aFlnTkJIUmc?oc=5"
+    },
+    {
+      "headline": "Hormel Foods offers dim view of retail recovery in 2027, shares crater - Reuters",
+      "source": "Reuters",
+      "when": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObjhBeG4yVGR5NllPUVNsN0d4TUszbkFaX0lsR2JaeDlxekFtZ1BWbDBPNUJSV3R1YlQ0N05xemtRLXhoaGdOMlM3cFZjdG1SUHVkejFHVmMydm5CQVZZTHNRRWtFblUtWmRFV1Y0YTRmQm9LUm9oWFZNT0M1UlJKTmRpcVk5NnhNUGNkNWpxel94V0IxdUJVeXhuYWotMUFXWWYwbjY5ZDlzY01TZy1wbXNuTUdtaFdodFBqQWJEQWw1WnZWVEJYTHFzYm82NHFfZUE?oc=5"
+    }
+  ],
   "insight": "Tracking Hormel Foods (HRL)."
 }

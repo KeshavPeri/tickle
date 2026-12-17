@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:45.191Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:48.831Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    132.66000366210938,
-    138.38999938964844,
     138.9499969482422,
     138.5,
     139.19000244140625,
@@ -24,11 +22,11 @@
     182.07000732421875,
     174.55999755859375,
     175.75999450683594,
-    174.5500030517578
+    174.5500030517578,
+    173.47000122070312,
+    172.35000610351562
   ],
   "6m": [
-    132.1999969482422,
-    135.3699951171875,
     137.7899932861328,
     139.13999938964844,
     145.82000732421875,
@@ -158,10 +156,11 @@
     182.07000732421875,
     174.55999755859375,
     175.75999450683594,
-    174.5500030517578
+    174.5500030517578,
+    173.47000122070312,
+    172.35000610351562
   ],
   "1y": [
-    211.2899932861328,
     209.66000366210938,
     206.5,
     205,
@@ -410,29 +409,31 @@
     182.07000732421875,
     174.55999755859375,
     175.75999450683594,
-    174.5500030517578
+    174.5500030517578,
+    173.47000122070312,
+    172.35000610351562
   ],
-  "lastClose": 174.5500030517578,
-  "oneYearReturn": -17.38841942439793,
+  "lastClose": 172.35000610351562,
+  "oneYearReturn": -17.79547691829816,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Charter to Hold Webcast to Discuss Fourth Quarter and Full Year 2026 Financial and Operating Results - Yahoo Finance",
+      "headline": "How Cost Cuts At Charter Communications Stock Has Changed Its Investment Story - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNUF5M3RoeXF2dVhSMWI4WDIyNlZtcWkzSGRyc3AzclJDM0QzaU8wVUxSZmdTYVFpc3NWdFQ0RzZSLTltUmlnZHVMSms3bFctZ0R6M3U5WVFac3hvY294cWZxdGE4czdDY2R1MmI5ZzEzeWFtZUxuTkV0dkplWk56T2tmNzUxaDJXU0REMlhQcHZTaTNmQUhSUVNDc0p2SS10ZUE?oc=5"
+      "when": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT0FYOF9MYkdaQzhDcFo1RDRtSVFsVUw2dk1aaXh5eWROVTJzZm1KX1RmaVpfUl8tc0VYN0I5d3A3NmlVQUlxVEpJOXczbzJmbV93Z2pPZFVrR28wM1RvcmVuQ0toRzg0Tzd6ejE3U0pad0d1TWd3OHhISUJ4QW5rZldMOFRTQzJTWWprb29ONGdSTnRoVmRtc2hEM09hRnZwN1RUTEtB?oc=5"
+    },
+    {
+      "headline": "Charter shares jump 6% as CEO touts broadband turnaround, 'free cash flow explosion’ (CHTR:NASDAQ) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeGlFMTFydnVDYWRTTVVzd3dMNHpueXd6d3EzaE9za092b25faURhWDNYMTJmUzVCaE1LMktmUkZMTXQ2MWcxaEQtNmNabnVSOXBqOU9ZeEJEM2hwRGlsOGlYRjNTb3hBS1lFVVNob0hRVV9tdXRpM2tSMFlGRkFDakxoTzROZ1ktQ3pNT1gySnExMzA4QXl1WGlNY3psS1RtcTRRdXNVZXhYY2hjVnlGVHRqOURYTWQ3ZGNhaURMMWhLSUk2?oc=5"
     },
     {
       "headline": "Charter Communications Inc. Cl A stock underperforms Thursday when compared to competitors - MarketWatch",
       "source": "MarketWatch",
       "when": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVG1tM05haXVtVlFHaEVPQXNZWFhJbnlMdTUzUkZucG9nNXkwbW1RZW16eHJyVjZnT09KcXc2cUl6amZ4bURleHdwV2pocUZ6cktoclRPTlEyWG5xaTh4NlJfMlpJa3FKS2RzMC16eVEycU1SM0hJMWwyYVVHalhoeG8zb1B6NTVFYVY1MFpLVTE0TDRpUXBjNUtORHFQNFpIQi1MaVJMZkFaNmllaUQ3Vk5WMGY4QzdGYkZsUENvY0xXdlFBVFlzcmdOMTZTOXl5eDBISzd5dk1oRVFvZ3MyaGlMT21KWVR2bUJOcThzMnphdHgySkF3YXNiWQ?oc=5"
-    },
-    {
-      "headline": "Charter Communications Sees Exploding Free Cash Flow Ahead (NASDAQ:CHTR) - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVZVQzNmazU3dEgyUVpBazNpX3FDckxkUk5fallaZF9OakxDVVNHTk5URF9ZNkttTEN6ZG9UOHZHQTBYU3lYekdTSzVRY0E1UnNaREhseGRnOTBnSEVReXpkY3VFYVEwVElEd2xuR3UycG1RbFNnQUE4YnY5VzRJVUFzRlZJcUNiOURHVGlsT0QwWldZLWhCbWhVVGdJeDJD?oc=5"
     }
   ],
   "insight": "Tracking Charter Communications (CHTR)."

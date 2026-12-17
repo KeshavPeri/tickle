@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:16.859Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:16.702Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    171.5800018310547,
-    167.99000549316406,
     160.38999938964844,
     156.55999755859375,
     156.6699981689453,
@@ -24,11 +22,11 @@
     188.41000366210938,
     180.8699951171875,
     179.8300018310547,
-    175.88999938964844
+    175.88999938964844,
+    177.9600067138672,
+    182.9600067138672
   ],
   "6m": [
-    136.47000122070312,
-    132.07000732421875,
     130.2100067138672,
     131.0800018310547,
     127.98999786376953,
@@ -158,10 +156,11 @@
     188.41000366210938,
     180.8699951171875,
     179.8300018310547,
-    175.88999938964844
+    175.88999938964844,
+    177.9600067138672,
+    182.9600067138672
   ],
   "1y": [
-    187.75,
     177.2899932861328,
     185.69000244140625,
     193.3800048828125,
@@ -410,29 +409,31 @@
     188.41000366210938,
     180.8699951171875,
     179.8300018310547,
-    175.88999938964844
+    175.88999938964844,
+    177.9600067138672,
+    182.9600067138672
   ],
-  "lastClose": 175.88999938964844,
-  "oneYearReturn": -6.316911110706558,
+  "lastClose": 182.9600067138672,
+  "oneYearReturn": 3.198157618847329,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Fastly vs. Palantir Technologies: Which Stock Is a Better Buy for 2027? - Nasdaq",
+      "headline": "Why Palantir Technologies (PLTR) Is Back In The Spotlight - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0IxVGJudjlnWE9QeWlYNGw3ZGc5ajdSOVJyWnVzWlM0cXU4cURFcWVGT21URnN4U0VlSjd0MFl2WUtiZG9fLWctNEN4QU80ZjZZd1JaWXN0LXBLOU9vX0pwRUg4OXlpTXM1SFVocjhDaXJ3b1NKZUFoUDBpajNZdUFXVFpvSk5CcVhKa3VXVWJJTnZ4Z1FOc2E1elpwcWd2c0E?oc=5"
+    },
+    {
+      "headline": "Prediction: Here's What a $5,000 Investment in Palantir Stock Could Be Worth in 2031 - Nasdaq",
       "source": "Nasdaq",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbURFdFByMzkxTFFWckxYd2ZmUjUxTVEzUFdrNWhkOHVJLVM4Umk4V2o1REdFY1V2ZUFMRkNPeENXYU9VeGFNQzYxTENJWDYxOHFwT3NfTy1TcnBGTTNPV2xPZDlYY283cS1LbGFld3B3Z015aHNpN1NiS2FGa2pOeHNaWndYMGp2eE5fQnZDd2Y3c0o4MGc?oc=5"
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdjZLU0Z0VlA0UG84bVRhTC1LU25Ubml2OVRHOHpYclBtYktjTHZyaFFXZWlpWDBCbFU2M3U0QzdxcFNIYkcyZXFNTjZGX1NRLS1aandOVWNwM3prVGpaX3RvdVFxdjVRWm81UTNhUUhzOVF1Zk9FakkwemxmbDNTQzhyVzkwb2ZjTGZGQXE2TWs1T0NycU05YkpiUjZPeFY5SzJXdFpUbw?oc=5"
     },
     {
       "headline": "What's Going On With Palantir Tech Stock on Tuesday? - Benzinga",
       "source": "Benzinga",
       "when": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdEpkVDhSZ3NBenI1Mng1bkowWldTZk1nZGphaGZ6MjZicjFnN29XZmlGYkczbDhYcHNXUmwzWFMzeXd1ckNDLWxXUHV1YjdBTEZoUmd5N2QybkxLU3pXQWE4RUJNUzZBbFFtVE84RWRGa1ozU3ctSXVQMksxSTFhb21zNUYyaEw4V1U5UjlMY0w0Uk12TFNMNEJjX0gyREF6ZUE3c25B?oc=5"
-    },
-    {
-      "headline": "Zacks Investment Ideas feature highlights: Palantir Technologies, Zeta Global and Meta Platforms - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTHhGbU9VSy1nVndERkdNYkJ3VnRoZDRteVA3ODF6Rk5KYzEydDdOMWxkTk5sVlFfX0VINkhLS3E2NDNkdUFURE5IdGRUdGxYUkNHYWJiakFta3pmbGtJRXN6Ri1CY3hrT1R6el92bEZ4VUJTaktqTzBHcXB5bkktdVo1SWZ4TU5SY0pOQXUteHIxOXNmNU5aTW9DSVI3Y2Q5U05BWFNSTzRwdw?oc=5"
     }
   ],
   "insight": "Tracking Palantir Technologies (PLTR)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:10.345Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:11.081Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    39.33000183105469,
-    40.38999938964844,
     39.81999969482422,
     39.31999969482422,
     39.27000045776367,
@@ -24,11 +22,11 @@
     37.09000015258789,
     36.90999984741211,
     37.849998474121094,
-    37.54999923706055
+    37.54999923706055,
+    36.459999084472656,
+    34.2400016784668
   ],
   "6m": [
-    50.790000915527344,
-    51.650001525878906,
     50.810001373291016,
     50.61000061035156,
     50.66999816894531,
@@ -158,10 +156,11 @@
     37.09000015258789,
     36.90999984741211,
     37.849998474121094,
-    37.54999923706055
+    37.54999923706055,
+    36.459999084472656,
+    34.2400016784668
   ],
   "1y": [
-    67.31999969482422,
     66.48999786376953,
     66.95999908447266,
     66.94999694824219,
@@ -410,12 +409,20 @@
     37.09000015258789,
     36.90999984741211,
     37.849998474121094,
-    37.54999923706055
+    37.54999923706055,
+    36.459999084472656,
+    34.2400016784668
   ],
-  "lastClose": 37.54999923706055,
-  "oneYearReturn": -44.22162892560513,
+  "lastClose": 34.2400016784668,
+  "oneYearReturn": -48.50353018717089,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Las Vegas Sands stock hits 52-week low at $34.81 - Investing.com",
+      "source": "Investing.com",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOXFyWTNSeURnWnVSZDBFUEtLb0MxMzJkR0lVckFDcUMxdGV2dFJDMzlWRGxudFk5b0gzbl9BODBFd3FIalFVSnh5Vm5nRVgyT0R1Xzl6MFlQWW1BMXVFaTlQYm5tSVdBR0pTQXJYdkRpVldac01na0lnRklENkRnMlJmdXlWR0FPRVlycm0xMHZXRXpxbU45NnZNSVlpNGMwOVFWRg?oc=5"
+    },
     {
       "headline": "Is Las Vegas Sands Stock Underperforming the Dow? - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLU5xSW55Rk5MejExR0hZdWxtcV9XOWRPcXpnWEh5Wkg2MVJxbFZIVUxhb0Y3TUxtTEZ0WklCcXRKUUZWZ0lDNHM4bGFaUjY4VmV3cUZPaDBLNkZlNDZlNVJUbk45OGRvcjQ3a3hsZXBDTUZFUmJIUFViZEc0eTJ6dS1xVFNkU0pvUEJhQjNEejBYYlYyS3FWc3lCUGxHUkt3OThURA?oc=5"
     },
     {
-      "headline": "Why Did Las Vegas Sands Stock Fall? - Trefis",
-      "source": "Trefis",
-      "when": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTnRTWUpvMkF3cGFQalJzd05jbjVrcDNxalNrMktzal9YMnZVYkNNVUJYQ1E5eExxcHE2T3ZUY29mSFNXTnRMemtFeUstaXhmNzJScTFxREh3dlBIa29kcmlGZDJyVWZTZHZlX1NUYjF3c1MzWjhIMExGNHZqRERXeGI2MnhLTjVZaDloTWJ1eVBmQWpxXzRLdDJB?oc=5"
-    },
-    {
-      "headline": "Wells Fargo lowers Las Vegas Sands price target to $44, keeps equal-weight - scanx.trade",
-      "source": "scanx.trade",
+      "headline": "Why Las Vegas Sands (LVS) Stock Is Down Today - Quiver Quantitative",
+      "source": "Quiver Quantitative",
       "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORF8tTy1fZzVLM0hDcDJEeVNyLTJJdkhiT2hEZFowcUVvSkNTMjZ6ZTdadjRiVXduejFPTUJONm9uYkFDS2tOV1oxZ2ZwVTdiQUFWOV9JUElyd3RLdkNLcmxRRkZ4LVg3Y0RBbUc5WUpXM2lKMEhuU3AyQ3BqaS1HMTlQeVNqSmxmQzFuUV82Ry1VVmVoQmV6MExzTm4xU3hzQmw0cDZYNWd0SWNMcWZMRGo3aV9PdG9MbWFKVXk3Y19DaUVh?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVUhzOXl0a2hJY2NkaXkxRklhOUFTZWhCaUZqdlpEbFBFck9BVDU2ZFFjdmlhUmJYZm9vZ1dLQXdzMndqTHo1Q0NWSXJKUVNMOGZjYmF4SGh3aXF1bk9VaU43dEZJMVIzMGNKd3gycFJHTVpFSDhVZFBMbFF5a3lSdGJwRkhkczE5TVE?oc=5"
     }
   ],
   "insight": "Tracking Las Vegas Sands (LVS)."

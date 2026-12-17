@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:40.439Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:44.089Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    3252.18994140625,
-    3259.699951171875,
     3269.780029296875,
     3279.1201171875,
     3308.68994140625,
@@ -24,11 +22,11 @@
     3080.5,
     3162.050048828125,
     3165.590087890625,
-    3132.81005859375
+    3132.81005859375,
+    2954.179931640625,
+    2927.02001953125
   ],
   "6m": [
-    3074.0400390625,
-    3137.75,
     3110.050048828125,
     3081.6201171875,
     3116.300048828125,
@@ -158,10 +156,11 @@
     3080.5,
     3162.050048828125,
     3165.590087890625,
-    3132.81005859375
+    3132.81005859375,
+    2954.179931640625,
+    2927.02001953125
   ],
   "1y": [
-    3417.419921875,
     3393.35009765625,
     3426.610107421875,
     3392.340087890625,
@@ -410,29 +409,31 @@
     3080.5,
     3162.050048828125,
     3165.590087890625,
-    3132.81005859375
+    3132.81005859375,
+    2954.179931640625,
+    2927.02001953125
   ],
-  "lastClose": 3132.81005859375,
-  "oneYearReturn": -8.32820870093998,
+  "lastClose": 2927.02001953125,
+  "oneYearReturn": -13.742468790564496,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "AutoZone: Building A Strong Setup While Consumer Pressure Persists (NYSE:AZO) - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSFg2V1B2WU83OTlCOU1BZm4ydDlOS1FuT3RJOWlQU2RmRWJhU3ZmVFFkMHNiS0dBaUs3NHZjREY5V3liUzYySll2TkhUM2ppVmN2U3dGUHRsQjAtZmM2NFNfTnd4Rml4VlBrY014ekRfUDZDZ0VCNndqM1cxclVoQy1IUnJTdGowOHhuU1lmQy1KQzNtdEFaN3pkTDh4em5hakk1MWJJeHRHdHhKeXJn?oc=5"
+      "headline": "AutoZone, Inc. Announces Additional Stock Repurchase and Voting Results from Annual Meeting - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSHl5SGQxRnlTcnJtWG4temkwSi1QOFpCSnBmaTloTkpEVmR6a0FXc2Jtcmdfb1RFVVh4SDdkYUV1eUpzTHZSYmtockg5TEZJUlFxOVRwYzN4UzZ6RnJpTGZUUmRaS1BTd2s1bUxvUHM4X3JYanVjTE5mMVVLUkFkcUJlZkNNU0FoUlV0WFJDYi1XbmRYNGtzdl9SUTc2bjlsMlJxUC1UY3A3M1RZSWZHeTlNTDBnR00?oc=5"
     },
     {
       "headline": "AutoZone, Inc. (AZO.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "source": "Yahoo! Finance Canada",
-      "when": "2026-12-14",
+      "when": "1970-01-01",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TRXoxeHU3MDIwR1NCRGl2WWw1Z3hLYzgxZjQ1aXFMMkFXQ2RFeU5welFJZjM4d3dqaU9oTE56M1owZGwtRG05Z1lRZXBhd2NDYTZ2NQ?oc=5"
     },
     {
-      "headline": "AutoZone shares fall as investors continue to weigh earnings quality and cost pressure - Quiver Quantitative",
-      "source": "Quiver Quantitative",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZzlMb1BuTnRqbDdpUlJwclVxOWM3RFE0OVpBSnItMTZhN2dDVUpNNEsxNmg1aVdLNDlqeW1SeDBiOHI4a0pCaGlJZEtvampPNVI3M05ucVAwV29RaEpraUF5UkZSZ2VSQjlEM3RZdEh6S1hLMjNrQlkwc09tSEFoLUNMUzhuSktlYWtGNkd2ZWlBTUZlLUxCMDV6VEVOalp5Q3I0NmhseENFcVZ0RFZDZldjRmE1TjhNZTJz?oc=5"
+      "headline": "AutoZone (AZO) Authorizes Additional $1.5B in Stock Repurchases - TradingView",
+      "source": "TradingView",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFp4cmtPOU9GeTBvN2ptYWJWRGZIcWQxbGVuM1k2Qnhib3EtWExaTzVjdlV1azlMandIaDJGcndUaGw1S21qSUVPbTV3UXB6X2pGdWdJeUxqS0pZR0Q3X0RadUlkS29ESGdjZnN2dnhZaWZQaWxtZ01RUmpiQzVVajVvZk5ldGtMMDBvbTcwTG9MaHVaUHZRT1k1UnBsT1VJbk5zdE9fNW1rR2VRR25rTTJUVWpSYVA3dzlPYUotdw?oc=5"
     }
   ],
   "insight": "Tracking AutoZone (AZO)."

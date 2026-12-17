@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:50.133Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:52.869Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    67.51000213623047,
-    67.66000366210938,
     67.80000305175781,
     67.27999877929688,
     67.38999938964844,
@@ -24,11 +22,11 @@
     67.25,
     65.66999816894531,
     63.720001220703125,
-    63.650001525878906
+    63.650001525878906,
+    62.84000015258789,
+    63.40999984741211
   ],
   "6m": [
-    65.5199966430664,
-    66.25,
     66.7699966430664,
     66.69000244140625,
     67.91000366210938,
@@ -158,10 +156,11 @@
     67.25,
     65.66999816894531,
     63.720001220703125,
-    63.650001525878906
+    63.650001525878906,
+    62.84000015258789,
+    63.40999984741211
   ],
   "1y": [
-    59.34000015258789,
     60.11000061035156,
     60.099998474121094,
     59.43000030517578,
@@ -410,12 +409,20 @@
     67.25,
     65.66999816894531,
     63.720001220703125,
-    63.650001525878906
+    63.650001525878906,
+    62.84000015258789,
+    63.40999984741211
   ],
-  "lastClose": 63.650001525878906,
-  "oneYearReturn": 7.263231146289526,
+  "lastClose": 63.40999984741211,
+  "oneYearReturn": 5.489933793965481,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Dominion Energy, Inc. (D) Stock Forecasts - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQnFTNWpTam1KWnp0U0h2VkgyOHY0dDVuRjl5MTFzaVhabExyX1J0dERxbjk5Ri01VjVGY1RuaHd2ZXBsUkpvZVdtSkNQaFR3NThGcnI4ZmdJOWwzUmhHWFpTMFFVeEJzTjBCOUI3eHhPb2J3alU5aE8zeEpMNjREZUFRQjVqbkowQmZhQg?oc=5"
+    },
     {
       "headline": "Dominion Energy Inc. stock outperforms competitors despite losses on the day - MarketWatch",
       "source": "MarketWatch",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUmI0dWlKdEkyRzQ5U2VTUjZ1bktOUUxzM3dNZm41OExjU0dNbmlDRHhzaTFURmgtZ2Z6d2xMN09oZTFtenJEVUh1TmtTdzIxal8yM0hlYnN6M1hpN1FEOC1NM1hob092blRxZEV1VFRodWh1anlhRGR3SHRDR3h5eXZfa1dDM04wdGRKXzRUT1ZJNVdEbmV2Z1UxeTNYS1Z2NFZwUjdxcThYTTdocjE1bWlFR0VpbWx2dDUxWEtkS0NvazMxNFFYaW5ocktYZG5S?oc=5"
     },
     {
-      "headline": "How Is Dominion Energy’s Stock Performance Compared to Other Utilities Stocks - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNFlua0hUeVVmeGRPNlgySmt6dWxCR0pyNlBBQnFDNDBHUDJGV0hnRlhySE41ZWRFc05Vc3FqenMtZUowTHF0S0NVRFBWTU9naGdJT1RzdWtXdWduczMzS05BMWxHczVtX0FOWk1qRWJqM1NJWm1sZ2EyU0Fua3I5Q25HejhPa3loblIxMUlLY1V0a1pWVnJHR3dvVHF6U3JSazd0QzhMVUxBSmM?oc=5"
-    },
-    {
-      "headline": "How Much Upside Is Left In Dominion Energy Stock? - Trefis",
-      "source": "Trefis",
-      "when": "2026-11-19",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS1AzQlFYSDk0Z3lxUjZHYldhS1JHenJfWXZPbjVWYjJxalBVak5vQ05tYnhLYUJneHlacXBIdElndjYtYzMxZGYtY1ZVamZ4cV9PM295aTlmcVM2bzZmdTZKZllRdGhWWFktNGFZWG1ZcHd2N1FhTjcwNmZrd0ZJZVlxN3pQc2tNbTRhek1WQ3JtcEdKYldINW9wWXFzMGNBcm16c2JlVEZXZw?oc=5"
+      "headline": "NextEra Energy Sits More Than 10% Below Its April High, and $1,000 From Five Years Ago Is Worth Less Than $1,000 - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNHZKRHVhalo3bXZYTkVUVHRiRGFDY3NVcjhoejlneUxpNTVqQmxSaFY2LU1OUGViZndpcklrd05Dak13WHNxeWt1N1RKUUJMZi00YlF0SHMtWWhEZ1ZqQXpIbjN0MExKcVNfUlNrODJCQ2tRS1pIX3Ntc2wwREdzYTRYbTYxM1ZGQW5oSWpXU3FIaTY0amZLRlNQRGJubmROSUhobG5aejBsMnBock1RREl1ay1jTDk3MlFGcFZ5NUpKeFc4ampYbnU0YVE1OTFiVjZzN2o0bnNFS3EyME5aWEtaNWQ?oc=5"
     }
   ],
   "insight": "Tracking Dominion Energy (D)."

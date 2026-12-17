@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:21.619Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:20.673Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    263.75,
-    249.5500030517578,
     231.89999389648438,
     234.17999267578125,
     235.2100067138672,
@@ -24,11 +22,11 @@
     228.66000366210938,
     211.44000244140625,
     225.77000427246094,
-    220.02999877929688
+    220.02999877929688,
+    217.9199981689453,
+    237.69000244140625
   ],
   "6m": [
-    374.69000244140625,
-    369.2099914550781,
     347.5899963378906,
     381.3999938964844,
     403.20001220703125,
@@ -158,10 +156,11 @@
     228.66000366210938,
     211.44000244140625,
     225.77000427246094,
-    220.02999877929688
+    220.02999877929688,
+    217.9199981689453,
+    237.69000244140625
   ],
   "1y": [
-    192.2899932861328,
     185.2100067138672,
     190.4499969482422,
     195.17999267578125,
@@ -410,12 +409,20 @@
     228.66000366210938,
     211.44000244140625,
     225.77000427246094,
-    220.02999877929688
+    220.02999877929688,
+    217.9199981689453,
+    237.69000244140625
   ],
-  "lastClose": 220.02999877929688,
-  "oneYearReturn": 14.42613056410386,
+  "lastClose": 237.69000244140625,
+  "oneYearReturn": 28.33539972201175,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Teradyne Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaDZDQ010X3RtTFk3eGxUX1NjYnZ6RDV2RHl4RGhBZEdxYk1SbUZycEtYc2dGTHFzUjdIT3VZT2QzYklzUnh2NWNGdXVoY1VNM1FYMWdMckNRLXdQNkY2U2Y1ZTl0aE9pUV9jTDMtdS1pNUtwSjdYeTZrWG14YU5UTEZSOFhlVHFXVFhYSVJTX3djRkI2NkhSb0tHNkY5OExUTE5BRzlHY1MwQUVmZ2tUbS11N0J4bG5pMXgzUWlKWWJpdw?oc=5"
+    },
     {
       "headline": "Why Did Teradyne Stock Rise? - Trefis",
       "source": "Trefis",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPalphZFV0Tjg2TDdJSTc2V291cVVSRnFQWVFmNVZVUlVnV3FOY1FiYWZqT2ZOOVBXdnoxcVNTTmQ1SzUxVVFJT1llZ3h1cTM5WUs5bzUxcjUtam9DeFk3cjhpNUJuLTluanRweFMxTzF4RUtfT0ItcmVHTXJUMk51bmRRa3NIMFNlTEU5QTFoZEw?oc=5"
     },
     {
-      "headline": "What Teradyne Stock's Profitable Robotics Unit Means For Shareholders - Simply Wall St",
-      "source": "Simply Wall St",
+      "headline": "Is Teradyne (TER) a Buy as Wall Street Analysts Look Optimistic? - Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
       "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUk83RURxd2xUa2ktMVZQcjdoazFWb1E4YzJjUjN0dG9ybk8zVlFlSFJuN2JnaTQ1dm1pNmtmUk1JRFdSN0VjeGllaUN6aW8xZHN4Z25UQnNvdzY3TEx3eHhsTHAzc3FvLXUybksxWWtuTlAyLWx1bXh3Zm5sZnllNG11a0I4M0RFNzFQRE05em1aVDg0MzVwaU5QdXppaUNhVGlZRjExU1UxVHVjNGpLY2I2QlNFXzJ6WlB5dW1OOXpNU1ZLSFFPUlhkSW3SAdIBQVVfeXFMTW9OVDhQNnN0X2ZlRjFkc1lOYkRwb1ZGLXBhMXFSNlhvRFMxS3k0UTBqcUxqeTB0Y2g3YXVkNUtFVE1GMWlTUkprcFhSbUduT0N4YXBjeVc2NHZVVTlRd3pMd01mVmdHeUpLUXlDN2g5WDk2ZUpXNERyQW5DWHp3U2U4SlhKNVp6eXNnLWpmT3lFVWt3Y3l1NTZ4Ny1pWkN3SVFFdkFHQU9tckNJOWdZYTM4U1BXUW4tQS1mZy1TcFZtalNMdEkzVWJTUkxyTDAyUHR3?oc=5"
-    },
-    {
-      "headline": "Teradyne (TER) Stock Could Be 14% Undervalued As Omnyx Edge Expands AI Testing - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdkJIU0hFdTFMaExnM2RIQ0ZvMFBzc3ozc1lQSUpQRzhRZ0NOVnFuVldjTzRhNy1jbmlVNFZvZE9lQ0dIX09PaHBkRkt3Z21oT3JLSlhiM3dOdmowempDckYzUUE4UDVvTE1uUkZ1M2tIM0tPUFJUd2JMd0YyaE50YVdaTE9fUVJvR2NwZWxYa1dPbVhLSWpz?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRkZaWFFmZExleWQ3VjRNNmE0M1hSSjNiQ3V0WjFIRFp5WUl0bG9ZX0ozclJvZmxwMUc0Ylc3eEZkMGNjWldlemFfdVRsYnE5Nmh0a0psLVhKSTk5MUxuRkJKQnZQbVhvVU05LXNHZXJHVHdFRGRQVFF2RThseG0zTVZEbw?oc=5"
     }
   ],
   "insight": "Tracking Teradyne (TER)."

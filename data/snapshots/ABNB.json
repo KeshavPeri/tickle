@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:34.242Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:39.118Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    181.1300048828125,
-    186.77999877929688,
     186.19000244140625,
     180.94000244140625,
     180.2100067138672,
@@ -24,11 +22,11 @@
     189.5800018310547,
     184.07000732421875,
     189.61000061035156,
-    185.77999877929688
+    185.77999877929688,
+    180.1199951171875,
+    182.2100067138672
   ],
   "6m": [
-    134.42999267578125,
-    131.35000610351562,
     129.10000610351562,
     130.8699951171875,
     132.27999877929688,
@@ -158,10 +156,11 @@
     189.5800018310547,
     184.07000732421875,
     189.61000061035156,
-    185.77999877929688
+    185.77999877929688,
+    180.1199951171875,
+    182.2100067138672
   ],
   "1y": [
-    132.00999450683594,
     133.77999877929688,
     133.99000549316406,
     135.27999877929688,
@@ -410,29 +409,31 @@
     189.5800018310547,
     184.07000732421875,
     189.61000061035156,
-    185.77999877929688
+    185.77999877929688,
+    180.1199951171875,
+    182.2100067138672
   ],
-  "lastClose": 185.77999877929688,
-  "oneYearReturn": 40.73176767663341,
+  "lastClose": 182.2100067138672,
+  "oneYearReturn": 36.201232154641865,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Airbnb vs. Etsy: Which Stock Is a Better Buy for 2027? - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fTzlNWU1aT1BXWmFSb0hhblRUMVM5MkdIcngzXzF0QUpiWmNUcWxlbW9NMlZTanBUWDFtX2QzWnNxa0lHbGxsWTExT2Q2djFOQS1Pd2NFamhxMHZJWlJhVmg4bjVLOFJsNi1mek1hdVBPbDl3NlREQWdQR0Jibzg?oc=5"
+    },
+    {
+      "headline": "Airbnb Inc. Cl A stock rises Wednesday, still underperforms market - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaWJNbnpDRThuQ2FveTdZR3NEV1J2Q1pTWVZyZHlvQTZzWVlfNTNnM0I5TzhQMU5odlBQa3ZlelRXcGhGbzJqNEw3WTF2UjBsYk5XelM4d252TmNKR1lUN0Q3SzI2T3BrdFZTbEszX2l4M2I0Z3RmN053SDQ4WUdmZFo2dW8yNnc2Sm02S3BuQ0hvaWtTdGpMd1dYb0djai02ZVpsQmtaS0NtWGZNYVFSRFpVMHZqWExTdW1BZmRDcy1Xa1lYYU5OaVZQa1RXS2U5bUNrWFlHWTJtQQ?oc=5"
+    },
     {
       "headline": "How Far Could Airbnb Stock Swing In A Year? - Trefis",
       "source": "Trefis",
       "when": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU1FzN3lfemFIZ1A4TVRkMmRmUXYwMVkzdFdQT3BCTG1fdXFmRW5rbFJEN1JYSHh1dmVUTmdia2YwaG15cFN4Z0l2NVczcUMzSzJYY2ZGV29VVHk1TFR4WU5iR3daR0RzX0N1b2tfdE0yTG0zZ3Y4dGFzNWgwZDJiYWF1RG9ndWw0SlpHbzFiNEY0anMwMnNLSFExMDFvSzZSNDlFZnFn?oc=5"
-    },
-    {
-      "headline": "Airbnb vs. Dick's Sporting Goods: Which Stock Is a Better Buy for 2027? - The Motley Fool",
-      "source": "The Motley Fool",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS1Y1dEhSQTh0NHlLaTNOckUyWGk1V3dxR1BwY2JNekdwdWJXSjhQYXZFU2tvQ1lOb3NWUHMtUi16VXdyT2V2eGQyNnFMUW9KMlNKem5QWHZ6YVBJRzBqSzk4V0t2MWZLV2ZjcXFDdVlwb01pNjg2ZGZvVkdWcDNfR3ZNWG4tNWU5WXVEYnpnM0ZIS3c0U1Fpb0Vxb0xWM0JveWp3NTRCcGlNNmVTblo5R0tCVklBM1lGWWNzQjJn?oc=5"
-    },
-    {
-      "headline": "Airbnb Inc. Cl A stock falls Tuesday, underperforms market - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlZNTGNpSHhTMGNYbnhERWgzUHM1X0JtVFY1N2xmV1NSYldRMmZzalRvY2taVkpLMkNIOTVMSWNtVkNUNVNvNW1OR1JOQzJESmllN2JZdzVVOThac2Q5U2gzVEJKZk05elVUTXNKemN2bmxpMHBaWmJmOS1lUzNGQU0ydVE0R0VaOGpSUDBiUlpPODNwSHh3QkdDVFNKQTRXLXhiYzVvWXFTd1VFM2tvSTk4RE9wMEE?oc=5"
     }
   ],
   "insight": "Tracking Airbnb (ABNB)."

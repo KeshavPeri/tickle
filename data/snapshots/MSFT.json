@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:13.013Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:13.335Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    523,
-    523.8800048828125,
     517.989990234375,
     506.239990234375,
     508.2900085449219,
@@ -24,11 +22,11 @@
     457.8900146484375,
     441.6000061035156,
     439.9100036621094,
-    428.19000244140625
+    428.19000244140625,
+    422.2799987792969,
+    422.2900085449219
   ],
   "6m": [
-    411.739990234375,
-    403.4100036621094,
     397.3599853515625,
     390.3399963378906,
     390.739990234375,
@@ -158,10 +156,11 @@
     457.8900146484375,
     441.6000061035156,
     439.9100036621094,
-    428.19000244140625
+    428.19000244140625,
+    422.2799987792969,
+    422.2900085449219
   ],
   "1y": [
-    476.3900146484375,
     476.1199951171875,
     483.9800109863281,
     485.9200134277344,
@@ -410,29 +409,31 @@
     457.8900146484375,
     441.6000061035156,
     439.9100036621094,
-    428.19000244140625
+    428.19000244140625,
+    422.2799987792969,
+    422.2900085449219
   ],
-  "lastClose": 428.19000244140625,
-  "oneYearReturn": -10.117762909577673,
+  "lastClose": 422.2900085449219,
+  "oneYearReturn": -11.305970579751946,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Microsoft Stock Called Oversold After Service Outages - Investor's Business Daily",
-      "source": "Investor's Business Daily",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPODdRWi1nd3VHMV9WM1JsckFuWVRjNkFnMjQ1N2ZVVE5nUXFpb2RqM05hWDU4TjdzT3VZaF9Hb3RLeFp3ekJITlR5MTBnQ1VSWDFHZ3lfUk5aQ25vVHdnYkJfM1gxNjl2RGFPMTQzS01iZmUtak43cENFTnQ1amlvcWo2THJObGd5NlBDdl90NkJPcmI3ZWdtcXVpSWQ?oc=5"
-    },
-    {
-      "headline": "Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVN0YjRuQVJ6Yk9PeG5FVzBacWVaTkM5MVN5ZF9MejFCZVQyU19EVHBsR2NXR1piVkFuMW01emVBZXhNNjdjc1ZjNHAtWW1qYTY5TVFra0FpbUlvV0k5LW15eUdneGUteGxaUW5ka2w4YXlER2d3cFZOcl80T1pnNE8wc25hTDl0NlM5ZGVrOG5hUl83cmpxMkNn?oc=5"
-    },
-    {
-      "headline": "Is Microsoft Stock Really More Expensive Than Google? - Trefis",
-      "source": "Trefis",
+      "headline": "$10,000 in Microsoft Stock vs. $10,000 in Tesla: Which Could Be Worth More by 2030? - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
       "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLU96S1REa0hwdXFlQkNrZFNlRG1lQVFfT3g1ek51bC1rSlVNT3ROdTZ0a1ZKS2UtUlhMVEpLRlQ0OWUyV296bUd4VHdBekVCdFRLV044MUhLWXc5d19yVENVUURmdm1oQWthckxlNXpKelU0Y3dqbExtb3Zyc09saVY5MEpKbm1fUGNQSGhPbm5hN1UxbVQySFpwLUkyZWpiM1pmalZKYWJqMDBLcVhGcTdINA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZFp6N2luRFo0QW1YMGtnUmwzMzZxclEtWEVLRGtrMmk3U1Z4RzZEbE5PbXdZdVpyUDk5RjJMcGJqX2pTTlVGNmdNaFNYUDJsQW15d2RCRWpyVExRRFd3TEtPLXRFeHdTM2JfQklGUTRDRUZSek1Ea191dXM3Zlo0cEloeTdqQXEwSjJjTTFBYzdfQkNwSGhZMjBFYTJKaTE4d3R6d3JuRFh5eGVwUV81VmFyYmJrMG9hQklHQQ?oc=5"
+    },
+    {
+      "headline": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next. - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOXBGeDZYRV9obmQ1dy1vZ094ajczMkEyLU41MmtYRzBZRFAtMXdwR3czNUtTU0JZZm44YlZRdk1QbFFiZkxiM2ZZb2Y3azFCYTF6TTVPYnNqMzY2NHZNNDJ6NEY0TExPb3I4bzhvZ21QTVBVeFF4ZTZSeTYtbm9NWDV4V2VVRGgwN1JYbV9xU1R0NERTaDBSNTh6OGUwZnJHTTl3WGpVY1JwYlBKU0lXT1lpaG8tTkZLZVJoX3gtc1JxZlFBbjN4REVKQVpLa0lRdDg1SW9Pa0hjeEN3QVlXUlRpTQ?oc=5"
+    },
+    {
+      "headline": "Microsoft’s Satya Nadella Just Poked a Hole in Wall Street’s Trillion-Dollar AI Spending Spree - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWjFUc2h0X0NYTlVmV3k2aG1OUW1VWW1TZVJjemVZcXdSaTZ6cXJrUkRndENVYjNrQ3hEVDB4V3dwc3RicTd2UzNjdDFBcWx6bDY5U0xWQ0o3ZUFsdzQ2TUxOSGc2VlRncGFoeU5iQTdFLW00WDZ0UmxNZHc2a1BiaTl3bEREZmxSSWU2aGJRaVdJMzU2OVBobUR1bU5LS3c?oc=5"
     }
   ],
   "insight": "Tracking Microsoft (MSFT)."

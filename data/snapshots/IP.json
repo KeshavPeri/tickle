@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:06.626Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:06.963Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    33.939998626708984,
-    34.43000030517578,
     33.220001220703125,
     32.16999816894531,
     32.52000045776367,
@@ -24,11 +22,11 @@
     31.209999084472656,
     29.520000457763672,
     30.309999465942383,
-    30.559999465942383
+    30.559999465942383,
+    29.719999313354492,
+    29.15999984741211
   ],
   "6m": [
-    32.86000061035156,
-    34.119998931884766,
     31.850000381469727,
     34.95000076293945,
     36.150001525878906,
@@ -158,10 +156,11 @@
     31.209999084472656,
     29.520000457763672,
     30.309999465942383,
-    30.559999465942383
+    30.559999465942383,
+    29.719999313354492,
+    29.15999984741211
   ],
   "1y": [
-    38.61000061035156,
     38.689998626708984,
     38.599998474121094,
     38.2400016784668,
@@ -410,29 +409,31 @@
     31.209999084472656,
     29.520000457763672,
     30.309999465942383,
-    30.559999465942383
+    30.559999465942383,
+    29.719999313354492,
+    29.15999984741211
   ],
-  "lastClose": 30.559999465942383,
-  "oneYearReturn": -20.849523483951792,
+  "lastClose": 29.15999984741211,
+  "oneYearReturn": -24.631685493826826,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "International Paper Co. stock underperforms Tuesday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVDk0N09aRjl1MHVRcWZJWTd2anlnMDlGMHBFZnBKV1JkdXNtVFkyUlUtSkJCWnJLRURJZGZTa3pTTmc4NXR3c01fdE1LTURCUEViVnJmSXI2NmZpOWdRZjlMaU5PXzI0TmRfRVVlTC1jQzJqY05hcFlzeG5pczAwQVRQT0dMSy1PclRhcE5rcHBzTUJkTzVJVEZUd25PTHRnZ2g2TVFyQ282aG5OT1NmZHhDeE0tREtRR1c1bm1qOVNaRWxaYXdkRFhvMjVpYkRPNnhmTVBn?oc=5"
+      "headline": "International Paper (IP) Adds Renewable Power Funding, Is The 24% Undervaluation Compelling? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZDVrWFhxZHJ4ZzZsMEdYTlNPQVdRbEc3WGd5cjJ4c08zdXVfRm5GdHZhbm5zSHZiSmFhRlV3ODdlQUE0UVUzRkZOUjlDbGVWWUpzZXpSbE85dUZSVmoxNWk4Y2c4YzBjbDJhSFFod0xldlJXZUUzcHRMM2xLa1d5SXpMTWkzTDZUbDJXMWtjR0ExbElIRjROVUNkRVgtWTVyS1RxZQ?oc=5"
     },
     {
-      "headline": "International Paper Company (IPC.L) stock price, news, quote and history - Yahoo Finance UK",
-      "source": "Yahoo Finance UK",
-      "when": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10WTVHMWR1N2xhc3QtZWU0WG0xd25EMzJfOXRhTEYzUkgwa1N1dTV6a0w5aDdzVng2TGIwZHBEQS13UDlBUWdVQWRXeWpSZWRqLTBF?oc=5"
+      "headline": "International Paper Unwinds DS Smith Merger and Refocuses on North American Profitability - Morningstar",
+      "source": "Morningstar",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONWZjZDV6RVM5UWlzcFAxUllkUkh3UGRoN0xCV3g0cEhud3U3YXFRX2x3T2ZndGJCcS1UdDc0Z0x4cG94ZXB3aW9iX21tUUxlemx3Vk4wakp2ZFJ6LWp0MWRhektCeko0Y2NiNXAxeGVqVGRncXRjVGpHMGNNNGYxTUZaRFlDWG5HV0VYczNDN3ZCTU93anR2TnJLMHpYQ1BlbTFKcFQ0M2tmZWY0bFFtc19qY1hpMV95MDVobWRsMXVpSzRUcktqTVRuSjgyOUdCOTFBeFZNS1g?oc=5"
     },
     {
-      "headline": "International Paper: DS Smith Is Gone, But The Downside Remains (NYSE:IP) - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVkFqVmh2ZTNnZmVaUDBFYUw2NmZ1b2doTjNfTFdiS2l2eFhfcVpWd2xucnBubkhKYllHdUZNdmFWeEZXQTktRGdSTFJlSFVQR3hkLUVVQmx4THdrbnZOZ0hQa1R0a2VZWHVUOFhWWkpuX1V6anJCUWJ0MndwUE90U242LUc4b2YwQjFJckdlY05nT1ZMQjlzN3VUbWo2dF9oSi15TA?oc=5"
+      "headline": "International Paper finalizes separation from DS Smith - Packaging Dive",
+      "source": "Packaging Dive",
+      "when": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbkZ0SXNjam8zWGpRc2lPcHNIR19TZldGWHFDMXVLVy15TVZRaFM4VUVUbS1xdmU5cTFiR1JWRXh5aHNIOGFtUXJHR0dweVNqYk1yN3FfSXZJUngyWDNTOXZtaG51LWtrUFJPOG5pYjh3djhhV3NrekJnV3NFMmloNzJsUWxVcERNYmZvb21DZFJXRVkxM1gxR3B1T1pJdw?oc=5"
     }
   ],
   "insight": "Tracking International Paper (IP)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:42.474Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:45.974Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    62.31999969482422,
-    63.43000030517578,
     62.93000030517578,
     61.349998474121094,
     59.560001373291016,
@@ -24,11 +22,11 @@
     62.349998474121094,
     61,
     59.900001525878906,
-    54.869998931884766
+    54.869998931884766,
+    53.5,
+    53.459999084472656
   ],
   "6m": [
-    55.56999969482422,
-    56.47999954223633,
     55.599998474121094,
     56.900001525878906,
     57.130001068115234,
@@ -158,10 +156,11 @@
     62.349998474121094,
     61,
     59.900001525878906,
-    54.869998931884766
+    54.869998931884766,
+    53.5,
+    53.459999084472656
   ],
   "1y": [
-    54.22999954223633,
     53.54999923706055,
     53.33000183105469,
     54.189998626708984,
@@ -410,10 +409,12 @@
     62.349998474121094,
     61,
     59.900001525878906,
-    54.869998931884766
+    54.869998931884766,
+    53.5,
+    53.459999084472656
   ],
-  "lastClose": 54.869998931884766,
-  "oneYearReturn": 1.1801574682846574,
+  "lastClose": 53.459999084472656,
+  "oneYearReturn": -0.16806751422996077,
   "marketCap": null,
   "topNews": [
     {
@@ -423,16 +424,16 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVUFFcHNKRVhTTEVvUnk1TVFvNElzaXBHbkxvbnIwYktXbEZzTkwzTjc5QS1ZeUlfU2JOZlFITm1PNEdDSEpBMDRnZUxJSmlWNFl5X0t3Uk81M2luRUlnUEU2R3NUcE9YZ283N1VfUU9NV2YyYk1PWk8ySE5sbEY5eWVJX3NBUndISFplU1JUYWNfbktyQzcxMjdxVXg0QWJrSzlhLVV4dk5pYzg?oc=5"
     },
     {
-      "headline": "How Much Dividend Income Could $10,000 in Bristol Myers Squibb (BMY) Stock Generate by 2031? - The Motley Fool",
-      "source": "The Motley Fool",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLXVLS24zOFNLOG4zMTE1SEtBVU5pODl0aGoySHN6TG1RYVlVd0pKUVUwRkFodTZoMkNLYktocmUtTk53WUFMdXhnTFI1SzdwQ2Q2aFpUWnllaFUtWTVXYURaY3dpN1c2WktRYkNqRE8yeXFZRHpVRWtXV0pnWm1UdjBnNjFKb1M2R1lzeGl3aUZla0RqQUZDc2s5YUtqT0ZZc1lzRnlVNzBCbzZXNzRVcVZHZGFKTGNtSXFsZ2xZYzlRQ2M1TWFLcUdR?oc=5"
+      "headline": "Bristol Myers Squibb Stock (BMY) Plunges After Stroke Drug Trial Falls Short - TipRanks",
+      "source": "TipRanks",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOFEtNmVuTVJ0OV9DNXZMSFBUVlVqaHdGNF8ybUJWWTNEOEFhZnQ1VlN5VVE2QkVoSWRFdHBvSmt6bXRWRkhreUNuM2ZVTElZMXgyOTFZOUpyU0pnd21fb0YxSDV0MWlXWmtrdDZUcm8tQnFZRXRBMHMtb0IwcVdZNXd2dHpvZ2Z0MnpmeVFNenAtWEVKam9BbWRpc1pwb3lmYW5wSWFXZw?oc=5"
     },
     {
-      "headline": "Why Did Bristol-Myers Squibb Stock Fall? - Trefis",
-      "source": "Trefis",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWTJHdWE3NzlRckZjSW55UjhkZUZxUGw1Z01YbGRSc1RRN3p5M3lvSnJkR1lGMzlEdlNKd09OODN6T1VZOWppTkhtWDNFaUhlWlpFR1Q2R1N0YkdOVXJxRm40SFRfQnJyNVNlTFE2S0pmOVA1NjdZa0RmRlMwa2pVOUJ5cnVCRnk0bHRHRFJ3V2lxWEFWdkVpM0FCdGtxdUds?oc=5"
+      "headline": "Bristol Myers Just Raised Its Dividend for the 18th Straight Year. Is This 4%-Yielding Stock a Buy? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjEzYTVKRkhLck9nb1Y1OWN0TjA4cUU1Qndfa1pwaEcwcEYyMDVnV25iRTdBVDN6bEdwaXZHckZleENlQWhwU1pIdXV5ODc3blVOX2J1aEtMVmZYek9UTHV1Wno2N0dvM0xKYkhhSXBGaUM0Z21TOUh3NnNOOEZ1YWNnUkMwZnlFNDZJMF9pUk9zeGU3TXQ1ckpmOA?oc=5"
     }
   ],
   "insight": "Tracking Bristol Myers Squibb (BMY)."

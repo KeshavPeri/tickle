@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:00.066Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:01.237Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    363.07000732421875,
-    363.4599914550781,
     359.69000244140625,
     355.6300048828125,
     349.0400085449219,
@@ -24,11 +22,11 @@
     379.4200134277344,
     377.0799865722656,
     372.239990234375,
-    372.8800048828125
+    372.8800048828125,
+    363.6499938964844,
+    358.9800109863281
   ],
   "6m": [
-    340.8599853515625,
-    345.67999267578125,
     341.07000732421875,
     358.8599853515625,
     360.2200012207031,
@@ -158,10 +156,11 @@
     379.4200134277344,
     377.0799865722656,
     372.239990234375,
-    372.8800048828125
+    372.8800048828125,
+    363.6499938964844,
+    358.9800109863281
   ],
   "1y": [
-    337.489990234375,
     336.4100036621094,
     337.3399963378906,
     339.3599853515625,
@@ -410,29 +409,31 @@
     379.4200134277344,
     377.0799865722656,
     372.239990234375,
-    372.8800048828125
+    372.8800048828125,
+    363.6499938964844,
+    358.9800109863281
   ],
-  "lastClose": 372.8800048828125,
-  "oneYearReturn": 10.486241273070165,
+  "lastClose": 358.9800109863281,
+  "oneYearReturn": 6.709077339711958,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "General Dynamics (GD) Falls More Steeply Than Broader Market: What Investors Need to Know - Yahoo Finance",
+      "headline": "General Dynamics Stock Falls After Rare Double Downgrade to Sell at Morgan Stanley - Barron's",
+      "source": "Barron's",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSndTV3pMS2JqLVBxVkl1RkVxLXR1YzZmMEhHN0lOLXBpSkIybjhBaWVxeE1iRi1ITC1qOVFacGdhN0hzN0o5NGJKaFI2NlFBeWc4NzNpOEhRUkRJU0xOZ0R2RDZxOWxJcTlnRGczRmhES2t5WEhUa2tVZTVtM2ZmSmdRenNacVZOOERVVkRLNml6MWY5UkVN?oc=5"
+    },
+    {
+      "headline": "General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views - Investor's Business Daily",
+      "source": "Investor's Business Daily",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbWk3eFpSWXB1ckFqcGNPSXFiSDFVM3BOTnNsM183MXN5MkFCU1pzUHlSZ0R1VGNablJvMk9naHlpXzRRVkFRYklBNVB5WUFQNm5JV1dJVEoweUNCc3JsMGFJdGQ0dnpqR3NSellmTkhmNVBjRlZsODE0Mm43R2JoZ2RJZHFwQ1dJb2NUVElLMjhLVHBtSzBjRm5aZm1HNTdJV0NWNGFidkdyQy1ZdGdiOVp4WTNUSVB0NG9qSkxURy1NV20zcVZORTNva0o?oc=5"
+    },
+    {
+      "headline": "General Dynamics Stock And Other Defense Shares In Focus As Pentagon Spending Stays Front And Center - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdHFhb09Vd1dEZVVnM2lZRlBGWS1USk83WVlBUEFLUW95RUM3d3g2SXFxWERpRzNKZGxLWU9wR1FFLUVSOE92WUt0cmI0WW9OcG42RG11VXRxSDZYSkprTUc3SmNuX25xdXAwY1FsR1hnT18wT29ZWXRVMlF4NW9mZkRfRldqelZPUHpoYlREbU1mVWZyQnlXMHRYQQ?oc=5"
-    },
-    {
-      "headline": "General Dynamics (NYSE:GD): A Quality Dividend Candidate for Income Investors - ChartMill",
-      "source": "ChartMill",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa1BrN1ROcVpRLUd3TjVocEZSeFJuOFFtejd6bDhTR2daZmFsOW9MNHpnR1hzWjJlMlZSdjl1TzF2T2NiMjBqTkFVNGE0UC1LUmlHUGpObXBnVmE3MXFLQ0NaRFlkQnNzYUtZNEh5enNvZmFoUl9IYWExamVORGhhR0hMQURIdE8zU2FrNFhtN2Ziai1rYnhyTnYycXowQUVDeXdYZnZwNlBuNjZnQWIzLUZiTUxYMkRDRm1fT21RNHk?oc=5"
-    },
-    {
-      "headline": "General Dynamics stock rating cut to Underweight by Morgan Stanley on growth outlook - Investing.com Australia",
-      "source": "Investing.com Australia",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOHhVSGYyb1hrYTh1NDc4OWRtdHBFeXB1MEtwZ0w4SWtIb2dCQ1RfWFhRcTlTd2trLWthN3JYOFltZTJlM1RFY2ZMZEo1ZDVZN3dFa3ZFbENRaEYzakdXY01fX2poUldSLWpzNnBJNG90ZGhDVVA2bnRnOFdONjhodTZmSFpKNlhvMU5lN1lIbnlnbkJPZFNKX2JfSXJUc21OSmczZ05tWFBOLVdfX0tNZHBDUF81WURuUzJEM3hOXzFlakdKTlJZbzJYTHdPSDBLYVRLLU1iMjdGNWVBTEE?oc=5"
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0tMSE16UVNxZUFPaHV2TTJ2cjlEX1NMNTFNRm92YnA4Z3NWdkdvVWh2VkVvdjhrZ3MtdUhTck9EZjRfeklfY1RpeWk3RmVtN0VILXlNTTk3NUUzYjdsQWhBTEdfcmozTjgyMlR2TzNaWlNpWENuM1hzbVRwdXktM29VUUdWZ0NneEpuYklPOFFvWFlGYVBLUXhmS0UyRzd5akJR?oc=5"
     }
   ],
   "insight": "Tracking General Dynamics (GD)."

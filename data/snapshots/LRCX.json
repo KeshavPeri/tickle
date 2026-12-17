@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:09.898Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:10.401Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    233.77999877929688,
-    225.9199981689453,
     210.8300018310547,
     210.69000244140625,
     211.6699981689453,
@@ -24,11 +22,11 @@
     191.72000122070312,
     177.8699951171875,
     182.14999389648438,
-    174.49000549316406
+    174.49000549316406,
+    171.27000427246094,
+    184.8699951171875
   ],
   "6m": [
-    324.45001220703125,
-    327.1600036621094,
     321.79998779296875,
     362.5199890136719,
     366.80999755859375,
@@ -158,10 +156,11 @@
     191.72000122070312,
     177.8699951171875,
     182.14999389648438,
-    174.49000549316406
+    174.49000549316406,
+    171.27000427246094,
+    184.8699951171875
   ],
   "1y": [
-    163.25999450683594,
     154.97999572753906,
     164.6999969482422,
     172.27000427246094,
@@ -410,29 +409,31 @@
     191.72000122070312,
     177.8699951171875,
     182.14999389648438,
-    174.49000549316406
+    174.49000549316406,
+    171.27000427246094,
+    184.8699951171875
   ],
-  "lastClose": 174.49000549316406,
-  "oneYearReturn": 6.878605515240237,
+  "lastClose": 184.8699951171875,
+  "oneYearReturn": 19.28635966811887,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "What Are Lam Research Stock Investors Betting On? - Yahoo Finance",
+      "headline": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTE9hZnVpdFZFQjJ4dGpnTEhLbHBPLXc0M0lFall4ZlUxOV9NdUhIbTc0R3oteWsxaWR6d0dRRkNrYTZYWVJIZ3NhMlFudEYwVGxKZ1NUVXBYSk01U1R0aFNiRlBubTNqaHduSFpNUVJUSXJuLUJpRldhNmROOGs2a1pyYUdxcWw5Y3dkd2c0Q05xTmhvY1VUemlHWkRBeW5sY25n?oc=5"
-    },
-    {
-      "headline": "Lam Research Corp (LRCX) Stock Price and Data - Business Insider",
-      "source": "Business Insider",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04czg2c2t4RUhJYjRMNnhMX1BRRVpOOWZTbVRDc3FuTGdKWUVuQXQ3UWcyNy14S0w3WkFTYnZLLXJfcmpmSHZQM0R4ODUyZVBsRjNGdExJSWNOSEIyMUlYamhLMzU3bXJV?oc=5"
-    },
-    {
-      "headline": "Lam Research Corp. stock underperforms Tuesday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
       "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOY2prbHRkdHlPYTU4bi1fZzFGN2h0VENWXzVFemVRT2w1UkdDT3JLbmF5RGZhVGRfaWVWZmRvWjZNdHhkX05sdG0wZEw4M2NLLTRtR1JzS3A1Um5NQkZUMksxWXk2d0R2UXA2VDhpWTdWaTFsTU1tTXVUUm93d1kyVURPYzduRFh6a1V4SjM2UF84QWhlbExIZ1FXTTZNdk5HdVpxS0x4R1p1SGNfQ2p2aTY3cEV6U3ZmSFVObWF4RlRkakNCMUxTR3gyNVFVU1FhTEJ1Z3ZkWXVHSldVZmpJSThmMWV2Y3c?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS2o4SFdLS0F2ODFVdXJLanY2QXZaVFNhWHpYMXBtNE9XNDBCSHl2NWt1V2t5elpibmtjdVlJZmEzLVBtSUlabUlOaHhnQURybjF0VHZSLXFHelcxWXR6OFdyWWRDSmEtT0JqcGpSa0FaaGNQN1lhRkNQaTBBcHlzV0RScE9hZWVmUmc5OFlUUWc3dTg?oc=5"
+    },
+    {
+      "headline": "Lam Research Corp. stock underperforms Wednesday when compared to competitors despite daily gains - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbnk3SU1mSGVhUnN4WnBMVnJhdHk4OGpxSmd6MjFRb3FWMzVUWHJuSGxIZjlXaDFFamd2U2ktNkZVS25tanZpaS1fRF9SaUJtUHd5S1c0WW1BOHdSNWhxQkFHdVk1aGtRTjBIbXhTRDBmRmhLdHkwSnIycWcxZ05qVHdCOHFoUE92TkFMX2ExNE5YbWljM1ZTaDhpQUVTSFBfMlRmTGNLNEtuNy1BQ21QcEdHQXN3Z2VuczlXclVLVmV4QkM2a2p3aFlpTS14OVVTeEVZUlpBYUNSS2dqT1lJZVpsbENWUVlGaXVMcQ?oc=5"
+    },
+    {
+      "headline": "Lam Research climbs 8% alongside semiconductor equipment peers (LRCX) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbXE3VGxtWlJWNlR1dnVSMjFLckR6R0Z5bFFlc2NFN1l1SE9QS1dIVXNGMW9uM3RTVDBtSmF0MXc1al9PN3lIV1NNSndyZm5qRzFpR2YzWUpBUlkzcmxLTkJwWGNGUS00bE1wdXhxWG50UU1yb0M1TDdKcTdFbjZvUzktR0MtelpveE0yZ29yU0kxaGdaSmZ6OXQzU2EyQ29lRDRWUUZkck1oR3M?oc=5"
     }
   ],
   "insight": "Tracking Lam Research (LRCX)."

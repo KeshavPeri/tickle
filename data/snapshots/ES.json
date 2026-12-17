@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:55.551Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:57.779Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    71.1500015258789,
-    71.7300033569336,
     72.79000091552734,
     71.55999755859375,
     71.52999877929688,
@@ -24,11 +22,11 @@
     71.18000030517578,
     70.36000061035156,
     69.04000091552734,
-    68.61000061035156
+    68.61000061035156,
+    68.36000061035156,
+    68.5
   ],
   "6m": [
-    68.08999633789062,
-    69.41000366210938,
     69.18000030517578,
     68.43000030517578,
     68.69000244140625,
@@ -158,10 +156,11 @@
     71.18000030517578,
     70.36000061035156,
     69.04000091552734,
-    68.61000061035156
+    68.61000061035156,
+    68.36000061035156,
+    68.5
   ],
   "1y": [
-    67.88999938964844,
     67.27999877929688,
     67.9800033569336,
     67.16000366210938,
@@ -410,12 +409,20 @@
     71.18000030517578,
     70.36000061035156,
     69.04000091552734,
-    68.61000061035156
+    68.61000061035156,
+    68.36000061035156,
+    68.5
   ],
-  "lastClose": 68.61000061035156,
-  "oneYearReturn": 1.0605409149744485,
+  "lastClose": 68.5,
+  "oneYearReturn": 1.8133193264541776,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Eversource Energy Stock Price Forecast. Should You Buy ES? - StockInvest.us",
+      "source": "StockInvest.us",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBRZGh6em9ROFl2blpTZWstNHl4SDFsellFeDcwMzF3cXN4eGVfbHROZHVVcXl5clFSckpXSjY0VnMyM0k4TFE?oc=5"
+    },
     {
       "headline": "Eversource Energy stock outperforms competitors despite losses on the day - MarketWatch",
       "source": "MarketWatch",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRmZvbUxJa3ducTYwWE55RzVpWERtaWYyNWVQbzNzdmp1NlVQQ09jMUlhcG13T2VRZ1IzbFBtSlp0UTlKNGNFcURUdmNMR01fS3pHQTdvSHhVLV9FUkdVa2NpbV9aVGNTUTZfWFl5aWcwQWZHN3RpTGM2TnpwQzR5NTRUdVdKSzRHUEhfQ0F2aXREUU1XYVgxUmE3aWRrS291aUw0U0xnY1p2VzlzOEhrckE3ZXlEZWVuZnZrNkZwdnlwMGU4YzZKMkFrZU45QQ?oc=5"
     },
     {
-      "headline": "Are Wall Street Analysts Bullish on Eversource Energy Stock? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-11-15",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWkNUZElDeFpxTnNxQ2tvbko4VmRmazJLQWtXWEtEYV9wZVp0YUt6TlBlMkxnbmJXb2N2bENyM0NaQUs0SENicHpfN002QjFhYVk5Y2NhWHN0T2FUVXphaVpmRmFwWGV1SHBXU2tEblpCbld4VklubW1XX0s4c0R3T1A3aG50US1LVnJKcXJnVEFUbjgxZGdta1ppbHl4X3NULVFHWVFMOA?oc=5"
-    },
-    {
-      "headline": "Eversource Energy stock outperforms competitors despite losses on the day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQ1ZOb0theGdnYnRLYy1JN1ZhUGs3RGstSFNFamg3TkhNVUJVRVZCTHFvZFd5T09NLWdoMFl6X0pwNkMzakwxV3NfN3JJbjZZdko5cm5qUGFJMUV0b2pVbXZjaE9JT2Y3QzBxN1pEMWRTTE1KRzFhNm0wLWp3SF80cldEdzVLRzg5Vng3bkZEWTFPV1ZNc1hDUmExaXp1dk9sWjU0VWJYaE8zeS1YYXhhSmpXMXRtSEVVNVN1aGJrdUtOYmRIb2RuLWFndTZnVFpKS3JVTFdta0JfVHl4UElqNFQtUzFhdw?oc=5"
+      "headline": "Eversource Energy (NYSE:ES) - Stock Analysis - Simply Wall St",
+      "source": "Simply Wall St",
+      "when": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFdXhJeU5hWWROZlVUQTBFcS0ySGw0R0wxNWZoVUlaanlKSXlSanhidjh5VTlOQ3ZlT3hJWURkWmxyRm81WmN1Z1RVMXlPTG9pOUNhRVVYU0FVNXl4RVF2OXRhQXV3QThKM19VX0ZQV0I4R20xeXc?oc=5"
     }
   ],
   "insight": "Tracking Eversource Energy (ES)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:38.813Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:42.504Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    79.62000274658203,
-    78.2300033569336,
     75.43000030517578,
     76.36000061035156,
     76.33000183105469,
@@ -24,11 +22,11 @@
     77.31999969482422,
     73.26000213623047,
     74.54000091552734,
-    72.75
+    72.75,
+    70.38999938964844,
+    73.61000061035156
   ],
   "6m": [
-    71.80000305175781,
-    77.03500366210938,
     74.61000061035156,
     76.2300033569336,
     76.9000015258789,
@@ -158,10 +156,11 @@
     77.31999969482422,
     73.26000213623047,
     74.54000091552734,
-    72.75
+    72.75,
+    70.38999938964844,
+    73.61000061035156
   ],
   "1y": [
-    64.56500244140625,
     63.255001068115234,
     64.80500030517578,
     67.6449966430664,
@@ -410,29 +409,31 @@
     77.31999969482422,
     73.26000213623047,
     74.54000091552734,
-    72.75
+    72.75,
+    70.38999938964844,
+    73.61000061035156
   ],
-  "lastClose": 72.75,
-  "oneYearReturn": 12.67714280042313,
+  "lastClose": 73.61000061035156,
+  "oneYearReturn": 16.370246411166285,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Why Amphenol Stock Tripped on Tuesday - Yahoo Finance",
+      "headline": "Is Amphenol Stock About To Rebound Again? - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM3dSOUpRYy1pRm8tdkRXUHJiclBMRC1BWGs2MUVaMDlpZ3M1ZVMyc2ZYU3BrZFFocldvZTdyQVVFYWZCYzhvcldrejRpVTBmOVNZWUp2M0plSjRwcm14VWd6bDZzX01WS0NqRUk4UUJFTE1BdnhPeHdjTFYtbGw1MHRzNFB3UmwxazM2Y2FkM1RWSVdhdXlHSXVBMXU4MVJM?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR2RyNEVpWERMN2RUMFVqWl84UzNqbUJMRXlReVVYUHFKR0U5dkdQdGJTSkdac0o2UnNoQXhBMld1Mkl4eXVmanY5NFFKY2FGd3hTQ3NZLXhfY2J0ODJtOVdCbFJjLUlkdlRNUE1WZFlKb3F3djIwdG5RMkpTQU4xVk5xcVVkX2M3N1ptSFk4eTM2RVhHeHBvbg?oc=5"
+    },
+    {
+      "headline": "Amphenol Corp. Cl A stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOGtIa1J4cmhWMzZnellzUVZHSVQ1bXFwMzNvMHdvWmJQcFpOQllWZUNxYjI1VXh1Y29UNnBJV0hYNmFOenpoWXc0WGV1TjhoZV9NNUk0TzdhSTZVRHhLLUlWV2RmSkhBay1MVjVKZXMwdVY2UGJkMWdFV2ozRlJaUEVROFhRNklqZHJBZUJPeGZMLWQ4OHA1UnQ4d2lSekhwZ0VJOGkzTTQwRDlkdzRuaVQ2YUdVWTRjNjZOMWpwRzRiSWljdnpKNzQzQVpLREJUYzZvY1hVUWdmZnBzOWRaeVRn?oc=5"
     },
     {
       "headline": "Why Amphenol Stock Tripped on Tuesday - The Motley Fool",
       "source": "The Motley Fool",
       "when": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0tpZTYxVTZkWGtmSjM4dFhnelVXcUZCQkFpMklUMEwtOXhGRFVQMWFvekxkQlcwLXR5UnUzT00waG44bDJTZ2RURDVmWjZzYWd0WUxKM1phMk9iWHFYX2IwWWQtZUVYSjVHMnJ4Y2RhWVE4TklNcG91RGVkcFgtZmM3NGxUNXc?oc=5"
-    },
-    {
-      "headline": "Why Amphenol Stock Tripped on Tuesday - The Globe and Mail",
-      "source": "The Globe and Mail",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUjNfcW5MWl9sU2JOZjRpMGFMa2NuZGJsTFhVSS1rTjFLcVB3eFgxbDR5aFJtSEZQOFg5Nm9SVFNBd2xJWnEwMzFBQzl0aEIxTlQtdUlJY3dqWWxZWWpnZDJUcHFxTm1HUl92QS1DMF9ZbDRSX0V3NEpHYmZBR0t4eWR3R2dpR1d5UUhZWnNYUGdER1hQSmhpRjdlNC1qdno2X01VN0o3enBldkJSN041N0dHT0d0TkpyYjhzWUJqaHk?oc=5"
     }
   ],
   "insight": "Tracking Amphenol (APH)."

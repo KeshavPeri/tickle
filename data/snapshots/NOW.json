@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:14.046Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:14.236Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    100.66000366210938,
-    102.25,
     99.37000274658203,
     92.9000015258789,
     90.58999633789062,
@@ -24,11 +22,11 @@
     83.9800033569336,
     79.94999694824219,
     75.55000305175781,
-    77.98999786376953
+    77.98999786376953,
+    77.2699966430664,
+    75.91000366210938
   ],
   "6m": [
-    114.19000244140625,
-    106.97000122070312,
     106.05999755859375,
     103.08000183105469,
     102.1500015258789,
@@ -158,10 +156,11 @@
     83.9800033569336,
     79.94999694824219,
     75.55000305175781,
-    77.98999786376953
+    77.98999786376953,
+    77.2699966430664,
+    75.91000366210938
   ],
   "1y": [
-    156.2239990234375,
     156.47799682617188,
     153.3800048828125,
     155.30999755859375,
@@ -410,10 +409,12 @@
     83.9800033569336,
     79.94999694824219,
     75.55000305175781,
-    77.98999786376953
+    77.98999786376953,
+    77.2699966430664,
+    75.91000366210938
   ],
-  "lastClose": 77.98999786376953,
-  "oneYearReturn": -50.07809405002551,
+  "lastClose": 75.91000366210938,
+  "oneYearReturn": -51.48838481972887,
   "marketCap": null,
   "topNews": [
     {
@@ -423,16 +424,16 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUVFqQ1JfbUlFNGJPNGhrY0JLaTlyRlJEazlIc0M2OGMwWGdsdHB3bUNqaGxuaXZ3d1YxZnJMUE83U2plRkdDYkdNeVl5RXpUbVhtbzdvNHY1cWpjVDNTeEY4OWZqa2k3c1I1NnNSRmszbDJ3OE5MYU16ZWh4cWM1ZGsxblZmQnVPZS1HOWJ3MGgwOHdVUGtvb3BsQ3NRa2FuMVpmQmpUdFA5RjZWVWc?oc=5"
     },
     {
-      "headline": "Baird Cut Its ServiceNow Target to $120. It Still Sees 56% Upside - Yahoo Finance",
+      "headline": "How Much More Could You Lose In ServiceNow Stock? - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWJBWXRDVld5dHRKOFNPazVTYXA5ZGU1Q2lFS1ZjMmo1aGpUV1pFM2FQVm1KMk9fT3NxVU5zRExLeW9zdkZmVG9NVmw0YjI2X2RlQWo5ZDRUTWVGdGN0Y2JTQm4tMnpLbkpJVmYxVW41T2NNdUdhUmlmWnZnSGI4TGQxRmhRNWRZQ3IzWHdnUk9JZ19RbEJhYXNHZHk?oc=5"
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMk00ZjM1M1VlNVdPVHNTcmVJRXZNMXVhSG5ISzRSNGNCUWNKSEswRWdIT3MzdVdNSnRRdS1XZldOaHVlNXlyUS1SUDB3X0hidlpzS0ZuNVgwWkhlbXRPMndzQ0NnX3lSR3FqWUllZTc1N01hd1RmWEEyUWExUkhyd3ZMbWkzOFlaQml5LWt4c0phbmtoVW16bzQ1X3k?oc=5"
     },
     {
-      "headline": "ATI, Cisco, ServiceNow and an Energy Stock on CNBC’s ‘Final Trades’ - Benzinga",
+      "headline": "ServiceNow Stock Hits Multi-Year Low: What's Driving the Sell-Off? - Benzinga",
       "source": "Benzinga",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMGRVcDVFTGdYMEZRYi1MUWdyTG1HS1dwdzBwc2xkOTVqRE11bm9zTXRBeFVfa2FLNHc5bGpCM1JVM3I3NWdJQzNLaFhlcGlZLXhKWnVHejdzcDBxQ1lMY3VJLUVQdmdRZk5ELV9kNzRKaGN5Y2VNSU5ZdTR3bXI2NWQwemtFWU1yY0ZMOEdDTEE5WFdvTnlSRXJjSnJlWHd5SG93Z2ltdVlnZVpHcktRN0pBMVp2LXpjcmlQcUtsRDUzamNYX3c?oc=5"
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMGY4VGo4emIzSVc3U1JpSUdMRTlmOUZLZlpUOFduVnhSV1VNVGdzTnZrMVd1X1BkaHFYRThHMzg0UGRrZDBPSmtUQlhEWjM5OFhYdlZwT004OXI0cUhfaVJOdUdRQlJEUkVjZnVpTDVhUHN5RXQ5T1dMS19id3ZOMndOVjZRMDJoSGs3ZkhQNDRiTUdOSUMzQ2dRaDJfSUR6MER5VGYyRkZjVm5nZ3M0RDNhVExqYXZHSEQyMDZza2Yzdw?oc=5"
     }
   ],
   "insight": "Tracking ServiceNow (NOW)."

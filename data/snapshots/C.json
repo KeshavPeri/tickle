@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:43.102Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:46.727Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    124.05999755859375,
-    124.01000213623047,
     121.31999969482422,
     119.94000244140625,
     117.33999633789062,
@@ -24,11 +22,11 @@
     112.55000305175781,
     108.98999786376953,
     107.68000030517578,
-    106.31999969482422
+    106.31999969482422,
+    104.29000091552734,
+    105.45999908447266
   ],
   "6m": [
-    133.27999877929688,
-    134.72999572753906,
     133.3800048828125,
     138.07000732421875,
     139.8300018310547,
@@ -158,10 +156,11 @@
     112.55000305175781,
     108.98999786376953,
     107.68000030517578,
-    106.31999969482422
+    106.31999969482422,
+    104.29000091552734,
+    105.45999908447266
   ],
   "1y": [
-    111.27999877929688,
     111.45999908447266,
     112.83000183105469,
     114.86000061035156,
@@ -410,18 +409,14 @@
     112.55000305175781,
     108.98999786376953,
     107.68000030517578,
-    106.31999969482422
+    106.31999969482422,
+    104.29000091552734,
+    105.45999908447266
   ],
-  "lastClose": 106.31999969482422,
-  "oneYearReturn": -4.457224244142822,
+  "lastClose": 105.45999908447266,
+  "oneYearReturn": -5.383097119400436,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Citigroup Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRmYyS3RadktScWU4WTVLa0ZYdC1STk1pUFVJUG5oWUd6dmpqdDZyZTBRSFNQOGdBaUJFN1BDbXI1SlBvX2JxYjhXTkR1bFFWT0UyNk02dDI2TlJIWEhiWnVtVXhObnJiWGlhYmVMRTVuLVZvMmR2VFEyX1V5VFdBZWRXV1ZwSl9teS1PYnNWaEJ2aWdPRXF3bHlVRS0zb2c0NU9QVW00Q2hLWFhQX21MZmZjeDVEb1hYRkF6RUdFdU0wN0s2SC1BUV94WktXem1HYnE5OXR1eEJSYkgzalZzRUhn?oc=5"
-    },
     {
       "headline": "Citigroup Stock: 8 Straight Red Days, Down 11% - Trefis",
       "source": "Trefis",
@@ -429,10 +424,16 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdExaMElVc05VMFJGSDNYRXVleUplMDU2Y2RqNHM4Q1BUNmVVTVlGQVl4R2FTdHZ0eEFDdmFidmVZMzJ0eUgzSnlmV21zRV9Pd2pTVldFeDZDSDhXYWptSFpjbTkwTEVqMkhSa0YxamxoU1Foank1dVVQZXp4SXlhTm9OdDlYMG1YRGxkUzhhVlZxa0xpS1k3RlBUaWdPbnhRT2dr?oc=5"
     },
     {
-      "headline": "Citigroup (C) Stock Drops Despite Market Gains: Important Facts to Note - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-03",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcjRfNmFwalR1dUV3Y3VFdVRScldESG1MRTctTzVjUlhzdGhPdkpUQlhpRm5oeDFEckNyX0RJODVHSWVBTXBXMllNSGtWSzMydkRRT0lnaTFscmFCUnI4Sko4ZktCMHBKQTVfaWcxSDgwc3ZCM01sRDYzSVExbGFxemtJOVVDOUczdVUzZkJwRWtYOFNqWUFucTdXQjg?oc=5"
+      "headline": "Citigroup Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRmYyS3RadktScWU4WTVLa0ZYdC1STk1pUFVJUG5oWUd6dmpqdDZyZTBRSFNQOGdBaUJFN1BDbXI1SlBvX2JxYjhXTkR1bFFWT0UyNk02dDI2TlJIWEhiWnVtVXhObnJiWGlhYmVMRTVuLVZvMmR2VFEyX1V5VFdBZWRXV1ZwSl9teS1PYnNWaEJ2aWdPRXF3bHlVRS0zb2c0NU9QVW00Q2hLWFhQX21MZmZjeDVEb1hYRkF6RUdFdU0wN0s2SC1BUV94WktXem1HYnE5OXR1eEJSYkgzalZzRUhn?oc=5"
+    },
+    {
+      "headline": "Citigroup Raised Its Dividend 12% This Year, but Its Stock Has Fallen 13% in a Month - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "when": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWdxbFoyZEFiRUJBN0R3bW02SVdpZ2lpcUhxVGxuUkctMTdja0hRaldUZ1hoNUZrRHZKbkgxTFI5YzF0b2VQdjhDUkJFcUtXWG5CRXFFcllmWGg2UHRmVTR2NHllUS1wVkctTzdrQzRES0FZOWhuX0VHMlE4NmpBNXQ3angtdm1hdUFMRmpiM3B3b2t3eWh4Q2J4eHZ0blNzNlJ5ckJHQkd5N1VmUC1TTHU1YmVDb21MUUNUUGQ1RzRtNFk?oc=5"
     }
   ],
   "insight": "Tracking Citigroup (C)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:21.853Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:20.778Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    49.88999938964844,
-    49.970001220703125,
     49.58000183105469,
     48.45000076293945,
     47.7400016784668,
@@ -24,11 +22,11 @@
     44.45000076293945,
     42.93000030517578,
     42.150001525878906,
-    41.15999984741211
+    41.15999984741211,
+    40.27000045776367,
+    40.810001373291016
   ],
   "6m": [
-    48.83000183105469,
-    49.43000030517578,
     49.7599983215332,
     50.68000030517578,
     51.65999984741211,
@@ -158,10 +156,11 @@
     44.45000076293945,
     42.93000030517578,
     42.150001525878906,
-    41.15999984741211
+    41.15999984741211,
+    40.27000045776367,
+    40.810001373291016
   ],
   "1y": [
-    49.709999084472656,
     50.150001525878906,
     49.939998626708984,
     50.08000183105469,
@@ -410,12 +409,20 @@
     44.45000076293945,
     42.93000030517578,
     42.150001525878906,
-    41.15999984741211
+    41.15999984741211,
+    40.27000045776367,
+    40.810001373291016
   ],
-  "lastClose": 41.15999984741211,
-  "oneYearReturn": -17.19975738187292,
+  "lastClose": 40.810001373291016,
+  "oneYearReturn": -18.624127354748275,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Truist Financial Corp. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLTNDNXRpWGRKZF9aZjIxdEZYYTU5c1Vfc2xvMnY1RktRVDktUmZPYUdiWkxILW05TmwxSlRpUEdnZzlGdGN6VHVWaUhiNEZpZmVmbVVfdlRPUHpMRG1mT3JoMC1hLUFXVHRxbTY4LXdWTmdXWmRPREJwZDlGMEZoZFVRUVhHWDVSRFE1RWQ2N3JYaDUxRk52bUFnZGxBM0VCcnQ5ZTY3WV9vQW1aQmhNNzdhaXl2TUhMZEpHM2pfeFI1ckFyWm5ZaTF5THl4bFJWR2ZhRDZZSVZFbUxldkpFejA2NzhrZw?oc=5"
+    },
     {
       "headline": "Truist Financial Stock: 8 Straight Red Days, Down 13% - Trefis",
       "source": "Trefis",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOURVWmVDSkFvUWdLSGVINkxQTXdtNWFFbDlYdHZpX2gwWHhaWDdONWlFUk9fOGxpQ1pLYWJTMEZfYWo3dE1nTDYxcUtJTTBjMmlUOXI4X3VrWUZrd1MwTUxRWi13SmxsUTdua1FnX3dpM3J0UXBiUk05TjA0WHpVSGtHTlNPa2pudnhsTF9qckczekJpdjJ5UktaQkZ4V1FIcGhiUnpqRjhGc3lXaUpr?oc=5"
     },
     {
-      "headline": "Truist Financial Corp. stock outperforms competitors despite losses on the day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWDFXU3lWLUFicGNIWlllcGR3NHdPMGNoTk5zbXZ3WDZYVUplNE00YkVVZV9SWFI4S1Y5QzRTb3ZQRWJzaGhGZG1FNGJ4cDNIcTFGUno5QkZaRS1JaktrczdGSlRqcTJwUjhkYTZQcnhQb0N3UU1UTmtRejZUUzlXcHFkdjgyMjlRZGwwZDl0V1U4N3dqUkY1enNUajdkODd2bjlZSFZzalVZVVdpYnhYS3lWYmhpWjNmcTQxYUJwTFJPQVFNN1NNM1BYZlFyVGVDS2dJ?oc=5"
-    },
-    {
-      "headline": "How Is Truist Financial’s Stock Performance Compared to Other Regional Banking Stocks - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUUhJRm9SVGI5dWVHUHI2dVVNN0x4YWpEMU9rM0MwZlMwNldhcW9uQzgzZWR2cW9OZ2lBR2FZWlVxcEY4UjVud2ZYOGtyc2Z4OVJwT29LVk42TlRHODlYNV9ZbGhJNXVXSE50ODdHdm5iMm01dzhCSFo4c1M2VGRneFRxclM3TWZRa1NsejBwcGlrTXV1a2NiUEpiOERVbktLSFMyTG9kdHZSc1RT?oc=5"
+      "headline": "Truist Financial Corporation Appoints Ralph A. LaRossa to Board of Directors - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRDQ3a2lPUTE4dWpwUTBHZ0VyNko4YTBqS0JOdG1aOTFiZTNaajNCY2plWnZLeDlaVktnXy14dUZLQ0Fqb3JFbDk4XzBwb0FDNU9hdzczNE04QUxfLVg2VHo4Ny1uc18tWElWVWJWM0V1cExSRWU1YzRzZy1DMThObklabWtwZFdjY05xalVYNmVna3ZEYTN1S1hvNGpVWkgt?oc=5"
     }
   ],
   "insight": "Tracking Truist Financial (TFC)."

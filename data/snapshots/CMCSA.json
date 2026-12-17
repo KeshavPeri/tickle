@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:46.030Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:49.328Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    24.799999237060547,
-    25.15999984741211,
     25.600000381469727,
     25.309999465942383,
     25.239999771118164,
@@ -24,11 +22,11 @@
     27.170000076293945,
     26.280000686645508,
     26.3799991607666,
-    26.110000610351562
+    26.110000610351562,
+    25.790000915527344,
+    25.59000015258789
   ],
   "6m": [
-    23.760000228881836,
-    23.850000381469727,
     23.969999313354492,
     23.969999313354492,
     24.5,
@@ -158,10 +156,11 @@
     27.170000076293945,
     26.280000686645508,
     26.3799991607666,
-    26.110000610351562
+    26.110000610351562,
+    25.790000915527344,
+    25.59000015258789
   ],
   "1y": [
-    27.863168716430664,
     28.416120529174805,
     28.369260787963867,
     27.713214874267578,
@@ -410,10 +409,12 @@
     27.170000076293945,
     26.280000686645508,
     26.3799991607666,
-    26.110000610351562
+    26.110000610351562,
+    25.790000915527344,
+    25.59000015258789
   ],
-  "lastClose": 26.110000610351562,
-  "oneYearReturn": -6.292062916179645,
+  "lastClose": 25.59000015258789,
+  "oneYearReturn": -9.94548278919826,
   "marketCap": null,
   "topNews": [
     {
@@ -423,16 +424,16 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkFOOHhiRFVWdmFmMy1uazlwU210bnk3azFuMUVQTlEyazJxQl9DamJqVXRKd2JNZElYV185QXBHdnZEeDFDcFdnRXRtMzF2RnQ5emM0MkNzZUhWSmkxOU40MF9zLXdGcnUxOHJMRWJfM2J5Vl9jTjJMRG0zbHp1X0xHTlA2Q0QxdkFpbDFHbE1kbmh0cGtoMzZ0WlY?oc=5"
     },
     {
-      "headline": "Comcast stock rating upgraded by JPMorgan on planned NBCU separation - Investing.com",
+      "headline": "Comcast co-CEO Michael Cavanagh sells $5.4M in stock - Investing.com",
       "source": "Investing.com",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmROU0JJSWJBTzBYV3A0aDY2LVNEUDlFMk1ZM3ZrZ2lXNFNjZ1NUUTZXVUdkYmxRNmloTGZPRnRRcjFVSkQ5QWY5aVc3dUVNTmJuX3N5MVVnZzBxd2JjLTJfY0lSOVcyXzB2T2RZNnk3c0EtdjhwRnowOVpRRnVUbmxCV0xVM2hWNGo2ZXpJZ2tyMWJoUUpiYm16MVZiMEh6ZHVVMnJ6b3ZnT3hBS3BnQm9XYlFQYmtpbWdhV3hwbzBqSkMwdEQw?oc=5"
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM2JMQTdtMjUwUUhLaENXTUF0a09sV2xTTDVNNlVsZEo5ZVJXSHZYX1o4OFZGM0RyNHQybW5NV1RvRkVabEQteTV6aTlFTDUwTV9mRHJDY0E5NUM0NloyUUVtMFY0cnJHQVFWYmprOXozUy1mMHI3Zi1SNjEwX2xUSVpMa041UVpvdXMtNXg0MGpnay1nSHBtMVZmQW1aTWFqeWNPZlJWU1R1MmV6UmZmQkkzWDE?oc=5"
     },
     {
-      "headline": "Wrapped Comcast Tokenized Stock (xStock): Funding, Investors, Team and Key Events - CryptoRank",
-      "source": "CryptoRank",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZZVB2cVBIbDBKTzc1cXItVEhja3JpRVZRWHg0YU5mVmVwWnQ2c2F6OVpJWjhXalBEdXhHc3F4Wk9YSmxzVkdIZlBwN0lreEFBR1lBZFdldGxSVmtXUGlLbFp3RFBxcWpRVDVoR25SdFEzbDBL?oc=5"
+      "headline": "Comcast (NASDAQ:CMCSA) Shows Improving Technical Strength and a Defined Breakout Setup - ChartMill",
+      "source": "ChartMill",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdG1UOEYxbTA1RWRkeGJlcGFiV0IwQ1hNNDRiVnBqSEVKTVRsUkJKbVY5ejR0WWhONm14RnB1cGVvdWRFZlVXVzctZkpMMmR3MzhzU3FMWGU0ZHEwM1dyaVRwNzQ3S01KdWp6T2xQbW5jbVVKbU5lLUR3SU53N3RSXzJRQktCRGRPazRYWHE3TnlsaFMyYXh3WGZscGZaZ1psYWV2UHdPaUl1UlU2NUp3YXNOYkRUSEtxNC13TU5iVkF1SGlQNnNvOTB0NlA4dXhPZlE?oc=5"
     }
   ],
   "insight": "Tracking Comcast (CMCSA)."

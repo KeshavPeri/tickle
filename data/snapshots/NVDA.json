@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:14.761Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:14.696Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    166.19000244140625,
-    162.85000610351562,
     156.13999938964844,
     155.4600067138672,
     150.9600067138672,
@@ -24,11 +22,11 @@
     132.82000732421875,
     125.56999969482422,
     127.52999877929688,
-    123.62000274658203
+    123.62000274658203,
+    119.22000122070312,
+    123.27999877929688
   ],
   "6m": [
-    208.63999938964844,
-    208.19000244140625,
     200.4199981689453,
     204.8699951171875,
     205.19000244140625,
@@ -158,10 +156,11 @@
     132.82000732421875,
     125.56999969482422,
     127.52999877929688,
-    123.62000274658203
+    123.62000274658203,
+    119.22000122070312,
+    123.27999877929688
   ],
   "1y": [
-    177.72000122070312,
     170.94000244140625,
     174.13999938964844,
     180.99000549316406,
@@ -410,29 +409,31 @@
     132.82000732421875,
     125.56999969482422,
     127.52999877929688,
-    123.62000274658203
+    123.62000274658203,
+    119.22000122070312,
+    123.27999877929688
   ],
-  "lastClose": 123.62000274658203,
-  "oneYearReturn": -30.441142303919154,
+  "lastClose": 123.27999877929688,
+  "oneYearReturn": -27.881129625259,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak - Yahoo Finance",
+      "headline": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUY2LVFqb0dhcF9reDM1WTk1TFlma1FkU2tuWHhKb25BS3BYZEpxSmdyTzI4TmlCeHltZFhDRUhXS0RCQTJZMkVBcVplOHk0NzllSGpJalFBUUlRb3pxVTc4X1doOXFTYmtfUVRuY2FySVhzcXpsc3ZOcklsTzYtSzFUb1BvajRERkh5SlZKZlRKLXhHTWpsMzIxNGFodnZKaWFTX1RZWTVoUXJDQ1N4dA?oc=5"
+    },
+    {
+      "headline": "Nvidia stock is down 42%: Can it stage a comeback? - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5"
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDFwLVRscVVHN0ZrSnBMbXZRYkJJcEM0NlM1XzJ5LS1lb1h6OGdaRG1IWDlWSEtia1ZybU9uNGQzVHhKZG1kYXk1eU0wMVUwbEc1VDN4dXlSbHVMRTdKTkhGbGhZN3pNT2JFeUVUZjVfMEYyd1hMWmxlc2YtbDNwVG1wSlZPMXpLbHhpUXN3NFB0Uno1cldnWDFR?oc=5"
     },
     {
-      "headline": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZWk1LTRMYUEwWUJLNWRIR1IzTEQwSTE4OUgxTEgwLUpGSkt3MmJOelVpdlRlSU40THRJcXJsQkI0QVk5YTM0a1pRcEI5SkJ0TW1Yb0E5NjR5RWNpblRFNDNjS3RmOVVyRVptcUZvaHdKcnItclhBR1BDS2lBcTZ5b1lvR0xKcE5EQVpSM045Wkdtd2ZPTXlBVGVMUGI4bGRvd1dIUlNnYUIyeVpqWFFER1dwdEd5UQ?oc=5"
-    },
-    {
-      "headline": "Nvidia Stock Erased Its Huang Rally. He Has a Plan to Revive It. - Barron's",
-      "source": "Barron's",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pY3NiZFNBSTJ4X1FaRmNIX0RWakxwck1vdER5akZOMnJaVGdwNTlOQVFfVnJVM0V4QjFwUVU0ZnZsUmtUMm1NY1l3TFRpM3hzWHdqTmhVT0VnYjVBR0ZVOVRhejJsNENNeGlPeURPVDBtbHlzV1dJOXNpak8?oc=5"
+      "headline": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027. - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGdTZWFaWE8wWEY3SGRaZ21qbk9HRWc2bGFSbWZka2dxNlRZMm1tLUh6M0o2akxUajNWUXF1MTN0MW5pbzItcVZvSUd2MWdoR0RKbVVTVkptUGRubHpwQXpsQTltRkJSdmNtdTJWRjF2U2otVDAzTl83ZDRLYUFLbmhCQWlSMW9EZlBWWjFnY2sxODcwSVpjYTlzVU1XT1VkYXlGblVJa1RtSWxuSkt2ZlBoNkp5ZnF4bHc?oc=5"
     }
   ],
   "insight": "Tracking Nvidia (NVDA)."

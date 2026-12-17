@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:49.100Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:52.005Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    30.100000381469727,
-    30.959999084472656,
     31.239999771118164,
     30.59000015258789,
     29.899999618530273,
@@ -24,11 +22,11 @@
     33.68000030517578,
     32.16999816894531,
     32.58000183105469,
-    31.139999389648438
+    31.139999389648438,
+    30.09000015258789,
+    29.84000015258789
   ],
   "6m": [
-    33.38999938964844,
-    33.93000030517578,
     34.22999954223633,
     32.650001525878906,
     32.84000015258789,
@@ -158,10 +156,11 @@
     33.68000030517578,
     32.16999816894531,
     32.58000183105469,
-    31.139999389648438
+    31.139999389648438,
+    30.09000015258789,
+    29.84000015258789
   ],
   "1y": [
-    63.619998931884766,
     64.83000183105469,
     64.87999725341797,
     65.2300033569336,
@@ -410,17 +409,19 @@
     33.68000030517578,
     32.16999816894531,
     32.58000183105469,
-    31.139999389648438
+    31.139999389648438,
+    30.09000015258789,
+    29.84000015258789
   ],
-  "lastClose": 31.139999389648438,
-  "oneYearReturn": -51.05312808478869,
+  "lastClose": 29.84000015258789,
+  "oneYearReturn": -53.971927641849895,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "CoStar Group Inc. stock falls Tuesday, underperforms market - MarketWatch",
-      "source": "MarketWatch",
+      "headline": "CoStar Group (CSGP) Stock Looks Overvalued Even With Growth Hopes - Yahoo Finance",
+      "source": "Yahoo Finance",
       "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcDJuYnVJdW51M0dkUkNLYVVXWDVKYjRqemxrYTlRZzZGSy0zM0ZtNlJGdVBnSV9GeTU5dlZMUTBycl9uaWt4UDdUeUZTUS1VWDV4ODNLOXdBNzZkS2NaVjhmaFJZbHVidE53dnZDQS01b1N6dFViNmVaTHFXZ3djdmgyZWlsYy1WU3d1R081NDlCbUNUbnBsZGs2SUh4a3JIc1QxRmlqVzhQQWlIR0NBelMwbGtCcXNCdXNXVDVqbjZzZE9pSS1fN29HcGtmQ2pD?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDB1WWRtdk5VbVdxNURVYS1FMWdiZzRsQkdYczdicEhBXzRfRlhVdWREMlpLQVFRUVNSYXlnOXZtN1ZwQWhnMGNlMEktYlZzMlBubWp4SWVfMG9qNmVkRzFOdUh3SWxvM2dfRTJrb2d6X1kxM3hDVUgxRWRLd3F2cHRaYkZrUWNrNXgySktBTktQZ0w0VVhVQ0FB?oc=5"
     },
     {
       "headline": "Here's Why CoStar Group (CSGP) is a Strong Growth Stock - Nasdaq",
@@ -429,10 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTWtxMHhTX0F1T0M2d1NQQXNybl96NWtObnVteEk4STNaZUFtSEZkOUlJakJqTDd1cWxFeGRrRVdidFRtZkk0b3M3MklZWXhteW9kRlFMajFfU2hKR1JMcnVQb0M1M3pCd3ZUVnU3ODhQaXZMT0Y1MTNTTHdDMTl2TXZWU3pGMnZj?oc=5"
     },
     {
-      "headline": "Are Wall Street Analysts Predicting CoStar Group Stock Will Climb or Sink? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-11-20",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV0hLNE5nLWdLekNQaGxhNldkTXhJOWlsUnExVHh2QTJ6X2dHM2NtaFp2TWNlRWR3VEk5SV84NTVOQTI0V2pkVW5CQ0hqZkh2Rl9pVVJjYkk3WkJXbERNN3pUQTVLSnpfNVo5ZlZvaXIyRWtMNVV4V1B0bFRubE5Ud21uVDJ2REozVFVnY1dyRWQzaXFJZUJteVNFMDFSMkdxUjF4OEhB?oc=5"
+      "headline": "CoStar Group Inc. stock falls Tuesday, underperforms market - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcDJuYnVJdW51M0dkUkNLYVVXWDVKYjRqemxrYTlRZzZGSy0zM0ZtNlJGdVBnSV9GeTU5dlZMUTBycl9uaWt4UDdUeUZTUS1VWDV4ODNLOXdBNzZkS2NaVjhmaFJZbHVidE53dnZDQS01b1N6dFViNmVaTHFXZ3djdmgyZWlsYy1WU3d1R081NDlCbUNUbnBsZGs2SUh4a3JIc1QxRmlqVzhQQWlIR0NBelMwbGtCcXNCdXNXVDVqbjZzZE9pSS1fN29HcGtmQ2pD?oc=5"
     }
   ],
   "insight": "Tracking CoStar Group (CSGP)."

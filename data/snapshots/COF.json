@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:47.204Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:50.272Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    193.60000610351562,
-    195.0800018310547,
     193.22000122070312,
     186.77999877929688,
     184.3000030517578,
@@ -24,11 +22,11 @@
     173.66000366210938,
     170,
     169.6699981689453,
-    168.13999938964844
+    168.13999938964844,
+    163.9600067138672,
+    163.50999450683594
   ],
   "6m": [
-    180.38999938964844,
-    183.35000610351562,
     177.6300048828125,
     182.0399932861328,
     184.72999572753906,
@@ -158,10 +156,11 @@
     173.66000366210938,
     170,
     169.6699981689453,
-    168.13999938964844
+    168.13999938964844,
+    163.9600067138672,
+    163.50999450683594
   ],
   "1y": [
-    241.61000061035156,
     239.5,
     242.8000030517578,
     243.72999572753906,
@@ -410,18 +409,14 @@
     173.66000366210938,
     170,
     169.6699981689453,
-    168.13999938964844
+    168.13999938964844,
+    163.9600067138672,
+    163.50999450683594
   ],
-  "lastClose": 168.13999938964844,
-  "oneYearReturn": -30.408510009976535,
+  "lastClose": 163.50999450683594,
+  "oneYearReturn": -31.72860354620629,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Capital One (COF) Hit a One-Year Low. Is the Market Overlooking the Discover Deal? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSjNaTFhvdnhza0RtUGkzdjZIdGk5NUlUdXk5TFUtOGNSNThRWjhUZW9SZEtYSVRfYncwaktfdjFaSjhKdmRYYXFLRkF2S09YNldMc1h3X01rYU1meVAtcVdyTURVNmZZVkVaNzdsbXgwZHk1emZMX1hnLWw1MDI2SzVVSGl4R0V2SUVjdWNPdktmUQ?oc=5"
-    },
     {
       "headline": "Capital One: A Compelling Bargain In Plain Sight - Seeking Alpha",
       "source": "Seeking Alpha",
@@ -429,10 +424,16 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRWZHamhsVjdEN0syX0hDZFhVUjJLMXNrMk5RMXlkQTQzNThFbTluTUx3SGxHNkZZcHg0ODQwVlZRaHFSQ1FBOW5qNkxCMGxjMnlHX3E1OXlLUTByNUdJckkzQ2xkSTgzakxqSkQyc3VFN2hDb2VYbWlVbHdNRnJIc2JFTEtFbm80by00RUNhSDM5UQ?oc=5"
     },
     {
-      "headline": "Capital One stock hits 52-week low at 163.79 USD - Investing.com",
-      "source": "Investing.com",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ29SQlhLRXRiNHJyQkN0bWdEeXVuTUNCQXRkNzNCX1hGc0dSMmNRU1lnUkUyZFYxbnFmaUVYSDdtVVhiTWFZZTVwSGlIY3Brd2VoZzR4SGNtdzJJRkF0UDlzdlBIalZjZmZFNHpOb3RqZ0lqQTRSWkhSSE5TU3VzRktDUzZBb3FzbVd2Q1o1aWRMcW5XazNDbGcxN0p6STRZMldiLW5n?oc=5"
+      "headline": "Capital One retail bank president sells $315,654 in common stock By Investing.com - Investing.com India",
+      "source": "Investing.com India",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY0xrS3lHSVZZZW5QeUlUWTRXcWV5YV9hdGt4emdZUy1WZE1mYkE0S3cxYkpFZ1Y1UVNEbmtST3dVcGFsd2FzbDZPS3R5MG4xQy1lWkV2YVQxN012bkJubWo1b3hiUkJ4NG11S3JEWC1SOFhzLW1rS25UVVB3Z3N0NDg2SjZ1NEg1MGo2LWF4enhUWTdzZEljdmk2Ums2ODVDZUZhcjJoVzhNVmgtaHNOWk1sbWR6TEVEaWRnQ1p5Z2Q?oc=5"
+    },
+    {
+      "headline": "Capital One Financial: It's Time To Go Long The High-Yield Preferred Stock (NYSE:COF) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzhfNTRhOWNDRTFUNk5aTFN6U1RkR24zVktKREVQZ0hBTTd2OURvZmRDQnhLcXlPZjExSGpUUWhxNDZYZVROMFJBTW80MDd1blVaWU1wZGM1NWEySHRXSW1FdHp2ZVZBTHJKSGd2ZURlZTFrU3Eta1dsM2oyWDlMeVRqN1B1cXJKOU43eEdCS2VBNENqOElYYkZQUVBTTzdRbVdqWXZKdWQ?oc=5"
     }
   ],
   "insight": "Tracking Capital One (COF)."

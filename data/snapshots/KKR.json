@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:08.849Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:09.028Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    97.19999694824219,
-    98.05000305175781,
     95.47000122070312,
     94.5,
     93.68000030517578,
@@ -24,11 +22,11 @@
     92.88999938964844,
     87.9800033569336,
     90.0999984741211,
-    87.19000244140625
+    87.19000244140625,
+    85.04000091552734,
+    85.97000122070312
   ],
   "6m": [
-    93.20999908447266,
-    95.83999633789062,
     95.0199966430664,
     95.30000305175781,
     96.23999786376953,
@@ -158,10 +156,11 @@
     92.88999938964844,
     87.9800033569336,
     90.0999984741211,
-    87.19000244140625
+    87.19000244140625,
+    85.04000091552734,
+    85.97000122070312
   ],
   "1y": [
-    133.3800048828125,
     132.14999389648438,
     131.97000122070312,
     130.61000061035156,
@@ -410,12 +409,20 @@
     92.88999938964844,
     87.9800033569336,
     90.0999984741211,
-    87.19000244140625
+    87.19000244140625,
+    85.04000091552734,
+    85.97000122070312
   ],
-  "lastClose": 87.19000244140625,
-  "oneYearReturn": -34.630379929876845,
+  "lastClose": 85.97000122070312,
+  "oneYearReturn": -34.945134172276184,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "KKR-Backed Catalio Seeks $500 Million for AI-Healthcare Deals - Bloomberg",
+      "source": "Bloomberg",
+      "when": "2026-10-15",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVUladHdkUHlBQlhtQjRGRGlkQmZGc1dZMWNaVUpLY2FVNlRGVTcwOXhnYkR6akN5T3QyeTBTYkdnNXBaZGlBS1BkUVhneTdWX0x5RERiS2xJcFhYZEtVNEhUbE5fazZRbGs1YnJoVy1uREEwZzQzNURIdUZCX01lOXl0RmdMU1hxdjJFZ091S2N6aV9XWDlSYTJCRzFoQjBrbC1ycUloRU1WeXNIa3otcg?oc=5"
+    },
     {
       "headline": "KKR’s $100 Billion Push to Finance Its Rivals Starts to Build - Bloomberg",
       "source": "Bloomberg",
@@ -427,12 +434,6 @@
       "source": "Yahoo Finance UK",
       "when": "2017-05-04",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81eFd1UmtGd1g5ZmllSlpnLWNWN2JScmJ4MGtOcHF2UmhKbU9oUmdQRGRxSVYyY0ljcDBjQmIySUItZTh3T29Db3pGWDB5Y0Fz?oc=5"
-    },
-    {
-      "headline": "KKR further sells down HD Hyundai Marine stake to raise profit to $719 mn - KED Global",
-      "source": "KED Global",
-      "when": "2026-01-08",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xckstb3JJbThRQ0Z4WVM1S3phM3hmamMyRG9TYjdkRkdfdVpaVW5mcU54RVloV2FEc1Y4TjBtdUhmTW1aMEIySk5aRFVfMzgwYnNWS0VPT1hkRlNuVi1wZjQ1TGdKcXVXQXU4VHdDZnJNdUU?oc=5"
     }
   ],
   "insight": "Tracking KKR &amp; Co. (KKR)."

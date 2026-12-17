@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:05.053Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:05.828Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    81.33000183105469,
-    81.79000091552734,
     78.43000030517578,
     76.45999908447266,
     76.44999694824219,
@@ -24,11 +22,11 @@
     79.7300033569336,
     77.33000183105469,
     77.12000274658203,
-    77.97000122070312
+    77.97000122070312,
+    75.13999938964844,
+    76.1500015258789
   ],
   "6m": [
-    87.3499984741211,
-    86.33000183105469,
     85.41999816894531,
     88.83000183105469,
     90.80999755859375,
@@ -158,10 +156,11 @@
     79.7300033569336,
     77.33000183105469,
     77.12000274658203,
-    77.97000122070312
+    77.97000122070312,
+    75.13999938964844,
+    76.1500015258789
   ],
   "1y": [
-    63.060001373291016,
     62.45000076293945,
     62.939998626708984,
     64.26000213623047,
@@ -410,29 +409,31 @@
     79.7300033569336,
     77.33000183105469,
     77.12000274658203,
-    77.97000122070312
+    77.97000122070312,
+    75.13999938964844,
+    76.1500015258789
   ],
-  "lastClose": 77.97000122070312,
-  "oneYearReturn": 23.64414767318293,
+  "lastClose": 76.1500015258789,
+  "oneYearReturn": 21.937550993705717,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Interactive Brokers Group, Inc. (IBKR) Falls More Steeply Than Broader Market: What Investors Need to Know - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUC1ueXZ6WFR0dW9fUE5mZ3FyT1NMZzF4SGRpN1NpUmV1REwwOUIzMXk3N2hfWlRkWXZHQ0sxSmVsbDc2anJLNzcwVm9yU2tJeG9pWGlHQUpDUENYZHZ3MXFKSElkOGFGMGNLNl9lb2Jqcmh5SjFaZUpfZlRzMnhLd3FLN2g5QlV6cWNGQmUwYmZTeDFYSEcxeEtacFl4NHlI?oc=5"
+      "headline": "Interactive Brokers Group, Inc. (IBKR) Surpasses Market Returns: Some Facts Worth Knowing - Yahoo Finance Singapore",
+      "source": "Yahoo Finance Singapore",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVjRsUm9KNmxHNWNzNTRReklxeEFoa3NiQm9UV09UdG53eFVEVnUxQjFia2JTajJQODFpdDVxX0kwbEVOb2ZqdFRYdmVXdVd1RUVIWEJ0bGF0cUxoWlU0UEZLWW5nMnM0N013aVZsWHBMRnBwbGRVY1g5RExuNUUwUkhwQTRneUM0Qm9n?oc=5"
+    },
+    {
+      "headline": "Trading Volumes Climb at Retail Platforms as U.S. Exchanges Move Toward 23-Hour Days - TradingView",
+      "source": "TradingView",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYmNGMEV4bXBFaHliNjFRU2wxQkJYalNZQlZCV0tzaGEzQW1hR3ctRzRMRXlDNXRfTUE4QV9heUcwWVRhVS1ldTZWYzVrZmJIaXhjLWpyT0FROHhocGlja0dOaER1M3VaYXlLdDNiNGZlMGZtTmFnem1BTjdwNDVpOGt6dWhYQ1JmaXNuNU9HUVRoeXp5RWl5MC1QUGdtRE81SHh0RUZaZm5XeFN4MWRtRk84VGFpTnVWN1dUeHNZc2FpZEIxUWtmc24xQTJHbXZqLUJsdksyZ2FTb0lf?oc=5"
     },
     {
       "headline": "Interactive Brokers Group vs. Upstart: Which Stock Is a Better Buy? - The Motley Fool",
       "source": "The Motley Fool",
       "when": "2026-12-09",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0JKUTMzR2RVNUNfOV9ESThsbVB4eFNJdFo3Y1hVdS02aEhEc3ZmaGFINk12dmRIVDF1elRELUtOQUg2emhwTGFoblpDUXpOWnd5N0U1TlMtaWJqQXJETlB6M1Ita3JjZ2swRXRRVkJCRzZhQmtJOWMxOWt5aEw3VDBhbU54eHUyZDI3STlEcmxaOFBTQnEzODRYenlJVWtFeHJycnVDLWI0TXJvWlhqZnBCaXQxd0NZ?oc=5"
-    },
-    {
-      "headline": "What Makes Interactive Brokers (IBKR) an Attractive High Growth Name Outside Big Tech? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWF9GV0NsUi13bWwtM2phSVFEVVRZdXBLckFDcHBVZ3RZM2M3NFpkOVZUYTRJbU1QR05vNTJGUmswQmdmWmlRb0IxVnVlMnQ1NjFSbDZwLVNDSE9tLUFpMGNkcHo0NWhRY0FRWF85M1c0XzQ2RTRzY1pwOGJJaWl2c3c2azdLMlBKUUVETnVZVXplbE1SNUdHOENUWHBGTFIwSHA1YmkxTWJuUQ?oc=5"
     }
   ],
   "insight": "Tracking Interactive Brokers (IBKR)."

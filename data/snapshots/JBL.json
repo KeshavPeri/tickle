@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:07.747Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:08.312Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    259.9599914550781,
-    254.25,
     246.75999450683594,
     243.61000061035156,
     247.39999389648438,
@@ -24,11 +22,11 @@
     240.19000244140625,
     231.05999755859375,
     233.00999450683594,
-    233.47000122070312
+    233.47000122070312,
+    237.55999755859375,
+    287.4200134277344
   ],
   "6m": [
-    363.95001220703125,
-    362.3800048828125,
     352.3599853515625,
     376.8900146484375,
     384.82000732421875,
@@ -158,10 +156,11 @@
     240.19000244140625,
     231.05999755859375,
     233.00999450683594,
-    233.47000122070312
+    233.47000122070312,
+    237.55999755859375,
+    287.4200134277344
   ],
   "1y": [
-    212.55999755859375,
     216.3000030517578,
     217.0399932861328,
     226.6199951171875,
@@ -410,29 +409,31 @@
     240.19000244140625,
     231.05999755859375,
     233.00999450683594,
-    233.47000122070312
+    233.47000122070312,
+    237.55999755859375,
+    287.4200134277344
   ],
-  "lastClose": 233.47000122070312,
-  "oneYearReturn": 9.837224267160323,
+  "lastClose": 287.4200134277344,
+  "oneYearReturn": 32.88026323280192,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Jabil, Nordson And 3 Stocks To Watch Heading Into Wednesday - Benzinga",
-      "source": "Benzinga",
+      "headline": "Stocks to Watch Recap: Anthropic, Jabil, Nvidia, AMD - WSJ",
+      "source": "WSJ",
       "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzB6R2lBQXViNEZnV2xobWZJbUlJWDlkWFBrNDJpLS1ZWWRrWk50LUNWUVNiWTNCbnJXWTVrYXJRVzA1RDRJRGVxZGxpMGRQQWFLYmNudXVxdzAtcVozX29OZW9jem5jTHlIdWFMQktJWDJ0bW1PdEIwYVNXU1VURXJNdndIZHJnOXNKRHNoYTI1WlV5YUZVVFJBQ3o2ZHMzbVNhV3dqYU1rdk9jSjNfc0hjN2dVZUVva0JSU2lkSHU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORGpDRGxCa0k5Yi14cHphT1IxcnVBRkVSVnZFSkstWmpUUVM2cjRaUVdEY1JXMUVaeURBc0F5QjRrVldpTDZ4MlltdDYyQThEcnNEd3M1a0pROWg0Snc0TTIyS0R4X3FrSDlOM3hDemVUUlZVcWlDa2FiZFg4MnZjMFpkcjlCN1dRdHdFUmVfS01NanpfTHV1MXJDbHF2T2xubkFKeWk4V2p5alNVcDFNVU1kQ1BzbHpVMW4tbWFvOFdJMWdWcmF6NUNycHM0OU8xTkpkSlNXNU52TzQ?oc=5"
     },
     {
-      "headline": "Jabil Inc. stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQUZhckl0UnVBX21JMkZ2ZVgzRTlMZU8wODBNWlpSSFBYYjAya2k1ZFFTRUhuamFIVFVhZnlsaE1mVHNYRDJCNUw2eXZDUDBQd1d4ZDJRa1FsUWJJTUhyWlVYbmJFNVRHMGFYRU05Y0RLeVhKeTdqN09PYlRvVDE0N2lFUkIxV2liWjkyaWp1bGJzQzlKQmdSd2tFQWwwSzBYRkw4bk5Sc3FNdmtLTVVLMGI2a2U5a0h5akEtZGxR?oc=5"
+      "headline": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today’s Market - Barron's",
+      "source": "Barron's",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UNmllMVNsZHdWMkRPNlp3MGVKeHNVRVM2Tk41Y0JVdWJ5Y1UzSU9XcS1PclhNRU54WHVRaV9xRTBMSW5zc3dhd1J1RlBNaHl4aDlkS1o3ZXZMUl8zeU1RTlNkX1A?oc=5"
     },
     {
-      "headline": "How Will Jabil Stock React To Its Upcoming Earnings? - Trefis",
-      "source": "Trefis",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM0tpdHB5a1A4WElhcFEzazlTQVJMTEgxbzdpai1lVU9rYzBiMFZ3MW1Td2pfc3V3czNfNXpJVWdHMVRoZkVCTDBwVF9FMGwyd0haM3dfZkVFWmxjYnpQanRKdEtCdUhhZ09RZkdLdVBpNVlkUUpaVXl0T19NZGhZcFM1X0ZKalpWR2V4d1cyWHF2OVhuaHo1NUp0M0V3VmpfbXUzdEo1RTB6ZDdUa210N2gycw?oc=5"
+      "headline": "CoreWeave Soars 12% as Jabil’s AI Beat Sparks Rebound in Battered AI Stocks - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWFoTjdDV1hOOFB3NS11T25tYmxFMTBCTDNmTWg5WVgzcS0xT3g1RTZ6bXJZajlpZjJiRXRSY09Pd0JBd1dpcnJHZm02WEhtM25VRjk4eGxiUXhRZ1pYMEVPdU1haWVlRzF2MF9aUmdLTFk2S2VxMVg3ZEpObHo2bGc5R3BlY3o3WU02a0FJMUhJMTAzZVBN?oc=5"
     }
   ],
   "insight": "Tracking Jabil (JBL)."

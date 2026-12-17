@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:59.230Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:00.664Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    65.70999908447266,
-    68.41999816894531,
     67.94999694824219,
     66.66000366210938,
     65.62999725341797,
@@ -24,11 +22,11 @@
     71.02999877929688,
     70.79000091552734,
     70.47000122070312,
-    69.58999633789062
+    69.58999633789062,
+    69.31999969482422,
+    69.05999755859375
   ],
   "6m": [
-    67.44000244140625,
-    68.31999969482422,
     68,
     68.30000305175781,
     65.8499984741211,
@@ -158,10 +156,11 @@
     71.02999877929688,
     70.79000091552734,
     70.47000122070312,
-    69.58999633789062
+    69.58999633789062,
+    69.31999969482422,
+    69.05999755859375
   ],
   "1y": [
-    70.36000061035156,
     71.16999816894531,
     71.26000213623047,
     71.7699966430664,
@@ -410,12 +409,20 @@
     71.02999877929688,
     70.79000091552734,
     70.47000122070312,
-    69.58999633789062
+    69.58999633789062,
+    69.31999969482422,
+    69.05999755859375
   ],
-  "lastClose": 69.58999633789062,
-  "oneYearReturn": -1.0943778649536458,
+  "lastClose": 69.05999755859375,
+  "oneYearReturn": -2.964733264911409,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Roku Founder Anthony Wood Donates $206 Million in Fox Shares - | Cord Cutters News",
+      "source": "| Cord Cutters News",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZVRqZC1XdFpjM21QVFlFaEdrQlgyRVp4RkUyOUFHa1hCcks3dXZMc1UtdFg0LTNGOWlSYUZVZ3pId3NDTDhzMG1TR1c0MF9JaTR5RXp0dnJrOWhaMGtsVmxicVVWYWp1VVZaVjYtS3lfYWhhUFRBMk9VRnA3X1NyWmIxbHJ3eVI4aVNaZDdXOHlqd9IBmgFBVV95cUxQUkx3UzFrV21wTUJ0UngwUXB1Y3ZRYnh4Uzk3dGUwbDhOUzk5WkxxUWVWQ2k2OUtsR05UTjF5NnJOUGhLUDRLVjBwMU1OMWM5MEhUc1MybmRDdDNnXzljc2pVRnBSakI3N0pmd3JtV0JLSHdkSVBDVmJTT0xYTTI0VnNYSTR1QnZmVU1EYXZPUGpIMzZLdTFWb3hB?oc=5"
+    },
     {
       "headline": "Fox Now Owns Roku After Completing Its Purchase - StockTitan",
       "source": "StockTitan",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV201ODJETVBuSEhIcmxJb1BiRzlWVTBkLWxNZnBqNlJ5WkhJUG5BVVJVYXJWRXFwalFCMS1HQ1I3NVd3ZWhIRThWTnE3bUpQWUl6MklQVXR3Tm9aaHFpbnF5TGVtTGRZcWFTb0NDUHpxZTVKZVZmYnhPdmNxRG01dVVnV0lKbzBaQkd4NmF5RmxFSlczNm00bHNOYTg?oc=5"
     },
     {
-      "headline": "symbol__ Stock Quote Price and Forecast - CNN",
-      "source": "CNN",
-      "when": "2024-01-12",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJQTlUZnJOV1RnR2I3d3Q2NTM4LXpNMHEwX0xtbW9STDMtX2lJSTZEbExoNkdKeGdsZi1aUU9vbG9tbDVOWFhfYVRKWXhZRV92?oc=5"
-    },
-    {
-      "headline": "Execution Risk and Heavy Termination Fees Threaten Fox Corporation–Roku Merger Outcomes - TipRanks",
-      "source": "TipRanks",
-      "when": "2026-08-09",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYjQ0cGxOYWUxLWhITkhpV1JPX1lhbTNuMFdiSkdhTXA3NHB5dm00ejFqc254cUF2UG5JZG8xY2wxdm5hTWpOTTNqTjZwX2hpNVJBTHdwZDQ3dnJOMWJLUkhReGNRRmFvemNrOWpCbDV1VzIxeTBGemE5cG5MYVVhTXFXZTlVX1FlUnJTeXRwTE15dWVrVnZwX1hDU0cyYjZ4NzFReklMcDJCNVNuVTM1UjRjdkg3cnBtR0I0TEoyc1I4OTJDZHRJMXYwcW1tQldsMmp0WUdn?oc=5"
+      "headline": "Anthony J. Wood Receives Fox Corp RSUs and Roku Award Shares - kalkine.com",
+      "source": "kalkine.com",
+      "when": "2026-11-18",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbVhJaWd1Xy1PcWxNc0ZDUUZ0NmN3YlJLY1ZvSDlXdXpQa1lPeThvWHIzeHl6dXNaZUNiR0hrSDVOV1ltWno0YWJKa1BsSUhmSlBHZUt0eGZjeFQ1TDRfR0JDMXJndnlSS3FjSi1NNmtoV3NuRUNJWHd2cVFBMjZQc3NaQXBDeTFucWdyQWJ4NnNoeVE4QUtnanBxdGc3NEE?oc=5"
     }
   ],
   "insight": "Tracking Fox Corporation (Class A) (FOXA)."

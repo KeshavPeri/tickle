@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:09.879Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:10.206Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    83.58000183105469,
-    83.61000061035156,
     83.79000091552734,
     82.33999633789062,
     82.91000366210938,
@@ -24,11 +22,11 @@
     79.22000122070312,
     75.83999633789062,
     75.91000366210938,
-    72.87999725341797
+    72.87999725341797,
+    71.45999908447266,
+    69.93000030517578
   ],
   "6m": [
-    90.73999786376953,
-    92.55999755859375,
     89.8499984741211,
     94.94999694824219,
     90.30000305175781,
@@ -158,10 +156,11 @@
     79.22000122070312,
     75.83999633789062,
     75.91000366210938,
-    72.87999725341797
+    72.87999725341797,
+    71.45999908447266,
+    69.93000030517578
   ],
   "1y": [
-    117.56999969482422,
     112.2300033569336,
     108.33000183105469,
     107.98999786376953,
@@ -410,29 +409,31 @@
     79.22000122070312,
     75.83999633789062,
     75.91000366210938,
-    72.87999725341797
+    72.87999725341797,
+    71.45999908447266,
+    69.93000030517578
   ],
-  "lastClose": 72.87999725341797,
-  "oneYearReturn": -38.01139964056123,
+  "lastClose": 69.93000030517578,
+  "oneYearReturn": -37.69045868886585,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Lennar Stock At $71: Who Pays For The Fed Hike? - Trefis",
-      "source": "Trefis",
+      "headline": "Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market - WSJ",
+      "source": "WSJ",
       "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDl6VHFmTEdla0FJSlJXUVBzVUNJakxLNlhWYlYyX2NmREZENGlqNHhiYmpRTUsySFdDYjRETEV1VEhxUmFma1dhb3J2YkdJOTJXMERXTDF6WldyaWdPdWFtSHJLS0N1bnhMb21MOW5DdXFjODVSYjA1VkZPVEN1d3JvMHl4NGZ3QlliOXcxRnFqMi0ta21yRGNxWS1lTEMtQmxaZ2FxVQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbGxtLXFKOHBRNmxTUTRiMmoyNDE1d1ZoYkc0MWIzZDY0SWl1Y0xNU0pscENUU1Y4aHlkNHQ3Y3UyS1djdktTV2pIUnRMZWNLbWY1bm16U1FORWhwVUx2V2c4WHExSTlwZVJmdHg5VVJwbDA5S3dLdTRrV203YnVZSmhBMXdod3VjUE1TSk9RWXA0NDRMUjVLbWtIdTk3T2tLS0YwRzZndy1GUEwtOVluWQ?oc=5"
     },
     {
-      "headline": "Lennar: Berkshire Hathaway Sees Opportunity in This Undervalued Stock. So Do We - Morningstar",
-      "source": "Morningstar",
-      "when": "2026-11-23",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR1Z2bDM4U2puSnFGMVdjQ1ZkX0tsR0Rqa1FiUWhTLWlFYVhuYk1TZjRRTTRYY01HUTVuN3lLOTFhd1ltSmZnM2hpUkVUOFlqNXVuR1ZZcEE4OTIzdi00eXFKVGtYemRMNmRwQVI1aVRTRFU1d3F6OHJqdmM4aUpGVW5BNGpBb0JJT2tCZlo4a1pERUlhY3EyQTVhWUsxOVFDWnFPOA?oc=5"
+      "headline": "Lennar Stock Sinks as Housing Freeze and Land Strategy Hit Earnings - Barron's",
+      "source": "Barron's",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3WVRVa0ptSDkzUDVaVjIyZWwtUTJKUDhWa2NndlIzRENvMm83V1d5ckRZODM3aTNzMy0yN1pwMXQ0MHl2d2FTUXMtRXhrMDYxblFBMDZGeTZjU1lKa2pkaDlQTTZiSjJyUkUxM2pjSnRmaFpkNHhHWg?oc=5"
     },
     {
-      "headline": "Lennar Corp. Cl A stock outperforms competitors despite losses on the day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOanpvaEdVejNDYzNwSzRsdzU2clNQTzZLeWVIRmFRNGV6aUhGNkQtbGlhekZ6b0VyNGgzeXoyaHZ1WDBDYjhTblk3LUxBVG5uNzZHTlFlUWk3b0tHTkY2ckYtSEgwUXBCUkNQQ3FaOGFDODR0ZExTM3k5d0x6bXlCaGhvdnlVV2pxbTBwN2phSXUtZzVjSFNkWDhwektLdDlWQjhTb1NTY3loZFY5TzFydDFhd0oxWUhjQ1NmZVloUFRtc0hKQzlqVEZ2eWdYVTRtVjNPNE5MZHRYY1dncUVZWFRMVlQ?oc=5"
+      "headline": "Lennar (LEN) Reports Q4 Earnings: What Key Metrics Have to Say - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNWpyLWpvZmE3OElEdzJCVFFRVnk1SHYzNUI2OGZVelI1RXd2R3pYemxpYkMzSzlJQUNENTV2anBTR0ZfRVJCVURJRFBpdk8ybENaQmtZOFRXR3BZZEFFSDNhS0ZXM09ZeWlONmFHaGZMcFJRNXBHMHViNXhEZzM0OTRjZHFnTkxkaDRDcGNxb2ZGX0JnOGhMaXlKVQ?oc=5"
     }
   ],
   "insight": "Tracking Lennar (LEN)."

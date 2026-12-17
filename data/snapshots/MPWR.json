@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:12.552Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:12.857Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    1447.4000244140625,
-    1390.5400390625,
     1314,
     1317.3699951171875,
     1310.9100341796875,
@@ -24,11 +22,11 @@
     1357.800048828125,
     1289.4599609375,
     1361.2099609375,
-    1288.300048828125
+    1288.300048828125,
+    1280.3299560546875,
+    1382.6600341796875
   ],
   "6m": [
-    1559.1800537109375,
-    1531.97998046875,
     1473.0400390625,
     1589.550048828125,
     1577.3199462890625,
@@ -158,10 +156,11 @@
     1357.800048828125,
     1289.4599609375,
     1361.2099609375,
-    1288.300048828125
+    1288.300048828125,
+    1280.3299560546875,
+    1382.6600341796875
   ],
   "1y": [
-    951.3599853515625,
     912.25,
     929.47998046875,
     937.1099853515625,
@@ -410,29 +409,31 @@
     1357.800048828125,
     1289.4599609375,
     1361.2099609375,
-    1288.300048828125
+    1288.300048828125,
+    1280.3299560546875,
+    1382.6600341796875
   ],
-  "lastClose": 1288.300048828125,
-  "oneYearReturn": 35.41667388418179,
+  "lastClose": 1382.6600341796875,
+  "oneYearReturn": 51.56591221481913,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Is Monolithic Power Systems Stock Outperforming the S&P 500? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlVjZ1Z6TlBhTGVCMkhFWm5qNHlWRTdsV0xIR3JKT1ZYVEZjTmVWY19VNExydThpSzZhalFVMEpQY01uV1RBZ01KWjhybURJaktxZzVDb0lQT0xjZ0J5MDVhYXV3a0xyNjFFQnRDdkRYYUZ4NEl4MHFZb0lEZzZzX2hBa0gyekF4a3ZvT1I5T1VzZDIzYmdGZFRLTmcyaGMwMzAxZVpiTmZSSnFVMHc?oc=5"
+      "headline": "Monolithic Power Systems climbs 9% amid broad technology advance (MPWR) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbXRfV0pLLXJYNDBhNjRyQmNhODA5dlhrYkIzYWhGZjlDbklqRGh0TTF5MjgyeHdrQXltNTRoNkpRcklUVl9rWVllNGVxNHFyZXhLUmVLZVlvNnktQi1haEd5VGhhOXRKQzJidlUwaldET0ZoYzk4aHJfNklZZ05oUEJRelV3OUVDalRtSTlzT3hkSzBFM3hPdlh3dlYtelNJNGNBSWxCN0pUYjhpcWc?oc=5"
     },
     {
-      "headline": "How Investors Are Reacting To Monolithic Power Systems Stock Strong Growth Recognition - Webull",
-      "source": "Webull",
-      "when": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ReWRQOC1INWhNNExtTzFJNG5ENXRvbUJweE5za012MzF5ZmYtdFNoSmJLblBnT0dlSTJkYlNzb213aXV5d0swTHJtTTBReUp2S0swb2taVWc?oc=5"
-    },
-    {
-      "headline": "Monolithic Power Systems Inc. stock underperforms Monday when compared to competitors - MarketWatch",
+      "headline": "Monolithic Power Systems Inc. stock outperforms competitors on strong trading day - MarketWatch",
       "source": "MarketWatch",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRUJrcGhkOEdNXzB4U3d3RGZFWlJkNWxmdnY0bVJ5Y0NSOGRhNk4xbks1c29tZkc3LXdhakh4RWZZY28xM0ZXMXVmSFdOSE8xMUM4d1NwQ29ra2ZvQ29KMzRiNEQxSFZyLS1vcVRSSmRsZU5RSENmS1NWbWR6cTVjNS04NmRfWFNwRG1ZRjdCS05FYjRwQ0phTjhrZ0NqTS1IXzZLZFVIOVdOaHBza2VnTGxiRXNKT2VuN0l4MTMtU09SbC1UUXBnYWV5SlRKemVwZnlCRXEyclpGVThm?oc=5"
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbnNTVHYwZlNlRWRtblhoU2I4MzROREM5a1RNV29tckNBckR4MGhqeXBBMzBYMHdlT2RjV3QyLWd1OUdkRzZIYXlQeDk0dUdyWVlZZE5TdXh6OU1OREM3MDdWNUFraTJOMnQ2RDdaLVdSSnZfeF92azBYMUFvSG1ZVDUwRHVTVmV3b294OTJ3MVlINWdqbGR3S2V1cTN2MmNScTV5T041Y3hjRjBicGpxRGtTLWZwMlliMWRoYXVvQXhuQVN5T0hwYS1hWHNTWDFUbXVZTDEzWQ?oc=5"
+    },
+    {
+      "headline": "Monolithic Power Systems Inc tokenized stock (xStock) MPWRX (MPWRX-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+      "source": "Yahoo! Finance Canada",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JeGt2cnZ5MVNrWXJvajgtU1Q5RlNqSWFpdzRHcGgyZ2RDWDkyekduWmNuQnNocFRhb0pBNUdiNlB3TWF3djd4WkpqWFo2TjNOdEtQVEhfVDI?oc=5"
     }
   ],
   "insight": "Tracking Monolithic Power Systems (MPWR)."

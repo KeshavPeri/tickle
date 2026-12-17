@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:19.695Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:19.195Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    462.69000244140625,
-    455.20001220703125,
     441.3299865722656,
     435.510009765625,
     434.010009765625,
@@ -24,11 +22,11 @@
     457.3299865722656,
     442.3699951171875,
     435,
-    453.54998779296875
+    453.54998779296875,
+    447.2200012207031,
+    451.1199951171875
   ],
   "6m": [
-    473.4800109863281,
-    465.2699890136719,
     460.5400085449219,
     456.2900085449219,
     453.8900146484375,
@@ -158,10 +156,11 @@
     457.3299865722656,
     442.3699951171875,
     435,
-    453.54998779296875
+    453.54998779296875,
+    447.2200012207031,
+    451.1199951171875
   ],
   "1y": [
-    463.3399963378906,
     453.07000732421875,
     458.1300048828125,
     463.7300109863281,
@@ -410,12 +409,20 @@
     457.3299865722656,
     442.3699951171875,
     435,
-    453.54998779296875
+    453.54998779296875,
+    447.2200012207031,
+    451.1199951171875
   ],
-  "lastClose": 453.54998779296875,
-  "oneYearReturn": -2.11292109947325,
+  "lastClose": 451.1199951171875,
+  "oneYearReturn": -0.43039975622041415,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Figma vs. Synopsys: Which Technology Stock Is a Better Buy for 2027? - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb2trWm1tUnJ3Q0RtZjBHLXc2SWFvWVFkYjl0aUsydExaNFZxUHV1Mzc5Z3NyZ1RDLUdMUjhpN3ZlNnE0RUlWVkR1Vm5na1NEbXNKaGgzRmlRc1JvTjhCNy00bG5HbjYwWnIwdUZoeEZRb2hwcEpVZU1jZTFOeTVzQU1FMTMtMkFnZDRLQWd0X3JiRlRMeVk4dUVOeWM1eUpwaFZsUkhxTHZrYV9QQWxYRG9wM3JxYUdCaHc?oc=5"
+    },
     {
       "headline": "Why 2027 Could Be a Breakout Year for Synopsys Stock - Nasdaq",
       "source": "Nasdaq",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTGdybVc1QkNMcmJKbFVmQ3ZrQm5YODVtMzRUTXBqaHVlN1c1VXNfUmtDT2cxcUY1a3VmNVEtcW1jLXpJNWlCTDZ1cHFONFVtZkd0eFUzalJFY1M3U2dCVlRDT3YxYnpZY3lKYUdWTDd0clM5YkwteTlUUV9ENlNDYzBRX1E?oc=5"
     },
     {
-      "headline": "Synopsys Appoints CFO Glaser Interim Principal Accounting Officer - The Globe and Mail",
-      "source": "The Globe and Mail",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSnlXcjFTN1QxYlpoNjg4TG1fb2MyVUZFYjdzTG5UMGx2YzZTdGNXSjdNXy1ONnJoRW1ET3hhNy0zNVBxRnlYS0k2alQyOVh6Tl94dmVsdHEzOUVBSml2cTZIT3dEazd6MmkyVFZkRF81M3pEUVFTZTBrUTdlVUxhU3RRdm94SExpVlZ1Y1pJZlBDYVBtOW5ZMUdCWHBpVlV6MkNEWTV0UzhPS0dSZnkteUUxd3FidG1kekVEdUVZOTdpdEd4VE5iV3daaHd0bHpSenNTdmZBT2NjUDhoeGI2M1dlRU9NYTg?oc=5"
-    },
-    {
-      "headline": "Why 2027 Could Be a Breakout Year for Synopsys Stock - The Motley Fool",
-      "source": "The Motley Fool",
+      "headline": "Why 2027 Could Be a Breakout Year for Synopsys Stock - Yahoo Finance",
+      "source": "Yahoo Finance",
       "when": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObUg2dFVpb3RmQ250akVYZzNEX1pkdy1xM24xUnVvRUx3MVEta0lfUFlLVlMzRVdmb3FpVG9CRmxrT2JQSTNVeTJjeWVoRHJQZ05wZkptaFNtMjB3d0JEbXpCYlpCZTRWQkxDb291bmtHNk1wNjV4SjdPdlRYM01sSEtYRkpxUTJic3JSeXdobzVpYUlz?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbks3RVFRNF9fMUtlMVZyQ0R6UVFBUXNsbDYxejBjRXFZSXF2dENlZGhiLVQ3NDBYbTNmcnVFdU1GellOMXhXTkd0MU05d3hadDJLQ0IxQ19NZnNhWXpYeTNXWGVZV0kySWVOVTBPVy1CaWpxSHFQdmljMjVmSFZRb1ZoeHAxZFNuWFUzQTFxMXpSSUlBUTdTSEdHaEpDdw?oc=5"
     }
   ],
   "insight": "Tracking Synopsys (SNPS)."

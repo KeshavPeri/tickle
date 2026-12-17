@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:53.851Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:56.201Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    119.3499984741211,
-    121,
     121.87999725341797,
     119.2300033569336,
     119.2699966430664,
@@ -24,11 +22,11 @@
     118.88999938964844,
     118.7699966430664,
     116.55999755859375,
-    115.79000091552734
+    115.79000091552734,
+    114.51000213623047,
+    113.52999877929688
   ],
   "6m": [
-    104.30999755859375,
-    106.4000015258789,
     107.5999984741211,
     106.83999633789062,
     107.73999786376953,
@@ -158,10 +156,11 @@
     118.88999938964844,
     118.7699966430664,
     116.55999755859375,
-    115.79000091552734
+    115.79000091552734,
+    114.51000213623047,
+    113.52999877929688
   ],
   "1y": [
-    98.9000015258789,
     100.20999908447266,
     99.98999786376953,
     98.05999755859375,
@@ -410,29 +409,31 @@
     118.88999938964844,
     118.7699966430664,
     116.55999755859375,
-    115.79000091552734
+    115.79000091552734,
+    114.51000213623047,
+    113.52999877929688
   ],
-  "lastClose": 115.79000091552734,
-  "oneYearReturn": 17.077855540001057,
+  "lastClose": 113.52999877929688,
+  "oneYearReturn": 13.292086435003398,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Is Consolidated Edison Stock Outperforming the Dow? - Yahoo Finance",
+      "headline": "Are Utilities Stocks Lagging Consolidated Edison (ED) This Year? - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYVVkYS1JWXVfdU1mT0FuczdXWVllSVVlSERYQXhqN2l3bnJTTXRGVko5czVidXVlYlMxQ1B3R21oQjZaUWpIdEdiRFRraWlEaDNRVWdUcUVXeEp1YmswOXJWOE5zQzZNWWFQaFUxU1RpWi1rcGlSYmdPbzNzU3NxdVFpb28zclU3a3poMm5DZ1Ixb3JDWDZVOEVocWNreXFZbWk1MFY0RlplYm1U?oc=5"
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUZENC1ZTkgzcHc3OGloNm1aZUM2b2htWUVZdjVlbzZFMTNUdlJSUU50MlNKMThuRGtudlhKNFhQU2Z6UFlPRHZjWEJHN3ljUjZncE9kanlPdzJicWhfTXZvTGwza0FVbnFaYlBud0M0UFVqQ3FhZlhZaG9MMXlXWnRQdzJYbGttS2JMZWM0SHFhX24tbkhRNHp6R293S3ZRUldFNEZYVGdIV1hUTnc?oc=5"
+    },
+    {
+      "headline": "Consolidated Edison controller buys $112 in stock - Investing.com",
+      "source": "Investing.com",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdE90UkdJRXBpenBiX2ItWWVGWEVjVGFMbGdZLV9GUVlCUTZ2WUhnTFlFSnhzMmRic1hyVHZJSGlIOEU4WG9GRE9KdVc3c08xLXpBTEtHNHdtTVBsRkxuZWpuSE1Uc3lOb2VwOTJFVFVxNkQ3TlgwRXQxUGRyODVVbnpRcFZvYnFlVFU1UUU4b25keUZQV2ZfZ2UwTnl3UWdTLUhfd1k5dnl3SnA1eE9GUEdwYw?oc=5"
     },
     {
       "headline": "Consolidated Edison Inc. stock underperforms Friday when compared to competitors - MarketWatch",
       "source": "MarketWatch",
       "when": "2026-12-11",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUzBKX3UteTF1MUtxRTFDM3dSbHZfbkc1c0hDLWt4TGRLTmw5OFlYYkZZM3FtZlRub2ozMlJLWEF3M3RQTkd5VXJ0NjlQeGdNUHdJVEpoaGxNNVVma0phX01LMnIySzAzLTZZaEc1YkVTUVp5NV95YzVnNl9VZU9TNVBsU1BsNTVIa2czZzZacTREcVlFSDhoeGF6ajZCOHhlR1o1NE8weVpweFJBbTd1eFc1X2c2Y3F2TUowOVgxRndFbWVJZWNQQWstSXpPSWVEM25xd1NR?oc=5"
-    },
-    {
-      "headline": "Barclays raises Consolidated Edison price target to $108, keeps underweight - scanx.trade",
-      "source": "scanx.trade",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUE52dnJJVFluMjBBd1hyZ1NHVXhOU0RtaE02RG94enBDb2tRZkdtcDNuVXFtaXlQN2xNTjRvNTJjeGZwUXRPazRaMUZDcHVRSExzb0tKSWQycWg2LVBGbFJzTkltX0lDN0RyQmhQOTdsWjVWMUN6NTVkdEJTa201bG1HODNqMEpoWDlEd3Izb05JX2tJZWJnRTIwTTg3T1NkQTJ0X3NtWDJHWDBCcko3YU0zMWtZZG1ZdkxrcWlvdmFwQTF4aFE?oc=5"
     }
   ],
   "insight": "Tracking Consolidated Edison (ED)."

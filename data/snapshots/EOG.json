@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:55.005Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:57.167Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    155.6199951171875,
-    158.32000732421875,
     155.47000122070312,
     154.91000366210938,
     149.69000244140625,
@@ -24,11 +22,11 @@
     150.11000061035156,
     147.92999267578125,
     140,
-    138.49000549316406
+    138.49000549316406,
+    135.6300048828125,
+    134.25
   ],
   "6m": [
-    140.14999389648438,
-    137.3300018310547,
     140.27999877929688,
     136.52999877929688,
     136.64999389648438,
@@ -158,10 +156,11 @@
     150.11000061035156,
     147.92999267578125,
     140,
-    138.49000549316406
+    138.49000549316406,
+    135.6300048828125,
+    134.25
   ],
   "1y": [
-    101.77999877929688,
     104.73999786376953,
     102.61000061035156,
     101.93000030517578,
@@ -410,29 +409,31 @@
     150.11000061035156,
     147.92999267578125,
     140,
-    138.49000549316406
+    138.49000549316406,
+    135.6300048828125,
+    134.25
   ],
-  "lastClose": 138.49000549316406,
-  "oneYearReturn": 36.06799681091605,
+  "lastClose": 134.25,
+  "oneYearReturn": 28.174530015374604,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "EOG Resources (EOG) Stock May Be Undervalued After Record Production - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUJzWjVubktxWm9SRUw0b21lS0U5SlQyYmZYQkdRYzFHVjZXQWhSS25Qb0h6UERnMHhTMWJKRTdQTWtEZldqejBtaDBrMlY1OE1mWnBkTzBndTJucmNEcUF5ODgxRWZPX25ka1Vyc3UyS1BsYVN3Wnk5cG9PMXVPcVFmTjlUQlpKTDltYThodmduRmgwR0Rz?oc=5"
+      "headline": "EOG Resources, Inc. Announces Compensation Details for Incoming Chief Financial Officer Jeffrey W. Hibbard - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaTBNMUgzbU9GZ2xqN3pyV003Z3VuU2xBaHBmamlvTjl1OW5pMUxMWVpKTnRJZVBxREFnLWJYV0RFbGt4UUJPbWdKWk1tMVVpbmZUMUF1RUJ6ODFjOVZ4Uzcta0tKa0hTRnptTWcxTktVMkFPQjJKR2dQQXh5LXNBREdNUnp5NWlKSUxzRV9pTzNjdzRVRXN6dVdtSjNpVTNQQjhDdnVyeDV2bGpMREo3WEdETk12ZklzbG1EX013?oc=5"
     },
     {
-      "headline": "EOG Resources Inc. stock underperforms Monday when compared to competitors - MarketWatch",
+      "headline": "EOG Resources Inc. stock underperforms Wednesday when compared to competitors - MarketWatch",
       "source": "MarketWatch",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb3pkb0wtWDh4czkyUUMyd0dURndyUnduemxBRnZaYjd3dnNqRTBkUk5aM3Q4eWp0Vm5KT2JNZlg1VVpkc0VjLVgzTEpTN185dDV5UzcwNUxjZzBTOVhrU01ncFZoUUVwbS1MVkwtd0RUZE9MYjhHVEl3RDlLbmFDcEhONks1d0RSZUhqMFFpYVRhY1JqMlBCZTB4ME81aEpqZUVqTWFDbVN0RGRQbkd0VmFhc0pIR3phc0FFNmJ4VXNGYlpmMFJqT2V3RXJYQQ?oc=5"
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc1JPbGxBX3pBeW5fN2tqQ2NOc2tpNTB3cnFudEUtcjRJRjZPaUU2WFVKREppSExWX0E1MkptalFNVm8zdjBMejZLcGlSeEs5ZWY1Qnlqc1ZDTVdRWG9zNVJSdkYyX2s3X09MaEVETXlsT1JpNFNrbFlnSDA2c2tQckpYU2owQ2NFWXJUY1ZuZko2VXVtb09sLXYtUVV1Y2t6QkNoeTVrS2FEUTEwNUFlZDItQTIyTGlZYzROcS1haGJzVlBOVHoya1g2ZGh4ZWMyeXc?oc=5"
     },
     {
-      "headline": "TotalEnergies or EOG Resources: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine - TIKR.com",
-      "source": "TIKR.com",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeExrRmV5REF4SGhaNjJlMVRSei0xSzRPVWJwQWlZN2hIMjVWRUNSai04cmstUkF4aEFweTVMVDVlQWNBaHdMXzhIcmVaLWRHdGhoOHRGcXRVRUNTWVZYMjlnTk41M0ZYZHZTRldjalBMNUZ3cFc4YkZiSFc5N2N6OWZXZzJXTGhpRU1UOFlhQjFGNUQtRHhjY0ZnT1UzcnZqNWxveU5QeVRWZk4tT0pjem9UMWFjbWNMYVNFLXlRcGM1dw?oc=5"
+      "headline": "EOG Resources appoints Jeffrey W. Hibbard as CFO, sets pay and stock award - TradingView",
+      "source": "TradingView",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbGw2djdiZGh4dDdGeFA5dm9PZl9tVER5VmczY2lQU0I5eHRjTklCYTljTFJoQjJvcVpiLWNyX3pKVUE0REhIUGd4aXZLbUZQVjJEclNGTFNCN0JhRXFITnFrcmtiVHFFUFBhZkk0RXNRNFZ4QkNwcHMyUnZEdWdSYUNYXzY0b1E1TUN1MkZQWnJtRE1OX05TNTNVYlE3RTMzUTZVbFNESzhVX0NNZmFYU1pVQ3JxLTZyUE5qM2VJdFBDODhSdV9yaHRXSE1KUWM?oc=5"
     }
   ],
   "insight": "Tracking EOG Resources (EOG)."

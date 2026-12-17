@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:25.266Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:23.603Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    46.54999923706055,
-    46.36000061035156,
     46.34000015258789,
     45.93000030517578,
     46.130001068115234,
@@ -24,11 +22,11 @@
     48.400001525878906,
     48.0099983215332,
     47.93000030517578,
-    48.540000915527344
+    48.540000915527344,
+    47.79999923706055,
+    47.83000183105469
   ],
   "6m": [
-    45.439998626708984,
-    45.779998779296875,
     46.95000076293945,
     46.939998626708984,
     48.11000061035156,
@@ -158,10 +156,11 @@
     48.400001525878906,
     48.0099983215332,
     47.93000030517578,
-    48.540000915527344
+    48.540000915527344,
+    47.79999923706055,
+    47.83000183105469
   ],
   "1y": [
-    40.75,
     40.880001068115234,
     40.40999984741211,
     39.81999969482422,
@@ -410,12 +409,20 @@
     48.400001525878906,
     48.0099983215332,
     47.93000030517578,
-    48.540000915527344
+    48.540000915527344,
+    47.79999923706055,
+    47.83000183105469
   ],
-  "lastClose": 48.540000915527344,
-  "oneYearReturn": 19.11656666387078,
+  "lastClose": 47.83000183105469,
+  "oneYearReturn": 17.00097989566878,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Is Verizon Stock Riskier Than It Looks? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVU1wUXMxNjlOWTZzRVFoWm9feVFWSUFiVUtDb0VocmtPb3E1OW9XUWw3M25EMEtzZzFQakVSXzNHRHkzSHNub0pDdXVfbUpTUnJYXzZrOHZKS2RpdXVkTUwtODlkS3BTaEtBc3pQTHo4OUoyZS1icHVnT0dyTkRmZ3lWaGd6YVZvX2ZxZk9IbFMwajNiRzJz?oc=5"
+    },
     {
       "headline": "Verizon Stock Is Up About 19% This Year. Here's What I Think of It Heading Into 2027. - The Motley Fool",
       "source": "The Motley Fool",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVGVCSUdXalVKR0RSU1hRb3NIMV9QM2t4V3pPYlVwa2FUY1AyMzlCWVMyWUROSGRYRG1wZ1dDZy1YcVk0M2JCMElrcUxlZFRNTkZLVEdaRDJDS2NvOW9ueDlIeVo2NU52TFJ5azFCbXZsX2ZEVERrY2Ntb0tlSzRUMVNVdkZCeng4dE81bHF0VkltRnkwOEZxeTZObTRpSVlISHdxQTlTUUM2MG9sNWRkVl9lblFZSi1fb0dCTTE2YzVubmM?oc=5"
     },
     {
-      "headline": "Did Verizon’s Dividends Make Up For Its Stock? - Trefis",
-      "source": "Trefis",
-      "when": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYk53Tjc0OFdwVTFpUE1LRzlEcmRPSHpfcGZ0b2xhUDdYLVZ3ZGFrNmdqS21HVEZDMEJWTk1IODRUcy1lQWJGODJFUm45a29jQWxEOWlPRVZVUUZzQkQwOGVRa3QyeEtKOVJvRmFfNTBPY3BOLUVRQktrYTQxWUhGLXRkV0dCM3czZjB1b0VEUTZQbGdBbktsQ1RhSUUwb3E1VjJLX1Btaw?oc=5"
-    },
-    {
-      "headline": "Verizon Communications Shares Drop After Downgrade From Wolfe Research - Moomoo",
-      "source": "Moomoo",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMzZSV0RfRkE3dW9seEhsZGx0NG9oVGpjbGZQTzNWcmtfNlFORjNLblpfWFVWWlZ0SFA2U0lNLXlLVUtQODFzNmp2Q2NjYmdfSWxDbHM3eG04dWowMHFmVlJjUXRjVmNwSUhxcTJXU3hHU0l1UmF4ZWlvNHQ5b19FN0RjRkpQemFsSmlIdXZGaXBleVV5ZkNjN0NtTUpYODlCV1dBZWJjRC1hTVFZMWNvbG8xN2o?oc=5"
+      "headline": "UBS revisits Verizon stock 12-month price target after its big 2026 run - TheStreet",
+      "source": "TheStreet",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY050ZElmeXl1THhnZ0k0czJPZkdkZWpHVXlKZ2x3YWc5R1pNdWlTd0VndHA4cVJCMDR5cFRMdHYxZUxkYW52REEyWkNlX18xVG44cUNQWkxtLWcwYzNpRndaVEFhU2IxbUo4eXoxUm5oLUNRLWFmVDROZmpNYURpRTBvT1JRWnNZNXd1MmJPdkREeTVfYzBvbFN6UUw2SVRzXzJSYm5lYWEwREs1cTJfT1ZvQTk?oc=5"
     }
   ],
   "insight": "Tracking Verizon (VZ)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:57.788Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:59.494Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    60.45000076293945,
-    59.2400016784668,
     55.189998626708984,
     55.29999923706055,
     51.45000076293945,
@@ -24,11 +22,11 @@
     53.88999938964844,
     51.36000061035156,
     51.040000915527344,
-    48.779998779296875
+    48.779998779296875,
+    47.790000915527344,
+    48.11000061035156
   ],
   "6m": [
-    63.90999984741211,
-    64.25,
     62.08000183105469,
     66.33999633789062,
     68.41000366210938,
@@ -158,10 +156,11 @@
     53.88999938964844,
     51.36000061035156,
     51.040000915527344,
-    48.779998779296875
+    48.779998779296875,
+    47.790000915527344,
+    48.11000061035156
   ],
   "1y": [
-    47.540000915527344,
     47.81999969482422,
     47.91999816894531,
     49.150001525878906,
@@ -410,29 +409,31 @@
     53.88999938964844,
     51.36000061035156,
     51.040000915527344,
-    48.779998779296875
+    48.779998779296875,
+    47.790000915527344,
+    48.11000061035156
   ],
-  "lastClose": 48.779998779296875,
-  "oneYearReturn": 2.608325283739167,
+  "lastClose": 48.11000061035156,
+  "oneYearReturn": 0.6064427381389798,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Freeport-McMoRan Inc. (FPM.F) stock price, news, quote and history - Yahoo Finance UK",
-      "source": "Yahoo Finance UK",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ScFNyMElERkZTd0diQXd1Yi1GdXdQc0c5bUYyc3AwSGgxTWw5emc4N2N2VnlsWks4MUd2czA1cWZhN1dwQjBGNVl6YWwwMkl2cm5V?oc=5"
-    },
-    {
-      "headline": "Freeport-McMoRan Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYzJETF9HRzZfa2FGVllIbE1YS240eUNESjI2dmVYMk82dHc3RGxRLWRfa3ZYd0kwNjRzaklTNFdNaG9iZGN2NWdSX2RrWTlYamJ5OFR0QXdlRDVDOUNUTHgyMHFtYll6TUpTRk15ZTRsTTNfd2d4NG9GN3VfMnJpVElVR2pLVlRJR19kSElDM3I0czN0Z1RqZVVTV3ByWkZtYkVhVmhGc0J1VDR1ZXZZOGVwdGpvWE5mcEx5U3htdFh4V0pxVFFfRWdKNnlXSzk3S0VkYUVyeEhTOEFoUE1RTHVZbUF5SVNCeS1j?oc=5"
-    },
     {
       "headline": "Copper Just Had Its Worst Month Since 2011. Here's What Freeport-McMoRan Stock Is Assuming Copper Does Next. - The Motley Fool",
       "source": "The Motley Fool",
       "when": "2026-12-13",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaFJ1U2FNbVJIaUx0ajRHWnNtWEtHQUYydnA4WkxsUi1tWk80MDJTYWhjM096QURBcG9UczVJMk1qQmVITk54R0pjSEhDMkt6Y09ENW1wQTRJcHUwMzNsRWZyVEFJb0diMmZvMmppc0RadXp6bzNESFdrUTZwSlVVSnhLelBSdUxiQmlHZTVLY19QOFZORjJSLWR4RF80aElyS3RJSVZwaHZfUHJlMFFFYTVBSXVVQWVYdXZjMm1veDdkUDdkZzN3ZE1sczdfS1REVnlUbXF5aWFZcURhcXJ4R2tR?oc=5"
+    },
+    {
+      "headline": "Freeport-McMoRan Inc. (FPM.F) stock price, news, quote and history - Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zcDUtc2ZsWlN6ZDZkek9vaXdoMzROYURrb2k3emg1TG05bU9HbEp0NDJzSGItUkQxaFZSdkROZW9pNU45bVBYeHJpQUYxb0Y0eWhtclcyYUVSREdsc0FKSC1yaw?oc=5"
+    },
+    {
+      "headline": "Grasberg Restart Could Be A Game Changer For Freeport McMoRan Stock - Simply Wall St",
+      "source": "Simply Wall St",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMkFvR0N4ZV9xSDA5UDR6bm1haF9ZNDROVnNaaHQtU1NCQUxwYm5zbmRfaWNzODJid0R4UGdDSkRyYjhzM1dNTHZnYlNNN0pnN0xkTWpsdktoRTZ2OTNDUnRIczhkVkJCQ19adFZXbmlSRTE3bWlUQkJyZTgxc05ZMElPYUltT3A3dFl3SXhHbUZQVnpGYUhlRC12azY5RTJ5ZVJZRE4zYlYzendwQWZSNHJmMHVkRjNRbUF2LTh5YzhVT3NaeUM0RVd4blFwd9IB0wFBVV95cUxOcFVnVjdDS3dxdzJqcEI4ZV9kZW83MXVLVElOeVFDS3V2ZEhTYVQ4QjZ2bkhzbmxEVXNqZlBuSzhsY0c5Ykg4cGM2RUhDNnYxc1hCd2Y0MXFkbUVFMnlsaExMcFNSVEJKMXJQOUVfLS05ZnU4TlF1NEdJSURNZWljbWxDM3kxVzJHbEVCZE55SjR0djFmYU5CNWc1Y3BQSHpEMk1uOEZVVkZzcTlXYjMtU25qOEFxQ0lPN2dlczBiQUFaUUN1eW9mMnZNRm5GeWgyRWsw?oc=5"
     }
   ],
   "insight": "Tracking Freeport-McMoRan (FCX)."

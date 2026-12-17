@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:20.746Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:19.805Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    144.60000610351562,
-    145.61000061035156,
     146.6300048828125,
     144.1199951171875,
     143.6199951171875,
@@ -24,11 +22,11 @@
     145.14999389648438,
     142.64999389648438,
     143.57000732421875,
-    140
+    140,
+    140.75,
+    137.9199981689453
   ],
   "6m": [
-    140.85000610351562,
-    140.08999633789062,
     142.27000427246094,
     143.1199951171875,
     148.50999450683594,
@@ -158,10 +156,11 @@
     145.14999389648438,
     142.64999389648438,
     143.57000732421875,
-    140
+    140,
+    140.75,
+    137.9199981689453
   ],
   "1y": [
-    142.58999633789062,
     139.72000122070312,
     136.80999755859375,
     135.00999450683594,
@@ -410,12 +409,20 @@
     145.14999389648438,
     142.64999389648438,
     143.57000732421875,
-    140
+    140,
+    140.75,
+    137.9199981689453
   ],
-  "lastClose": 140,
-  "oneYearReturn": -1.8163941401283155,
+  "lastClose": 137.9199981689453,
+  "oneYearReturn": -1.288293040389049,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Constellation Brands Inc. Cl A stock underperforms Wednesday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMDVCVmRtVU00eVlyNXo5aVM0QWRadzdoNENyN05BY3Q0T25JcUtXZnpKbGpMM3NIMFpVMVBUMVdCOFc2RTdjTVREY1lWbWFDblZMOTQ3SnpqbGpCS2hadTl6S2dMZFVZV0c2Ymdwam9kQ2ZIRmRRTXFrcGk5ZUJlSi1tT1VUWlpzeGpYTnJIQnFxQ2NmMnROSmN0TVNQMTZtRXVoeDBqOXItb1hRTWlTc1VibDQtcUVzMzRVdzh0R0R4U21WMnRELWQ2T3pUU2JPbklCOXphNWZweTdaZXVTY3daUmpfTUx1RmFidXVPSUNYNE4zLVJmTkVR?oc=5"
+    },
     {
       "headline": "Constellation Brands (STZ) Stock Looks Reasonable With Earnings In Focus - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjY0LS1sVWR1YVJoVmRlcmlGUV82TGExY205M05fcDhyR3N6Ym1pS2s0ZGl4Y3FkWW9vVTBzc2R5aWNKWlc4NzJhRGRJUXBwRFh5WUdkQ3JpTktfQjZiazFMM2tkVldUSzhYZ01Cc3c1YTBJZGpqeWZBRDZIS0ptX19TYXZUYmdIX3hhdTF1UlFlZndkWmFUdmR2cV9pQzFPdmh3?oc=5"
     },
     {
-      "headline": "Constellation Brands Inc. Cl A stock underperforms Monday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS3l3OHY4TTAxNC00UU40TzJRZkRDRHJBVGNxLUtLd2lfQ3BrU25nSE9sUG9Ub0xOTGw5XzRkSVhzeUJjYjVCZWVoLV9uVWQ4Um9BSGxiR28zRWxVQ2tkcmNQX1ZtSHQ1TDIwaVZfZ1l6UExhaDVTTkd5eFRqYTZpOG1qc0doNV8wQWFnOWZncVUwbzhrNWZNMWU2d0JQbzZVamt5UmUxLTVhc1lGUFdvMlozeGEwOU1lUmp0bDhFc2NncDVoMENKQ1FOUzV4UG1EMGlOeE1SMTBpSjM0b1E?oc=5"
-    },
-    {
-      "headline": "Why Does Constellation Brands Stock Look So Cheap? - Trefis",
-      "source": "Trefis",
-      "when": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON01vbjNNd3A2ZEdSSUlQYkM2TmJwTzNJYTU1b0J6b1pKYWk0MlgycUdENXJlWThCRGswUnY0elJRM0J5TjBpeDJ4ZmU0Q0Ixenl4WmdTX2RSakFUUHpoMXB0TFZBdzRIdU1iLUV1d1dZSzRxX1U4NjRCS2twZk1zalRoeUJPOW9pdHNhRzF1b2w5THRNb2tmdkt1cXd0MVBUcW1xVGJRXzROQmFmcHc?oc=5"
+      "headline": "How Is Constellation Brands Stock Performance Compared to Other Beverage Stocks? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSkRkS19iZWNJemwwSHE3ZWZIX0ZCeXVCSlVrdDcwNVRmWnAweUFseTNlcFFTeWJ5SWM4VEYtaFFtRk1HWEFpOFBDSFpfZnVHc3BHWlFsU1ZqbE03aVlnSXpESFlOdU1BSTFRN09oUk1LREgyNEE5eTkzc2NPRHA4S1E5bENjSFY0d29tMHZFN0VPWlpXTEwtSzBQQVhrYnk3aTA3dm51dVRWSDNCd2J4clp3?oc=5"
     }
   ],
   "insight": "Tracking Constellation Brands (STZ)."

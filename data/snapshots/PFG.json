@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:16.609Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:16.485Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    112.97000122070312,
-    113.55000305175781,
     112.2699966430664,
     111.3499984741211,
     110.37000274658203,
@@ -24,11 +22,11 @@
     107.47000122070312,
     98.11000061035156,
     89.63999938964844,
-    94.12000274658203
+    94.12000274658203,
+    93.22000122070312,
+    92.41000366210938
   ],
   "6m": [
-    105.02999877929688,
-    106.66000366210938,
     109.20999908447266,
     109.69000244140625,
     111.12000274658203,
@@ -158,10 +156,11 @@
     107.47000122070312,
     98.11000061035156,
     89.63999938964844,
-    94.12000274658203
+    94.12000274658203,
+    93.22000122070312,
+    92.41000366210938
   ],
   "1y": [
-    89.54000091552734,
     89.37000274658203,
     89.33999633789062,
     88.94999694824219,
@@ -410,29 +409,31 @@
     107.47000122070312,
     98.11000061035156,
     89.63999938964844,
-    94.12000274658203
+    94.12000274658203,
+    93.22000122070312,
+    92.41000366210938
   ],
-  "lastClose": 94.12000274658203,
-  "oneYearReturn": 5.11503438041674,
+  "lastClose": 92.41000366210938,
+  "oneYearReturn": 3.4015898199618317,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Principal shares rebound as cyber outage enters 12th day, 401(k) blackouts grow - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU2hVZGh0S0RCS3JiWVJ5R1hTcVZXaHcyTi0yek1BNEVESHhWS1dueklBcjNra2VOelZOZW1GaWJ0LVFKSC1TdUkyR1FCZngtRFRwZms5M0ZpUldxcWkwNGd6U2x4NTM1MXAzTzFWTjYxeUZVd1hfRDh4eGFhVDdwS0hyZlBVN2xoVGZVeGZFY0drS2gzS2tJM2lGQW5KMTRTNHJKaA?oc=5"
-    },
-    {
-      "headline": "Stocks making the biggest moves Monday: RH, Stellantis, Skydance, Oracle, Chipotle & more - CNBC",
-      "source": "CNBC",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZmFFeEc2dFN5UVJZVlFBZUxWR1IyN09Xa2d2UXM5dkxKRXhxVzl0eWxZelJoZWFKRlk0el9SYkxqVklDbnJ6RHFPRU01eEpfTFdBel9vbkYyZzJJT0M4VlJ4R0VKU3lfZmVJTDdiZ0F4VnRlWndfT1k1Y01LTDVDZC02STc1QdIBiwFBVV95cUxOWEtQeWZMZ2djV2NHcktpa1NLWklrOEJ2NWhMaHdyU0xLd0VhRi1oR3JlcVBLLVdYbVhXUmF3N1hwb2tOSGl5YnNPOUx5SnAtWS1jaUtXb2ZuaDlaMG9ZR0pnU1dadnFTNk9DMGxwc1RnbnJkOHBWenBPSnNETUozek5Kd2stMGFlTTNF?oc=5"
-    },
     {
       "headline": "Principal Financial Stock Rises as Outage Enters 12th Day - WSJ",
       "source": "WSJ",
       "when": "2026-12-14",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQzRlOTd6c2FNSlY5a25pYTRrOXRITEFVbThwNjBFXzUxa3pCMUNONjJzTFFhYXk5QXBNM1lMdGNIbEM5bUhHVWRObmxUM1F6MWNtZGVSU3NreEpnRzV4VWYzWXc0d2lGaEFWMHVCQ25WSWtfYm9mUFpYT2NJV2lsMWdwX3RnM29tZGhCaEthTG1YTnVKakQtY3c5UE9EeW1tYkdmOE85OGZHQzlheFFpQnFxM2lseXhrNmtIUG4zbmNaS0lNV0prMzRqMjZnZUg1cE4xTnVIV0htZVhDUDdLU0Jkbw?oc=5"
+    },
+    {
+      "headline": "Principal stock gains after unfreezing retirement accounts (updated) (PFG) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43R2RfYVRPekhlMHoybkQxS3oyWElqU05hcW5ZcWhFeU5rTWhuSV9fVzVuSGtpM0RyWFRHUWhZbFpOZTY1TUlmQ211aVlzM3RQVUFwcw?oc=5"
+    },
+    {
+      "headline": "Principal shares rebound as cyber outage enters 12th day, 401(k) blackouts grow - Investing.com",
+      "source": "Investing.com",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR1N0QXpqMVhtLXl5VmRSVkx4WmhVengyUHZYU3MtS3BDOFRRLUNQaWVNeWZhbTFvc0VoTHI5ZzZKX3ozTDA4Z19IaFg1MmlfR1RBVXpjaEpzOFdOc2lCT1FMbms4NTRDelNVdmg2RWhUNVVVeUZOM0MzRkVSUms1aEFYNGZFem1UTUdOVGNXZzgyc08zeEtEa2RJc1FfYTdFRnF3YVJHVHJIRmZ1ZWxDTXdxbC1ldHlnZFlWb3Nud2NEc0VKVkxxazhxZzA0Zw?oc=5"
     }
   ],
   "insight": "Tracking Principal Financial Group (PFG)."

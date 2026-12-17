@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:36.057Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:40.589Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    82.56999969482422,
-    82.86000061035156,
     82.75,
     81.26000213623047,
     80.62000274658203,
@@ -24,11 +22,11 @@
     78.79000091552734,
     75.69000244140625,
     74.5,
-    73.94999694824219
+    73.94999694824219,
+    72.83000183105469,
+    73.29000091552734
   ],
   "6m": [
-    74.0999984741211,
-    73.91999816894531,
     74.94000244140625,
     75.31999969482422,
     75.73999786376953,
@@ -158,10 +156,11 @@
     78.79000091552734,
     75.69000244140625,
     74.5,
-    73.94999694824219
+    73.94999694824219,
+    72.83000183105469,
+    73.29000091552734
   ],
   "1y": [
-    84.54000091552734,
     86.13999938964844,
     86.19000244140625,
     86.02999877929688,
@@ -410,29 +409,31 @@
     78.79000091552734,
     75.69000244140625,
     74.5,
-    73.94999694824219
+    73.94999694824219,
+    72.83000183105469,
+    73.29000091552734
   ],
-  "lastClose": 73.94999694824219,
-  "oneYearReturn": -12.526619177431431,
+  "lastClose": 73.29000091552734,
+  "oneYearReturn": -14.917574373311751,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "American International Group, Inc. (AIG) Stock Price and Data - Business Insider",
+      "source": "Business Insider",
+      "when": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12R28xSVZLcFVWZnVTZXJvZV9kNmh1MTVUYVE1WS1tR0hPamNXNHNvT2RLNXF3TjJPSk43U0Q4NUxfcml0bXlXcTFpUXVVRGdfbmpoQ0RYel9YT2YzWmtVNVNwZUZiZEk?oc=5"
+    },
     {
       "headline": "American International Group Inc. stock outperforms competitors despite losses on the day - MarketWatch",
       "source": "MarketWatch",
       "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOM3QySHdVQzF4N25IMGlEUmhPQlM5N0pvOXUtN3Rfa1Rkc1JsVXFvaWZKbkFUX09OTFVOVnVNdFU5Vy1KM0FnOFZlREVXT3RKTzVIb3ZHX1QwS2JBY29mX0hTajZPLUtLLWhpazRmSnNUaFBHNElMTEJHY2hHeDBSMmQwaDN3Y05fNTVBeXZLU1RpcHRuMFU2M0FldHFpaTg1TC14RU42MmMyYWNBR1RxZ0RRdWNvd29EZEY1UU1Oa1VycWVOc21ObWU2aXdHajdUSC1PMldBVEtOZzFXNkZWWW5R?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZUE0b3B1UjVBUDBnV2ZFalFHU0VOYlFadkxEdVFxNnUweGl3aWtzWGt6V21ZRHEwSFVFYzdGN3JuRmhlWDlWc1FzbmpCdGVVT3F5cHFmWTRwbFcxNTNMM3Fxb3FiRnNwQU15MkFNeDBWQlB5TklKczNnd2lZWjVYcW1OYm1uQnpIeW1BTFFTUEZ6UHZNcDdLaFFQZkpIcDNqNU9zZVpBQXN5MWJEeFhObU1CSjBqWTNKSDJxaUJnS3BqOHo4WXZiVjl2OVVxYVhLZ3NvOWRjdFI0NFNQWk1wOWdBd2lfVmVVWWNaMFJDQTluMldNVFhaM3F3?oc=5"
     },
     {
-      "headline": "Is American International Stock Underperforming the S&P 500? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONzBUVUkzRXNUSGtiSDdEWnN1NFlyS2poNkVJcUx3cUFGc0tlQkxfMFJZVGNlRlFLSHFTV01PVzVsMDlNU3VJN3FyNWNXLW5QcV95YjhlUHFYS05nMU1rLXg0V3hSSzFEUEtWZTdJMEJGOE5NTlhvLUFrNnZJUUVDMXJTWFA2MUhSZFEySEx2dGZRSVNEYVZHOHZwRjNPT2dSQ3N1amlkSV9mbERwd0dnaw?oc=5"
-    },
-    {
-      "headline": "American International Group: Glazer Has 2,589 Shares Withheld - StockTitan",
-      "source": "StockTitan",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDRqdW5Uci1ZWTVJM0VUSHJLYi0xcmd3V0VrZWpFVXFTNFpsLWxNckxsa0c2YXRUM0NZMlB5N3p0QWRNQXRtU2ZTVUFMTkE5T0ZCRmNnNk1PMmhpR2MwS0J0U2dqX1J1TXcxbU5lOXlpOXhaZ01zaUpIcGxDUjUtcWZLZVItcDM0MGY3cnZoZWU0bzgwV0J6S3BKQ29SdUN3X1djVHJtdE1rb2YtVzNBMWhDQ2ljODVZSWlxNC1TYU52U1E?oc=5"
+      "headline": "American International Group (NYSE:AIG) Stock: Why Investors Are Watching the USD 0.50 Ex-Dividend Date and a Softer Growth Outlook - Kalkine",
+      "source": "Kalkine",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNd0lsOEFYVVByWlNJTUtwNEZ1a01oNkR5Njk3ZmNhcnV5dkVlWWxXV2ZYM1AwX1lNaWJMdEtNV0NhY0MxUzlTME5wSEQ1QWJFdXRwX2hqOHhkcDhnUlU3VVdJMUMwQlRacHdGMU1zZTl2eFJUQTdjQ2g4Z0NFakpBbllheE1neGtMSVBVbk9JenUwYS04elVUcGczcFU5bHYwYmpqMUVzYk8ydjJXSUI3QzZscjJoUXN0MGl1aGNweXZsUi1CZHN0eEJiSXdWSnFYcXdoX2E1UnlNQXBIeUxYWHVRS0g3Wmo0NDRJSm5sOHVvMmo4Y05kb082MHhCTGc?oc=5"
     }
   ],
   "insight": "Tracking American International Group (AIG)."

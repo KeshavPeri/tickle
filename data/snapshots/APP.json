@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:38.919Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:42.561Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    393.67999267578125,
-    409.1000061035156,
     415.2200012207031,
     398.94000244140625,
     390.9100036621094,
@@ -24,11 +22,11 @@
     437,
     438.3699951171875,
     448.5299987792969,
-    431.92999267578125
+    431.92999267578125,
+    432.5400085449219,
+    448.2099914550781
   ],
   "6m": [
-    563.6900024414062,
-    520.8400268554688,
     492.9800109863281,
     478.57000732421875,
     496.7699890136719,
@@ -158,10 +156,11 @@
     437,
     438.3699951171875,
     448.5299987792969,
-    431.92999267578125
+    431.92999267578125,
+    432.5400085449219,
+    448.2099914550781
   ],
   "1y": [
-    677.2999877929688,
     657.1300048828125,
     694.3699951171875,
     721.3699951171875,
@@ -410,29 +409,31 @@
     437,
     438.3699951171875,
     448.5299987792969,
-    431.92999267578125
+    431.92999267578125,
+    432.5400085449219,
+    448.2099914550781
   ],
-  "lastClose": 431.92999267578125,
-  "oneYearReturn": -36.22766861649348,
+  "lastClose": 448.2099914550781,
+  "oneYearReturn": -31.79279775316173,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Why Is AppLovin Stock Climbing Today? - Yahoo Finance",
+      "headline": "AppLovin Just Made A $1.5 Billion Move - Investor's Business Daily",
+      "source": "Investor's Business Daily",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMkxEbnVzY2luVEkweFFXVXlMUm90UmppenR1cmlJVUhWWEV6ZXk3MFRiVkRkTHhDUVRLTnh6NDZQcGpxNTFFQlQ2VXcxeFQzcHRYVDV2bWFzTkE2R0pRMDJ4dW5GcW9sdnhlZklBVGlFT1NBQV9XYWRMRFNQeHk1NWUyYzFXUkhobXhZQ0J3SWtyNmt0Ykp5YVpaVUJhTTdpcnNv?oc=5"
+    },
+    {
+      "headline": "2 Monster AI Stocks Down Nearly 40% to Buy in the Market Sell-Off Before 2027 - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeDVhNlBFWVpKaExxbEtOSk9mLXp5MWk0dWlZNFZiVlFyU2w4VlRmTTlBd195dE9ra04zQlFFaGp6Rm5hMjZVaUFNVnd0Zmx0TmdzT210TG01aktURDdyNDBrTWNEOXNIeUE5SkVvWXRxVkFZSmtwQ1c1OXQ0M2dJdndnQnFoNG1pNXVyNUdKaEJiS3pIY3JySEFCSEw1Wlh3aXlleWdPWTFnREZ3aDJVdWs1bDZUWmhLWTVR?oc=5"
+    },
+    {
+      "headline": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXc3dHFWckRkSkQ3RjMyc0xzS2U3VWJFVDRUVVdqMm8xajViam5QemVKdGZEZEwtMURYTUVISS00SFNLd05KaXd1dWdNT2Y4R3RuSE9JRFNRMmFhRDRKZjRINFUwaEJVYkh6dkpFN3FoYk9DOFhLdGhpNWZIeldMbHFOeEQwbk11ZmdJbjU0Q3lTUGRxRHpoRlREZUVwUk0?oc=5"
-    },
-    {
-      "headline": "Is AppLovin Stock As Expensive As It Looks? - Trefis",
-      "source": "Trefis",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQl9zUUk0XzBwNDVMX2VyRFlMS0xabFRYZWhjX0pfaFE0Z1Rab3dXWHdUcjdsUmhiV210QUhTb2diblBsUlZMQlQ4bngyNFhzbDN0WnVxaUpmM1JIVUNFOTJKeE5PR2prX09xVDBHSGZ5T0NoRHJaalNGdVRWdzFkNy11b3pFWTZGS054czcwbXA0eHVQYWFDN1FYc1lmNTdqR0xNYg?oc=5"
-    },
-    {
-      "headline": "AppLovin Stock: A $7 Billion Free Cash Flow Machine Priced At A Steal (NASDAQ:APP) - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYTRpUEc4aDJDNmdEZmN4YlNLYzV5TnVSWlVWbjljV0lmOXdWQkVLc2VjXzdlU0R0T2JGVE5EUVVlRFh3UFlvY1RMX3VrOTFUbmJfLVlaS3VSMmZoLUdvOENFc0hocnJGdXFSblhRZFlwOVlsaExSQjhibTRZSFRQd281VFVyd0ZHdUE4N1FMTjJRV19LenFyYnQyWVI2ZUVuNUlMNFNmakxGQThk?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVHJhMlAxa3dITnY1elVmLWtqalVqUElDWFFUMVRCUjdJUXNuUGdhT1lUZXJmRnlnWGZXc0xodlp4bUh6dmVuNTdlODVaSjQ1SDZoS2VwSzVHZmVLSlRMcDBpMDBiQWdMdDJiRWxSNG5PQWdvakNkRVc5dHN0S0pndG9tdURNY3A2dzcyZTZLdG8tSGtGRTBKVkhwOG9pYV9Uek9ZbzJ1N1ZGQQ?oc=5"
     }
   ],
   "insight": "Tracking AppLovin (APP)."

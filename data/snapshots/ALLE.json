@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:37.086Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:41.590Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    190.07000732421875,
-    191.97999572753906,
     190.97000122070312,
     186.77000427246094,
     187.82000732421875,
@@ -24,11 +22,11 @@
     188.6300048828125,
     182.9199981689453,
     186.14999389648438,
-    182.50999450683594
+    182.50999450683594,
+    178.7899932861328,
+    179.61000061035156
   ],
   "6m": [
-    127.62999725341797,
-    131.0500030517578,
     129.35000610351562,
     133.7100067138672,
     133.97000122070312,
@@ -158,10 +156,11 @@
     188.6300048828125,
     182.9199981689453,
     186.14999389648438,
-    182.50999450683594
+    182.50999450683594,
+    178.7899932861328,
+    179.61000061035156
   ],
   "1y": [
-    159.6699981689453,
     160.7100067138672,
     159.9199981689453,
     160,
@@ -410,12 +409,20 @@
     188.6300048828125,
     182.9199981689453,
     186.14999389648438,
-    182.50999450683594
+    182.50999450683594,
+    178.7899932861328,
+    179.61000061035156
   ],
-  "lastClose": 182.50999450683594,
-  "oneYearReturn": 14.304500908006426,
+  "lastClose": 179.61000061035156,
+  "oneYearReturn": 11.760309319216493,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Are Industrial Products Stocks Lagging Allegion (ALLE) This Year? - Yahoo! Finance Canada",
+      "source": "Yahoo! Finance Canada",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPREYzZ0tYdHRyVlg1NnZHZ1k0V3hUbEJ1bndRMXdaX1hKS0VlRm9TRnktVUtrY1RfVFNsaWUtbkRJLVhTUHNJTklmS1dJR0JCM1htVnR2Tk1nbVFJcDdFWllUblNVTXBId2ExbGtGbGpubEE3U2NhWW95TWYzZHNIZTJsdE1xRGY4M1hfYlQ4RlVVeWhvXzZZ?oc=5"
+    },
     {
       "headline": "Allegion PLC stock underperforms Monday when compared to competitors - MarketWatch",
       "source": "MarketWatch",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYVUwdWJta2s1WkEwRzBjS1JULWhTVF9idWxyVE02QlFFRlZUeDB1c2IyOXBRRnV0aDRSbGVNY09jYVlsUklXdUZtcmFIT2ZOQXE4aURSTnQ1aGdpRG5UY2tUd3A5SlAzSGNXYV9id1M2R3M0bm9wc2x6c2tPR3gwMlk3UHVyY2JNZDJnOHpRMGxEX2xNN2ZnTThtVi1VRHIwN0VqZnZJTk1CaDMwc1N4b0VtSV9XOTBuM2ppXzRGZk8tY0ZPZFNZ?oc=5"
     },
     {
-      "headline": "Allegion Stock: Analyst Estimates & Ratings - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZERITEIyZkVoc1Q3eG5WWVRldFJnZ0F2a3NMQV8yZ0lqbXhUeE81ek9ucDRfWDdCUGtJdHdubzVWZXhCWlFYRThOaE1uaHVpM01vcXRxeFZiSHBGdVBwLTFxaGNzdWNvakNLb2VDRGRacm1hTkF3ellNU0JVYS0tbXZNdnRHTGY2Vm1Nb2E3djFqQk1JOFpKYVM0Xy1jQVF0ckg0Qk9TTGU?oc=5"
-    },
-    {
-      "headline": "Allegion (NYSE:ALLE) Stock: USD 0.55 Dividend Trades Ex Today Following Higher 2026 Guidance - kalkine.ca",
-      "source": "kalkine.ca",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUl9CX01Tck5rc0FiVXBHQ1VsaVJVZ3BlRUE5eWVFVU1xUHVNcVEtOEtHX3FhODV5TEl4emk3aGtoTzlHWTA3WGo2bkp3WTFMR1lqdnNIMk83bWt4QkNxVW5zSDZfY2VlRVo5ampteFdjeENjcEFJTUJGNU9Wam1PRV9uUnpGMWNKOWVyT3BaYmctcVJZbDNvem84MEx5c1FYR2tZNzJnejV3SGp3bHd0QUJKRng4djlBMnZkdGZ3ajZwbmcwRVE?oc=5"
+      "headline": "Allegion Has Raised Its Dividend 588% Since 2014. These 3 Building Systems Stocks Keep Paying More - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRWVHM0l3TGFlZkUxYXFIZmtOVFVTZmpXMkp0NUJGNy1Xa0R4WTBkX1Z6Nk5GN3hvNkw2S2V6d0t4SHNsUThBc1dUQUtWcnFPWVNDTGNaZS14Ym15UUZkY0pvemFWS0xhNEsyVVdnS1BJQU1aMGJkMzZtNnIwM0RTYS1GQ29SZ1htT0h0T3Q3WkZSWUZTcGo5NjFaeTJqenNqajl3bHYwU1Q2UUt3MUVOUUxTX0QyTTVtWDBCTktkLXhGeHYwLUdWaUoycHJ0bWNkbFNNRllwdw?oc=5"
     }
   ],
   "insight": "Tracking Allegion (ALLE)."

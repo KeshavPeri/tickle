@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:40.980Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:45.032Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    103.41000366210938,
-    104.06999969482422,
     103.3499984741211,
     98.4000015258789,
     100.30999755859375,
@@ -24,11 +22,11 @@
     100.91999816894531,
     99.2300033569336,
     97.54000091552734,
-    94.2300033569336
+    94.2300033569336,
+    90.9800033569336,
+    93.37000274658203
   ],
   "6m": [
-    74.16999816894531,
-    75.12000274658203,
     75.63999938964844,
     77.0999984741211,
     78.52999877929688,
@@ -158,10 +156,11 @@
     100.91999816894531,
     99.2300033569336,
     97.54000091552734,
-    94.2300033569336
+    94.2300033569336,
+    90.9800033569336,
+    93.37000274658203
   ],
   "1y": [
-    72.62000274658203,
     71.44999694824219,
     71.76000213623047,
     71.83000183105469,
@@ -410,29 +409,31 @@
     100.91999816894531,
     99.2300033569336,
     97.54000091552734,
-    94.2300033569336
+    94.2300033569336,
+    90.9800033569336,
+    93.37000274658203
   ],
-  "lastClose": 94.2300033569336,
-  "oneYearReturn": 29.757642237721715,
+  "lastClose": 93.37000274658203,
+  "oneYearReturn": 30.67880578667977,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Best Buy Stock Is Up 89% From Its Low. Time to Take Profits? - Yahoo Finance",
+      "headline": "What Early Best Buy Buyers Saw - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNlNWb0tEWGdQWmkyNHU1QUE0SHVVOEszaktaWmVwRHg3OFFTMl9RdTNRcmxNSXkwUGxubmZHZ25maUhPY2MwaWEyNl9FTVZSdnItUnE5WnVYcDAxcnk5OTRlcmhxbWdhYzNSNXV5Z0I1d2R4VW1SSXJ0R2JPaHRNOWJHSGswbnpqbEk0c1RWVQ?oc=5"
-    },
-    {
-      "headline": "Best Buy reports comparable sales growth of 6.1%, highest in five years - CNBC",
-      "source": "CNBC",
-      "when": "2026-11-24",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsMENfR2tOY1lmMDB4VC1ySEJXR0xDbnozRGZMNUc2VXhIelg2ZlpTRFVkZXRtem1yLU9LY29IUG1Ka0FuSlgzcXBnWm5qZlA1ZmU1RzRsaWZFQVFoSjJ2NFhRZEtMellvdmJHRlZTMTJSZzlq0gF6QVVfeXFMT1NIQVlRWlIwcjhtbS1GbUhNeVo3dXFBSmpieGlGdzJKSWpCdkJLdmhGTXZfV0tWbVVGd2U1aFRKUXVxMU5hVWg0azFSQ0RLS3RINDVjM2tUMlVVeWVJX0trb3BJLUdfOFE3LUV5LWhfcTZnYjIyUFNyaWc?oc=5"
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN1p6X0xJU2VxZFBnOUJhb0M3Tklydkc2RjRxUG91U0lHN29Ja1NfaTJtXzZNbkF4LXNMUVA2RzlQM1plMkktVWJjTW5sWUZvZkp4YnNNWHNwbV9vTkVRS25OQ1JSNEh2b05JQ0xkY2lNQWJqYTV1RTZOekVlX0JTM2dwNDZ6eE9TZ1A2WjNwRC1qc0JT?oc=5"
     },
     {
       "headline": "Best Buy Stock Is Up 89% From Its Low. Time to Take Profits? - 24/7 Wall St.",
       "source": "24/7 Wall St.",
       "when": "2026-11-30",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdkxuN3E0aWRiYWhOMDhFaTkxR2NkNm4tbTMwM1FUQ1AyS3dhR1pFYVItUkU5ZDNET2g1ZzJPOWlXem9kaHh1V1hRSld1b1g2X0xVV2I2R2JURmZ3TUNhWVR1RE1DUzVJWWxEb3F0ckRvY1A4andVOU56bEtkUVZLSWRqUVNuVHlJZlZkWXJEd2FOSzdvc1hCM3h2QjFWNmZodi1v?oc=5"
+    },
+    {
+      "headline": "Best Buy Co. Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMWQ3N1BMSl9PaXU4NWE4M1JsbU9fTl85UUVhT0VITnc4MDJGb1VUYVFGdkZUNkpBU0Z5enhNNE5oeDlyc1Fad2JWMEFLTFVlalVJUEc2WkN3WnZBcl9hUUZnRWw5ZEIzQW1pWUFiR1VrTU9Jc3FOckZQS1QxcXVlM1pLeGhjeXBiRFNxN0ZtWG1acTRVQUhfd2N4TXE0eHpxS3ktX1lFTmJNUlBaMDRVU1BMVVEzMmNBLVhWMUpjYmpNXzFaQWpUOGZ2VUxkZlBQWDZfYVhGbVg0Zml4eVE?oc=5"
     }
   ],
   "insight": "Tracking Best Buy (BBY)."

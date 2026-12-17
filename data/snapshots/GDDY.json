@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:59.907Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:01.279Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    112.33000183105469,
-    114.12000274658203,
     112.22000122070312,
     106.70999908447266,
     103.08000183105469,
@@ -24,11 +22,11 @@
     102.0999984741211,
     99.5,
     102.8499984741211,
-    102.16000366210938
+    102.16000366210938,
+    100.36000061035156,
+    101.61000061035156
   ],
   "6m": [
-    80.69999694824219,
-    81.56999969482422,
     80.27999877929688,
     75.16999816894531,
     76.23999786376953,
@@ -158,10 +156,11 @@
     102.0999984741211,
     99.5,
     102.8499984741211,
-    102.16000366210938
+    102.16000366210938,
+    100.36000061035156,
+    101.61000061035156
   ],
   "1y": [
-    124.68000030517578,
     125.5999984741211,
     126.66999816894531,
     127.22000122070312,
@@ -410,12 +409,20 @@
     102.0999984741211,
     99.5,
     102.8499984741211,
-    102.16000366210938
+    102.16000366210938,
+    100.36000061035156,
+    101.61000061035156
   ],
-  "lastClose": 102.16000366210938,
-  "oneYearReturn": -18.062236596041732,
+  "lastClose": 101.61000061035156,
+  "oneYearReturn": -19.100317002561496,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "GoDaddy Inc. Cl A stock underperforms Wednesday when compared to competitors despite daily gains - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTTdmT0RSUjhtaTlJS1lfdm56ZndqUWtWSnE4WWtXLXowdjlGRWhQLUloS1JJZGxOcWpxUklDZWV4SGN0a0RtTS1DN1pjRE14VW91MWhiYWJKVkJqczBSVHBjaUhRWkV1dXNaWlFrRV9MZ0tXd2Zmb2NSNG5LVnNTb1UxTmRFS1I2OUx4b09NaElTY19JTmpIa2owRmRCU1VpdVZKRURaOFdkQzB4STZjYTBQbDE3SWZFVUdzTFd0N2lfZFJ4Z2ZYSEhmVUw3Vk94VWFZS2pTU1JsSUVlZUsyVXhRc0FTX3Y1NjIzZW1fcWJ0blhLTGRBTUd1OFZZSEVFc2JF?oc=5"
+    },
     {
       "headline": "GoDaddy (GDDY) Stock May Trade At A Discount Following Convertible Notes Offering - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -427,12 +434,6 @@
       "source": "Courthouse News",
       "when": "2026-12-04",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTk1lRnF4MWdDbXo4UndHNERZeWpNOXdzSDVXbWJWUW5WcHQ2dFliSWRSbXJwY1NUYmVPcXlzME1pTFJJRDhjVERSOGd1RkszQVViOGkxS3dlWWVEMEJnLW5zNUZGMkRJbm9SbEpqRzFjQThUbjVDX3k5eEItTWZlQXc4ZkdjbVByVGZLRlBvN3JsSFdOMFdkRXBGYlhrRWNGcFQ4MDNB?oc=5"
-    },
-    {
-      "headline": "GoDaddy Inc. Cl A stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVERKam9UdTlIWFVnakhudl9kZ0t4X0F1OGVVb2tlNEh3WGNBUkl1N2YtNHRBbUwza0h3dDV4ZDBFYVdDSVVvRzR1M3FLalVjUTVtTWljdlFRWld1VWI1TnB2Qi1IT0MyQWhFUjlvcW9tYi1OZGthWl9jdnlmVHV0VjhoSG1nRElScW5uNThlQ1BFNkpnWFhKQkR5eFBpOTNuX3BEWllIeW05Ml81OHU0RmpodnNjY3hTUkxtOEcxMjJYU0V1cERaSXdjTVF6dnV2Ylc4d3MwLU5uRDFEdmNn?oc=5"
     }
   ],
   "insight": "Tracking GoDaddy (GDDY)."

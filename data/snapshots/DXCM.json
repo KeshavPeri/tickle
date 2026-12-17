@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:53.436Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:55.809Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    81.38999938964844,
-    83.33000183105469,
     81.61000061035156,
     82.04000091552734,
     82.5199966430664,
@@ -24,11 +22,11 @@
     77.86000061035156,
     76.08000183105469,
     77.63999938964844,
-    77.54000091552734
+    77.54000091552734,
+    76.76000213623047,
+    77.87000274658203
   ],
   "6m": [
-    76.62000274658203,
-    78.19000244140625,
     74.7699966430664,
     75.25,
     75.37000274658203,
@@ -158,10 +156,11 @@
     77.86000061035156,
     76.08000183105469,
     77.63999938964844,
-    77.54000091552734
+    77.54000091552734,
+    76.76000213623047,
+    77.87000274658203
   ],
   "1y": [
-    66.37000274658203,
     65.75,
     65.91000366210938,
     66.05999755859375,
@@ -410,29 +409,31 @@
     77.86000061035156,
     76.08000183105469,
     77.63999938964844,
-    77.54000091552734
+    77.54000091552734,
+    76.76000213623047,
+    77.87000274658203
   ],
-  "lastClose": 77.54000091552734,
-  "oneYearReturn": 16.829889568628282,
+  "lastClose": 77.87000274658203,
+  "oneYearReturn": 18.433464253356703,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "DexCom Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
+      "headline": "DexCom Inc. stock outperforms competitors on strong trading day - MarketWatch",
       "source": "MarketWatch",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazFONVppd1NDdmhQd2VTTEhHTmNPWDJ1dnIzaXlWNURCbVFCUGZjVFR1aXpKY2FyUFlOa3RzOGg1aEtzQ1E3SUg5dU5PYng0cFFvamFUd3RGMllXZy1sek1tWG8tNnhmLXliM1FKelpUZlB3VTdaS3NoOGVONldYb2hsM3hGZmRJTHNSV2JqRGU1ekxEblo1MG0weXpHNy1McXExTWxRU3pjZENObWFSSmhyVjlfUmlqYXd0alZXb2NJOTd1cVE?oc=5"
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQODY1ejdWQmxZZXRhY015cWJsMl9ndmt5c0V1clBCMTJmQVlVYWpqbS1LdXBKdkhGUHVmdVhLOW92M0RxekN0emZrY1RQaWt6ZGIyQkx1dXZEZEI1WWNCOWdVY2MyVE0wRGtmTmo2d2NlcDN2cGNuZ0ZGOG8xbnVsOHF0UVJKQnlwc1dYTmZScGM5OFV1U0xVQXRtZFVVb2Z6Y0ZQYXRCaml2a2ZKUGlJWXVkVmtzaTFEUHJibWp1aUdZclJacjk1YUN0Rkw5QmYzRFNYOHRnZw?oc=5"
     },
     {
-      "headline": "What Could DexCom Stock Be Worth In Three Years? - Trefis",
-      "source": "Trefis",
-      "when": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTjNuZ2lQUUpmSEFzTFBVWURwcWU2UHM4YVBlRzdlNVhUR2RyWVNaellwaHFSSFJpenZ2V1gwUEVqX1Q4cmhJNUVZakRVT0NkN2VkN0dNNnQ3WURXRmI2X2c0Qm5jdVA1SmlULXFsTTJFVm1aTU9HRnBlazUwM2dtSWdCOWdpWF96OFlvYlVVMzQxQ1hlelFuSVNVZEJacFcwaFlkNkZBUG9TdUNW?oc=5"
+      "headline": "DexCom, Inc. (DXCM) Stock Forecasts - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNmRVaXdFNl9UT2gyRFJFZVZaQVlFX3VwdjI4MXdVTmRZRDI3MVpCQVNaZlppUTNHX0RDSEFVd3FzekZDd0phN0REemRTWGNYbWJjM2dscmllRjI4eVpmWDNnQWpza2diczZRUEk0RUtXSHFHUXpuNDhmamw4OHBDelREa2R4VEo4ZWNRaGZQcw?oc=5"
     },
     {
-      "headline": "DexCom Stock Gains Almost 17% Year to Date: What's Behind the Rally? - Zacks Investment Research",
-      "source": "Zacks Investment Research",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEpxWVhOOEFOX1ZGbkJ2Tk9ScjlPRHF6MTBtRDJFWm14Z2xfcmFybnBBbzRqb2F6Ym12Q1VkVVI2TjhJUUxPSFlrUHlVU1pQTmZFUjNkWkRIeGFXeGJFQXdxemlEV1JqTkJTS3BTSnFuNFFCVDBDY0NiVHBiT0VxOGc2OUN0VTl3LW5fdkpzVE9uOG96NjhYV2kxenFDWWJkRjNqZEJqTUg?oc=5"
+      "headline": "DexCom vs. Medtronic and peers: which medical device stock stands out - Investing.com",
+      "source": "Investing.com",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc19sNGdvVHZORUtSRnpLNzczZW9iUGw1WUR5MGVPWFd0UkRMZkJlV0hIYzJHRTJJeE1CY1VHaFloUlhzZld6NWNGcGJxb255Q0k0ODV2QzFURGhEM2VHOXRfZ0pUZDVsVl9Bb3FaSVZocGcweDZrQlU3VzBsX3hCS3BxQktkVVRQVFNsY0Z0YnpoWlhkYXJZS21LMmM0c2QtRXpURHc4eW5vY3U2em02SjZ0OENObWIyZGc0S0w3SzBuT3JXUllNbQ?oc=5"
     }
   ],
   "insight": "Tracking Dexcom (DXCM)."

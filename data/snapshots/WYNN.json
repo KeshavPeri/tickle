@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:26.236Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:24.493Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    83.0199966430664,
-    85.05999755859375,
     82.22000122070312,
     81.68000030517578,
     83.19999694824219,
@@ -24,11 +22,11 @@
     84.63999938964844,
     83.45999908447266,
     84.69999694824219,
-    83.4800033569336
+    83.4800033569336,
+    81.77999877929688,
+    79.41000366210938
   ],
   "6m": [
-    104.83000183105469,
-    107.44000244140625,
     105.26000213623047,
     107.75,
     107.2699966430664,
@@ -158,10 +156,11 @@
     84.63999938964844,
     83.45999908447266,
     84.69999694824219,
-    83.4800033569336
+    83.4800033569336,
+    81.77999877929688,
+    79.41000366210938
   ],
   "1y": [
-    126.04000091552734,
     125.44000244140625,
     126.51000213623047,
     127.94000244140625,
@@ -410,12 +409,20 @@
     84.63999938964844,
     83.45999908447266,
     84.69999694824219,
-    83.4800033569336
+    83.4800033569336,
+    81.77999877929688,
+    79.41000366210938
   ],
-  "lastClose": 83.4800033569336,
-  "oneYearReturn": -33.76705589451533,
+  "lastClose": 79.41000366210938,
+  "oneYearReturn": -36.69483249635439,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Wynn Resorts Ltd. stock outperforms competitors despite losses on the day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS1diYXM5ZzV3dEhQMUlQTHdic3Q0NnMwN0JnWG41amt5RFRSWEpRbExwYXBucWxVQXdrSmpMMFNfSjFqX2NXVFprRjlqQm1TQUhmdmNLeUJNbEZNd3ZrcTNLY08zVTl5Q1N3bDNOci1VSTU5eEw2d2FzSTBXNFNRMzlFY2ZJVUxhMFo5Q1hQb0tFdXVSSkFjN0dQLUREYUE2TXFGZWxtd181elZRWEhiQlAxYWRtd2dTVklpTXU2bDlBeUFxQ2s0cmtMWnk?oc=5"
+    },
     {
       "headline": "Wynn Resorts (WYNN) Stock Looks Undervalued Given Its Future Cash Flow - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORVdyaDMtWldsc191cGhuaDJYcjF1VWFzUDNXS0tXSjFLelhIY2JQSG9JMktTb0J1cHNwcVkxVXFFU3FCWE5qd1FTMklZR295N3dMV2R4T1I0b0l5WVZLUG8zb3UtNWlRVEtKSGphV2lseFdsbzJFWm5CWGp1cENHSkFfSDkweF94MmpkMFJlWDhwYzk0QzBXbHhn?oc=5"
     },
     {
-      "headline": "Did Wynn Resorts Fall Catch You Out? What Investors Missed - Simply Wall St",
-      "source": "Simply Wall St",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3FMZWdDTEFyRk1iUGJfUVRBV1RtbHU5M1ZXa2VPcjNJSGh3V3dWVG8xc25IbW9KWjBJVFNCdWZJb0JNbHhpNEVEdEJJRE9MRWFzd0NGekYtNEtmY29uLVBiRkZBY01CWnF6bDM1Y2l2SmVFb2p0Vk8yaHRxSE5sRUxzWVF0a0NmQWtrUjlVblAyM3FLWFFzUFN3WW5seE5mQ1Q3bXh5aHZ2NWlhNWhibGhNS0lOekNiblIydDRNN0laOURFWWc5NjRVTlc5bk85U2pR0gHYAUFVX3lxTE9EcE1xbHlFcWtjTnpybnhybXc0XzRNY2ZCVnZpdXhUSE1sa3pldFhGaS1jeGxqdlZxbGdsbjBzbkZwS1hvNDVaaHNEQlRqd09qS1l2dkhJcnN3Q191SmFMMDJ4dk01NkZpTnVjVl9WYXducDlMemMyUmg5VTVDU1lwVlRGb0xrbHg1MExOUUloYjhjNUo4WkY3aVRDNjFhZVBuQllVNnozdUlzNHlhNjMzY2Q3SjBZRVdVTWhaMGZ2OHVzTFdlTDVxUjZDLWpFMHNla1ZGZTZkTg?oc=5"
-    },
-    {
-      "headline": "Wynn Resorts Is A Buy As Global Hotel/Casino Portfolio Shows Resilience (NASDAQ:WYNN) - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-10-12",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVWppNjBOd3lFSmJ6VE1ockw4YXNITVE3RW5GcE5kQjNMMWtlTmhXNzQ5QzlTTU04T3FoYzhEb1A3aURxTjBjRl9qQjhSS0VmY0VqRWxfT3k3S3Nfam5SaW9idzNsV1JvWWtmS1k0T2U0YTktQ2dPNmlkdzVoRkRtTkt6dV9JTE9zM1gxbFlxdG8wd1dKWE9qMlVEaldBdW1HUTY5aktMR3AxTFNPMzlnajZn?oc=5"
+      "headline": "What Are Wall Street Analysts' Target Price for Wynn Resorts Stock? - Barchart.com",
+      "source": "Barchart.com",
+      "when": "2026-11-20",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYXZicnFMMW9BUVlmUVl6bVFVYUFNV21VUjJoNDZpZHVrNGxkemZzWXAzOE1HV1pCaUllTjhmcmlXQUM4TmMxUDR1dUduSzE1U0hablY3WnNRdjVBc2ZEQmZ5bS11UG1fS1BQS09NRG1PRmVrN2VQd0N1QkxZMnpEMThvUUxCX2x5dVIzOGRhTnd0NjkzdUt5NjQyZ1VjYzIxOU1RMzBaR09YSEJDZnc?oc=5"
     }
   ],
   "insight": "Tracking Wynn Resorts (WYNN)."

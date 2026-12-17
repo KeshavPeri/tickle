@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:20.087Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:19.339Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    468.510009765625,
-    473.5899963378906,
     471.5899963378906,
     452.3500061035156,
     446.3800048828125,
@@ -24,11 +22,11 @@
     474.9700012207031,
     460.6099853515625,
     459.8900146484375,
-    446.6600036621094
+    446.6600036621094,
+    439.4599914550781,
+    448.2200012207031
   ],
   "6m": [
-    394.5979309082031,
-    401.91107177734375,
     403.3869323730469,
     391.0501403808594,
     396.31976318359375,
@@ -158,10 +156,11 @@
     474.9700012207031,
     460.6099853515625,
     459.8900146484375,
-    446.6600036621094
+    446.6600036621094,
+    439.4599914550781,
+    448.2200012207031
   ],
   "1y": [
-    472.9044494628906,
     483.0558166503906,
     479.3850402832031,
     484.9574279785156,
@@ -410,10 +409,12 @@
     474.9700012207031,
     460.6099853515625,
     459.8900146484375,
-    446.6600036621094
+    446.6600036621094,
+    439.4599914550781,
+    448.2200012207031
   ],
-  "lastClose": 446.6600036621094,
-  "oneYearReturn": -5.549629704391411,
+  "lastClose": 448.2200012207031,
+  "oneYearReturn": -7.2115507626522914,
   "marketCap": null,
   "topNews": [
     {
@@ -423,16 +424,16 @@
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YTnJPUW9uTUREYS1YMC1fRkVIa3pxUkUxajBWaURSZXlqTmpxZlpKSEFyLV94STBMdlJVcE92c29JT3BMQ0NxYQ?oc=5"
     },
     {
+      "headline": "SPDR S&P Global Natural Resources ETF (GNR) stock price, news, quote and history - Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IX0lCMXRPNzJ0QmgzaFhodFgwaExuN2djd3JJTjZZM3N0UGRTc0RkRkNKOWlDbVRMWTVzeFFQOGViTS1YR19WN1BfdnJjZEo2?oc=5"
+    },
+    {
       "headline": "S&P Global Inc. (SPGI) stock price, news, quote and history - Yahoo Finance UK",
       "source": "Yahoo Finance UK",
       "when": "2025-08-15",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11Zms0RDkySW1CUDdPdkRKaV9UbHdYLTNSTlBXUXdNR0FCNjNFQTFRcWRiZkhJdWhMdlJRTHMxcldmd3hvUTBHaXdBcmNjdHAtbFVkd0VsaVNNbktaLTNleHN3?oc=5"
-    },
-    {
-      "headline": "S&P Global: Q3 Earnings Snapshot - qz.com",
-      "source": "qz.com",
-      "when": "2023-11-02",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJYkV6R0lvajdvbHhnM21yNENvV3hOT2VSaGo1b2haWlQwZWRxcVhRT3FMeGFsMHNRTmxCQ016dmdvRllBT2JvMVNWazdubXZtNGRxVm83M0NmV25yTEdwcVQ5bk1YaXM4?oc=5"
     }
   ],
   "insight": "Tracking S&amp;P Global (SPGI)."

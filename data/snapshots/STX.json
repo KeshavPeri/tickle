@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:20.438Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:19.678Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    545.1400146484375,
-    528.2899780273438,
     499,
     504.3999938964844,
     515.9000244140625,
@@ -24,11 +22,11 @@
     537.9199829101562,
     504.57000732421875,
     509.5400085449219,
-    525.7100219726562
+    525.7100219726562,
+    510.69000244140625,
+    567.5599975585938
   ],
   "6m": [
-    876.77001953125,
-    846.010009765625,
     815.989990234375,
     868.0900268554688,
     931.0399780273438,
@@ -158,10 +156,11 @@
     537.9199829101562,
     504.57000732421875,
     509.5400085449219,
-    525.7100219726562
+    525.7100219726562,
+    510.69000244140625,
+    567.5599975585938
   ],
   "1y": [
-    288.1300048828125,
     277.6499938964844,
     292,
     296.3599853515625,
@@ -410,29 +409,31 @@
     537.9199829101562,
     504.57000732421875,
     509.5400085449219,
-    525.7100219726562
+    525.7100219726562,
+    510.69000244140625,
+    567.5599975585938
   ],
-  "lastClose": 525.7100219726562,
-  "oneYearReturn": 82.45584044135622,
+  "lastClose": 567.5599975585938,
+  "oneYearReturn": 104.41563480465837,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "What Is Seagate Technology Holdings (STX) Signaling By Selling Out 2027 Supply? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHRra1pNelBuWjlxU0pmdWswR1k3aGhmTkJiV1kwanNCNVpyYmdFWnpUSTJtU25LdXdhWU85NEY2TUsxZ1ZHdzdMQXBDYVhYVU1GRHFRNkFsS1dGQWdZUEVTMi0wc3M4WHVOeFRLR21Mb0oyQjJrX2tfa296Nkc5RmVfMS14NkFFUHQ2YUxsS0pPV3RHQUw3Q0ludElUNkliQ19iaTB6X0lBZw?oc=5"
-    },
-    {
-      "headline": "Seagate Technology Stock Is Down Nearly 55% from Its Highs. Here’s How You Should Play STX Now. - Barchart.com",
-      "source": "Barchart.com",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTU55RVFzUWo5WEhLSXNtWlFmWkkzZ1hCTExsUE4taTNVYnpxMThRRXBBTjFUY0lzcF9zc2tZQjl6RlZfNWlNanp6WGZSVWVWdDdQeTF1QjVZeUtQSTExR1YxT0VLdkhiVHhvbnZwSWtKOHBWLXRuQ2ZqZkk4emMwcHB3THdpM3Y4bnBqaDFSeUhaOS1oUENDMC02S3VjTGR1bDVBSmtOWGphZ0h0T25fX3QtT0ZyajdjSDcwY3FoOFBaeEpycjZGa2hZc09EM080?oc=5"
-    },
-    {
       "headline": "Why is Seagate Technology stock surging today? - Investing.com",
       "source": "Investing.com",
-      "when": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZkxEYUFXeGdDM2FZUFhkai02N2pCVXg4dkFCNnZtMEpsTnZQN0tGVnp4ei04Wld2QXBENGtuSFVQck1WbVN6X1BJZDlsWHNYRG92UXdvbkpDV2V1bElSNGV6T29VZWc3SlhhLUM2VEFCMks0TzF5VWI1OGhOb0wyMXFNSzRfdVltc0gtT1J5Mk1YS0xoTFpkMk4yd2sta1puRnU5eGpDd0dCd2M?oc=5"
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOazRMdTNkY2l5a0hTek1PTE55WHFiTUY2NE9FWlA3V2NxRGhkaHFtTUlSWWhLT2xEbDlacW94SGFqalVmNmUwTmRfUDM3dG5qdjJhRWxpeU1YYWVNMy1xbjVveUNEVWwwc0hGb2R1S2ZuMXJVSVZaMXA2bWptU0V0cTZSV0REYm9hcGpFRVZiMjBjc2wyajdRMF9KOHNIMzFVMkFIY1pURnJMa0E?oc=5"
+    },
+    {
+      "headline": "Seagate Technology climbs 9% as technology and storage peers rise (STX) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaEI4SXVIeXp2c2YtbHlOMVRZU0FHaldYRzFtaHFIYUhvU0oyRUFPZnhpNFBXcGlDMndIR2VhVnpBSGJUYzZFZFBxeEJOTlBNTjdjRmFWa24wQXZCOTZNNEN2alFtblZRSGtiOGVmMWpYQ0hUc0lxVVM5QzdjTGZwN2NwVzNJOHM1aUZYa1lLT3psaWtPMWM4VWZ0YklRcmZzY3lwLW5hV0RkZGtpNU9V?oc=5"
+    },
+    {
+      "headline": "Not Micron. Not Sandisk. This Artificial Intelligence (AI) Stock Will Surge 120% in 2027 Thanks to a Major Shortage - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdzdWWXNUV3FXUzhZRVl2N2xPdFlySkl0ZjJvN1NfSS12bzYycERpbTlpT0ZzZXpJbmljZk5YT3hQM3BvbEhHQnVaMlFfdWNHdVVmWVlsZk51U19OdXI3dUluSk1YQ0ZoM1htU0xKR0l0RTZkc2RTMTdCaTBZblU4X2dFZWlOZFU1VXBzcUdZTUZsbGY3TTV6R0hIbmt0UU5faWpTNlJCMnZvNDQ2UGZfZzRyT0RkcjVlNkRjdQ?oc=5"
     }
   ],
   "insight": "Tracking Seagate Technology (STX)."

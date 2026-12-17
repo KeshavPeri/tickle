@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:07.282Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:07.592Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    190.83999633789062,
-    192.14999389648438,
     187.52999877929688,
     183.47000122070312,
     178.83999633789062,
@@ -24,11 +22,11 @@
     185.69000244140625,
     181.69000244140625,
     178.99000549316406,
-    176.02000427246094
+    176.02000427246094,
+    168.97000122070312,
+    172.5800018310547
   ],
   "6m": [
-    160.35000610351562,
-    157.39999389648438,
     154.91000366210938,
     148.80999755859375,
     148.1699981689453,
@@ -158,10 +156,11 @@
     185.69000244140625,
     181.69000244140625,
     178.99000549316406,
-    176.02000427246094
+    176.02000427246094,
+    168.97000122070312,
+    172.5800018310547
   ],
   "1y": [
-    247.33999633789062,
     251.2899932861328,
     249.57000732421875,
     250.75999450683594,
@@ -410,29 +409,31 @@
     185.69000244140625,
     181.69000244140625,
     178.99000549316406,
-    176.02000427246094
+    176.02000427246094,
+    168.97000122070312,
+    172.5800018310547
   ],
-  "lastClose": 176.02000427246094,
-  "oneYearReturn": -28.834799515400494,
+  "lastClose": 172.5800018310547,
+  "oneYearReturn": -31.322373973505,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "What Are Wall Street Analysts' Target Price for Gartner Stock? - Yahoo Finance",
+      "headline": "Gartner Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX21RMnVnZ19PUVYta1VZVmJaTlI3WDZ3Z0JMZEl5djBYeE5kMzhsZGhMLW54Y1F4Z3dlWEIxRlN6SjM1dG5EV0lQZ2hfbXZVOGFrbFZXdmN2aWFkUEtmVnlSRzlTNks2S3hwZ2U0eng3allTOEJFVllRY3llMHcxMG9ZTGdNUTY3SkZEeVdITGxyamdyeVZ6UHVRMkdKME92Rzh1VUh0bTRMZzJIc1R3S3EzWGNWOVFNWXotVHFaWm0?oc=5"
+    },
+    {
+      "headline": "Gartner Stock: Is IT Underperforming the Technology Sector? - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdlZOSFhpNF9hTktSdk9vQmZVQ3dzYVRGQlNiOUZGU282QnpqM2hoM3FuVThaLWd2SHp3ZFgtMEk1UU1rUUtYc1RYUHdNcVZOLUNaM2FlUFFsb283akpqXzJqR1EyTlNITjNqdTZHVlkzbGM4ajZXeEppRlhXU1JKOHAxdWZkTUZvRDA1bDgtLWtpVXF6UTI4MUZLMW1scjQ?oc=5"
-    },
-    {
-      "headline": "Gartner Stock: Is IT Underperforming the Technology Sector? - Barchart.com",
-      "source": "Barchart.com",
       "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSEpXT25YM213TWJHNFFfQXUxWVBlRHF4Nm9QVnVVUFdadzlTVFNSN0ItV1YxN0V2QS1OLXlET1Y5T2JsWG1CU09UZnJxXzN1MEVqVURsZ2FaRTBKMzJhRmhvLXlZeE9teldVZVRPVzg5cENwQjAyQU1RWk9BWGtEV0xFUU1NbFlkT1lLRzY3WElSeG5QZDRsM1RuQ2d1NVNwajJr?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWU0WEdwRkJVODlvR0ZYMkg5OGRUZm9odm9uV0xIT3NiLTZvTlVQZUF3Z0NGeXRfRXkyc0Nicm8yN0VmRGZoNDNqYmdIZGtCdVFZRmstQTlEZkVWMmVic2dQVTJ3RnpqdUl0NDZmQngyUmcwbmxIQ2p2VlM3VnY2clpSMlJscURhUEppS1diTlRkLVFNN3g3b29xcmRwbERzdjdRZFR4UkZTenV5Nm50WVR3?oc=5"
     },
     {
-      "headline": "Gartner, Inc. (IT) Stock Price and Data - Business Insider",
-      "source": "Business Insider",
-      "when": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0cGE2bEJfMkgwODNPN3BDemxFRjNLeU82czBzLUthYjhYeTN4VWhvNmZlc0RPWm5WZjZLdGZpb2ljY3lmMTNLYW9MTUg3elBzbTNCN0ZBRnVjWUxYNlpXMzRwUEZFUQ?oc=5"
+      "headline": "Gartner (IT) Insider Claire Herkes Sells 1,729 Shares - GuruFocus",
+      "source": "GuruFocus",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDdobG44ZGlheFJEVWNfbzBHaGgtb0RoWmlJMU93THpQWHBFM3lUdVFGYmVaV2RDLTZyQ29uRlhxaEgyV1lldFNFeUNJbXZ4UkdKaFBabFB5bDF4X1RDOHpoT21hRlA2cVd6emFONXBkX1ZoWUQtQmU0Ul96dTZoOWZKdEtWa0VDei16NEY3bFpoalU?oc=5"
     }
   ],
   "insight": "Tracking Gartner (IT)."

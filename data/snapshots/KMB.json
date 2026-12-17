@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:36:09.304Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:27:09.609Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    107.19000244140625,
-    109.43000030517578,
     111.33999633789062,
     108.1500015258789,
     107.23999786376953,
@@ -24,11 +22,11 @@
     106.94000244140625,
     103.7699966430664,
     104.6500015258789,
-    104.47000122070312
+    104.47000122070312,
+    103.66000366210938,
+    102.37999725341797
   ],
   "6m": [
-    97.75,
-    100.5199966430664,
     101.58000183105469,
     101.54000091552734,
     102.29000091552734,
@@ -158,10 +156,11 @@
     106.94000244140625,
     103.7699966430664,
     104.6500015258789,
-    104.47000122070312
+    104.47000122070312,
+    103.66000366210938,
+    102.37999725341797
   ],
   "1y": [
-    102.54000091552734,
     102.94000244140625,
     101.51000213623047,
     100.6500015258789,
@@ -410,29 +409,31 @@
     106.94000244140625,
     103.7699966430664,
     104.6500015258789,
-    104.47000122070312
+    104.47000122070312,
+    103.66000366210938,
+    102.37999725341797
   ],
-  "lastClose": 104.47000122070312,
-  "oneYearReturn": 1.8821925960052597,
+  "lastClose": 102.37999725341797,
+  "oneYearReturn": -0.5440112441293538,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Can Kimberly-Clark Sustain Its Consumer Tissue Share Gains? - Nasdaq",
-      "source": "Nasdaq",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd1BVZkhCUXl5Sm00R1RjNHExQmZaU2UzZ1ZmTDhmU0FTS25uRXRFT2JPOU03dk9TOWREejdMN2xZTy1kSDVvR1JlYjc3eDhvb3VBZDlrWGs3ZHhPWFBBOVl3WWxjNFUzX2FHbi1qWXR3N3kxTWVGSXVFVFpRN2ZEMVFNMGN1dWRpc2hKRGJIMnFzTkRJ?oc=5"
-    },
-    {
-      "headline": "Kimberly-Clark Is Down 10% From Its High. Is Its Dividend Yield a Bargain Now? - Yahoo Finance",
+      "headline": "Can Kimberly-Clark Sustain Its Consumer Tissue Share Gains? - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMW5qWlBLMXBvM3AtRnVsTk1yNWJ5LW96SzN5UEpHdE5ZMHRGMnQ0YnFFaEk0aFJPa3F1OFh0d0czaU82cHF6Vkhidm5wTi1JVmtic2lqV0lWVnVjMGR5RmtfRFRmNDRzZUl2M2hwaGRjSm1LNXV4ek84bEw0azJrbWxvWEN6UlBiNFY5WE5WdnJ5cXU2Tkw0?oc=5"
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXZTNHU2MmtCeWUzNmZtMFBBX0g3OF9qeE8taWdBTDdPTTdqdXFOV2JMaXVwbXZ3Q0VEb1dGTmZ3dzdMbmlMNElFMml6QzQzQjRrWklVMUhiWUU0MHBYa2V0VkxoTUMwNi0yRmgzaUp0Vk0xczVHVHhxU3JSM0VBVlN6VG50V2U5UTlDRmZ0X3VJT0w5bGtZTmY0NWpMX1JCT1E0alRn?oc=5"
     },
     {
-      "headline": "Dutch Bros vs. Kimberly-Clark: Which Stock Is a Better Buy for 2027? - The Motley Fool",
+      "headline": "Kimberly-Clark Targets $1.4B in Revenue Synergies: Is This Achievable? - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMmFNQ0t4Tmc1YmNFakItdUVSZFo0QVEwcEJtSU1uZWt4XzUta2lWMnV4dExLS2FyZU1CRG8xMUFsQVBXV21pME9QVkhRQ0xoaFo1Y042c3B2RDc4M3Q0YjZuMEZ3bjJXUE9iemZtVWlOSG01aGlSeGpYR3A3cm1HNDY1TlJkS0hjMTVXMWZlbXU?oc=5"
+    },
+    {
+      "headline": "Kimberly-Clark vs. PepsiCo: Which Stock Is a Better Buy for 2027? - The Motley Fool",
       "source": "The Motley Fool",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZm1yQVlIUTRlb3JuWGxHaHVlQllmQW44TTJoQjRlbWw3U2NhaC1VRUVjdG5CTks3S0JiMDRvMy1PblhZWWV2UzlSQVFTMGFQWUhBMVNxWmFhUkRXdFkwQjhDZFpYclVYR2FTc0dkdXNvVWdIN1lHUTZnMGZnQ3dJMDZEMnh5ZFNJSG41OUlINEVKWDVCeHliaENnTmZicV94M3QxUGVjcjRfTHpKMkdxVEJOdVlrTXU4WVE?oc=5"
+      "when": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMlN4THdHalh2eXluWW4xWTB6VXA4U3EyMXpHQlczVzlzQnBBSm9qb3l3WDVNY3poMnI1Sk9lblAtanR0TVdFM1pMZHFLSFU1WVdxXzU5OFI5M0RETWxFOTN6Y3JMalhiWG4zVTRvTUpsYjByczBkVW5RMWgwVGhmUEVFV3Bramgzbms3QnRvVHNlVEt3WHZkd045M21ReUQ0Y2diaDRXaXE0OTR5R3phRzdYWm1udw?oc=5"
     }
   ],
   "insight": "Tracking Kimberly-Clark (KMB)."

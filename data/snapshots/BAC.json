@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:40.515Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:44.438Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    50.5099983215332,
-    51.02000045776367,
     50.08000183105469,
     49.439998626708984,
     48.90999984741211,
@@ -24,11 +22,11 @@
     46.439998626708984,
     45.31999969482422,
     45.33000183105469,
-    44.2599983215332
+    44.2599983215332,
+    44.209999084472656,
+    44.779998779296875
   ],
   "6m": [
-    53.630001068115234,
-    54.41999816894531,
     54.540000915527344,
     55.15999984741211,
     56.02000045776367,
@@ -158,10 +156,11 @@
     46.439998626708984,
     45.31999969482422,
     45.33000183105469,
-    44.2599983215332
+    44.2599983215332,
+    44.209999084472656,
+    44.779998779296875
   ],
   "1y": [
-    54.810001373291016,
     54.54999923706055,
     54.2599983215332,
     55.27000045776367,
@@ -410,29 +409,31 @@
     46.439998626708984,
     45.31999969482422,
     45.33000183105469,
-    44.2599983215332
+    44.2599983215332,
+    44.209999084472656,
+    44.779998779296875
   ],
-  "lastClose": 44.2599983215332,
-  "oneYearReturn": -19.24831743736982,
+  "lastClose": 44.779998779296875,
+  "oneYearReturn": -17.910175241810204,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Bank of America Sees Deeper Chip Selloff, Names 5 Stocks for 2027 Recovery - Yahoo Finance",
+      "headline": "A year after selling BofA's revival, Moynihan confronts a tougher reality - Reuters",
+      "source": "Reuters",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb19IUmkyUzVMWTNoYkVOc2J1X1RoZjJFb3JPalZnaGtaRzVTVGZBOGtaclV1dDVwUFpDX2FqdHhtZHlmT1g2SkVkUVpYNFk0SWt4NGJMeW1vWS1qeUxlU2I3dDV1RVB5aUZrbEd5T3FwRmcxVGd4TmVCRFFBVGM2S3h5ZldmX1VSck41RVZDU0FXNFgtdjRlM3hKT0oxV21IS29BakFRX1N1clJsZHlTOHZqUUhwbmJSeWEyUQ?oc=5"
+    },
+    {
+      "headline": "Warren Buffett First Bought Bank of America Stock in 2007. $5,000 Invested Then Is Now Worth This Much. - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFBLVmFRWkpib25QRFcwNEcwT3BJaVV5TmtvR1QxeGxDVV9Kb2lzd19CUjZ3UGN4VmpYRTl6bTlQMXZJSFpOWi1xZFFxVjk5YVA4QmF4RFExVGUtSHlSU0tjaXpLZXBvZFplV0hHcXJhLWROMnc5b1EyQmtyTTFHRDktTzlReEZ0TldfemczUEZ5dnMtdXJ6eE9R?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbHZMVFZDajFMR090NjU0R1hqMXpPcXZVUEdDZGlJbnNRdUVMT3FueHd4OEtZbDFOdU5xTFc4bFNoV0p1X2Z0b2QwNXpMT2lNNC1VT081SDdxT2c3MnlJc2ROMVI0YXVzQ1d3YTJaRHEyenE4V1pOcjVOa01TVkJjQTExa2lMR2tzT1hHNFA1akhHT05fQ2VYYmZoOXl4dw?oc=5"
     },
     {
       "headline": "Bank of America vs. JPMorgan Chase: Which Bank Stock Is a Better Buy for 2027? - The Motley Fool",
       "source": "The Motley Fool",
       "when": "2026-12-14",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRzdoaXkwakJNUmdId0M1Ymx5S3FfaUNQNGdzNnZjMEJpVkt1X1pVMmkzbVVSZlRVcG5nenlLUHRBTHJ3eTh6TWpzamFUb0QzZ1I5Z2dNaV9Cd3hWZ3NKYmZRNHdxbkNpQmNMZlZRdjRiYkZhOTNtajI0OC1nNDVabWt5QkNOQnlHZ1ZTTFZXeWt3cFJ2MXkwakg4T0pzMnkycmpSYUhMdzB2WHFudkUzaTdMc0NDUTJxQ1FobzRQUmU0dDRSbTdN?oc=5"
-    },
-    {
-      "headline": "Down 30%, Is It Time to Buy the Bank of America Stock Dip? - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmlJaDlLTUdMZTN2aTRaOGg0THg5QmstY21lRkxPR3pwaVFHNlJQM1pVU0xrcmlsZWlHSmRVLVdUcU90cUU4dndDY1FtN01wOTJqaThjT3JsNVU3WC1NamRKQVdVdEszMDlZblRoWFl3OGNiakxwOGRYY05ndjlhZkY5TWZMMnU4Vm5RM1F0TTNOMzZSRFhOandqQkJ6a2tY?oc=5"
     }
   ],
   "insight": "Tracking Bank of America (BAC)."

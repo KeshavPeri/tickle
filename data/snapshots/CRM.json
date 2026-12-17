@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-16T12:35:48.746Z",
-  "builtDateUTC": "2026-12-16",
+  "builtAt": "2026-12-17T07:26:51.608Z",
+  "builtDateUTC": "2026-12-17",
   "source": "yahoo-finance",
   "1m": [
-    217.57000732421875,
-    217.83999633789062,
     214.8300018310547,
     194.52000427246094,
     190.39999389648438,
@@ -24,11 +22,11 @@
     174.77000427246094,
     169.4199981689453,
     164.5500030517578,
-    164.5
+    164.5,
+    161.10000610351562,
+    156.77000427246094
   ],
   "6m": [
-    182.5500030517578,
-    175.35000610351562,
     170.9199981689453,
     166.4499969482422,
     165.88999938964844,
@@ -158,10 +156,11 @@
     174.77000427246094,
     169.4199981689453,
     164.5500030517578,
-    164.5
+    164.5,
+    161.10000610351562,
+    156.77000427246094
   ],
   "1y": [
-    254.91000366210938,
     258.1400146484375,
     257.8500061035156,
     259.9100036621094,
@@ -410,29 +409,31 @@
     174.77000427246094,
     169.4199981689453,
     164.5500030517578,
-    164.5
+    164.5,
+    161.10000610351562,
+    156.77000427246094
   ],
-  "lastClose": 164.5,
-  "oneYearReturn": -35.46742080077425,
+  "lastClose": 156.77000427246094,
+  "oneYearReturn": -39.269390494934704,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "‘The SaaS Apocalypse Was Real’: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNS1FcGtOWU1tV1pwZ1dxNWJ0cFU2bUR1S2J0ay1sVUZNc1R5TVVhYlBXSlBqMV96TV9LWjkxcjRPeHNoYmNiTWNvT2VFYkRaem9hV3JIT3lGcTJSajd3Rno2enhUZVJEaFVTOGdDTVM1dEFrdklmODg0OUZWNGluZnZOVTFpUVIzMlh2cFBoNHVKRUJ5T3l0dGs3cWdmZ1M1c2c?oc=5"
+    },
+    {
+      "headline": "Salesforce’s AI Push Could Hurt the Business That Built It - Barron's",
+      "source": "Barron's",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnlKdm5yRU15MmRva3dySTB6T1phX1ZIX1BRM2xTOEFyNGdBaTJUVGZfakx5Yy03d2JqMURqUlZhbjdMb3FaeGxqT0gwTHhfa24tZDlvSF9EWllCdlNtdUM0TmFXY1k4MS05Q3UtTWc5aHEzQzVVSDRzSmN2bVVEeg?oc=5"
+    },
     {
       "headline": "Marc Benioff Says AI Is Taking Off at Salesforce. So Why Is Revenue Growth About to Slow? - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX3R6ZGp5Z0VIRGRSMXRyOThUOFhtLWRNRFBoX0JRSS13VWlyeXhMNDRyVGNlM2l4TWExOWhNVXVxZGZvcW1TTzZiNXhGRGJvNjBoVEpPa1k1VExsRlljZXZKVjkwR0ZjTUhHT0JBdkRBWjZoaFJsUldoZGVWQlZSRzUyUjdKNkx2dVl4UTBGYk5wak5ZZmc?oc=5"
-    },
-    {
-      "headline": "Salesforce Has 41 Buy Ratings and Only One Sell. Is the Selloff Overdone? - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ1l6ZVZnNTZpYURnaXBJajlkU19vV1NtSVhnbGx4d291c3BjVkw0dXRjbVhzSzVhWXhKYlV3WVpxVVlsR0c0blRnSVZ0MEtaemxHdmRPZUx0OVk1ZzBiN2JvWk1UZmV6a1EwUUtnT1h3ZDd4aHphLWhCeTF1S3BSd2JPVTJJaEswNmpGMVd4bkI2N2pGU0FfRVdSaEpDRkJDWnBsRXl6NFpEcHdhTHp2emE4dDQwZw?oc=5"
-    },
-    {
-      "headline": "Salesforce Sinks 24% in a Month, ServiceNow 24%, as AI Fears Hit Software. Time to Sell, or Load Up? - TIKR.com",
-      "source": "TIKR.com",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQnNyZ3JJSE1aTE94cy1vM1RKUDVkdTVEQWtEMHBBNG5aS2Vja1VLcVMwUmkwNVZXYjZJdXJhWXEzdDEyWF8zdmgwZDZ0MkVhcVNpajFNblVfTC1iVmZjTk1nSm5PZjNNR0RCTEY3SEVwNExFeHdRSHMxdlQ5QWNsTFRGa2p1YUlGZEJCMklSbXQyTXRyTkxOei0tUnh0eEo5QVlFRlpjS1AxdjVwMFRpcXRhNVdneHJtaDIw?oc=5"
     }
   ],
   "insight": "Tracking Salesforce (CRM)."
