@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-17T07:26:52.624Z",
-  "builtDateUTC": "2026-12-17",
+  "builtAt": "2026-12-18T06:50:32.248Z",
+  "builtDateUTC": "2026-12-18",
   "source": "yahoo-finance",
   "1m": [
-    88.58999633789062,
     85.80999755859375,
     81.3499984741211,
     80.04000091552734,
@@ -24,10 +23,10 @@
     80.16000366210938,
     79.69999694824219,
     77.87000274658203,
-    76.73999786376953
+    76.73999786376953,
+    78.2699966430664
   ],
   "6m": [
-    98.0199966430664,
     100.4800033569336,
     101.95999908447266,
     100.68000030517578,
@@ -158,10 +157,10 @@
     80.16000366210938,
     79.69999694824219,
     77.87000274658203,
-    76.73999786376953
+    76.73999786376953,
+    78.2699966430664
   ],
   "1y": [
-    77.87999725341797,
     77.79000091552734,
     77.72000122070312,
     78.36000061035156,
@@ -411,12 +410,19 @@
     80.16000366210938,
     79.69999694824219,
     77.87000274658203,
-    76.73999786376953
+    76.73999786376953,
+    78.2699966430664
   ],
-  "lastClose": 76.73999786376953,
-  "oneYearReturn": -1.4637897147568346,
+  "lastClose": 78.2699966430664,
+  "oneYearReturn": 0.6170403932252075,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "CVS Health Corp. stock rises Thursday, still underperforms market - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVGdKOTRYakJwYTVaV1NBWW1wa0xoOUNNLTk3NmpFYWNtbVdqbWZjNFlFb2l1NDFGZU9oWmx2UUszRElxNWpfRHlWWVVINEw4Qzl0M0Q4ZjlpdUFOYWZFQ0U0ZFRVWU5lVHVjUkpHcjRsZWluS0lNcVNPdVhQX1lfaXllYVdEWVZBWEdXTUZDelNGLWV2VmRQajhzRWU4NGxnelNEcW9VN0YwLXg4NU43Sm1xSTZReG1CU005Wkt1bjQ?oc=5"
+    },
     {
       "headline": "CVS Health (CVS) Stock Slides as Market Rises: Facts to Know Before You Trade - Yahoo Finance UK",
       "source": "Yahoo Finance UK",
@@ -424,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRkdEb2t1akNocjl1YWpDSU9mLTJ5cmZGT3Nhc0lnUUh3WnpNVlV4bC1GRG1wMjFPRkx0M1NHa09OWTZBU2JYcjZZa0w3c3Mtcm5RcXlScG1qZExGQlM0enlMS2x6N2pwclJRTnJUSEhKTzBXTG1LMGpwcFhBaDFWdlhB?oc=5"
     },
     {
-      "headline": "CVS Health Corp. stock underperforms Wednesday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMXNic20yZkNzWkxscU5NZFdlWjEtUHVDWHFxVl9HX3FTbmNVOVlTZEFqbXVOVkd4eENPMkg2STlaZDlFSEdhTktwT3o1czJmUmktVnZ6ekEtMy1NXzQtaERjTjI0TEktNEtUbjRDbEVNU1YxNk9EOUU4Q1hOd25JTTBrbXItWW1uX1VHZjNhVERlbUdWVzhobHVOb0dVRW1aa0Y2SVN0WEtxWXZ5WmZHZzV2TVUtOHRuc29SZUdRd0dycXZnaU15T2o2ODJBZVdSdElZUFJvQzdtdmtSUzBzSUxrcE5WeGc?oc=5"
-    },
-    {
-      "headline": "CVS Health (CVS) Stock Looks Undervalued on Earnings Alone - Simply Wall St",
-      "source": "Simply Wall St",
-      "when": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOURKd25ZRjJGdVpIU3dsMC1MUE9LZ3hUa1hxeGVDTTQtU1RkTUxEbjd0SGRXYXgtNDlUTUFSUnN6a2tCWmFrNWE1Z0FUM3hyMWQxR2ZmQnpPdDNTbVRiWTFfMExYak5kSkdRYjB0NGthRkxaUW8tRkhFNjdqNDdsczJLcnpiX0RqZkQwQUNudEhWeFVCRWhnTUlGXzlnbllDYmNJMWRlODg3VFR6NVY3M0xYczBmWHVLYm14eDF5WXZLd9IBxwFBVV95cUxOSW9xMlpJcDlxQjlDdkVoUXRiblIxVmRPZnM2STdEbkNPTXJPdC0zbmZPX2hvcXQ4TmF6allvdUYtWG1IeGhLY0tRVnRPZ0REUlA3WW5aRm1yOV9XenAzNktzOUpQSHpGWlRWTEhHbUNFUzlmVkwzejlsQUhrek83bEwzWnNLVG9lcGd4OEZUeGR4Y1ZQSkpWMVBIV01yTkFwdkFNUHZuVjlaMnZWM3BIbm5mMEJQejRJZHItdFozR3drWmpudGlB?oc=5"
+      "headline": "CVS Health, Pfizer among most undervalued healthcare stocks (XLV) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbzN2aFE3aHM1Vl8zaUEtS1ROdFA2ZC1tVEdiM0VGNF9SRVBBOGltX3ZWd3RpczM3N1R2b1JtdWpOMkxmbjFkZGNGa1BaZEpFUnNYRWwwNFZpUkhQWEhyMUxWN2thTzlWUnNRdEV5YlRjVzRtdV81eWtZRHFHQUEtb1pCZ3J5ZUp2UHd1QmNRRS1jaGhZMGNmaWZUUks?oc=5"
     }
   ],
   "insight": "Tracking CVS Health (CVS)."

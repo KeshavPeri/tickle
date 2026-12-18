@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-17T07:26:57.310Z",
-  "builtDateUTC": "2026-12-17",
+  "builtAt": "2026-12-18T06:50:36.384Z",
+  "builtDateUTC": "2026-12-18",
   "source": "yahoo-finance",
   "1m": [
-    161.8000030517578,
     154.13999938964844,
     154.16000366210938,
     150.44000244140625,
@@ -24,10 +23,10 @@
     155.0800018310547,
     152.3800048828125,
     147.91000366210938,
-    146.25
+    146.25,
+    149.22999572753906
   ],
   "6m": [
-    93.04000091552734,
     92.76000213623047,
     95.37999725341797,
     92.72000122070312,
@@ -158,10 +157,10 @@
     155.0800018310547,
     152.3800048828125,
     147.91000366210938,
-    146.25
+    146.25,
+    149.22999572753906
   ],
   "1y": [
-    204.3300018310547,
     207.02000427246094,
     209.1699981689453,
     211.58999633789062,
@@ -411,29 +410,30 @@
     155.0800018310547,
     152.3800048828125,
     147.91000366210938,
-    146.25
+    146.25,
+    149.22999572753906
   ],
-  "lastClose": 146.25,
-  "oneYearReturn": -28.424607894378983,
+  "lastClose": 149.22999572753906,
+  "oneYearReturn": -27.915180829029406,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "EPAM Systems Inc. stock rises Thursday, still underperforms market - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN0xydTNNalZSQ1VOR0V1dGFZQ0s5WmZRRnZXSkR4eTEyVWN0RGxyaW5VUW5BMndUcF9iaHVKYk1VUjR4Q0F0LXI2dElkRHVKSUctYjQ3cWZTRDMwOFFFbGtHQTZONmhORGk3ZG8zREtDeUlHOUxybkZvU2IzMnFBZXNZZ3RkQVdiTWkxR3Jvd2NOM01oNk05d2hsUkJjZnNrOVBWSnVTZXhsanJ1Y3pqOGxnWGpDY1ZxSjN3Z2k5aHpINUFPaU5oUVVlSXlJTmNnN3FRRFhoalp5QQ?oc=5"
+    },
+    {
+      "headline": "EPAM Systems (EPAM) Stock May Be 34% Undervalued On Cash Flow - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQemlMUWM3S3dHaTFScmI5a1Izd0VWcTI2ajh4ZzY5U2lGOUVEMm5LMFM0NzlYc3M1b2l1VGV5VzRiWGxfLUxxTU55M296bWRDXzM2Q1J2Yy15amk2TnN6cndPdC1HaFNxRFh6QWM2NVdEWG5WekhJUHFZZVRxMFVkbUd4VW9LMmNoRHVodzNTdzZJMjRQN3hN?oc=5"
+    },
     {
       "headline": "EPAM Systems Inc. stock outperforms competitors despite losses on the day - MarketWatch",
       "source": "MarketWatch",
       "when": "2026-12-14",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNekROdkVXeGNLMmNiN0lqWkw2dnMxaTJUQWN5VFdETl9NLXI3MEF2VUI4UlRycWo3bTItTzRCdmVGV3p0aGg4RHgzbG9jcWtzckVlWjZJVjE5UllpdjJGZnJkWHRKZEJ1SEpONFhCX1ZhZkVwYlpHR2ZQRDRQa0lYQWFWUXprQndJb0lndGxGWDRBLVkzUTlKQ1M2WnFFVldQTmtrNHhwa3k2N1BtV05KaVVLbWxOX2lXdmdLT0pkbm1lcWs2OWh6MkgwZTREWUc3VEVrSk5KRTFlV1NOWFBoNjl0OWc?oc=5"
-    },
-    {
-      "headline": "EPAM Systems, Inc. (EPAM) Stock Forecasts - Yahoo! Finance Canada",
-      "source": "Yahoo! Finance Canada",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXB1NVJ1MFZGSnRfdTA4Ri1mam1lczFpMWdrU2FKWXFYNGN0MXlRVHg4Tm1LNURmbk5EblN1WEdzbUU5Zl9MZ2hZLUduVzFkU1ZrS3JYX3VWSFU3WXlVX2lQSXlVTDczRzFndkJuU3o1Ynl5ZjR6Y1RvTWNWVTREWDFGQlN5RGxhMlBtREU4c2E?oc=5"
-    },
-    {
-      "headline": "EPAM Systems Inc Stock Price Live, Charts & News - The Economic Times",
-      "source": "The Economic Times",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObmlQMk5XZTVpa2twRk8yOWQ2ZWV0RTRpbVBMbzZVcmxNVEJWbGpzYncxRnIwb3RWS3F6ZkVzbV9wS3lhRWpwZW0wNDF1QTNPVlNhdFVrMjVJSGhFTXlac0dsSzliX050Z1FTMjAxNW8yd0k0YlpCMGlFUC00dnAwRWxB?oc=5"
     }
   ],
   "insight": "Tracking EPAM Systems (EPAM)."
