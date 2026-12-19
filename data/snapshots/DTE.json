@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-18T06:50:34.727Z",
-  "builtDateUTC": "2026-12-18",
+  "builtAt": "2026-12-19T06:33:55.899Z",
+  "builtDateUTC": "2026-12-19",
   "source": "yahoo-finance",
   "1m": [
-    136.41000366210938,
     136.86000061035156,
     136.1300048828125,
     135.9199981689453,
@@ -24,10 +23,10 @@
     133.75999450683594,
     132.58999633789062,
     132.1999969482422,
-    133.8699951171875
+    133.8699951171875,
+    134.6699981689453
   ],
   "6m": [
-    145.7899932861328,
     147.4199981689453,
     148.0399932861328,
     148.85000610351562,
@@ -158,10 +157,10 @@
     133.75999450683594,
     132.58999633789062,
     132.1999969482422,
-    133.8699951171875
+    133.8699951171875,
+    134.6699981689453
   ],
   "1y": [
-    129.89999389648438,
     127.63999938964844,
     128.30999755859375,
     128.52000427246094,
@@ -411,18 +410,13 @@
     133.75999450683594,
     132.58999633789062,
     132.1999969482422,
-    133.8699951171875
+    133.8699951171875,
+    134.6699981689453
   ],
-  "lastClose": 133.8699951171875,
-  "oneYearReturn": 3.0561981579974264,
+  "lastClose": 134.6699981689453,
+  "oneYearReturn": 5.507676913908702,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "DTE Energy Stock Has an Opportunity Investors Shouldn’t Overlook - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "when": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTHRFQ09LNHhEdmJqN0IzMWVMN1BVTE9Fem11NUFIMXNHeEJIbk1FNWxTeVgyLTFPS0FEbjg5eHhGYm12OTkyYzkzNGlncFBEbmh6SlZlZ01CYUtWRUptNl9FamY2VUN6TWR4dW5fOEhnWlpnQ1JMcTZ1ZTZDaGVTNUhDSzZadzlZVEtMM1pqS3Vzd3F5OHRDcnhVdmZVRV9wdEJGcG96UThqN28?oc=5"
-    },
     {
       "headline": "DTE Energy Stock: Is DTE Outperforming the Utilities Sector? - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -430,10 +424,16 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNnFVaXVua1FjNkExZURTQ3FaOUpGTng3ZXNnSkltWS1uNHlrUmhwSE9mOXZDcG1PM3dIU0RISHBGUmllVWowNDl4dUdFTThvUUltNWNUeEpZUDY0cW1ZM1lfRE1GbU11VHExU2UyR0t4aFlaMG1vMnp0MmhNaHg0NTNxQ1JhaVJCWmhqWU0zR0lrVVZvQm9oWlA2RF9oM0p4?oc=5"
     },
     {
-      "headline": "DTE Energy: Powering Growth, But Not My Portfolio (NYSE:DTE) - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1pKcmowSFJYcjhZN2dfbEVyRElHZWRuRmNKOGJFRUkzTzdjdFF5ckk1b3VYVnZyQWlWLTcyM2VhRVZEdGNsZFlfbjRVT2V3Qm8tVHlkaVEzOHM3cS1UNnE0d3d6eUlIZHhsNG93T2FVX29VYk9jTnpxLW5TbGhZd21uY21YaFd5ZWJPTHpKczI1dw?oc=5"
+      "headline": "DTE Energy Stock Has an Opportunity Investors Shouldn’t Overlook - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTHRFQ09LNHhEdmJqN0IzMWVMN1BVTE9Fem11NUFIMXNHeEJIbk1FNWxTeVgyLTFPS0FEbjg5eHhGYm12OTkyYzkzNGlncFBEbmh6SlZlZ01CYUtWRUptNl9FamY2VUN6TWR4dW5fOEhnWlpnQ1JMcTZ1ZTZDaGVTNUhDSzZadzlZVEtMM1pqS3Vzd3F5OHRDcnhVdmZVRV9wdEJGcG96UThqN28?oc=5"
+    },
+    {
+      "headline": "DTE Energy Co. stock rises Thursday, still underperforms market - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT3BvVEEwaGtMZ2lQTVphQmRwU3AtRmNiQXFOZG9PQlB6ZWg5MGxMNXdvLTZzaHJXUm5TbHFqUlRSYUd4R2ZUUXpHWk9iTG1PT1Fpck5NNl9uM19VMUpmXzR2cUZyN09UanE2Nm40NFljbTJscWhWSnZHTWNyemZYVF8zOHAtT0hicmZ6aUx2MWxxaDgxcEJDcFF6OTN1X1hXTll4NFVCaFVNRGpZa1BpcXBlY1U0dXEyZ2tnQ21nNlpqcm9La1BDZnZGUjgwdDRvd2U5Ynh3?oc=5"
     }
   ],
   "insight": "Tracking DTE Energy (DTE)."

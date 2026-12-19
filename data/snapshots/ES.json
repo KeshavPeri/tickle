@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-18T06:50:36.887Z",
-  "builtDateUTC": "2026-12-18",
+  "builtAt": "2026-12-19T06:33:57.889Z",
+  "builtDateUTC": "2026-12-19",
   "source": "yahoo-finance",
   "1m": [
-    71.55999755859375,
     71.52999877929688,
     70.6500015258789,
     71.04000091552734,
@@ -24,10 +23,10 @@
     68.61000061035156,
     68.36000061035156,
     68.5,
-    69.04000091552734
+    69.04000091552734,
+    69.80999755859375
   ],
   "6m": [
-    68.43000030517578,
     68.69000244140625,
     69.26000213623047,
     69.79000091552734,
@@ -158,10 +157,10 @@
     68.61000061035156,
     68.36000061035156,
     68.5,
-    69.04000091552734
+    69.04000091552734,
+    69.80999755859375
   ],
   "1y": [
-    67.9800033569336,
     67.16000366210938,
     66.04000091552734,
     66.37000274658203,
@@ -411,12 +410,19 @@
     68.61000061035156,
     68.36000061035156,
     68.5,
-    69.04000091552734
+    69.04000091552734,
+    69.80999755859375
   ],
-  "lastClose": 69.04000091552734,
-  "oneYearReturn": 1.5592784734477891,
+  "lastClose": 69.80999755859375,
+  "oneYearReturn": 3.9457917688879762,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Eversource Energy stock rises Friday, still underperforms market - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT3NLcVVkaUpOVF81bk9Zc015LTFRMEVaQ1Y2RS1FcEdoVjl6VUZDTkxndS1LV05FZjhIbmhXN0NteUFSRlcxQURxb0trOEJleGo5cFBncUlLNnd4dkl1ejVOVTRNbGJ0Q0xfRW5xdmtQNlZUODFMOGg3NUd3dzJPbzZmSEV6NzNVSFZRZWpEUHVEbkZSVWd4ckpmaU4xLUZ6cUlQckFrWEtzYnR0emZpMkJ1MXFhdkpiR0Zfa09hZk0?oc=5"
+    },
     {
       "headline": "Eversource Energy Stock: Is ES Outperforming the Utilities Sector? - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -424,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbDhrOE41bWRzaVl0UWhyRjY2dV9LVjlwOGM4cWxVa3E5d19vNE5vbllyZVd4U0wwTU40TE9OZEtxQzUyOVlESEczSUFPS2prSk1fQWUyWUNpak5NVjVXNmVLczJLVTBFeE9CNWFOWU84TTJJVENyd1poMWxIZVZfaDM0cXN3dW5IX2prUEdWbFBxVlZwZ3ZJMVJXanE1U3VHZm1FTk4tbEY?oc=5"
     },
     {
-      "headline": "Eversource Energy stock outperforms competitors despite losses on the day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRmZvbUxJa3ducTYwWE55RzVpWERtaWYyNWVQbzNzdmp1NlVQQ09jMUlhcG13T2VRZ1IzbFBtSlp0UTlKNGNFcURUdmNMR01fS3pHQTdvSHhVLV9FUkdVa2NpbV9aVGNTUTZfWFl5aWcwQWZHN3RpTGM2TnpwQzR5NTRUdVdKSzRHUEhfQ0F2aXREUU1XYVgxUmE3aWRrS291aUw0U0xnY1p2VzlzOEhrckE3ZXlEZWVuZnZrNkZwdnlwMGU4YzZKMkFrZU45QQ?oc=5"
-    },
-    {
-      "headline": "Eversource Energy (D/B/A) (ES) Stock Forecasts - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUV84VmxUU01PcDNlcVMzYVNqT3ZxcVAzQmxDeEJja3hwTWlWTm1RejBTYkhlUDd6b0lMdHNzd3ZNR0l3Rm5Ta0lSaWF4OXNqR0pheGNodTQtc2xBSXFjOHN2WEEzWkl2NHZWcU5zd0VSUldCU3pmYmZpeE14RmVCM2ZuUDFZbllLQnAxUQ?oc=5"
+      "headline": "Eversource Energy executive sells $217,040 in common stock - Investing.com",
+      "source": "Investing.com",
+      "when": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPam1GZWxTVHMwLUo0eUpid3J2OGVrMHBXVW5kZHBFYm5Od1RMTHZYa3loUXdWak05dG41UTYyVURQRC1YYllFSlpXOVJPeUhaZUFCU01JeG8wR0RVY0h3WG9sRlFieG5HYWFCTU1jRWk1Tk5ZTkdJNnNOVUh2a25GQmNWVTczYVd0eTB6QkdXSDRydkUtSXR1ZTFDUWQ0LU01YjJrc2ZFNlFvWG80MmMzdEtPcksySlBucUJGMUNn?oc=5"
     }
   ],
   "insight": "Tracking Eversource Energy (ES)."

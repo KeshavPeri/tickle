@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-18T06:50:59.019Z",
-  "builtDateUTC": "2026-12-18",
+  "builtAt": "2026-12-19T06:34:19.068Z",
+  "builtDateUTC": "2026-12-19",
   "source": "yahoo-finance",
   "1m": [
-    167.89999389648438,
     164.02000427246094,
     162.52999877929688,
     165.60000610351562,
@@ -24,10 +23,10 @@
     157.69000244140625,
     155.86000061035156,
     154.07000732421875,
-    156.47999572753906
+    156.47999572753906,
+    164.9600067138672
   ],
   "6m": [
-    185.82000732421875,
     189.10000610351562,
     188.86000061035156,
     184.36000061035156,
@@ -158,10 +157,10 @@
     157.69000244140625,
     155.86000061035156,
     154.07000732421875,
-    156.47999572753906
+    156.47999572753906,
+    164.9600067138672
   ],
   "1y": [
-    200.27000427246094,
     196.72999572753906,
     195.75999450683594,
     197.6699981689453,
@@ -411,18 +410,13 @@
     157.69000244140625,
     155.86000061035156,
     154.07000732421875,
-    156.47999572753906
+    156.47999572753906,
+    164.9600067138672
   ],
-  "lastClose": 156.47999572753906,
-  "oneYearReturn": -21.865485400073677,
+  "lastClose": 164.9600067138672,
+  "oneYearReturn": -16.149031517121404,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "T-Mobile US Inc. stock rises Thursday, still underperforms market - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZjB3ZGVjU0psVUZoQ2pUa0R0WEhaVFNfRHFrU1RxU2tvQmpsdTduNHAybjZwWk1aOTY5VVpKVXF6WE1ybFZxSGE3b1J6MWFKSFZITHBjeUVaaUc1bmJLZWZDSGtVdnlxaHNfTW9ucUs3em1WZ0lqeW15WDRNTHhCTEJRRjByT1RwMXFYNjFaQVduR2lGTmFpQ3o2cExRX1FRQkc2LXVQMVcyMUpZMDNNUFRPY3l5TUIxcFc3UFZ5UGU?oc=5"
-    },
     {
       "headline": "T Mobile (TMUS) Stock Looks About Right At This Price - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -430,10 +424,16 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOTFPUWV0Y0pVbGl2MWtpcTNHZ2ctQ3VNWG9qaXN4MmVNTEZ0dmdZM2hoWHVXSTNCMnM5WjZsb1J6ZFp4TmY0YTF6S2lqMHNjbGJZUzEwSjlKbUdJOEVIYWw0eXYyRnNKSjJwWmlaM3JpaFhKWFlvQ0x4cjNWWEJKY1dPcFVrZExId0FMbHpld0UtRmFK?oc=5"
     },
     {
-      "headline": "Should You Be Worried About T-Mobile Stock? - Trefis",
+      "headline": "Is The Market Underpricing T-Mobile Stock? - Trefis",
       "source": "Trefis",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOazUwNGVvZWt2ZmpreHpqOV9zNnpoRkxrTEF5MnBndWdVeXFMa0h2OWdvSkNDWXZuM3pQaE9QbTlFTjRrNFdPd1QtZlBaTlRoQXY5UVZPYnhmMDVNMVVtVURzZkcyY29DQnZSMnV4S1ExTWMyZGRRUWJtYlNYak80MWpkY21LWmZzQVFpTTlHMmpTU3ZQY0tBbXp3YWktZWZLZlNkcmd3?oc=5"
+      "when": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLUR2ZGRXVENLbVRVUzkzS29vY3FoYV80QUpzckVJQnlRYWxZdFNCZXk3aW5FQmdCY3NtZDdZeVRPLUxmS2NxSUx6ZFdmZXZfaGhRbW95WWd6R1haOENvTEFIcjBpdlF5TVZMVGxxZ2tMbVdZbVM3bWJmcy0zMHRYVmRZeUIwZTRzX2E5dnMtak1HS1hmRWVtUWxSQmxKNHNTellGbQ?oc=5"
+    },
+    {
+      "headline": "T-Mobile US Inc. stock rises Thursday, still underperforms market - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV3hucl9xU3RhNXpOVE1uSEhfYTF4OE5GREpYcGdFc010VWgwZTFzZ3A0T1FDOEM0U25qQ2YxTEV6U1V1ZE04d0ZtOHlSTm8wX2tjMzl3S0VxYkFxR0VzTXpUZ3lIYXRvRHJDY2x2NzlfVGR1Qnh6Mnp0bUhubGJUQjNlWlJQSnAxV1QyRkUwWEp0cTJKWHU2bi1qWUNwcVdNai1Rb0xtUXhjMnRjLXR5VV93UmFJYW9GTlRyOEtOeUxpLWxHZFVVT2tmeW5DRzZtYk1RdUNvc2I?oc=5"
     }
   ],
   "insight": "Tracking T-Mobile US (TMUS)."

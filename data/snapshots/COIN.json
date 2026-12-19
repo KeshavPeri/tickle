@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-18T06:50:30.120Z",
-  "builtDateUTC": "2026-12-18",
+  "builtAt": "2026-12-19T06:33:51.711Z",
+  "builtDateUTC": "2026-12-19",
   "source": "yahoo-finance",
   "1m": [
-    115.0199966430664,
     110.51000213623047,
     108.87000274658203,
     101.97000122070312,
@@ -24,10 +23,10 @@
     94.69000244140625,
     90.30000305175781,
     86.56999969482422,
-    92.87000274658203
+    92.87000274658203,
+    93.66999816894531
   ],
   "6m": [
-    160.42999267578125,
     159.77999877929688,
     169.6199951171875,
     169.27000427246094,
@@ -158,10 +157,10 @@
     94.69000244140625,
     90.30000305175781,
     86.56999969482422,
-    92.87000274658203
+    92.87000274658203,
+    93.66999816894531
   ],
   "1y": [
-    239.1999969482422,
     245.1199951171875,
     247.89999389648438,
     242.3000030517578,
@@ -411,29 +410,30 @@
     94.69000244140625,
     90.30000305175781,
     86.56999969482422,
-    92.87000274658203
+    92.87000274658203,
+    93.66999816894531
   ],
-  "lastClose": 92.87000274658203,
-  "oneYearReturn": -61.17474752030322,
+  "lastClose": 93.66999816894531,
+  "oneYearReturn": -61.78606395444673,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading - CNBC",
-      "source": "CNBC",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wZGdqWkpCLURENDhEMkdDMldZY1hrVVNyTEZsS0ZhM0VsWjVreVpTWGtBdHRWSEdOZUZMNkFYTjFaQk02VmlGbmFzOThsTUJYbzAzZHVjUDF2RnEwZmNERkl3UUYtTU5Zci1tWDlhRWx6M3V4bEFNUGl0QWjSAYIBQVVfeXFMTTNRdkNDaXphZDlEckUtZ0dPR2lid09DWXo3ZnFlMGZnTldlTmE0Mm11eGhGdkpPdGE4ejdscTM3UndCYjJEMmk5dmozb3BwOUl1YjdtWnFxWVc0Uk11TGd4UldYZXpDVU81dFlTV1VENE5XTHYxcGNmeDR4cHE5dGExdw?oc=5"
+      "headline": "The Next Phase of Growth for Coinbase Tokenized Stocks on Base Now with Tokens Referencing BlackRock iShares ETFs - Coinbase",
+      "source": "Coinbase",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU1pCcE52dHJBQld3SWxjeG1WSmFOb2lwVmw5b0EtdEVsU1d3c0lBbDE4VHF6TU1aMVRZZVFyanlGZXRtZnBqMXh2Nm9TLWtmbENrSFJDajZkMUw2VXpNdDU0UC1QaEVHNmpUeUM5WHRvbDhHSzBWbU9LcWVjZ0FqcnI2T1RlZ0czcnlZRTJaUFhUejNpY05R?oc=5"
     },
     {
-      "headline": "Coinbase takes on Wall Street with stock perpetuals - Yahoo Finance",
+      "headline": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV2FNVmtQR1I5ZFd1T3VteVhlTDRIcURYdmcteUlFSzVYZFVJaGphSWxDdVlpeFZSU09ZcDJwZ2gxdDhqTDVLOURpbkJXalpBSVdfdlUxakJJWENmRlBMUWtBZHBCaDFab19aaFc4b1RuZlZYYnpRMVRTYUNKb2tFRS10eVNudw?oc=5"
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc2hZNkx1cWJXS19ucTV6eXZTS1B3b2FwTHFja1RSYWtuSjNqeVlYYU9qUm5HRmE5UnE0Z0Q1bkszcWxSSVJxMmJKZDBOSmI2ZGNFeGxiMHF6U2pRcEZQempRbG05SFdVRWFqR1FuSTNHNWN5RzBTdkV2ZnZoWU14RVhmMk5YZDdFTmJLcm92VXhZTWxHMmxqbXZlLUI?oc=5"
     },
     {
-      "headline": "Coinbase launches US stock 'perps' as it takes on exchange operators - Reuters",
-      "source": "Reuters",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObk9IZHhCb3N3alhwa09BNm85YTk3c29ZZUVhNWYzblJVM0o2QVBzeTVrUUJ4LUtJR185Q01nN1JHUjk5dDl3VTZJNGFYV3Z3R1RkbUJMMTg0Q0NTOFZReElrd1Y2cW8ybHFVLXB2bXV5ZDludFBkdkNsRm9KVkJYVTRrWk5iNDBJSFJBTVU1djBscVp0QzZpMDVuVG9WVExuYlIxWDBGLWxTY3RtNUR4M0VZTQ?oc=5"
+      "headline": "Coinbase’s $11B Tokenized Stock Bet Lands Its Biggest Test Yet: BlackRock ETFs - BeInCrypto",
+      "source": "BeInCrypto",
+      "when": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwTWVtQjlYNUszX1VPazhIR2xTdU5ZQWZ0Q1NmYkpmbDNyVHI2cEltMGFxZlZJRlE2M2xid213M2lEaV9oeFFCa0d5YTRXRnlMczR3TGl4bnRoUHFSNjFMTTYwNTUxVGdiMWc?oc=5"
     }
   ],
   "insight": "Tracking Coinbase (COIN)."

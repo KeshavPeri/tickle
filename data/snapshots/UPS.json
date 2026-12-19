@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-18T06:51:00.810Z",
-  "builtDateUTC": "2026-12-18",
+  "builtAt": "2026-12-19T06:34:20.696Z",
+  "builtDateUTC": "2026-12-19",
   "source": "yahoo-finance",
   "1m": [
-    110.30999755859375,
     111.02999877929688,
     109.11000061035156,
     106.22000122070312,
@@ -24,10 +23,10 @@
     108.58999633789062,
     107.16999816894531,
     107.69000244140625,
-    109.16000366210938
+    109.16000366210938,
+    109.9000015258789
   ],
   "6m": [
-    108.6500015258789,
     108.0999984741211,
     108.83000183105469,
     110.0199966430664,
@@ -158,10 +157,10 @@
     108.58999633789062,
     107.16999816894531,
     107.69000244140625,
-    109.16000366210938
+    109.16000366210938,
+    109.9000015258789
   ],
   "1y": [
-    102.08000183105469,
     101.91999816894531,
     100.7300033569336,
     100.19000244140625,
@@ -411,29 +410,30 @@
     108.58999633789062,
     107.16999816894531,
     107.69000244140625,
-    109.16000366210938
+    109.16000366210938,
+    109.9000015258789
   ],
-  "lastClose": 109.16000366210938,
-  "oneYearReturn": 6.9357383464513385,
+  "lastClose": 109.9000015258789,
+  "oneYearReturn": 7.829673764029829,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "United Parcel Service (UPS) Stock Moves -1.31%: What You Should Know - Nasdaq",
-      "source": "Nasdaq",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT0pMMUpyYWFvZEN1OThVMTZva2pJRmdwQUZlZXBjQ0NfQlhacE90c1lSa3NZa195RWVOQlhPV1dKWWNfRFhqZkxTWDBGZFlWbzlndjF0Tk1zV2pyd3AtTzE2cXd6ZjBvSDZrS1ExNlh3S3dJVlpJMkJTLUxNUGZmbi1QUG5KSEo5aEJSSnhKZ1U5aUxBZWVVSDl3?oc=5"
-    },
-    {
-      "headline": "Why UPS Risks Could Look Smaller Inside 3 ETFs - Yahoo Finance",
+      "headline": "United Parcel Service (UPS) Stock Moves -1.31%: What You Should Know - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNmwyT19oOTB0dERHZ0ZQRWRaZmNVTUtHeExyWU5oWkRybGdZUzJ1X00yNlExd2pvdk9QY3g5M1AtbkZrV3RaTnN5NXNzclpPdHY5OW10bk9RZlR1cDJtSkN4T1dVZ1RSMXNmVTVELTZuZzAyRDd1U3BhOTRZZWtuampROFVhNHZPNG16QUd0UTFnVGc?oc=5"
+      "when": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZVhUU0VXR0ZRUm1wZlU0SWhSMDhmVTZoelpwQTJpSjBiUXRWSExPbzRnMUUtUkl4NzEwYWw0WFJHeDVXYWZndWh2b2I5bDItd3RtS0tWU044dXhaRU9GaUwyLVJOMGhJbHZkNE02dm9yaE1Lblh5Q0tMZHpWYktiZXJTa0d1NFRqSUl5dkR1LWtNbnNDOGNlSUZ3?oc=5"
     },
     {
-      "headline": "United Parcel Service: Earnings Recovery Is Gaining Momentum, With More Upside Ahead - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcVlaTXJkVi14WVVMSU94UG05TWpXOVVNNVJqVmd5U3c2alY5VVNZMUxqdDBaS0xtdlRRa3RuVGNic2p0OVVBY2txTXNaVzVyMGhPbXlzekxFVUx6eVZRbWRIb3d4cG5CMTI0c1dOZUZOTzRsWWE3TTViNkNQS3IyaEI5M0UycEZrb09hVThkeUljbGIwOUxpaVItQ3ZRdkE4TmxIemsyM21fOS14SGhlWW91TkN5QlNQcDlZWWdFVlQ?oc=5"
+      "headline": "United Parcel Service Inc. Cl B stock rises Thursday, still underperforms market - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPS0xHOVIwbjByc2RHcjZ3NElKTjMyLUVBeVdHMjZ5SF9OLWZISHRWWUQ3ZTRvajE1c28wRG5qYXprMC0zbWhMVGlzLWF2MUkySXRTbUNvLVNxYzhYcXE1eERyY1FCVmd2NEZYdG9FTUZEY3hmQ190M0ZVcFFvOWhHVXZtVnp6QW8tbDhILUE4YlAxOXAwOGdwNnQ3cG9UaWZHQl9ZVWRUdkVaLXhDSE5mbnlsdExfUWFPcWtEdmVYekxFX3VVXzN2TlhDeE5VYzJ0SUJfdmw3ajlpR2RyRTkzZWhvQ2ZBSWQ2MzNRSA?oc=5"
+    },
+    {
+      "headline": "Here's Where I Think UPS Stock Finishes 2027 - The Globe and Mail",
+      "source": "The Globe and Mail",
+      "when": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObThmR0h3OUVYc0dIbDR0bWdDQkpQa25ZNE9IeXFNYjQyczVVSmsybUxVbU1kejRocTNqOVJ0VzhNSkxZRnJSWUdIOW93ajJMN0daOGpHQWsxWTF6b1VtZUM3WFI2T3M2dVRzLWJ2bFljYlZxMjZvWHpZQVM3WFZpNzl5aFc2NF9UUlAwVS1SNXpkdVhvdW03VlZuQkYyUTZyMUhrdm9PWnF1R2pZaEJKWnAwMDFZbWktU2pUczBaTGJjbUdXdVE?oc=5"
     }
   ],
   "insight": "Tracking United Parcel Service (UPS)."

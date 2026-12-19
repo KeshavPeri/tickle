@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-18T06:50:52.635Z",
-  "builtDateUTC": "2026-12-18",
+  "builtAt": "2026-12-19T06:34:12.953Z",
+  "builtDateUTC": "2026-12-19",
   "source": "yahoo-finance",
   "1m": [
-    35.849998474121094,
     36.310001373291016,
     34.33000183105469,
     32.91999816894531,
@@ -24,10 +23,10 @@
     34.52000045776367,
     33.79999923706055,
     33.59000015258789,
-    34.0099983215332
+    34.0099983215332,
+    31.75
   ],
   "6m": [
-    45.959999084472656,
     44.93000030517578,
     45.20000076293945,
     45.040000915527344,
@@ -158,10 +157,10 @@
     34.52000045776367,
     33.79999923706055,
     33.59000015258789,
-    34.0099983215332
+    34.0099983215332,
+    31.75
   ],
   "1y": [
-    65.62999725341797,
     58.709999084472656,
     57.220001220703125,
     57.34000015258789,
@@ -411,12 +410,19 @@
     34.52000045776367,
     33.79999923706055,
     33.59000015258789,
-    34.0099983215332
+    34.0099983215332,
+    31.75
   ],
-  "lastClose": 34.0099983215332,
-  "oneYearReturn": -48.179186736501066,
+  "lastClose": 31.75,
+  "oneYearReturn": -45.920625966425725,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Nike, Inc. Stock 12‑Month Price Target Cut to $35.04, Implies 3% Upside - TradingView",
+      "source": "TradingView",
+      "when": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUTlaVVF3T2tqM1VDU1RxZ0EtM0pIOE9ScTdRSjAtMThVWUJRb2l5VURxU21OWnBacXZJZmpQdVdnZGlReTNYSnRoRUhBTmRMMGhTUFhhYnVfdndiaFdyOE1MWDJ4UmExanYtLXkxaTJPSGtKZEwtaXFFdFhQeWREZmFSakNpOEJvMGc4TmFVbmVXbVh2emdnM3hNdGR6bEJqdFpnZS13SUxJRmNaUjU3U1oxT003WkxidndOdkFCT0pia1B1NVBN?oc=5"
+    },
     {
       "headline": "Nike Inc. Q2 2027 Earnings: Live Updates of $NKE Earnings Call, Stock Forecast - Yahoo Finance Singapore",
       "source": "Yahoo Finance Singapore",
@@ -427,13 +433,7 @@
       "headline": "Analysts Set Nike Inc Stock Price Target for 2027 Amid Broader Declining Sales - Coinpedia",
       "source": "Coinpedia",
       "when": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGw4MVpoTlpvTTVvV2h2OGJBLVlFM0ZZQ1J4bGUwVnQ2M3NsRGRNRkZ1cjROYi1WdDdVZy1QMG9OVi1OZUhoOGhmanpsLUJnWE96Mm1BZFhrTVpScWxoaW51THB0NWxUOGx4c1dJYlNHSmphMS1CQVJxdVZ3ZUYxNnJ2NzV5Y25sdVc5ZFB5RDRuVHZLRGIzcWI4dnVtc3Z5eTZTMWxXcFUzd9IB4AFBVV95cUxObjc5ejBkdE91SElmZUFlekNJR3hOQVNhNDl4NHpwS0dfZ21jUU9ldndCVmJGck9iUHpmVWJMNVNKN0hMN3JoTTVMdUdZUWY0cjRCZXU0ei1hUWRXRHlaOHZCcENwRzczYWRNUFFZZmV4TVlYaWdCTWJKTm81MzZxcGgyQTg1WE0tWlo1dWpXZnczdVZHWHFWeHJSTENrWW1JdDNuLWNxcE9yWWtWUTF0ZUVVdTJOaGJYNWwyOFpwSFl5dmJJZjl2ZURyWElCVEJDTzdQdFY0QXlvRnZlY3dPQw?oc=5"
-    },
-    {
-      "headline": "NIKE, Inc. Reports Fiscal 2027 Second Quarter Revenues of $11.0 billion - Nasdaq",
-      "source": "Nasdaq",
-      "when": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNkp5ZEFQX1JiWGh0a0szR01Ya1YxaEZ4QTUtcDFsY2VmZHRJZVlmd0pTeWRfSFlLV3NXdU5RRVFTYWY1T0lNeFY5YjRWMHpCd3dQWnV1M0Z0V292dVNyQWJPVDF3b0ltSUV5emdWTzhVdXpyNVdGMFRMd2tRTWZzdGJ2a1ZqMGNqbUl1aTFGWFpRVjJacXNiTUZsVkQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGw4MVpoTlpvTTVvV2h2OGJBLVlFM0ZZQ1J4bGUwVnQ2M3NsRGRNRkZ1cjROYi1WdDdVZy1QMG9OVi1OZUhoOGhmanpsLUJnWE96Mm1BZFhrTVpScWxoaW51THB0NWxUOGx4c1dJYlNHSmphMS1CQVJxdVZ3ZUYxNnJ2NzV5Y25sdVc5ZFB5RDRuVHZLRGIzcWI4dnVtc3Z5eTZTMWxXcFUzd9IBrwFBVV95cUxPcEhJTXFBcENsYTZod2l2TWR5S0dPU1BoMjRqWjdqa3BzRUJhYzB5d3U3MHFjRUl5dVM2bGxfdEZqSHZMbjU3Ym9odHNMREFVd3Z0X3B0OGVLMkNRNGxTUWF3UmhXMlByeVZwS2xRejJaaFFlV2hjamVUbDJ6MUdMUC1oTWpTNjRZNkNqNDUtMXBGZ012MWZjZ0pzejZrX2M4QWxybXotbXNoZWZnUTlN?oc=5"
     }
   ],
   "insight": "Tracking Nike, Inc. (NKE)."
