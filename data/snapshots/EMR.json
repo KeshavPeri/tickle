@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-21T07:31:55.684Z",
-  "builtDateUTC": "2026-12-21",
+  "builtAt": "2026-12-22T07:40:05.661Z",
+  "builtDateUTC": "2026-12-22",
   "source": "yahoo-finance",
   "1m": [
-    162,
     157.60000610351562,
     150.92999267578125,
     158.30999755859375,
@@ -24,10 +23,10 @@
     150.3300018310547,
     156.9199981689453,
     159.3000030517578,
-    162.52000427246094
+    162.52000427246094,
+    162.60000610351562
   ],
   "6m": [
-    143.07000732421875,
     146.52000427246094,
     148.80999755859375,
     149,
@@ -158,10 +157,10 @@
     150.3300018310547,
     156.9199981689453,
     159.3000030517578,
-    162.52000427246094
+    162.52000427246094,
+    162.60000610351562
   ],
   "1y": [
-    132.97999572753906,
     134.99000549316406,
     135.49000549316406,
     136.3000030517578,
@@ -411,11 +410,31 @@
     150.3300018310547,
     156.9199981689453,
     159.3000030517578,
-    162.52000427246094
+    162.52000427246094,
+    162.60000610351562
   ],
-  "lastClose": 162.52000427246094,
-  "oneYearReturn": 22.213873886299414,
+  "lastClose": 162.60000610351562,
+  "oneYearReturn": 20.45336653590235,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "Is the Options Market Predicting a Spike in Emerson Electric Stock? - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd0pCeXZXZWlYQ0c2dXRDbDh3aU1sSWJBS3h5ZXhKbFBqUjNHbU53VWVBQlhGTjYzVzBfVXBLWHJjdVA5VkxQUlRLQWJ5UV95bzJ2ZHpYUS1ZS0lKZzVvTHVhYmFIR0xNcHJqTUhsNG5DYU5KYVdnV0QzaHJQZk1HaFR0MlRqSURSanhjWXFJZw?oc=5"
+    },
+    {
+      "headline": "Is the Options Market Predicting a Spike in Emerson Electric Stock? - Yahoo! Finance Canada",
+      "source": "Yahoo! Finance Canada",
+      "when": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSnBCdlNrVFRmQWVjTzVvQzJoUmFab0FDenphekN2SmhSNEctQ3Y3VnFtMGpydHpvMUlPaUFwTHZFRE5EUHMzQVIycjItOWpnTkh5VTJUdW9wNGIxYThqeHBMWVE1dWxiZWh1MGRtNEsxdFdYYlJjcVVNZk1ES2ZFR2pTTWNKcE5QZk9KZDFBNDYwZw?oc=5"
+    },
+    {
+      "headline": "Emerson Electric Co. (EMR) Stock Price and Data - Business Insider",
+      "source": "Business Insider",
+      "when": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PbER2c1VhYTFVQno4dkhVYVpEU0pvVUJ3dFNfcjRIb0Y0ajZiN2lETmlxVUlnaXliMTgza3dBREZ1bXZ0NGhDNTMyRUZwem5JUHdqbnhLYTNLSlpJNHFJNlhYSTFyeEE?oc=5"
+    }
+  ],
   "insight": "Tracking Emerson Electric (EMR)."
 }

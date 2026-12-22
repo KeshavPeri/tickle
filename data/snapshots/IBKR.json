@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-21T07:34:10.487Z",
-  "builtDateUTC": "2026-12-21",
+  "builtAt": "2026-12-22T07:40:13.466Z",
+  "builtDateUTC": "2026-12-22",
   "source": "yahoo-finance",
   "1m": [
-    76.44999694824219,
     75.6500015258789,
     71.19000244140625,
     76.47000122070312,
@@ -24,10 +23,10 @@
     75.13999938964844,
     76.1500015258789,
     80.2699966430664,
-    81.37000274658203
+    81.37000274658203,
+    83.02999877929688
   ],
   "6m": [
-    90.80999755859375,
     92.76000213623047,
     93.0999984741211,
     95.08999633789062,
@@ -158,10 +157,10 @@
     75.13999938964844,
     76.1500015258789,
     80.2699966430664,
-    81.37000274658203
+    81.37000274658203,
+    83.02999877929688
   ],
   "1y": [
-    64.26000213623047,
     65.80000305175781,
     65.95999908447266,
     65.9800033569336,
@@ -411,11 +410,31 @@
     75.13999938964844,
     76.1500015258789,
     80.2699966430664,
-    81.37000274658203
+    81.37000274658203,
+    83.02999877929688
   ],
-  "lastClose": 81.37000274658203,
-  "oneYearReturn": 26.62620610263684,
+  "lastClose": 83.02999877929688,
+  "oneYearReturn": 26.18540262678418,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "Interactive Brokers Launches Weekend Trading, Extending US Stock Trading to 24/7 - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTmp2Z2VfeS1mUFpTY3UtaDVFNkU4czBJcG5GcHFtTktYR0dkMlBPVVBRc0FLdUNzd3JfakhVeWNhUUw5Qm9GaVZSdXlQeUZxNk85aDg4TEY1YWNJRlRzTlNaMjFSM2cxejRCa2lQelhsbWQ3MEVlUkdoYkZfSmJlZUJFVTJRYXJLcWVQVDltTE4zVlFhRTdYaGs5SzV4R2tzMGszalJRbFcwOFVqWkE?oc=5"
+    },
+    {
+      "headline": "CME vs. Interactive Brokers Group: Which Stock Is a Better Buy for 2027? - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb3JNTUhHRzY0LTNoU2RWTVcydVNJaWhneVJCS0VmNmJQU2wzZW1Lc2dxQkpNY050eWpUa2NRRTZ5d0ZLc2pfMTc4bE0xNUtCQjZwYkIxZVhTUFhaS3c2RUFvclI0T3FCenllLWdCb0V3eHJjNjVCWWl1UWxKOFVWaEx6aHZUVFQ0S0lreEM5LVJncG9VRk5RalBDWU1jbzhtYXFsS1lMUHNsTVd1eDhkYXI2VnN2M3FzbWthNWZtUQ?oc=5"
+    },
+    {
+      "headline": "Interactive Brokers Adds Weekend Trading for US Stocks - The Defiant",
+      "source": "The Defiant",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2RsY3RVT0RkZEdkRDhKQWpJYWtYYWJhVUZpYkZ0aFN1dlB0S3pubWxnaHF3Q2puazZONF8ybDdkOVJmQlpJU2V3TlM0UVFpYlNva2NjeVhFTDlYVU5LUGpGWi1oOE14ZzZsQll3WFJOWU9TeXlraVkwZWZKLW50aURKRFI2WmF4b3k0bGh0bnR1al9fOVpzVjg0UldobTJxT3RVVXFQdw?oc=5"
+    }
+  ],
   "insight": "Tracking Interactive Brokers (IBKR)."
 }

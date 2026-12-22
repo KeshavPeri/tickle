@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-21T07:32:31.611Z",
-  "builtDateUTC": "2026-12-21",
+  "builtAt": "2026-12-22T07:40:07.803Z",
+  "builtDateUTC": "2026-12-22",
   "source": "yahoo-finance",
   "1m": [
-    316.6700134277344,
     308,
     311.92999267578125,
     312.489990234375,
@@ -24,10 +23,10 @@
     291.32000732421875,
     302.510009765625,
     295.30999755859375,
-    303.489990234375
+    303.489990234375,
+    302.79998779296875
   ],
   "6m": [
-    241.16000366210938,
     235.86000061035156,
     237.55999755859375,
     228.3000030517578,
@@ -158,10 +157,10 @@
     291.32000732421875,
     302.510009765625,
     295.30999755859375,
-    303.489990234375
+    303.489990234375,
+    302.79998779296875
   ],
   "1y": [
-    288.5400085449219,
     290.94000244140625,
     290.8800048828125,
     290.0899963378906,
@@ -411,11 +410,31 @@
     291.32000732421875,
     302.510009765625,
     295.30999755859375,
-    303.489990234375
+    303.489990234375,
+    302.79998779296875
   ],
-  "lastClose": 303.489990234375,
-  "oneYearReturn": 5.181250865293992,
+  "lastClose": 302.79998779296875,
+  "oneYearReturn": 4.076436808977836,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "Factset Research Systems (FDS) Stock Price and Data - Business Insider",
+      "source": "Business Insider",
+      "when": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIQjZucEFGdW9sZlJYTmxjT2dkOThVYl9lcFVUYUh0Z1czSTA0MUczT1JzY1pGQW12cXliZGEtTGhub3JEU0pxa0lkU2YyUURpcXRjbENDWHRLbERZdm43TGhFOEY2cXM?oc=5"
+    },
+    {
+      "headline": "Stifel reiterates FactSet stock Hold rating amid AI adoption gains - Investing.com",
+      "source": "Investing.com",
+      "when": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMG1pSDRlNmFCSDhKVUJDOUJMQTRITEE0VmROM2ZpNWhnRi14YVBzSEpUV1UtU2I1WGJSZl9mRk5SNG42a3U5VTh4Q0p6Z1V2QXN3UEVUY1Z0UEdSMkgxeDV1ejk5YmFYRzJfTE1pSUlZLUoxa2VJT01TUWt3eHVJZjJsVy04elVFQ1pUUXdXUWtkR3VFeEh4V1ZhR2VaeHpqZG9feHF5N3RQQ0pTbHB5Um9vbmFhSHdpa3MzcUpVU095aTFa?oc=5"
+    },
+    {
+      "headline": "FactSet (FDS) Stock May Be 35% Undervalued On Equity Returns - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRGhfLU9wYkhkcGQ5NjNGV2VNRG5QTU85VDhVSHJlazRZVFp6VEhwRG0yTEdwd2RQb0NYTHBJc0ZfdUotSy1PekNWX1RBZnVNZHRRY1F5d3JGTV9FQ3dfTldqTjVqdVQ2RlRqWllObmlyc2swR2NPZ1hDeVNlNm85OW1EaVZ4T2JJRVVFU25LOXlCNm8?oc=5"
+    }
+  ],
   "insight": "Tracking FactSet (FDS)."
 }
