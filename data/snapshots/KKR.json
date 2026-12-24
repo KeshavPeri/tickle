@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:12.922Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:23:07.385Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    92.12999725341797,
-    88.54000091552734,
     92.62000274658203,
     93.08999633789062,
     94.0999984741211,
@@ -24,11 +22,11 @@
     85.97000122070312,
     89.44000244140625,
     92.23999786376953,
-    93.77999877929688
+    93.77999877929688,
+    92.5999984741211,
+    93
   ],
   "6m": [
-    98.08000183105469,
-    98.97000122070312,
     97.16999816894531,
     97.01000213623047,
     96.9000015258789,
@@ -158,10 +156,11 @@
     85.97000122070312,
     89.44000244140625,
     92.23999786376953,
-    93.77999877929688
+    93.77999877929688,
+    92.5999984741211,
+    93
   ],
   "1y": [
-    131,
     130.77999877929688,
     130.41000366210938,
     129.4199981689453,
@@ -410,23 +409,25 @@
     85.97000122070312,
     89.44000244140625,
     92.23999786376953,
-    93.77999877929688
+    93.77999877929688,
+    92.5999984741211,
+    93
   ],
-  "lastClose": 93.77999877929688,
-  "oneYearReturn": -28.412214672292464,
+  "lastClose": 93,
+  "oneYearReturn": -28.888208542541783,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "The Blackstone Group L.P. (BX) stock price, news, quote and history - Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mMlkwVlR2YkxJRWlQenNiRXFTczMyc29wXzl1aGI5OEJBaGd2alA1b3lqd09KZmZJdXRnTlBsNEppQl85ZTVUQXlmRllhUGM?oc=5"
+    },
     {
       "headline": "KKR’s $100 Billion Push to Finance Its Rivals Starts to Build - Bloomberg",
       "source": "Bloomberg",
       "when": "2026-07-31",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWmctU2dfVFNrS0NqR0FtaVhyckEwdzNKSHdrbjZoWG1Pc0ZoM1JPUjdILUM4QWFudC03QU5rZmZ0Q0c2TlJpcjBGTjBaVUZLZmQ3SWswUks5WHZZLUh4YnJkYVJLbDNxRHpqaXJYRTV2ZHBfRjM5VUdqYzAtQjJhOGkzYmExU1p1XzJ0S0VXckM2dkhRRS03Yk11aWYyMk1xcmVGSGhFa2ZIRU5RMjhHbw?oc=5"
-    },
-    {
-      "headline": "KKR & Co. L.P. (KKR) stock price, news, quote and history - Yahoo Finance UK",
-      "source": "Yahoo Finance UK",
-      "when": "2017-05-04",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81eFd1UmtGd1g5ZmllSlpnLWNWN2JScmJ4MGtOcHF2UmhKbU9oUmdQRGRxSVYyY0ljcDBjQmIySUItZTh3T29Db3pGWDB5Y0Fz?oc=5"
     },
     {
       "headline": "KKR Wraps Up $2.1 Billion Leveraged Loan for Integer Acquisition - Bloomberg.com",
