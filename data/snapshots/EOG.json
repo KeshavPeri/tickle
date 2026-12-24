@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:01.807Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:42.011Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    149.49000549316406,
-    148.60000610351562,
     145.33999633789062,
     146.58999633789062,
     148.30999755859375,
@@ -24,11 +22,11 @@
     134.25,
     138.60000610351562,
     141.44000244140625,
-    143.57000732421875
+    143.57000732421875,
+    146.3800048828125,
+    146.3699951171875
   ],
   "6m": [
-    131.97999572753906,
-    132.0500030517578,
     133.25,
     129.97999572753906,
     132.8300018310547,
@@ -158,10 +156,11 @@
     134.25,
     138.60000610351562,
     141.44000244140625,
-    143.57000732421875
+    143.57000732421875,
+    146.3800048828125,
+    146.3699951171875
   ],
   "1y": [
-    103.98999786376953,
     103.87000274658203,
     103.5,
     104.63999938964844,
@@ -410,11 +409,32 @@
     134.25,
     138.60000610351562,
     141.44000244140625,
-    143.57000732421875
+    143.57000732421875,
+    146.3800048828125,
+    146.3699951171875
   ],
-  "lastClose": 143.57000732421875,
-  "oneYearReturn": 38.061361932423914,
+  "lastClose": 146.3699951171875,
+  "oneYearReturn": 40.91652185115975,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "EOG Resources Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTUc3bmxlWDlBaGZvbVNPN0sxODY5YVBKaGR3ZWoydWZUdmJWOHZxeUo1Q0ZnRFdjYjdRZVFHNVhxODNlUWtWeF9tSWY3ZkNhSzdmNVh2SWRPNVpXVktUalZuakVSU2l0V0k4YjBGNHc5UVF0c3AtcFdWNldaVEFiWkpZZVJMRU1GaUhuY0tzT0JJTTVRYnhKUmpnNjV5TEJkdGVHQ2ljYlV1RVFfRGNuZTlnVXk4V1U1eWtnS0piOFJQX0R4WHA1WUdnNVBWN3VFckdlNldJMXdiQ09RR09JMg?oc=5"
+    },
+    {
+      "headline": "EOG Resources vs. Diamondback: Which Oil Stock Has the Edge? - Zacks Investment Research",
+      "source": "Zacks Investment Research",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTDJReTk2Y2U0WEJNODV6VGd6R3ZoZVJUUGZ1eDEwLW9nUUVSQUlFVlhuLTA3RXpVLTdsZ2JDcGRYSnlONjIyZWhvbmNORFNwcFdTUHFXRkM3VEFVX29IMWdnSDl2OWR5cDBwcDBqMmNLVFZJV0QxVmlsWlpQRkRJUlVPWHBQOFc1NjlGSXoybjUwY3ZFVFl0Q1IyYlRDY2s?oc=5"
+    },
+    {
+      "headline": "Better Dividend Stock: EOG Resources vs. Regions Financial - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU3dZWGxyVU50bE94TEJQdk1hTVFNcnQ5dElkbHJNampBSVFRMGZPQnRMd0hSVzJuMXBpV0RydnBiV0ZPUl9fbE1jMmR6b3VDb2Q4eDZoMWFsVERZWnc2a184QmdWZlFpNW8zZDh2M0RLQ3ZNYWJXaUt1WUE3N0FteEpRYzBjR3R3T04wZHFsVGp6SUpvNl84blNqQ1YzUEZVM1E?oc=5"
+    }
+  ],
   "insight": "Tracking EOG Resources (EOG)."
 }

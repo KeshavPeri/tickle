@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:25.733Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:34:03.919Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    65.5999984741211,
-    63.470001220703125,
     64.06999969482422,
     64.69999694824219,
     66.3499984741211,
@@ -24,11 +22,11 @@
     58.29999923706055,
     58.93000030517578,
     59.83000183105469,
-    60.41999816894531
+    60.41999816894531,
+    60.91999816894531,
+    61.220001220703125
   ],
   "6m": [
-    72.8499984741211,
-    73.25,
     70.91000366210938,
     71.63999938964844,
     71.43000030517578,
@@ -158,10 +156,11 @@
     58.29999923706055,
     58.93000030517578,
     59.83000183105469,
-    60.41999816894531
+    60.41999816894531,
+    60.91999816894531,
+    61.220001220703125
   ],
   "1y": [
-    80.97000122070312,
     81.1500015258789,
     81.26000213623047,
     81.5,
@@ -410,29 +409,31 @@
     58.29999923706055,
     58.93000030517578,
     59.83000183105469,
-    60.41999816894531
+    60.41999816894531,
+    60.91999816894531,
+    61.220001220703125
   ],
-  "lastClose": 60.41999816894531,
-  "oneYearReturn": -25.37977367166373,
+  "lastClose": 61.220001220703125,
+  "oneYearReturn": -24.559457708475904,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "The Next Stop for Uber Stock Could Surprise Wall Street - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd25MM09XTVdTSExFTE8xR0VwYXRqRkI1SDFqZDNoRzhpWTRWUVZNLU90VXFWY0tmZE16aHZJX0habTNhbVQtY3hMZjVHYUVoX2F3Y2ZJWU9EQ1JjbHZ4MTdyY19Tdk52Vkx2RjRfZUYwRTBZMThWRk5fdjByX2ViRmExVV9QTll5QUVfNi1oM3BsVDJpaXc?oc=5"
-    },
-    {
-      "headline": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "when": "2026-12-20",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmJ2MjBOV2gzbk5YZWVHZmFlZXUzMTc2VkJ1TVh1QkxJTEFkclprUzNPSnlPT25XRExBdXVIZFd4T3pOS3RpZ0IwVzZNeTRJNGZSRTNiTUZqeEVfTTE4S2NsZ1VkZkdfbG45ZFhuZEplSlYwWEFOODhaekMtS1o2UVRkWGFFVk83U2tZOFhzOGRRbzVTQlNfdDJScHIxUGtSR0c0QWxKY3p3dw?oc=5"
-    },
     {
       "headline": "UBER Stock Faces Concerns Over ‘Terminal Value’ As Waymo, Tesla Roll Out Robotaxis Faster; Analyst Slashes Price Target - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT3U2VUZFTnR1MEg4cVVyRnd3cUtIaGhESnFUeEw1YlRMdDNRd0Z1NG55Z2dXSXpLTWhLR0hxQzRQa0xmQy1NRmxHUlJwM1o3Q25YcEgya3B0NmFrMkpiaEQtQ1pVVXpkWENPNHh0aFl5T05pQWJ0OEN3aEdDWXhHVkRYeWl1MnNxQUd0d3cwQS1fYTJGZXVXUUZIYw?oc=5"
+    },
+    {
+      "headline": "The Next Stop for Uber Stock Could Surprise Wall Street - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "when": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUXFEckNheUFxcFRRX1U3RU5kcW4wRDNwM0tMMjB0NlFzV0o1LUZHY0FFZWczU215MUJQaVdEeFFPcDdfMlhubDdJUGM4c2FjRVVQRG83ODE4VVVVRXZWeXBESlJJM3VqMG1ORE9JSlNwQWhCX3BpYWpMU3BzaFhCbnRaSFkxM1ZBWGtLYmUzNjBDMnJWOG1YdkpKRHRJQU5f?oc=5"
+    },
+    {
+      "headline": "Uber Targets Berlin as Next European Robotaxi Market - Benzinga",
+      "source": "Benzinga",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbzJ5cEhuY25wR2ZqLVAwb0ROVGpjMVhDMTFhZjZyZlZuN1hScUJsb0NCalBjdkc3YU1xbUR5WFpGWUxLQm43VVQxWHUxOE9fcHJnYjVxMWVZbTZRWFhMWHN3N2Q1dkVfbEFiWHlZYVNVSXg1Wm5hVDlaZ3dCS0Z6bW1lT09hdnNaTG5lZVRzQ0lVYzEwaENRMEEwVVEwZ2stdDh1YkNmZ2VDWlI4X0hR?oc=5"
     }
   ],
   "insight": "Tracking Uber (UBER)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:08.951Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:48.243Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    68.6500015258789,
-    62.16999816894531,
     67.37000274658203,
     65.6500015258789,
     65.77999877929688,
@@ -24,11 +22,11 @@
     64.5999984741211,
     72.43000030517578,
     73.13999938964844,
-    75.05000305175781
+    75.05000305175781,
+    75.30999755859375,
+    75.76000213623047
   ],
   "6m": [
-    98.12000274658203,
-    96.70999908447266,
     105.19999694824219,
     108.1500015258789,
     105.70999908447266,
@@ -158,10 +156,11 @@
     64.5999984741211,
     72.43000030517578,
     73.13999938964844,
-    75.05000305175781
+    75.05000305175781,
+    75.30999755859375,
+    75.76000213623047
   ],
   "1y": [
-    120.23999786376953,
     120.44000244140625,
     118.12999725341797,
     117.43000030517578,
@@ -410,12 +409,20 @@
     64.5999984741211,
     72.43000030517578,
     73.13999938964844,
-    75.05000305175781
+    75.05000305175781,
+    75.30999755859375,
+    75.76000213623047
   ],
-  "lastClose": 75.05000305175781,
-  "oneYearReturn": -37.58316335235754,
+  "lastClose": 75.76000213623047,
+  "oneYearReturn": -37.0973093652273,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "What's Going On With Robinhood Stock Wednesday? - Benzinga",
+      "source": "Benzinga",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDlsTmJKWi13LUZxaVd5aFpBQ1FjUXdHbTFmZGYyQ1BLOHBHVlhoWEs4SkZFVHpXeHBZaUNwSnBSXzZuSFZpY3VSU1JwVmgzNDd3QllSTFk0all1ZzkxTUw4cHpYYXNaWEtZeDVuemFnNEI2dUlHb2ZWRzc1SlpLTzFGYlhObVVWVGZvYnJaaXc1WGliYzJEeUhCM3g1RWhXWjdWMjJ2U3R1Q3Qx?oc=5"
+    },
     {
       "headline": "Is Robinhood Markets Stock Underperforming the Dow? - Barchart.com",
       "source": "Barchart.com",
@@ -427,12 +434,6 @@
       "source": "The Motley Fool",
       "when": "2026-12-22",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdnczWlRoTmNlb0tiTC1VWUROeEFxUXNycnZqZWJwcDlfQk8zWVJuRlJERUNQMUhoaXlpR3lVM0o4QW5CZkMtRnFJVE1PZlZpcTQtb0FJUERWVXdHbjVVWl90X1g2bDVSTHAxQXhwT3dxTmpuMEs2eXo1d2Q5dkt2WnlvSV9tekNnak96dXlTRmU1T0o5SFZYLUN6NUFMVUJRTnhCM2VyS1lBWlI3dG9rV0NOVzJnS0ZnNUctSE5aOGJzaDJqMUNpbzNHd2l3YkRnSnpN?oc=5"
-    },
-    {
-      "headline": "Robinhood Markets (HOOD) Is Considered a Good Investment by Brokers: Is That True? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQjhlQ0hNLWl2U1lXQVpvWEc0bG9jenl1eW5kbEJXaWNJc09faFFrOTRoUGdwTjAzeFlNTG5GTldyTFRPR09uTTloRkZXaUNfVjRUS0FJMWhUVWR0dXFyYUNJWGJfaWViREhCMHNfekd1eVRJeW5OZ1Y0MU02U0QxREhHUVFKeFdYQ3hUdmotR0Y3MVIwR2d5QmFUN3lWbkc4Z1FTYmZn?oc=5"
     }
   ],
   "insight": "Tracking Robinhood Markets (HOOD)."

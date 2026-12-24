@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:54.246Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:35.563Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    24.860000610351562,
-    24.899999618530273,
     24.719999313354492,
     25.3799991607666,
     25.729999542236328,
@@ -24,11 +22,11 @@
     25.59000015258789,
     25.540000915527344,
     26.6200008392334,
-    26.229999542236328
+    26.229999542236328,
+    26.93000030517578,
+    27.100000381469727
   ],
   "6m": [
-    23.969999313354492,
-    23.65999984741211,
     22.690000534057617,
     22.43000030517578,
     22.31999969482422,
@@ -158,10 +156,11 @@
     25.59000015258789,
     25.540000915527344,
     26.6200008392334,
-    26.229999542236328
+    26.229999542236328,
+    26.93000030517578,
+    27.100000381469727
   ],
   "1y": [
-    27.535144805908203,
     27.9100284576416,
     27.797563552856445,
     27.99437713623047,
@@ -410,12 +409,20 @@
     25.59000015258789,
     25.540000915527344,
     26.6200008392334,
-    26.229999542236328
+    26.229999542236328,
+    26.93000030517578,
+    27.100000381469727
   ],
-  "lastClose": 26.229999542236328,
-  "oneYearReturn": -4.739925186054698,
+  "lastClose": 27.100000381469727,
+  "oneYearReturn": -2.9022832327141326,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Why Should Comcast Stock Holders Watch This One Number? - Trefis",
+      "source": "Trefis",
+      "when": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWJlSnJRSWx2Y09tU1I0ZFNZb24yRGgwdlNiSkRxcWdaZ1FGTVpYUGV4WUJFUnc5TmhXYlVMcWhBWjBJRkdtZUhKWGVyTWMyVnp3aEV1bVVfQ1FhbFpodjVQUlZTYTV6RzBvdG1DQnBuUTlzWEpUX2w1MU9MZ285LXJuaVlxbHFHLW56Vkk0TmJTeHpUNl9MQnEzWXJSb0Z1NE9SaHNseDRObFdEOVRBVW5wZmdvRGs?oc=5"
+    },
     {
       "headline": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik - CNBC",
       "source": "CNBC",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY2ZDVkZhVTNiZWpHWG5qTTR2ZDlRX2RHdmtMdVhickpOb01yem9Wc0hTNHgyb3RUdGdIbnNSWnR6aUlJWXg5WHBld1B3VTcwNmV0VHNSUnZ5eF9nUEhMWnR2d2lzMnRyYkRyeUpLVVM1Q1R6MG9ZY2dpZ1ZQWEtPbXVPZVVTUFllUXFrWVJRQdIBlAFBVV95cUxNOEFoTzJiZkJiYThNeDJycGxZcVYxTXBTeExYQzlQaHpjZWZSZ010X3ZGX0VvVDJZTzRhMncxZUJLWEJ0WTNKWTlnQjVCQWgxcjU2YnBTUWR1NTFTdWMzU09GWVJxTks5cmJ2OGNzS0lOTFRrOFZhOENjdllnZ1loWFRHOU1xeFJhNjNBcUd1MU1LaHVS?oc=5"
     },
     {
-      "headline": "Comcast Corp. Cl A stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRTM3NmxJd2JMcjlHX2YzY05QdWdKZUE4QV9hY1FrN09GMF9Qd2h1dWE2V1dSeVhaVDY0c2lGZkM1U1RIZmRpX19jdWlJTXZOcHd1WGo3NHpSZGk1LW1VZ0oyTWd3S2hIQkp2OEVtS2RnR2E0dEFwRmlEZjBoam1QZzRmMUY1ZU1uXzFFU1FsM1BETXpCYVE5YnRleEFVbC16TDlHZWdpVFo2eW1ic01UMEZ1SmF0ckpGZ0ZUSEhBYUNTN0Z4d3M1a2NTNGdNTlpIR2RTS3R6eThTMDByY0oxMA?oc=5"
-    },
-    {
-      "headline": "Comcast Boss Brian Roberts to Sell His Stake in Versant Media to Len Blavatnik’s Access Industries - Variety",
-      "source": "Variety",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQjhINVYtY2xvc20tZERpcjViS3h5NHQ1dFNscTNUN2UtSFJ0U2tDSFEta3ZUcTc2LU1MODBNVnp2Nlo2UU5KNXRITFpVdWNIYkc3WWROWVJ1ZzZCd1lRMjY1eVRTSzJzQmZiS2FfdzY5Zm5CVnp1M3hXUlZlTHh6Y1RLOEFYY3AtajZ0VUlraTRnZkJSQTJrM0paUGRqLU42SHNOVmI3YWs0dC1Vcng4?oc=5"
+      "headline": "Comcast Rally Could Be Cut Short as 2026 Winds Down - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX1pKYXJWYWdRVTBBWTlkR0l2MTI1aWNNR2tpN1RtT0hESk5pQkUzVEZfNXVlZDR4eVZ3bDRudlBPMHN4UVU0cXBsSVJ5ZzI3aTh6LVNMMjlNemhjcnNnQUFIQzdBZzNsazdCOFlibjFVLTB3bUctb2oyT08tNm5GdlRlSmNJT3ZJemoxTzJrUVZQVG1qRWQ4QVZn?oc=5"
     }
   ],
   "insight": "Tracking Comcast (CMCSA)."

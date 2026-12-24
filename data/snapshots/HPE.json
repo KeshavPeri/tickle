@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:08.907Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:48.547Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    45.4900016784668,
-    40.90999984741211,
     48.02000045776367,
     40.189998626708984,
     40.81999969482422,
@@ -24,11 +22,11 @@
     44.36000061035156,
     47.150001525878906,
     48.31999969482422,
-    48.459999084472656
+    48.459999084472656,
+    48.529998779296875,
+    49.95000076293945
   ],
   "6m": [
-    49.02000045776367,
-    48.380001068115234,
     48.20000076293945,
     47.40999984741211,
     48.400001525878906,
@@ -158,10 +156,11 @@
     44.36000061035156,
     47.150001525878906,
     48.31999969482422,
-    48.459999084472656
+    48.459999084472656,
+    48.529998779296875,
+    49.95000076293945
   ],
   "1y": [
-    24.579999923706055,
     24.440000534057617,
     24.489999771118164,
     24.329999923706055,
@@ -410,29 +409,31 @@
     44.36000061035156,
     47.150001525878906,
     48.31999969482422,
-    48.459999084472656
+    48.459999084472656,
+    48.529998779296875,
+    49.95000076293945
   ],
-  "lastClose": 48.459999084472656,
-  "oneYearReturn": 97.15215311183,
+  "lastClose": 49.95000076293945,
+  "oneYearReturn": 104.37806739542887,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "6 Big Funds Bought Hewlett Packard Enterprise Last Quarter. It’s Down 24% Since. Time to Buy? - TIKR.com",
-      "source": "TIKR.com",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0JSb0FtXzlGakhLNERtVTZPS3IxeGdCRVZRaXdIc3V2X0Y0ZjFtZUF0TnE5cWFTZlRQVlh2WWx2ekVfWXF5MXg5d2dTMnhpZW5McGJpTmM5NzZ0Z1pWeEx0SGFWcmhJc3YxaWVsU0tfNXNfY2NxNUc0VWlIZ1U3QTBpOWRtT0M1UlRhTEViMndTdEp0Y05UZ2JKeTY1UHVSRkVOLVl4bXF1cVZuRXJZTk9oM08?oc=5"
-    },
-    {
-      "headline": "How Investors May Respond To HPE Stock After Record Earnings - Simply Wall St",
-      "source": "Simply Wall St",
-      "when": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWmZRU01FQ1Y3bnFoaUk3QnVvdVBNdkZmU3NuN3BJb3ZiSE9JZDFPNmRvajk4amxEZHdFRFdqOFRaTkpQQUVkRlRpY0NQNWJySGEzdk5PWHJpMS0xT2RtZE5raU9sSS1jQ0lVd1duYzlqN0o3b3RpMVk0emFhN3VwbFdOYWpweG96YWJlcUdheEptTmc4UHY3TXRNM2hzbHVyT0JxLTdjTkZjdzdvMGhGYmlfZDZlN2FrdnY3Ynd5QzNBdjc1SER3ZGpOZUZCb1llXzEtR9IB2gFBVV95cUxQTHoyWXZTYWRMdXFoQjZJX1ZrV2E3SG1pa1JPY3luVWJMQzFCSW01Vm9TUmQ4b2lNaTlfSXVmZ2ticU5jT0xEQVZCZUs0MkVGNDJUUnMzaGFNdGpqdFJXSkU3SFhuQ3FqZThWWWtqYkdzMFpRZUE4eGdGNU16LWhXMGxtUGtIRUJUc0RBOUJjUHFvWFg0VWdWVHl0ZFpTY2ZLSEJXalp4WVpCeTdlSFBDX3FMR1ViUlRKSGhyUmZXU3NsVmt5X1J2R0l5ZjA5RS1EUGlrcm1nQUJldw?oc=5"
-    },
-    {
-      "headline": "Is Hewlett Packard Enterprise Stock Outperforming the S&P 500? - Yahoo Finance",
+      "headline": "Hewlett Packard Enterprise (HPE) Up 20.8% Since Last Earnings Report: Can It Continue? - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONmFLSmNSczhSV2RLRG8wMS1fVUQwdWkxRTJxdVh4cFZzRTZ3YU5UemNGZm5uYlJjbWwtRWZLUEN1LUtQWHdsTndUVTA2cnBVOXFCa2xuN2pfTGtxOEFPWGtUSnY2YzJWWXoxX1JTSWFGODI5all5Z3RnNkxUV1B0dDdoamNGV1RFcHVENXpFMFZJeDNjMjJzd2FvVVVRVkV0dFlKZHJWNDJOMk5wRnhZdw?oc=5"
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLUstM3lEZGVNNjhQdUFweHpRRnBGdWVMNWZQWFRpOXZnenpWa1U1UUhzX2NCR0pYSFpiWC16UHRIaGVzX0JXeXVpNWRTbl9WbEVmcWlvRTVYOGw4NzZ4SU9mb2UwOFVWY2l1S21NRWFNTmMtZ0FiUEwwODZUWkdscVNYS1c0TUdvSGpvRkp4RFlZWVcxOTFrY2FzMWJJcG8?oc=5"
+    },
+    {
+      "headline": "Hewlett Packard Enterprise Co. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUVlmSF9HanpZaHd4bFFCdkY3RDBkcnN1S1N4N3FzdTZKZUZpSTNjamZpcnBfbG9iSUxMQVp3MVJHUHhsWndCbnBNMTRvRFg4R0VEazAtQkFlUDBYaFI2NnlhOTBoRkpXYkRIU1hDYlRjbmFoV3ZydWxTTEdxbUQyaWw5UW0yazJiT3Z0Z3NvbVhZaFoxNU5mNEFiRWlJYlRzeE4wYXMyMEdvek1Fb2EzNXBUZmtwN2NMczBSNUw4NE11WjRhVUFMeG5xS3ZBeUJyOGg2WVhRWGQ?oc=5"
+    },
+    {
+      "headline": "Hewlett Packard Enterprise Stock Climbs 17% On A 6-Day Winning Streak - Trefis",
+      "source": "Trefis",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQblJmRUF4anhIUl92LXo0V1M0aTFoVkhkZk9PQVlBMFlkY04zNVhPeERhSUR1Q2N5dXpQSEVxbUoyNld2LUt5Xzk3R0Y2WWRMRmVCelk2Tm9jVWtTU0ZCeVphZE05LUVoa003VUxmbmh3clU3al9SZUZsZXJvRGVWM0RRMWxqOERsYmNESnlWbzdUanR1c3dta2VURnZZQnJTdWxpaW4wN242aGpkOXplWHN3bk01TzFrSzdybjRGVTFWTnZiaXNR?oc=5"
     }
   ],
   "insight": "Tracking Hewlett Packard Enterprise (HPE)."

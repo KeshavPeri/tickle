@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:46.538Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:28.647Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    266.7699890136719,
-    267,
     265.2799987792969,
     270.3900146484375,
     271.3900146484375,
@@ -24,11 +22,11 @@
     244.8800048828125,
     251.97000122070312,
     256.239990234375,
-    257.7900085449219
+    257.7900085449219,
+    259.42999267578125,
+    260.8999938964844
   ],
   "6m": [
-    221.80999755859375,
-    223.08999633789062,
     221.66000366210938,
     221.1699981689453,
     222.55999755859375,
@@ -158,10 +156,11 @@
     244.8800048828125,
     251.97000122070312,
     256.239990234375,
-    257.7900085449219
+    257.7900085449219,
+    259.42999267578125,
+    260.8999938964844
   ],
   "1y": [
-    209.5500030517578,
     209.0500030517578,
     207.8000030517578,
     208.66000366210938,
@@ -410,12 +409,20 @@
     244.8800048828125,
     251.97000122070312,
     256.239990234375,
-    257.7900085449219
+    257.7900085449219,
+    259.42999267578125,
+    260.8999938964844
   ],
-  "lastClose": 257.7900085449219,
-  "oneYearReturn": 23.020761054939722,
+  "lastClose": 260.8999938964844,
+  "oneYearReturn": 24.8026740434389,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Allstate Stock: 3 Key Takeaways Investors Should Know - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb2xBMElXN2U4UDZsZUFMNEtWUldzZERCS3RhMHdsYVFEMUJwOEp3V2liTkpfT1lwdWdRSDdqdjNBRkFfNkoxVWtBaVBqUEtGNDBGcjZ5TGpETVhraHdGLW5Sd1d4OWpXc0tHZ0lwZms5MVl3cDhiM3VYNnBQUlZnVE9sOUJMRTg5R3dvdm1wUTVxbzNCM2szVkNYb0liZnUzV0VINUtxUQ?oc=5"
+    },
     {
       "headline": "Allstate Stock Trades at 5.7 Times Earnings and Got a $5 Billion Buyback - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWlNBWGdjbk9Ibkd0X2VNWGtMZnRFYTUxUExVdXExQ2tSY2pqMVJnMzg1RTluYjhNYkVza2ZaeHNpTEUtcnR4T003RV9paUJoQi1mRWlkN09CNmZ2Q1NnTFAxcEZiR2VkMDJKVHBVdXFlMEYtSUtCWF94d2lxRUdlcFN3d3lHc2VFOV9mR1pnZ0lxQWkw?oc=5"
     },
     {
-      "headline": "Allstate (NYSE:ALL) - Stock Analysis - Simply Wall St",
-      "source": "Simply Wall St",
-      "when": "2026-12-20",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43UVNoSlVQMlVGcW1xc2hZQ1FOc3JadWU1UzlacHE5VmVWc2ZuUHpyRERsNXpFOTgyQlRRNE1ZRUQ1VTNnZ0lVdTY1VXZ3LWlNYzJaUThTWVNQeTdrZ2lzUXEzWmZLQ2ZDUEdZ?oc=5"
-    },
-    {
-      "headline": "Allstate Corp. stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdENPeVFScWRLdWNmTHZmY3p6dUExQmw5bmlzcklrRXZhaHFpd2JjLVJQTV9kNXVtNTRWeGhxN2xVell3bkwyeWZxOXhrbm9xTi1HS01ZNkx0U2JTYlZmaS1pUXVlQjBudVZsWkZGUVJQMHVoQ2VaX1RSWWJ1UG4tYng2Nm9SamJhc0NEazRUeHhWNlhwT1pQdVhYWlBzclY5SkhsR29XUVE2X3lxc21zUWMxcDRYQmU1aTNic3M2QjNDTEU?oc=5"
+      "headline": "Retirees Who Own Allstate Have Watched the Dividend Triple in 10 Years. Now It's Buying Back $5 Billion of Stock - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "when": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPenp0ZjNucEEwUEJfemI5OFZKVGR5ZUlKcVZDNEV4OTJxN00wTzBRNmxLSlpNS3hxY2tQcThyYjM3eksza05kN1pLTFdWWEY1eTFVWmMwREU4S0ZkT05DUjNyQ0ZWeTdaM2p5T1A5S1psekx6cnc1ZnJBRDB0YU5mNWFNRHY4TGs3N0lLR1FTMDRGa3o2SkVEcThFbVBJMzZMSEFwUHliQlNlZVFReU16blRsWkJzRnJuR3BLbDExaUtUR1M3OU56MTgyYlh1cS1DUXh6SjNZd1FmVUpNb1NkYTZyZUdyNVhB?oc=5"
     }
   ],
   "insight": "Tracking Allstate (ALL)."

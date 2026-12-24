@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:03.791Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:43.875Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    52.68000030517578,
-    50.61000061035156,
     52.060001373291016,
     52.27000045776367,
     52.93000030517578,
@@ -24,11 +22,11 @@
     51.2400016784668,
     51.84000015258789,
     52.15999984741211,
-    51.45000076293945
+    51.45000076293945,
+    51.220001220703125,
+    52.060001373291016
   ],
   "6m": [
-    46.099998474121094,
-    46.04999923706055,
     44.880001068115234,
     45.88999938964844,
     46.119998931884766,
@@ -158,10 +156,11 @@
     51.2400016784668,
     51.84000015258789,
     52.15999984741211,
-    51.45000076293945
+    51.45000076293945,
+    51.220001220703125,
+    52.060001373291016
   ],
   "1y": [
-    41.720001220703125,
     41.83000183105469,
     41.560001373291016,
     41.290000915527344,
@@ -410,17 +409,19 @@
     51.2400016784668,
     51.84000015258789,
     52.15999984741211,
-    51.45000076293945
+    51.45000076293945,
+    51.220001220703125,
+    52.060001373291016
   ],
-  "lastClose": 51.45000076293945,
-  "oneYearReturn": 23.32214587138582,
+  "lastClose": 52.060001373291016,
+  "oneYearReturn": 24.456129797827437,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Fastenal Company Stock Price Forecast. Should You Buy FAST? - StockInvest.us",
-      "source": "StockInvest.us",
-      "when": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9nMndieGVabFRjQVlUZm8yZkdqQ2pFMkc5SnhMSlFaTHJpY3dJalZKbnFkcWcwN2dqRWpIRW1RUkpCRHhycHdsUQ?oc=5"
+      "headline": "Fastenal Co. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUkQ3cWFwOHVHMUw1VEFsSUxmZkc5eEh6NEdvTE1aRy1uc2xsdFlHZUUzdnZWTjgwWFpxajI1SzB4VGxtaU5BX1NITXBGdkg3UDZ1SnFlT3kzUGQtVm1PTkZWT0o4YWZYa1QzS0xvUnVodWdUSmRtWmloWWpXVGpqbHJhZ2xaakJzRnIxZ19nMXo3SnZXS3BucmhxaUI0NTZPM0lHYUJ0dlFrZmgta1o3R3ZLVkVwN3lQLTY0NW4xZS0?oc=5"
     },
     {
       "headline": "Fastenal Stock: Is FAST Outperforming the Industrials Sector? - Yahoo Finance",
@@ -429,10 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUXhMSkpjZWxWWV9qUS14ZFNSY3dybDB6MGY4Sy0zcU9RTDFJMVBJMDI1ZEN1SmVGRDlqX1gxYTdxNFBQdV94LVBHTi1FcXFyaHFhbUZDVXctTk5qX092V1MzZmQzemNGVmZIeUZid0JTTW5tLXBJOERmZDBSMnR3V2NlQkRidU9uT29yT1poNG9xMmpNN0pSUFA2bkd3RFNkcVJLczVOdU9obGZUZ3gw?oc=5"
     },
     {
-      "headline": "Fastenal Co. stock rises Thursday, still underperforms market - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZmFfLWxDaFZ6TWdkQWJmOXE1YVFrTkFLWmZVMXVmdk5EUmxKclV5cGFCTmdpN0RUYjBBLUxWOFR1cVFwQjVXZnp1X2xBaW5CSmhpVGpzenBaNXBMT29UQTJVUWdwdGo1bEhfamZUWnlGTURHNkRGSE1Lb1VRa0V2RmRKTlBoV29oX2dUQTdoajdsSG41T3pDSUwzdVZmazJ0V3YtMnZiUk15OWJPTm5uM0VJbkZyMGYwdHZTT3ZObVJ6S0Q0dzBGVlRtcXo0RC12eUpB?oc=5"
+      "headline": "Fastenal Stock Is Up 35% in 2026. Is Its Dividend Still Worth Buying? - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "when": "2026-11-09",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWDR6NTlJZ0dHYTFNRENYZFRTY2J3TmJFY2NpYXdVYWJ0QmdtaWoteHFmUDBEenFLc0JEdmlJbTZadW9xcHRIeDVhX28tSmY5Q2psdmk2eWp6ajZnWm8wM09aTzg5THN3U2ttVkctWHVlNnRDRS1OZlFiTzAtVm93emh4ZG1tbTdTUzJRSDhLbXRWRUhoMTVPbkR1MWNLM1pQRjQ0TUNkeHp3b09vRzRV?oc=5"
     }
   ],
   "insight": "Tracking Fastenal (FAST)."

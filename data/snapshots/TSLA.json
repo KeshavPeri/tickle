@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:24.855Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:34:03.265Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    374.4100036621094,
-    345.82000732421875,
     385.4599914550781,
     384.67999267578125,
     380.1400146484375,
@@ -24,11 +22,11 @@
     363.55999755859375,
     376.0299987792969,
     393.3299865722656,
-    391.5400085449219
+    391.5400085449219,
+    392.1600036621094,
+    394.0199890136719
   ],
   "6m": [
-    411.1499938964844,
-    404.6600036621094,
     396.3800048828125,
     400.489990234375,
     405.04998779296875,
@@ -158,10 +156,11 @@
     363.55999755859375,
     376.0299987792969,
     393.3299865722656,
-    391.5400085449219
+    391.5400085449219,
+    392.1600036621094,
+    394.0199890136719
   ],
   "1y": [
-    485.55999755859375,
     485.3999938964844,
     475.19000244140625,
     459.6400146484375,
@@ -410,29 +409,31 @@
     363.55999755859375,
     376.0299987792969,
     393.3299865722656,
-    391.5400085449219
+    391.5400085449219,
+    392.1600036621094,
+    394.0199890136719
   ],
-  "lastClose": 391.5400085449219,
-  "oneYearReturn": -19.36320732482215,
+  "lastClose": 394.0199890136719,
+  "oneYearReturn": -18.82571199667136,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Tesla, Inc. (TSLA) Is a Trending Stock: Facts to Know Before Betting on It - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcWZVNVVoU2tudFhNNFVkQUl4aTdDX2FzeEEwUTcwOWJhWEVWdWRmM3ZOc0ZCSnRpQVdzWXpkdFpHWjhHQ3BtT1RicHN4dDFHZk5kZ0JSMGVmZEc5anExajNMMmJ1UU1XdEx4cmlZNlQ4R1NTZDEyYUI1Z19POUJCdDdaMm5sakJBejVXUGVZSUZncklNcmEtTDln?oc=5"
+    },
+    {
+      "headline": "Tesla Futures Margins - CME Group",
+      "source": "CME Group",
+      "when": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52VDIyX3VnOFk3ajl6OFRBdm1Fd1hSQnVzSk13Sm9pQ0tHMnEwcHB2MWR5ZkFBRFYyYjV5T0o5RFVOVXhpb0hPRlUyMTR6dFdMVVpUNm1hSmxPb203bDlaMlpFSzBBczUtZVFEWXJ1Y1JJcXVUa21R?oc=5"
+    },
     {
       "headline": "Former Hedge Fund Manager Removes Tesla Stock From ‘Stinky Six’ List After Robotaxi Ride: ‘I Felt Like I - Benzinga",
       "source": "Benzinga",
       "when": "2026-12-22",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdzBMa1RuUWlFZDM5eW1sb2RmYmgxeDFxTUdqZTNPbHFKczRzYVNEVmtjam5zWldNQl9wX0NmMWJVa2RFQXFYaDFaM3hmVVRKNEozY0pfak1DUkZKWllNNkh3UHNuNnRaTjZmYzNMNUt5QlJIRU5XdDFPQ0F3ajB0WTBKQzgteTBRQkkycGJRc3YyX0wwMlYyLWp2eHNxbFVFbmJZa00wVm4wU3haWmVoamxlSnluOXVlLVhYT0NlNXBmeTIyTVVZYlRKaDRwZUt4dXQwTXZmNGRMTG54RUM3dXdyTF81c0dMNUN6R010RGJhbHNRbWdsYkREZ0c?oc=5"
-    },
-    {
-      "headline": "Tesla, Inc. : Buy rating from RBC - marketscreener.com",
-      "source": "marketscreener.com",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdTBQZXMwWG1vcXJzeG9UOVpDQzMwZUwtb1JGSjJlYWZoNC10eVo2SEdoYm0zMFlGYW5VWnctNHB4NldNaHlVUTlqWVIxakgtVkMteFhGMkdFVE40d3lVdVRwZjBiMFpDMERsWE4wYzBPRjMzaHZLTTdJcTM4NURQM3A5T3FrVGlBWlE?oc=5"
-    },
-    {
-      "headline": "Former Hedge Fund Manager Removes Tesla Stock From ‘Stinky Six’ List After Robotaxi Ride: ‘I Felt Like I Saw the Future’ - TradingView",
-      "source": "TradingView",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUm1fektjSG5oeF9RS0RUblFQaUdnbGdoWXNGNTdVXzZLSzN3T1h1YXZyRmZnZnFyNjNBRTdlbEF0TVU0SC05QUVIamNPZ2JhdkVNRFR1ZExDaEhxMEppU293VEttTUZOU2M0SlYwZmdSeE01RFkwd2o0VC13eGotNlZNaFVPVGJxSVl0ZGUydUh1c1hOZjFiUFcxXzZhUnVZYTVFSHdidkFJN081Q2ljSnk1TlJnTWdiV1BMT1VWYzZNVUwzNGh2RzRkUVdfV2R1NnZMSV9ZNjZtdGFCRUdPTko5aGtYZWVNdVc1eHBLMGdCMERNSjRkNlRZb3ZBaTdVcXEwUg?oc=5"
     }
   ],
   "insight": "Tracking Tesla, Inc. (TSLA)."

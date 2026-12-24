@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:53.726Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:35.170Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    273.0400085449219,
-    270.8999938964844,
     270.4599914550781,
     275,
     271.4200134277344,
@@ -24,11 +22,11 @@
     247.39999389648438,
     253.75999450683594,
     254.72000122070312,
-    260.6300048828125
+    260.6300048828125,
+    261.5899963378906,
+    262.760009765625
   ],
   "6m": [
-    293.8299865722656,
-    291.8800048828125,
     285.0899963378906,
     279.2699890136719,
     282.0799865722656,
@@ -158,10 +156,11 @@
     247.39999389648438,
     253.75999450683594,
     254.72000122070312,
-    260.6300048828125
+    260.6300048828125,
+    261.5899963378906,
+    262.760009765625
   ],
   "1y": [
-    273.75,
     274.8599853515625,
     276.510009765625,
     276.010009765625,
@@ -410,12 +409,20 @@
     247.39999389648438,
     253.75999450683594,
     254.72000122070312,
-    260.6300048828125
+    260.6300048828125,
+    261.5899963378906,
+    262.760009765625
   ],
-  "lastClose": 260.6300048828125,
-  "oneYearReturn": -4.792692280251141,
+  "lastClose": 262.760009765625,
+  "oneYearReturn": -4.402232493194999,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "CVS vs. CI: Which PBM Stock Is the Better Investment Now? - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQemNvbU9GN25fMm9RcW94bWtHdXFZSlduN3lwYzZXenRYcmlubURHbGVMVU45ZWZYMGRJY2gzY0FuVWtlMkVlNmx0c0ZmNDlzZnFFa2JQQktKazJMTklnWjQ3NTJSVlJ1T1dQWU1LRGxnbnUxSHpvaV9hRFZrZVFjenF4WVVPdw?oc=5"
+    },
     {
       "headline": "Cigna (CI) Stock Looks Undervalued Despite Pressure On Earnings - Webull",
       "source": "Webull",
@@ -427,12 +434,6 @@
       "source": "MarketWatch",
       "when": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb1hycEpzNVBaYlphMTEyQ3p3cUxENWxYNVlCS0hnUlFXcjdOay1jOHgzbUtuU2FsSlNXTEFpVS1LbkNKeThwTEtEWUhuNURPQlRsanlYVnAzN29vd3BwMURTM05LVWctZ0ZKTnJoQTFxX3hhdGVOd1pyczNIeXBjdGNlXzkzX2NDMm5xSFVUdEFuTy1XVmN5cUtTNFotWndmc254TVlwb3JtOWtXV0RQSUt2ZzJfVkJGWU9wTHFpdVhIOFIyTlIzZUF6T1k4N2pQNmJRTm92TmQ?oc=5"
-    },
-    {
-      "headline": "The Cigna Group (CI) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore",
-      "source": "Yahoo Finance Singapore",
-      "when": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JaUlPeXB2V3RuX19WaG9td0JIa3QxOEhheF9reGxfZmZtTjRIMmtjaVoxWklPWEx1aWVyWUJrMUFTRWk3T2NUSjBNSFVwQTA5V1BOZzVSdlZCem5DTE5J?oc=5"
     }
   ],
   "insight": "Tracking Cigna (CI)."

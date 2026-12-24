@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:27.771Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:34:05.654Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    159.3300018310547,
-    160.6999969482422,
     164.44000244140625,
     166.3300018310547,
     167.1199951171875,
@@ -24,11 +22,11 @@
     164.99000549316406,
     163.92999267578125,
     165.64999389648438,
-    162.0500030517578
+    162.0500030517578,
+    164.2899932861328,
+    165.72999572753906
   ],
   "6m": [
-    154.6699981689453,
-    157.6699981689453,
     154.07000732421875,
     151.99000549316406,
     150.74000549316406,
@@ -158,10 +156,11 @@
     164.99000549316406,
     163.92999267578125,
     165.64999389648438,
-    162.0500030517578
+    162.0500030517578,
+    164.2899932861328,
+    165.72999572753906
   ],
   "1y": [
-    154.52999877929688,
     154.32000732421875,
     153.24000549316406,
     152.27000427246094,
@@ -410,29 +409,31 @@
     164.99000549316406,
     163.92999267578125,
     165.64999389648438,
-    162.0500030517578
+    162.0500030517578,
+    164.2899932861328,
+    165.72999572753906
   ],
-  "lastClose": 162.0500030517578,
-  "oneYearReturn": 4.8663717930918855,
+  "lastClose": 165.72999572753906,
+  "oneYearReturn": 7.393719454243213,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Yum! Brands Inc. stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQUtzUkFjeVZFREtlX3gwekpqZnBhMmkwd2pFLTJ3c3dkNG5tbEltSzlZRVBiNHdFTDFUek9XYXA2ek9ZYVJ2SnpzdWVBNi1wNTBzUU1xT1gtZDFVTE81ZU9YdW1ud3A1V1puRVVLUzFVNk80dlNhZEVxOFVCS2JhNWZQeEdER1VqTXdqQUJvdlF5UWQ4M3RqbV81cEotRXJLWElzekRfc0ZidjVrOC02bjFBdU0zZzRZNXNmSDFETkNEMXhP?oc=5"
-    },
-    {
-      "headline": "Yum! Brands (YUM) Stock Looks Fairly Valued As Shares Ran 40% - Yahoo Finance",
+      "headline": "Yum! Brands, Inc. (YUM) Reports Strong Earnings Growth Despite Challenges at Taco Bell - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUkN5Zk5BNk5zb3NaSTNab3prc2hhZ3MtbUduVzZCRlp4MXpRcGhLUG5UTktaVjhuanFlbldZbTl0R0JweGJGNnFTZlBabTRaVUIxcC1KNkxWYTFEei14anNCallVY1FnSzdWcWZDTEd2OE56TEd4MExjUExLa2VuVVFYa0ZlSXJWSlJ1ZUVNSGtjWEFjclE?oc=5"
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdEc1S3NrdHdqdllvZlh2RW94eFVpOWZwRlVNMkRrZ04yU3hyNWk0SWduM1ZKcno0ODNzVFB0T0hKTjRZLWNvQ2lBWTB1QzRuSEhLNWpDNVlhMnZZSHNKVzBFU0kwYjVCQ1BoaldSMjlQelBteEk5bTVrQjAxUVg1UjM1NGFaNjRXZndGREpZcFZOakwzYVE?oc=5"
     },
     {
-      "headline": "Is Yum! Brands Stock Outperforming the S&P 500? - Barchart.com",
-      "source": "Barchart.com",
+      "headline": "Yum! Brands Inc. stock underperforms Monday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRWcydkNOaXlJNjNIdi1xVW9URlZXMlo0R1V3b1hGOXFhY0hydUd4djZYUUhIZDRMbkg1cTNiUV9zTS1kdlFmQkFPR1JxUHJHSzJJZ0xSbDhReXhpb0RVZ2lhUE92WVl1TW5jUUdObE5feGIwVG9xenNuOUF1NVlQSHZjVmJ4a1NBVUxWYTFiQ3dqMU9CLWZNQmZZU0pNQXRpenh4NGp6QVlaZXo3QWJiME9qSWRJZDd2SmNHM0FJaDZGdGF0cHpuLU1CWlBrMmNHVXhaQnNuYlpJWXpxMGVIMFZB?oc=5"
+    },
+    {
+      "headline": "Is Yum! Brands Stock Outperforming the S&P 500? - Webull",
+      "source": "Webull",
       "when": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaklGdHpob1dodTJLajB5eWFIQ20yci1ITjBzNnBmTW5VNmhLN0thTHg3MHZzRjhyQlY4YjhBb0Z4OEJyTkJBNmVkSVRyNEJOalFtZTBOMUxVNGxRLS1mTkxEMWctTlNDdF80cDJtSFVWeVVDMWxzSWk5QnpURWp2RGQtQno5RUF0LUExdGRxVDJ4Zw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kS3I4SDBWYTBKaHhJVkVrczJlSENOR3ZtZnhON0Z4enFXYXYtc3VxaDJKNHl5clRDMHFrY3N2c0tDOS13MHpUQlR5aklUYmk0aTY2ZGhvS1M?oc=5"
     }
   ],
   "insight": "Tracking Yum! Brands (YUM)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:55.484Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:36.650Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    134.99000549316406,
-    136.1199951171875,
     132.19000244140625,
     134.63999938964844,
     135.02000427246094,
@@ -24,11 +22,11 @@
     123.54000091552734,
     127.06999969482422,
     129.80999755859375,
-    132.3699951171875
+    132.3699951171875,
+    135.24000549316406,
+    135.3699951171875
   ],
   "6m": [
-    112.26000213623047,
-    111.33999633789062,
     111.20999908447266,
     107.73999786376953,
     109.69999694824219,
@@ -158,10 +156,11 @@
     123.54000091552734,
     127.06999969482422,
     129.80999755859375,
-    132.3699951171875
+    132.3699951171875,
+    135.24000549316406,
+    135.3699951171875
   ],
   "1y": [
-    92.7300033569336,
     91.80000305175781,
     91.54000091552734,
     92.62999725341797,
@@ -410,12 +409,20 @@
     123.54000091552734,
     127.06999969482422,
     129.80999755859375,
-    132.3699951171875
+    132.3699951171875,
+    135.24000549316406,
+    135.3699951171875
   ],
-  "lastClose": 132.3699951171875,
-  "oneYearReturn": 42.7477518874585,
+  "lastClose": 135.3699951171875,
+  "oneYearReturn": 47.461863417220655,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Are Middle East Supply Risks Altering The Investment Case For ConocoPhillips Stock? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaWJjYVpOZFFXUF9qaHRxYkZLVEtIYUliZFFWYml3V0FSX3VBa3pnR29COXVWZXZHWG5sWDJkNzltZ2QyQk1aVXRUVkhVVjhEdWtSQVpHbUx6RHM1X3l4MHR6UEEzbm9SOGw5QW56bmNFTE02OTZ5MGhuVHBMM25BR2MwM1ExUWVwSmVxeGVweXBLdVNo?oc=5"
+    },
     {
       "headline": "ConocoPhillips stock outperforms competitors on strong trading day - MarketWatch",
       "source": "MarketWatch",
@@ -427,12 +434,6 @@
       "source": "Nasdaq",
       "when": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZi1BRDJDaUdETXJiMElaLWxMV2F5aVpKR2tDbFItUTBrTXpRNmRXWjExd1luUmRHWUpZSkN5S0VaN3dLVi02Q2JRUVZXTjIxYUdST2NSLUV6Ym9VNkdkcXQ3S085Z0VBdkpESzBJSFFWU2tBQlJmZmZEX3A2QXZzYVRDak1nT1NQSTZzYzVQNHg?oc=5"
-    },
-    {
-      "headline": "ConocoPhillips (COP) Stock Price and Data - Business Insider",
-      "source": "Business Insider",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhUlNqRloxNW43Y1pWM3pwV0ZWMjZ2OFlSRDdGejFNUWVvT0phZzNCelFiNV9SS2cxREREcnVLYTJTTUhfMFRhR1BNckJNM3RhbjhfMmo5UVl4eF91UFBGRlZCekR2WVk?oc=5"
     }
   ],
   "insight": "Tracking ConocoPhillips (COP)."

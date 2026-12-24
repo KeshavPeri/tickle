@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:53.278Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:34.752Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    60.5099983215332,
-    58.709999084472656,
     60.81999969482422,
     61.16999816894531,
     61.7599983215332,
@@ -24,11 +22,11 @@
     53.369998931884766,
     54.52000045776367,
     54.709999084472656,
-    54.95000076293945
+    54.95000076293945,
+    54.75,
+    55.310001373291016
   ],
   "6m": [
-    66.6500015258789,
-    67.2699966430664,
     66.77999877929688,
     67.08000183105469,
     67.98999786376953,
@@ -158,10 +156,11 @@
     53.369998931884766,
     54.52000045776367,
     54.709999084472656,
-    54.95000076293945
+    54.95000076293945,
+    54.75,
+    55.310001373291016
   ],
   "1y": [
-    59.5099983215332,
     59.86000061035156,
     59.83000183105469,
     59.13999938964844,
@@ -410,29 +409,31 @@
     53.369998931884766,
     54.52000045776367,
     54.709999084472656,
-    54.95000076293945
+    54.95000076293945,
+    54.75,
+    55.310001373291016
   ],
-  "lastClose": 54.95000076293945,
-  "oneYearReturn": -7.662573831637552,
+  "lastClose": 55.310001373291016,
+  "oneYearReturn": -7.601067809333964,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Citizens Financial (CFG) Just Hit a 52-Week Low. Is Wall Street Missing Something? - Yahoo Finance",
+      "headline": "Citizens Financial Group (CFG) Stock Sees Modest Fair Value Cut As Analyst Views Split - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmRVLTZDdzRZZ2JBSlhaY0ctUkltYXlMRVJVZ2ZUSEZYWWdxMkhUOWY3SlFyS1EwVzVaZjA3U3ZXUFBJbGpta2hRYktHRWxNNF9ZWTB4Nzl6OG5BUjFaMGs4c3JNaTR3V29kY0NzSW5fb1RzT1pSYVhVNUVXNmFCZ1k1ak0yUW1TTWZrNlltRGFMV1gwWDFMd0RSUlo?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcnN4dlFOTko0S0h3OW5EU0xKczdyenVqMmdyVjI1dVZRU3JHQnd2b2NVVTdERTliQ042RWFqTkZFaU80b3BqS1ZoREh5Nm5yTlFNZVA3UlFNWHIzbUZxajBzT3FEckQ4RlNudUhMbk5BWHNOYWFQZm13Q1JCOHRSNk1NSUtHQTFYTTJ2SEJWSmlzMHViNU9CMGc1c3hSeWp2?oc=5"
     },
     {
-      "headline": "Citizens Financial Group, Inc. Market Cap – NYSE:CFG - TradingView",
-      "source": "TradingView",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55TzF1R0pNelRLak82WHBzcVhmTDB0Nng0OFI2bVc0TC03Tkw1WEtDa0QyWU1LZ25TYzB6bkg5VlBPS1RfMVlxaXp1bmh0eWxscnNPUU9kSzhNMUNDRkFpT2xISTRKZ2dHbE9nVmd1NmRiRHd0anc?oc=5"
-    },
-    {
-      "headline": "Citizens Financial Group Inc. stock rises Wednesday, still underperforms market - MarketWatch",
+      "headline": "Citizens Financial Group Inc. stock underperforms Wednesday when compared to competitors despite daily gains - MarketWatch",
       "source": "MarketWatch",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb0JMMUl1a09zZ01hVUx4SEdwVnNxMUxtM2V6NnN1WTR6S2xZMHhadGNMYUFWTzJ2djVzY1dzbHBaT3ZEYUREMWlvVXhiMFl0SWdaaEdkNi1VTlZ5RFBBX1dkaFlZcW1aTGZDLW9vN0dsX1cyNFdoZ2FxejRwSzFncFM3U0h6Y2k3R2tEMTE3VGNwaXh6YlBKWDNYVVFaWUFSR0JfOWVCYWtYQUVEd0xfUV9EODBiODk1Tm1yWER4VVgwaXlSSGl4MlV2QnhRMmJOQUFLblRFSTZDNFlaYUpuS3JLMGhDSlVBS1Br?oc=5"
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZmpQU09tOHZXQmV6MklmTzBMVUdBTmN1WDlzMkVKdmlkWEVKUE8temNpTTVjWlNVVkhJZlhPcEFHSmtyY0xTSWRBYWNYSXIxVDNrbE1tWlV4R3hocVhJMnR0VTE3Y1ZKOHBJdEpHLUdHUDg2T0YzeVF0cHZWRzdiZzFrNi0wZmN3UDlPeHduRzJnekp4MEd3WkwxRGRWSE8xTnBWaEJGX2pnbXlsQnhxcnFVdWE0RkFtcy12aGU5LW9xa3dIZ2dVM0tfdFlsVUdYaUVCYmNKRE91cDVIY0RmaXctSEZjOFlqUUNBZy1CVFJlTHFVcTN5ZDFlSmQxX2RyMEdJNEJBeXZpNWU5ekk4Qmpfdw?oc=5"
+    },
+    {
+      "headline": "Citizens Financial Group Inc Stock Operating Data - GuruFocus",
+      "source": "GuruFocus",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QdEJBTkh5MVZ5ZmxOX19yYi1EWk0yeG9DNDZXX01yWmZSSEM2X1JhNkwyemdtSHRFSmZtemtjbTFoTThkS2JsRWhNY043MEtWQVhVNXFUQ2NhaGMtWWI3WQ?oc=5"
     }
   ],
   "insight": "Tracking Citizens Financial Group (CFG)."

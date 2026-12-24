@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:45.348Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:27.437Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    243.4499969482422,
-    244.47999572753906,
     255.3300018310547,
     255.6999969482422,
     246.7899932861328,
@@ -24,11 +22,11 @@
     216.80999755859375,
     218.52999877929688,
     222.75999450683594,
-    215.97000122070312
+    215.97000122070312,
+    220.1199951171875,
+    215.8000030517578
   ],
   "6m": [
-    198.60000610351562,
-    201.3800048828125,
     193.07000732421875,
     193.82000732421875,
     187.72000122070312,
@@ -158,10 +156,11 @@
     216.80999755859375,
     218.52999877929688,
     222.75999450683594,
-    215.97000122070312
+    215.97000122070312,
+    220.1199951171875,
+    215.8000030517578
   ],
   "1y": [
-    297.5799865722656,
     298.2099914550781,
     300.7099914550781,
     301.2300109863281,
@@ -410,12 +409,20 @@
     216.80999755859375,
     218.52999877929688,
     222.75999450683594,
-    215.97000122070312
+    215.97000122070312,
+    220.1199951171875,
+    215.8000030517578
   ],
-  "lastClose": 215.97000122070312,
-  "oneYearReturn": -27.42455441698327,
+  "lastClose": 215.8000030517578,
+  "oneYearReturn": -27.63488506914579,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "What Could Lift Autodesk Stock From Here? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM2VmbmJsN1NlSU5ncm5qMDg3MEp6OVpQdVozOUxpc3RNS2RkeE9PWEZqeVRYdkNxWjhpR2VaUmNHMHRPcUJjRWVYU252a0JUa2JROXlfOE9UeWduUmo4X21mQ0piWFV0LUNwQ1VEYmdOTU5kREdEOE11M2tJY3V4UVluMjNsVFA5NnQ4MDlIOE1pMklx?oc=5"
+    },
     {
       "headline": "Where Could Autodesk Stock’s Next Growth Come From? - Trefis",
       "source": "Trefis",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTTVRZ2FjNy1WUU1aZnBZcUE1U2wtVXM2eWdMaFo3TnRDTHZjZUtzMGlfU0diSWRaeWJlYkJNZURXcDgycHhNTTNhVDlDTjRhRFVXYVBBRzQxc3JGYWR0dmdPdnl4ajBUQmJUVG9vcHRIS3ZjUlJVUUxhd1hLVUh3MzA4TnlmWVJaaXA5TFdKdkpuWnJOUVBYaFJYOXFBdmo4cW5MYk1EYlZaNEVNXzFYNA?oc=5"
     },
     {
-      "headline": "Autodesk Inc. stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
+      "headline": "Will Claude 3D Builds replace CAD software? Why Autodesk stock fell on the launch - Nacionale",
+      "source": "Nacionale",
       "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQmxYWUVNSEcza1hWMW93THFVVHJ2ZXVDaWQ0aWhlU1JfY2Y0TFh3Q1JCSWNIXzR0cElfc0xiWnFzS0ZXRzkzUW5ndHNGWGk3R0lqTVRVTXRBUTVFbXhVWngxb0E4MXpLckNIRUJmUlZaa0RIX0NTeTg1RnRZM1drM1M1RVNNc2h3TnB6R3k2Wk1oUlVqbGEyQ2REbVBvbmIxYjJ4eEhCNjNPX2VhanJWNC1jbmtlU0JBVFhNZHVsd0JsQQ?oc=5"
-    },
-    {
-      "headline": "Is Autodesk Stock Riskier Than The Market? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMVdadDVvckhkT185b0ZfVGJ1cG0zSW1HUGxKUkJERUktMWdUcUdCZ2UtNGpINWRuMjM2d09lRmdiOXJhVXU4VXI0VmlkT2Y1cExUdXM4RXFUc0UxemNLdkNKcmxobzNuYlcySlF0S0JfRm9VOGM1eWxTYUI4SmtydVVEdFRaLVpzdjI0M1g0YlEwbnZ5RzZydnpR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOTJBNTRqcFBjeXBlLWdhUnM3NDk5dlhnNkw1R3pHNlFROEh5MG1RWURSTWJSU1pmNEk5RnV0bVpVNTRzbVl5Mlo5UGdMYkZoNmFFY0JiN0taTkVKNnFLS2tHSDBzSHFyUkxuXy1vaGV6Q1I5bHhRMUdZbkpKY29yY0NZbzJsdG1fSm1kR29Ca1ZnOTdCTzk2ak44WQ?oc=5"
     }
   ],
   "insight": "Tracking Autodesk (ADSK)."

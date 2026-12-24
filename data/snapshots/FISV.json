@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:04.636Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:44.658Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    56.619998931884766,
-    55.880001068115234,
     57.02000045776367,
     58.619998931884766,
     59.779998779296875,
@@ -24,11 +22,11 @@
     47.119998931884766,
     48.84000015258789,
     48.970001220703125,
-    48.720001220703125
+    48.720001220703125,
+    49.209999084472656,
+    50.58000183105469
   ],
   "6m": [
-    47.90999984741211,
-    49.83000183105469,
     48.77000045776367,
     47.86000061035156,
     47.18000030517578,
@@ -158,10 +156,11 @@
     47.119998931884766,
     48.84000015258789,
     48.970001220703125,
-    48.720001220703125
+    48.720001220703125,
+    49.209999084472656,
+    50.58000183105469
   ],
   "1y": [
-    67.72000122070312,
     67.94999694824219,
     67.5,
     67.27999877929688,
@@ -410,29 +409,31 @@
     47.119998931884766,
     48.84000015258789,
     48.970001220703125,
-    48.720001220703125
+    48.720001220703125,
+    49.209999084472656,
+    50.58000183105469
   ],
-  "lastClose": 48.720001220703125,
-  "oneYearReturn": -28.056703569862584,
+  "lastClose": 50.58000183105469,
+  "oneYearReturn": -25.56290786947099,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Why Fiserv Stock Suffered From a Case of The Mondays - Yahoo Finance",
+      "headline": "Is Fiserv Stock Underperforming the S&P 500? - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa2V2THp4M0ZiVWdkcFZHQUE1WVFkLXhfOVhad3F0aTVlQ0wxdHdpOHU0bm8xWG9vUk5VdVZ2OVB6ZnlHWjhtZEJTOXB1Sl9Pb3V2V0ttUHhiQUdRN2xOdnlMTWtPck9OelZWMWN5NzltNDlWZXQ5T2Z6UlNicUlZNmdHMXFPcjhXaE9SQ3Q3d3FlY2N0R3JRM3F4RQ?oc=5"
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ253ai00b0QweXVzeHNtZVhUX0U1NDJSRHcteGwzSU5KaEJ2RERJQ0Q5a2pSUEVkZ1ViZ3VaODZ2SDIyVjd6QTJaVVRSd3haVF9CM2ViZExhX21Xb0hHLVkxSmg5aUM3VlA1OGJSZkhHcVo1TG1rRmxTYTh4eEItekh3QjhDdXdVZldxTTZlV29hVFR0WkZKbkxLSGFzUlBW?oc=5"
+    },
+    {
+      "headline": "2026 in Review: Fiserv sees CEO departure, simplification push during turbulent year - The Business Journals",
+      "source": "The Business Journals",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU3pvN004T3RzemlpX1hDVzVMZlZkdzlpd3NvVEdEb3lmS2hOTWtQWlFtOExpTDQ4NWQwVWRBX3lxNU5oenprallBdnNDMVk3cHJBQzhreGkzODlFNVBVQmRYeml1eUQyMWdPOUNGaEhxUHlDeF9HQ3o4UlVia1VvSjRyZGdNS21IMkpITk5pbUVBNjdNanpCQzhTazhjMDRCVEIxSzJjRTg3NW1C?oc=5"
     },
     {
       "headline": "Why Fiserv Stock Suffered From a Case of The Mondays - The Motley Fool",
       "source": "The Motley Fool",
       "when": "2026-11-30",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlhLNUh1dUl3em9iZEF6S1hpYmtjd0NwM0Z6YjNKUldwYlYtbG82aGpQYTY2ZlV5Tjl6b010dkZJSjY0NXk3SjNBT3NRSTdrN2VqOGxINW5tYWdpdzN2MXgzelJGQm5nd1dJSk1Ndko3VjdYdnFFbDQzOHZEeG96QV9VakFvWlRMaTc5SGJBYmdzZjQycThZeE9icw?oc=5"
-    },
-    {
-      "headline": "Fiserv (FISV) Stock Looks Undervalued After a 64% Three Year Fall - Simply Wall St",
-      "source": "Simply Wall St",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVkZUY2tMR3JmNWNaQkt2RkIwTmZHMDQxZmVQT3pid19mZlVPWmRrWUJOaUxfcEFiYkJCVmMxVmRDNFNHQkh2SUY5TUtnR2tfMFhuX2RnTzZmYnJMZUtzdTNtRXhWZFg0cUtoc3NzTF9FSFBfemtTanlKRlJ2YVNkZkxneUhQSldEeUo3ZVc1VmVOQnZKZlVaZDdKYldob3h1TTlfeV8wdW55SUhpWWVUdnhtb05EMmtmc3RqRHZNbTlkemQtZkNQU3hzYWlBRy05LXBfR05n0gHbAUFVX3lxTFBRNnBIT1dmdWNJeHpwTi1qTTRETlB0OXU1U0d1S3lvTlJuQ2dGN1pBbFA4Slg5OVF6NEZVbVRZSm8ybl9rSWtxNTRxRkNBRV85VUZGczc5cVNkUzk0RU1pTl9veFlJVlFWOE05LWpkZGRoc0tSNFgxcHNzSWIwZUJTOUxVakwwcGkxQ1Y0VjNFRnU1WnZyZUExbHNUdFFXY3YxbjdzQ29QTTR5SXQxT29uQnZtdXphMUFVVGRJVmxoR2h4OVR2dUFHVVZNbDd5UGZ4R1dHUWEyY21yWQ?oc=5"
     }
   ],
   "insight": "Tracking Fiserv (FISV)."

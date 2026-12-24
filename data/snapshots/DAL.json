@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:57.622Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:38.699Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    83.16999816894531,
-    80.01000213623047,
     84.33999633789062,
     84.5,
     82.94999694824219,
@@ -24,11 +22,11 @@
     79.4000015258789,
     80.11000061035156,
     81.6500015258789,
-    82.20999908447266
+    82.20999908447266,
+    82.29000091552734,
+    83.5999984741211
   ],
   "6m": [
-    84.06999969482422,
-    83.13999938964844,
     82.25,
     84.18000030517578,
     85.91999816894531,
@@ -158,10 +156,11 @@
     79.4000015258789,
     80.11000061035156,
     81.6500015258789,
-    82.20999908447266
+    82.20999908447266,
+    82.29000091552734,
+    83.5999984741211
   ],
   "1y": [
-    70.5,
     70.95999908447266,
     70.8499984741211,
     69.52999877929688,
@@ -410,10 +409,12 @@
     79.4000015258789,
     80.11000061035156,
     81.6500015258789,
-    82.20999908447266
+    82.20999908447266,
+    82.29000091552734,
+    83.5999984741211
   ],
-  "lastClose": 82.20999908447266,
-  "oneYearReturn": 16.60992777939384,
+  "lastClose": 83.5999984741211,
+  "oneYearReturn": 17.812851680848315,
   "marketCap": null,
   "topNews": [
     {
@@ -423,16 +424,16 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2FxVFJNNDQ1S0s4RmlGaGFxck9Jendvcl9kU2tPbk1mQXhWd0tjaVhCeWZpWTRCbUlNRjJMb3kxOGViNkhGVU11VFRVeGp2ajBUaWY4YTc2WERXVEY5N01fZjRUY1dVem9wOE5ZcVB5dFdBa0d4bnNNN2dONEhPd0k4dVZRS0RYaGZpNTBlOVFQenJhRllmNHdTb2gwTTNZV1hNbS1R?oc=5"
     },
     {
-      "headline": "Berkshire Hathaway’s Delta Air Lines Stake Now Tops 10% - Barron's",
-      "source": "Barron's",
-      "when": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2drZGZfUnVzX0pyZGR6SHhtUEJTRWFqd3FLdlEwaEMtVVdIeE80Q0pNS1R6SFdkaVdoa2szOVhPMzBMZmQyWDBmblhONmtseC0zUFdnM1BVdEJSX2d1OGtYaEhzSTFicTNNWW9IWHZlVjVCZEI4cF9nTERHS2lxS2RwTlZVMTRWZmc?oc=5"
+      "headline": "Jim Cramer makes emphatic buy call on major airline stock - TheStreet",
+      "source": "TheStreet",
+      "when": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYnFxZ29lMkRaWkRlN1Z1N2x4R3NRR2VWZDF3MUdKdk1PSVFMUGJwU001Zlc1SE1lRUFhNjZheFN6ckpoZ3huenVQT3I5Q0pRYmFKX0ZtYlFrdzBMeVJ0UE80YnhDZXNBVDFBSVdza0FZUDNfM0VtY0VOS3FBb05Ick9QWVItS3lKYkV1dTBPV1NXUkRWQjFGTVBjYWx6MGxpU2trQmpZd1ZHSGtmVjBOYllWaUN1VnBkN0lSaXBLY3JRdGJr?oc=5"
     },
     {
-      "headline": "Delta Air Lines Stock Rises as Berkshire Hathaway Boosts Stake - Benzinga",
-      "source": "Benzinga",
-      "when": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGQ2MVRvTl9ZNGViZlMySFZ3NzFqc2dReG03RXd5d284YldOcG1BSmxqSkRlZk9FXzdsQjlXTTZ0ZGFmUU9IaTNNeWlHcTYxVnZidVdfRzVId0d6NGlETl90NWxiRENjNnRqUEtJVzh6MEIxZFVoUEc5cExEcHpTSXJXalFjWVR5Sk9QbmR2MFNIX1hCdEJ1Nnh0WE15eHFQM1FPOC1OVlY5ZTcwV0l2VTVEbHFERHdvNVBpcjFJclI?oc=5"
+      "headline": "Berkshire's Delta Stake Shows Airlines Have Changed Since Buffett Called the Stocks a ‘Death Trap’ - Skift",
+      "source": "Skift",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdDNtX3dUV2FZN00xcFBlZWh3bWlWazU4SHp5cjlpVlpWNzBSVThzMEduRU5zN05CWjlsellrU2JCam5jV3c4Nnd6VkdNYm16Z2w4RjVNMU8za1k3VlhFZGh4TEQ3NkVWdjlCN0xSekRYVnNuaGJib3pJTTJQeHB0TGZwMlB0Y1Fta3BBS0c5NTY5RHZQOGJWQUdYZkgxRE1vNVVQOTJjakVCb01TMDRUWVJ3RUl4WkZERzUxaU01UUlMMVk?oc=5"
     }
   ],
   "insight": "Tracking Delta Air Lines (DAL)."

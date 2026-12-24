@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:52.442Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:33.627Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    537.3699951171875,
-    510.45001220703125,
     547.0399780273438,
     540.6300048828125,
     543.6900024414062,
@@ -24,11 +22,11 @@
     544.6300048828125,
     569.6400146484375,
     571.1099853515625,
-    581.4400024414062
+    581.4400024414062,
+    574.3200073242188,
+    586.4000244140625
   ],
   "6m": [
-    933.9299926757812,
-    945.4600219726562,
     955.9199829101562,
     985.8200073242188,
     1022.280029296875,
@@ -158,10 +156,11 @@
     544.6300048828125,
     569.6400146484375,
     571.1099853515625,
-    581.4400024414062
+    581.4400024414062,
+    574.3200073242188,
+    586.4000244140625
   ],
   "1y": [
-    582.4199829101562,
     583.760009765625,
     583,
     578.6099853515625,
@@ -410,17 +409,19 @@
     544.6300048828125,
     569.6400146484375,
     571.1099853515625,
-    581.4400024414062
+    581.4400024414062,
+    574.3200073242188,
+    586.4000244140625
   ],
-  "lastClose": 581.4400024414062,
-  "oneYearReturn": -0.16826010396370125,
+  "lastClose": 586.4000244140625,
+  "oneYearReturn": 0.45224314860098846,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Here's Why Caterpillar (CAT) Fell More Than Broader Market - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWmNHOEtRaDVDWDBJNHNLdUl6MkdLV2NQZWJOcHJTTDRGdERfekhyakVPellFamFzdlpMYWJJXzVFdVMtXzFDMGZWcGVEWVlmYmEwWDJNTVdyMEZiLTRfRGxhbTlOUGJzYW1zczdOWDhMVFQ0M1VnYndkSzU1OUprUDV1UGxxVWVRSWJqdmd6eFRYS21hcWk0NEhqMA?oc=5"
+      "headline": "Caterpillar Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeWczcmFjeDFrSnZ4MFdNZ3hRVDB3dkl2clN6UnhpdGZqWFhra19zNU01WFp1dVRzUUFOaHpsOTloYW4tSW52RHNzWWZ5eWtuSk1tNGhBbUJzLXd0TTZVZWdqdXBnT0VkUi02clJLOHB0Yi1oYXBKNFFmaXJaRmZXUVplMS1PNnlCb25EWmM0WXhISXBrOXNKVm1LZUEwUGZlb2ZpTzFOblRoTDZaRTFCaFZGRU4zMFFRU0R4ZktVdUgtaXV6aHc?oc=5"
     },
     {
       "headline": "Caterpillar Heads for Worst Year Since 2018 on AI Bust Fears - Bloomberg.com",
@@ -429,10 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlZZLXZDQ2RjVW80UktxVkxSWDlNQVlCZzVhYS13bGplVXg2ZU9Ddk1yajJiMTk0SWtCQlVGSEUydDZYanhlY1NjUzNFdmVNUlBjNXBWR0E2ajF0YVlZMmFYak5PVkN3OWhocTQxc3N3aHUyR1gzSXkzOVFCZFVyQ2hQbU1DTm9DRFV3alRMb1lJZ0hLX0xnUnFoUk96UExlWThSNmNSbEZpaUZhS2RMTlBFOA?oc=5"
     },
     {
-      "headline": "Caterpillar Inc. stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc3phVjRxTWtpSmxlWVREQmhodW1VUktKTXJHanNxUVY3QUctUlhEVkt1V0pZMlh5UUZXLTgtemZ0NnprTzJOYlhRUXNpUVk5aVJXb255VHA5MjNCclBhRzN0QWJpVk1rODFZdTd2MW1qT2VsSldwd09yTzNONGZTWjI3dmhQX1E2UTJCd05VdTlDRTNOLTdXdk85UmtPaTZjODN6VUl0UmhCMW5hdEQ4R0o3RzdGNG5mSGJGQWFvN0RiakY0eVE?oc=5"
+      "headline": "Can Caterpillar's Construction Segment Drive Long-Term Growth? - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa19hUmVyMXNDMlZzdFEzZjBiNFYta3l3ZGpoWE9BaXcwcWZlbGtLYXVFYVFHX3dpNGZaX19KVzBkTmdreFd4UjhNQXVpc25mZmZuU01FSzZSeTFqenI5WVY4MjhMX1lXMXBTOVdzQW1RTVliWkVwd2pNdXdiZ1ozc1EwMnlCY1h5TjRuRUtIMUszSzZGdEdB?oc=5"
     }
   ],
   "insight": "Tracking Caterpillar Inc. (CAT)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:58.219Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:38.941Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    149.69000244140625,
-    145.42999267578125,
     151.25,
     150.7100067138672,
     153.6199951171875,
@@ -24,11 +22,11 @@
     148.9499969482422,
     152.11000061035156,
     154.1699981689453,
-    150.61000061035156
+    150.61000061035156,
+    150.3800048828125,
+    151.11000061035156
   ],
   "6m": [
-    145.6199951171875,
-    144.1199951171875,
     143.85000610351562,
     143.1300048828125,
     144.57000732421875,
@@ -158,10 +156,11 @@
     148.9499969482422,
     152.11000061035156,
     154.1699981689453,
-    150.61000061035156
+    150.61000061035156,
+    150.3800048828125,
+    151.11000061035156
   ],
   "1y": [
-    123.12000274658203,
     123.20999908447266,
     123.77999877929688,
     122.66999816894531,
@@ -410,11 +409,32 @@
     148.9499969482422,
     152.11000061035156,
     154.1699981689453,
-    150.61000061035156
+    150.61000061035156,
+    150.3800048828125,
+    151.11000061035156
   ],
-  "lastClose": 150.61000061035156,
-  "oneYearReturn": 22.327808033234216,
+  "lastClose": 151.11000061035156,
+  "oneYearReturn": 22.644267294207747,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "DuPont: A Continued Transition Story Finalizing Its Transition - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTTJPbnh6bW9uWDZMRUhRZEdMMWN6TVVrc3Mta1pOZWJQczM2VG5jRHdOU2dWWmNTUnBFbnFwdDZlVjlzSkwzeGdzTVI0TWh0ZVFWd3dSbUNNMnlfQUdnRlZPb1pDVXQ2UmwxRDZ3Ym9BMWNnUUVVNWkxODF5eS0tUU54Zy02M1ZjZFZBd19MZ3V6U2JIVGYyX0JLcUphYlZMTm9xSg?oc=5"
+    },
+    {
+      "headline": "DuPont de Nemours Inc. stock underperforms Monday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUG5IZnV6RW5VV2RuSGZLR2YwcEhCQW5mQmM5dFVXTXZyTk5lV2hiQndSdXZhdXAwWXF2NzhxTmNFRDlvVTBEeHE4cVM3M0ZlbmFYS29WNjRBNHc1SldJa2hKWkdLVVVtV3ExZ1BfR1dMSkVVbkNtUzdYdVZPR2pfdnBCekh3X2pzVHVKSUhEaC1GUkZaUFB4STlYNkJCRGl6S2tNbXk4bnhkR0FLODJnQVVwcFBmb2JKWXZXS085X3A5aTMyUDJtQWswZi1jMlpBNFhPbWtycmRXektnOUVmUVFIMDh6VEZuRGVj?oc=5"
+    },
+    {
+      "headline": "DuPont stock backed by BMO Capital after Nelipak healthcare acquisition - Investing.com",
+      "source": "Investing.com",
+      "when": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSnVNYjVvUlJvMEZVYkxWSzcxb0lpQkVCTzI4ZmpyVlFVVVlKekZna1Nlc3BMTl9hQzdwS2g1TmJFbU5CLUlPTlRjU3AzOGs1R0t1NnhnYjA0cTlycFJUaFQ4ODZWcTVuMFppME1CSmFnb3ByZkFlQnA2QzJzNGozeWdZZE9WdVExeFhJSVlqU1J5U0ZKM2N0bVl3c0E0Tl9MbDVOV2dSdGdTZ3k1MUpQYktOdm5BUXRiTDJwRV9TUHRVX3ZKWUttUEwtVQ?oc=5"
+    }
+  ],
   "insight": "Tracking DuPont (DD)."
 }

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:44.342Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:26.658Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    283.5400085449219,
-    286.20001220703125,
     288.45001220703125,
     300.2799987792969,
     294.4800109863281,
@@ -24,11 +22,11 @@
     284.5,
     284.8800048828125,
     285.1700134277344,
-    287.3299865722656
+    287.3299865722656,
+    288.1700134277344,
+    290.739990234375
   ],
   "6m": [
-    221.58999633789062,
-    222.47000122070312,
     221.22999572753906,
     216.49000549316406,
     230.00999450683594,
@@ -158,10 +156,11 @@
     284.5,
     284.8800048828125,
     285.1700134277344,
-    287.3299865722656
+    287.3299865722656,
+    288.1700134277344,
+    290.739990234375
   ],
   "1y": [
-    228.7899932861328,
     229.88999938964844,
     229.97999572753906,
     230.83999633789062,
@@ -410,12 +409,20 @@
     284.5,
     284.8800048828125,
     285.1700134277344,
-    287.3299865722656
+    287.3299865722656,
+    288.1700134277344,
+    290.739990234375
   ],
-  "lastClose": 287.3299865722656,
-  "oneYearReturn": 25.58678045543742,
+  "lastClose": 290.739990234375,
+  "oneYearReturn": 26.469177000426985,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "AbbVie (ABBV) Raises Its Dividend 5.2% as Humira Sales Fall 31% - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORU5YZlgxZm00YnNFZk5ONDRzT2VaLUstZHNndVEzUGV3bUhsUk93UFFzMndqVVYxQUg1dnk1YWc2SF9hMk9Ma1B1V09yelgtQkZnc1lHZTBnVlBMQWxTU1NNZElGaklJUlV1TWhzVHFhS3Y2WTR1SzE3TmNhUGtMUlhOcjllXzBVNWtrY0VocmhVS2xFZk12Vk5n?oc=5"
+    },
     {
       "headline": "Viking Therapeutics stock plummets as AbbVie signs deal for Chinese obesity drug - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -427,12 +434,6 @@
       "source": "Investor's Business Daily",
       "when": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHVrM1lZT0V2TlRHZ2w5SXdTNlVkc20wZjVmQTZRVzgxS2kzc2dlNTNyaWxsUHlPVlM4TFBXUzlhcENVRTA2N1BqRFFPVjZmVnVCSEQtczBnUnZLTnpHNzY0LWN2bUxMNHhIN1NrWkFjZVVZTjVrdlBsSFhhUFFHS0QtMVlTVmtiNlczRDBGVnpzOHRETm5UeA?oc=5"
-    },
-    {
-      "headline": "What AbbVie’s $2.2 Billion Weight-Loss Deal Means for Viking Therapeutics Stock - Barron's",
-      "source": "Barron's",
-      "when": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0JsRm9EbkVOVjNTb2R3MXc1YndabzFLbWJhdFFGVzZJOTU1VEVaTThfU1pqX3JJRFJmZVN0UGlnWWhoVDRYTU80c1R0Zjc0R1d6TDBETGRDdi0ySzU0bVVsVDIwelNEUV95LXg3d3lRX05NOXZpOV9yZ0xpTFE3RkFqal9jakhPWjI0ejdqWFlKT0pKS1R3?oc=5"
     }
   ],
   "insight": "Tracking AbbVie (ABBV)."

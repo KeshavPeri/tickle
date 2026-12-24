@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:01.552Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:42.033Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    157.60000610351562,
-    150.92999267578125,
     158.30999755859375,
     156.97999572753906,
     157.22999572753906,
@@ -24,11 +22,11 @@
     156.9199981689453,
     159.3000030517578,
     162.52000427246094,
-    162.60000610351562
+    162.60000610351562,
+    161.88999938964844,
+    164.39999389648438
   ],
   "6m": [
-    146.52000427246094,
-    148.80999755859375,
     149,
     150.66000366210938,
     150.2100067138672,
@@ -158,10 +156,11 @@
     156.9199981689453,
     159.3000030517578,
     162.52000427246094,
-    162.60000610351562
+    162.60000610351562,
+    161.88999938964844,
+    164.39999389648438
   ],
   "1y": [
-    135.49000549316406,
     136.3000030517578,
     135.7100067138672,
     135.22000122070312,
@@ -410,29 +409,31 @@
     156.9199981689453,
     159.3000030517578,
     162.52000427246094,
-    162.60000610351562
+    162.60000610351562,
+    161.88999938964844,
+    164.39999389648438
   ],
-  "lastClose": 162.60000610351562,
-  "oneYearReturn": 20.00885638145417,
+  "lastClose": 164.39999389648438,
+  "oneYearReturn": 20.61628042227998,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Emerson Electric (EMR) Stock Looks Near Fair Value After Its 96% Run - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQUhfbHhIZVh0dHlMVklmYnh1SC12cDBJWUtvVlYzd01jZG9FQnNTZnI3eHZMTzM1NU5uWlVCMXgtQ05hVUNYTGRaSFdGUTd4ajhGcG14Vjh0ekRkbHBBbGV3VHk3RHZtNGNnVVpmN2dvdzJFbmVXekdDaWhpbWI5Ny1fTTdUb0hlNm5aN2NDVmNXZUdHWVVwSTZuTjdwZw?oc=5"
+      "headline": "Emerson Electric Co. (EMR) stock price, news, quote and history - Yahoo Finance Singapore",
+      "source": "Yahoo Finance Singapore",
+      "when": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BZmg3R21pNHZzMEdRZ05LVV9tenpIMmNFTVFrU0plWEFWc0E4QmFGWnRvRnVWQlpDcnhya2drTEU5OC1oVDNjdVhoUlhsbndK?oc=5"
+    },
+    {
+      "headline": "Emerson Electric Co. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOVFnUjFVY09WeHNaX09XSm0weFMtM20xUDlOWlZhMmc3RFVaTkx5NjVoa19NU1FXcmpSX1RaMWpMUEhtbjh3X09VWDRfdXBtZWtTYkVRN3NUekdpWkRQSGdYanZiVUUwc2k2T24xMlQzbGhHWnFvNFpkSkxRYWkzaFMxSTh4d0Q4SUJUcWZqVGRXbmg0VjZwNVNZRUhaTXhKeE1lSkdnU0c5VWszRi1UOHlZY0N2bEg3Z2Z4ak5VX0IzUHB4WmhSNWgwZw?oc=5"
     },
     {
       "headline": "Is the Options Market Predicting a Spike in Emerson Electric Stock? - TradingView",
       "source": "TradingView",
       "when": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORnZwTXU5MWVGNWZOUHhFN3BTVGRlY3ZfTnUyZnVlck5RVW94WlA4dnl1dnc0bTYtZl9udTFVNV96TGZVSkVKU3kydFVCQkhURGw2emhRWlNaQm5ibVZta18xSnFBLVVIaXpfZXJRelFSZlJXcXFVMlc3Ni1wdEFWdzEtT2ozdjVpT0tROUg3VzByVmd1bTRpdkVRWDh3eDZwVG04bUwxZjlxVkxWdklLTzVEcFRYYk1fbDA4N1hCcw?oc=5"
-    },
-    {
-      "headline": "Emerson Electric Co. stock underperforms Friday when compared to competitors despite daily gains - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWWFBcFBrRkZEYmRwLXRvZ2tOSDZzU1JsT1pRcHhOXzBvM3ZsR2U0LTdWQjBIblN0UzRNTmlzbDlvSi14b1pKSTZrZl83amdkZlY1MnRjVHN2Rkd3ODE0S0hELW1IR2k0djZ6Q1BVSS1wNXVCSUVHSXFKaTNrSVVYczd2SndJaUNKS1Qzc0p0b0JlWXFJT0hXUGhpZ1pLN2RlUzVTNHAzR1IzZm5MX3A4Y1BLZDl4aFVhc3Z5LVIwTHUyOTdobHlvUjd2akhOaEc4a1hORWJqZDJvUmFORkJsN0pKSEdkYmZnOU5F?oc=5"
     }
   ],
   "insight": "Tracking Emerson Electric (EMR)."

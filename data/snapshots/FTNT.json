@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:05.365Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:45.362Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    131.4600067138672,
-    124.55999755859375,
     131.10000610351562,
     132.5,
     134.9600067138672,
@@ -24,11 +22,11 @@
     174.1300048828125,
     179.47999572753906,
     189.82000732421875,
-    195.1300048828125
+    195.1300048828125,
+    196.72999572753906,
+    199.41000366210938
   ],
   "6m": [
-    149.49000549316406,
-    147.02000427246094,
     144.13999938964844,
     144.72999572753906,
     145.38999938964844,
@@ -158,10 +156,11 @@
     174.1300048828125,
     179.47999572753906,
     189.82000732421875,
-    195.1300048828125
+    195.1300048828125,
+    196.72999572753906,
+    199.41000366210938
   ],
   "1y": [
-    80.66000366210938,
     81.18000030517578,
     81.55999755859375,
     80.81999969482422,
@@ -410,12 +409,20 @@
     174.1300048828125,
     179.47999572753906,
     189.82000732421875,
-    195.1300048828125
+    195.1300048828125,
+    196.72999572753906,
+    199.41000366210938
   ],
-  "lastClose": 195.1300048828125,
-  "oneYearReturn": 141.91668239965162,
+  "lastClose": 199.41000366210938,
+  "oneYearReturn": 145.63932361724272,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Fortinet Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeWJpWkxqemxueWZmMXBteXJvcmhmWDNkSEQ3R0luU3BDcHZoZjM2X2J4WE91b0FKNTN2dUZWUm05WVRMNWd1RldtRTVBcldGbW9SbEFaQUV6UXoyLTFDa3JBSTVULWFGRUVpXzlQMWh2YkNKZEtfM2xPMkgzTzJfcktJYW9RdlV2V24zSV9sZnpNVVl2QXNvMDVKcFhydTlrVkx1ZTBOcWk0TnBPVE9qTG5JRTNzTEtjLVhzbmt2WGxmQ3FJd3c0YmhPT1gycmxnZGRQYk9jVEdmdw?oc=5"
+    },
     {
       "headline": "Should Fortinet Stock’s New High Stop You From Buying? - Trefis",
       "source": "Trefis",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbEVjcG1heDBiMDZoWS1VU3FPUFZSemdhbHlBaEtOODFId3hpV1ZLbnNkaGc3M1BfOXAwVDlyTTZFTEJXZ2o0aFZWRWZXRW9sb2k0LVpqeHpfOTFEakQ1ZWtha3g5NHNIUjN5TlQ4WUZaNWlfckF1Q1o3eXpiYjFYTTZQMjhGSnNYTDBKdVFmSVZmck1WbzhrZUl4ZVlDTGZBQTk5WWlSSF81d2xfazZGSUJOZko?oc=5"
     },
     {
-      "headline": "Palo Alto, Okta and Fortinet Stocks Are All on Pace for Their Best Years Ever - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUVdHNVdXWWV5clJTalhTZnNLR1hEQ2hjTF9OQnJlMFl4M2FvSHhZTzFiSTBycF9tLUVSM0E5TmJ4ODZ4dHVTd3NKcHY4Yk1LNUttaTExM1RoWTBiRDhveWh0UlJuVFJ1ekJaZVBBbDVoWEJ6SHhIMk9rZWwzTmJma3pZYS1MQTlzTlhPaEpncHVsN2VPMkJQVXBJOW5xRl9mTW5ENkJiMTVkam51ZjRhWjlHSzd6d0U1WmhoSw?oc=5"
-    },
-    {
-      "headline": "Fortinet stock hits all-time high at 197.25 USD - Investing.com",
-      "source": "Investing.com",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUV9qNFk5M2NsQlNmU29veXRHNEtvTF9HRjN6eUpfMWZ4RndiRjd5QWFRa25BM2ZMOFVRSDduRG5sMG1Ha3RteldsU256SFFqN0IzNlhXc0d1UHp0OTBQcGJhQVdPeGFNSDgtcFNiQUhPcEhYc2JkRVVoeG1rdFRLUFpwdjEyZGtTWWNLM3dHdDlLRUpkaUJXbDF0eDlhNlRCUVpYTQ?oc=5"
+      "headline": "Fortinet Stock Hits 52-Week High — What's Going On? - Benzinga",
+      "source": "Benzinga",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1VqRXFNU3RlQ2NtT21kdW5lcGRWd09JSmhvSWFlcnBmY29pUXo3WlYzMmc1MHUwUWxISWtsWnM5LTBibVZCREQ4elVURlBMUlJ4YU1YRVNpZ1ZzcjMwNlM4bE1wZ0RIR1FQeXZ5R3VGcFJxZ1RZTlp6Q2RtY2lxQ2VmNHpqcE16WEdFUVBhb2psOE85Tk1ZN0loS2EwX2M3bkE?oc=5"
     }
   ],
   "insight": "Tracking Fortinet (FTNT)."

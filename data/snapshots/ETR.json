@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:02.595Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:42.849Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    106.18000030517578,
-    104.37999725341797,
     107.27999877929688,
     105.94999694824219,
     107.31999969482422,
@@ -24,11 +22,11 @@
     101.06999969482422,
     103.61000061035156,
     103.16000366210938,
-    103.6500015258789
+    103.6500015258789,
+    104.37000274658203,
+    105.41999816894531
   ],
   "6m": [
-    111.08000183105469,
-    112.38999938964844,
     110.86000061035156,
     111.11000061035156,
     112.19999694824219,
@@ -158,10 +156,11 @@
     101.06999969482422,
     103.61000061035156,
     103.16000366210938,
-    103.6500015258789
+    103.6500015258789,
+    104.37000274658203,
+    105.41999816894531
   ],
   "1y": [
-    92.33000183105469,
     92.66999816894531,
     92.8499984741211,
     93.12999725341797,
@@ -410,29 +409,31 @@
     101.06999969482422,
     103.61000061035156,
     103.16000366210938,
-    103.6500015258789
+    103.6500015258789,
+    104.37000274658203,
+    105.41999816894531
   ],
-  "lastClose": 103.6500015258789,
-  "oneYearReturn": 12.260369836813757,
+  "lastClose": 105.41999816894531,
+  "oneYearReturn": 13.758498167611553,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Is Entergy Stock Outperforming the S&P 500? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUGR3NzdkSmxJelp3NGR0aU54WUNXUEwtS3BDYUtGOXViYUt3UkZIai1yMTJXV0tLTm9EUHNHSEtsYXdxeTVUTDIxV19rWEViaVJNeGN4d25wZFlvVzQ2bDFERGc2TVJ1bVRQNGdrTUthRFgtWHpQaEUzZ25HSEpMWUZqeWFVYWloY0UwMjBGSlJzMVBUYXVFcXNFRVlqOGc?oc=5"
-    },
-    {
-      "headline": "Is Entergy Stock Overvalued? - Trefis",
-      "source": "Trefis",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNREd4Ml9QUENwV2VtYkF1UlZTUmpEbGVqdXY3ck9UNDdmYmg3LWQwVHZEcXQzbWQzWVhRdWF1RVdGUEtBQWZmLVpyVXdIY1lvZHI3N1FweGRjQjRNZUk4eVVxWFE5VFhNX09ZeHNObTY1YXZwRDhNel9nUEowQjV5YTJpalZ4czZWOFVzbzYxQ1Y?oc=5"
-    },
-    {
-      "headline": "Entergy Corp. stock rises Thursday, still underperforms market - MarketWatch",
+      "headline": "Entergy Corp. stock outperforms competitors on strong trading day - MarketWatch",
       "source": "MarketWatch",
-      "when": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWk45V1ExOVVyNDJJcWxkQ0ttNmw0bFgwUUtDRlo4MGg5ZmJsWFdVdzNOcWdlVHBXNGNlcmJudjZSMVJEdVY1Zjd0NWlnVVoxb2wzTFM2Ym9wZXMwUTdUbkt0SzBCUl9seXNoOGRLY1lFWnRrMlExdHFxTklDWjRmcjRuZ1pZamh1UFlibWNZUWJYbDQ4N1lpRm9DSEtNczZzR21nODQ1ZlVFX05XVzFDaHk1ekVoMU9GWUdYSklfU0pHZUxwdENmVExjbGVVMDBaaGExSw?oc=5"
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWjgzX3hZdHp5aUdPS2dhU205N0I2aTgtUkNhLXBkdVBNbDNybEhfVE8teUxRcjNHd2hWcVpDeFlzb2RkeTlJN2pjVHRlV0YxSUVqRzlBUmVmVTBkX2JKTDh2MURzZzZkbXNTZ29Ec0hwakdjR05CcklVSFYxN0lFdEtsM0pRWmdvdHBaVnBVUGxUaWNZeTBmeEd6dDEyNExFZk5wemlLZzVuRFNrZkh0ZVg0THd3bzlwUXVyRXRIZEtoZw?oc=5"
+    },
+    {
+      "headline": "Entergy Texas Inc 5.375% Series A Preferred Stock, Cumulative, No Par Value Market Cap – NYSE:ETI/P - TradingView",
+      "source": "TradingView",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EYXFLbWxxZS0tOVM0bFlWa0VwckN1TlZwcld3NUFkMnJCRDJkcHY2cE55dEZ6NFp3SzV3dy1ENGZHWFNaTnA2YmlyZTFZN2w3RThWR2JUc24tV1lONlNnSDB3OHE5YWN6Mm1CZlFwRWRBTGFscnEycA?oc=5"
+    },
+    {
+      "headline": "Entergy Corporation (ENTC.VI) interactive stock chart - Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OSmVhNDY0WjVMWHR6XzBsbUY0dk5xTlFnWS1UMXN5OGFUVUlRdGJZNDBjZjdiTkdqSmZqenVMUVAyRlJJSk9McG5zczRXUUFqVFROS3llUXF3bVRXVGc?oc=5"
     }
   ],
   "insight": "Tracking Entergy (ETR)."

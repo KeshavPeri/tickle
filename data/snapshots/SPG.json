@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:22.410Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:34:00.990Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    225.22000122070312,
-    224.35000610351562,
     227.07000732421875,
     229.8300018310547,
     233.97999572753906,
@@ -24,11 +22,11 @@
     218.7899932861328,
     221.94000244140625,
     221.64999389648438,
-    219.52999877929688
+    219.52999877929688,
+    221.58999633789062,
+    222.3800048828125
   ],
   "6m": [
-    215.66000366210938,
-    215.22999572753906,
     209.86000061035156,
     211.3300018310547,
     214.57000732421875,
@@ -158,10 +156,11 @@
     218.7899932861328,
     221.94000244140625,
     221.64999389648438,
-    219.52999877929688
+    219.52999877929688,
+    221.58999633789062,
+    222.3800048828125
   ],
   "1y": [
-    187.60000610351562,
     188.2899932861328,
     187.7100067138672,
     187.6199951171875,
@@ -410,29 +409,31 @@
     218.7899932861328,
     221.94000244140625,
     221.64999389648438,
-    219.52999877929688
+    219.52999877929688,
+    221.58999633789062,
+    222.3800048828125
   ],
-  "lastClose": 219.52999877929688,
-  "oneYearReturn": 17.020251405622357,
+  "lastClose": 222.3800048828125,
+  "oneYearReturn": 18.105057524153807,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Simon Property Group Once Fell More Than 75%, Yet $1,000 From a Decade Ago Is Worth More Than $2,000 With Dividends - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWdSSkNoQUFxSGhJMUNhaVRCUkZlZFkweXZ2SngzMENrZndBTFJyczRFbG9Hb21EaU9peDI1NEgwQUtsay01QVVvT09LNktHS25DclpTWDlHREx2OG1UQlNoM3FmXzNUSTBhWEFXWXhfOEE1X3ZqRFZYellPUV9NQmQtN2xQa0xaUmJBcnVTSFZRTGFxRnVGZDd1Yw?oc=5"
+    },
+    {
+      "headline": "Simon Property Group Once Fell More Than 75%, Yet $1,000 From a Decade Ago Is Worth More Than $2,000 With Dividends - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNN09mUVNFeld0RGIxRWg5MEhLR0ZYUm4zVm9USldwS1o1UUlPR2JoVlpsY1dySEVBZi13M190a0kwTXlBMDNORXN1QktTM3RzcV9nQ2pCbE41Z2g3VDlkMWFrODUta3RFaFQzYm5MTnRQdFNLNHQ4RGZkUUV0eEpxWU4wdEZFdHV6OThqb1lWWnkwV2xtSkJ1YUZsdFk1dGdQZHhzcWFiMGxCODBoZnJxc0JrNndTNVk3REQ2SzJNNWluZlBRdVYtMEpZZFV5X0VteU1PcUwtSldGWTB2bERKWmE1TTUtQVBC?oc=5"
+    },
     {
       "headline": "Simon Property Group: A Top-Down Look At Fair Value (NYSE:SPG) - Seeking Alpha",
       "source": "Seeking Alpha",
       "when": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMTdkaC1TZXBHMGVlQ1ppYVV1RnNjbFBKNXlXRHMzNTNscGRRZjRNVWZoN1N3SGs1N3dzajVYM1l4aUZDRVRnNDdMbm5UTVFjdlM0TVdlWm5QODdMaTFlN3N6eDYxbWNyLTBIRVVfMXdkcHkzVWo2RDRHOGxiV1J3U2pRVElPOEw1bEQxUzdCNmdGcTA?oc=5"
-    },
-    {
-      "headline": "Simon Property Group, Inc. Market Cap – NYSE:SPG - TradingView",
-      "source": "TradingView",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JMDJ5VVVrWXZPbFc5S2Z6Y2xfdjA2QldPV0RSOE5ZT3VGX3dRUDRGS0V0SEFnSXhYYVpVakJ6MGlscVZOT3MtUHVIbXBUSnpMNlFWZDFMRWJBVE9Zd3AySXlYSWw5clJncWZ3Ylp2SUItS1Y4WlE?oc=5"
-    },
-    {
-      "headline": "Simon Property Group Inc. stock rises Thursday, still underperforms market - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRlcxYXFNZDIxcnptRE9TdElZdWZJVy1jWmFiUkxNWG1HTFY2QVJGc1hiMjhVZ2J3U3F6V0N1ZnY2UzVXTUZhYUlwRXJEXzF4bFJNbkdzVTBQalJkU21YNmI0VGk0MU5rQWNtdlBsaHQyV09mYVFXdm1nal8tdVk2dm45VWZ3UjVMYjJRaEMtS0hTTEFiZ0xnbWFhZUFVaXB3RmVCT20tcTFDaHY5MVlCbjVwaFgtQjVGZWRtb045c21LbklnVzVyR2pud3M?oc=5"
     }
   ],
   "insight": "Tracking Simon Property Group (SPG)."

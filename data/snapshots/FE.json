@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:04.203Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:44.253Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    47.130001068115234,
-    47.029998779296875,
     47.540000915527344,
     47.36000061035156,
     47.619998931884766,
@@ -24,11 +22,11 @@
     44.18000030517578,
     44.4900016784668,
     44.68000030517578,
-    44.900001525878906
+    44.900001525878906,
+    45.09000015258789,
+    45.43000030517578
   ],
   "6m": [
-    47.34000015258789,
-    47.70000076293945,
     46.13999938964844,
     46.45000076293945,
     46.7599983215332,
@@ -158,10 +156,11 @@
     44.18000030517578,
     44.4900016784668,
     44.68000030517578,
-    44.900001525878906
+    44.900001525878906,
+    45.09000015258789,
+    45.43000030517578
   ],
   "1y": [
-    44.63999938964844,
     44.849998474121094,
     44.849998474121094,
     44.88999938964844,
@@ -410,12 +409,20 @@
     44.18000030517578,
     44.4900016784668,
     44.68000030517578,
-    44.900001525878906
+    44.900001525878906,
+    45.09000015258789,
+    45.43000030517578
   ],
-  "lastClose": 44.900001525878906,
-  "oneYearReturn": 0.5824420694117675,
+  "lastClose": 45.43000030517578,
+  "oneYearReturn": 1.2932036806854172,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Are Wall Street Analysts Bullish on FirstEnergy Stock? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-11-16",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORTg4UmtCc3hGVHZuQzBJTEdteEdFUEN6ZWZnLTFUaUZLdXBJN0V3ckFmNzZaTUxPSUJXWkVnaEZuUndQUWw5TUY5RkE0clJzNG5CTTdydk9IXy1MTWlpbGFZS1F4WEV4TFV4aGE5aU8zQ3JKSEV3QmltUGhzN2pxd0FIRXYzQzhKRGxMU0tLM0FVdGZ0Tlc4TW5Kek9lTEJLZjh4dTFkb20?oc=5"
+    },
     {
       "headline": "FirstEnergy (FE) Affirms Dividend, Is The Stock Fully Priced? - Webull",
       "source": "Webull",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LWjdPUFVOT3lYckRwLVU2bXFiMGhQLXhyNGl0UGd3Z1Ywd2lSXzVGX0hwVGRONGVTdXgwT29JQmlpeFh5N3EwaVE3dGtwaTMwRVdXY2NLZzk?oc=5"
     },
     {
-      "headline": "How Is FirstEnergy's Stock Performance Compared to Other Utilities Stocks? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOTVhVm1IN3pXekhXRGd4dGJlVG41aEZEZDZVVVYzbmIwUVNRNFlLNVNCdVlOQ0prcjNYSmtCOUJ6ODdtbl8zeEhaOVRROW0xVTJNNFc0VlpUSHBvQ2dSaTN0ZFdLbkR3ZEtib2tWVGVYYXE2eDI2cnpJRVZ5Q0s5emQwSi1iWXN3QUV6VDU1M1pPWVVqeVRPU2dkWWNjUkRZS3pjMkNTU21LV1NES2xN?oc=5"
-    },
-    {
-      "headline": "FIRSTENERGY CORP. DECLARES COMMON STOCK DIVIDEND OF 46.5 CENTS PER SHARE - Morningstar",
-      "source": "Morningstar",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSERyOFp3OFRLbVQtTnpvWnItZTVvNmRCb1lrR1hvUmRPV2QzbWJoR2VrSGlJUzRvelV2dS1vMkZtX2xhTDA5Qm83REVsZUhfdGhzZkRfX0FpdDhTQl90VmhNTW5HR3dUeTlTeERPN0hPeENmSlVYRDBYSkQyeHg5Z19uUTN0R19nZWFPS2RMMDQxeU9DNkt3eG53aFNFa2xISktaYWtDbWEyVHJ3YU1MaTJuaTNpMFI1bmNDbmJmcWF3cEtyZ1BGRDVqOA?oc=5"
+      "headline": "FirstEnergy Corp. (FE) Stock Price and Data - Business Insider",
+      "source": "Business Insider",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOeW03MUkzZVpfdThvR1hENGlyeHJ2T0UyU0oxd1ZmcUVMVVFWclBfd0RhaFNDVFBfWkRWbXk3TkN4b1JHUkcyM24zVlNKOEFQek1nd3B3LTdmZGNKLWJ5UFJjVzlDQQ?oc=5"
     }
   ],
   "insight": "Tracking FirstEnergy (FE)."

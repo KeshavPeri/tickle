@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:10.135Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:49.317Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    223.8800048828125,
-    224.44000244140625,
     233,
     235.6199951171875,
     243.47000122070312,
@@ -24,11 +22,11 @@
     267.7699890136719,
     270.82000732421875,
     276.5799865722656,
-    281.44000244140625
+    281.44000244140625,
+    280.760009765625,
+    280.0799865722656
   ],
   "6m": [
-    268.7099914550781,
-    270.80999755859375,
     262.3500061035156,
     249.10000610351562,
     252.22000122070312,
@@ -158,10 +156,11 @@
     267.7699890136719,
     270.82000732421875,
     276.5799865722656,
-    281.44000244140625
+    281.44000244140625,
+    280.760009765625,
+    280.0799865722656
   ],
   "1y": [
-    303.7799987792969,
     304.55999755859375,
     305.0899963378906,
     305.739990234375,
@@ -410,17 +409,19 @@
     267.7699890136719,
     270.82000732421875,
     276.5799865722656,
-    281.44000244140625
+    281.44000244140625,
+    280.760009765625,
+    280.0799865722656
   ],
-  "lastClose": 281.44000244140625,
-  "oneYearReturn": -7.3540050127267085,
+  "lastClose": 280.0799865722656,
+  "oneYearReturn": -8.037828730813034,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Cramer's lightning round: Buy IBM - CNBC",
+      "headline": "Josh Brown buys IBM, says buyers are ‘in control’ here - CNBC",
       "source": "CNBC",
       "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xSl9NblgxSWQxYXN1bXh5bVEzWlpKMDA5UklMVlBqY25sRm1Bc1E4aVlTMUxYYk1XYkhiVXptd1RMTUtzU0tqUS03MUk2MGVXdGJROTBQLXJmZWRiV1ZQbVh3MHQyTUN0MWMwdVRnVGFJYTI1Vzln0gF8QVVfeXFMTlJtYTBINzB2QUxrNFV4WmpmUXJWMlRzMkdTZllGc1ByTkNadDBXNjJOR0RqZ2I0WW1ja243OEF5dXpJWHRSMUVVcldrRTVjc0FPdHdKWjctZU0zOFlqblJ6Qk1Rb05RRkZ2YzBBZkozeFFldnFxeDRBUzZRMA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWHd0WUREN0lncVJEc284SDFNS3ZpR04wdTJ4OGRNOUVWaElUWUZOaWJqc2dIS3FQZUVYbjRVOXN0cF9BN2VONEtxSEotaHhWRlN1amtVZ2VHekZSYWxGaV9XWFFBS2RtM0tnTWxlNDJvQjFGQ3FNT01RTEFPMGxXNjNXVGpxalZvVlRPeWFOcTVVUQ?oc=5"
     },
     {
       "headline": "What Must Be True To Buy IBM Stock Now? - Yahoo Finance",
@@ -429,10 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa1dObG9GalNnZG1XR1hiRi1zSlRvaldFMlFoSTlEOHFRYW5zeFg3WFZMS25ndlNJYmtyNFV2bjVNOVJOdEFpVlpWd0RfaEwtdjk3emM3YW5jckJXN2lxb2VnWE41eGF3X0VzUU5EbHU2LXZLX0JLT3labUpwWUJ1SHZBM0pQMkN2THUxREdMZGRZUQ?oc=5"
     },
     {
-      "headline": "IBM vs. Cisco: One Pays the Bigger Dividend, the Other Has Grown It 69% in 10 Years - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "when": "2026-12-20",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSzg0SEM4bmFkcVJ0TllwTG8wOENaZGMxSnJCVFhvLW9SOVZNLXI4T2FXVFIyNDlRODZQOHpLWjF5OVVheVhfWDVQRUJ1amRiNFp0OTlXM0xQWUJnTnpoMHRmdnhqZDNKa0xqZ3FxTEZpdzMyOW82UlYtTTlUNFN5SW5qTmNiblVhQWM1R3k0QS1MTnZDSTBiTHZmdkFfUnJWT2tNbUprSTRjOXB4YjhxT3dKVWUxUU54eWFIZFRGMEo?oc=5"
+      "headline": "Arista Networks vs. IBM: Which Stock Is a Better Buy for 2027? - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcnJpRVdYUFlOMWlrNjdPRDJaSmlSUUhUUU9YeVV1Ykw3TUxURzhTRkl0R1ZsUjlkWGgyeDZCVE9yNnZkRld4RGg4TzR0dWFZUGZXXzdQekphaG1Jbnd5aXF2Vm1saFhlcGpOZG9ITnpGb0lkOU9XU0pUUGM5V0I2QXZ5bjd6elNjN0FuTGx4NnRTNzdldHZzdkFxWV9HREN6d2d4bThIbEI1UnBIajdmMUFn?oc=5"
     }
   ],
   "insight": "Tracking IBM (IBM)."

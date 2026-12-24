@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:05.904Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:45.812Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    318.8800048828125,
-    309.6199951171875,
     321.260009765625,
     318.0299987792969,
     316.9800109863281,
@@ -24,11 +22,11 @@
     320.20001220703125,
     331.8500061035156,
     339.44000244140625,
-    349.2200012207031
+    349.2200012207031,
+    347.9100036621094,
+    356.07000732421875
   ],
   "6m": [
-    342.260009765625,
-    351.7300109863281,
     357.0299987792969,
     357.6400146484375,
     355.1199951171875,
@@ -158,10 +156,11 @@
     320.20001220703125,
     331.8500061035156,
     339.44000244140625,
-    349.2200012207031
+    349.2200012207031,
+    347.9100036621094,
+    356.07000732421875
   ],
   "1y": [
-    315.5299987792969,
     316.75,
     315.1400146484375,
     311.5799865722656,
@@ -410,29 +409,31 @@
     320.20001220703125,
     331.8500061035156,
     339.44000244140625,
-    349.2200012207031
+    349.2200012207031,
+    347.9100036621094,
+    356.07000732421875
   ],
-  "lastClose": 349.2200012207031,
-  "oneYearReturn": 10.677273974501336,
+  "lastClose": 356.07000732421875,
+  "oneYearReturn": 12.413577687204025,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "GE Aerospace vs. SpaceX: Is the Space Industry's Biggest Growth Story Worth Its Sky-High Valuation? - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbk1PRkRaMVp1LTE3ckMyYVdKN1JUekk5V25uWEtjNjhfUEg0SG9lR0o2ajhmejd6dGVhNUgyWVMxZmNXUEx0eG1wQUFRNGZLdDB1ZGp1dXZTYWo2bnJkSWxwTzFaeEZjTlBDZjFjaFJtbHBZdm4wWnZSYXhDNTVzTFhaNy1JS3U3bXdSS3EtWWJRdXdoVElVX1NyaXUwWjdvMjhsWXEzTUZod0E5SFoxUjFLUld6WHFnY3ROMw?oc=5"
+    },
+    {
+      "headline": "GE Aerospace Stock Climbs: What's Going On? - Benzinga",
+      "source": "Benzinga",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU2VvS3g3c2hvbmNPOTNQRkFYOWItWHNEclgyLWlqWGR6eW81bEVLbEFjVjRzY3oyUXJKam5vcGdVTC1iQUhLdXFSR1pPd3NJMmIwbFJnWVQ0MUVwZ2Z1alRURDVlWU1qZGtiRHZlMXpjeFNTbXV0NWlHcDNYenVqWU5xUWprOTZFSmVWdHlUaEV6R2lDLVI5NWtUZXVVbzVRSUlj?oc=5"
+    },
     {
       "headline": "Sell These 2 GE Stocks, Analysts Say. There Is a Common Theme. - Barron's",
       "source": "Barron's",
       "when": "2026-12-22",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclFTbnl0RkZMa0k4OFg2d1YyOW9iZ3RPTWVsMXE4VjB2RGlER0l2T1NFcWZIS0pqSGVMYlVOUTVqTUZwRzhVaGQxOVpndGpWMzZRS0JXZjFtdGxKSmExZ1E5Z25DSGwzdVNIVEg0TnRZemZ4SmVOdEEzek91WFpHUlZheXlvQQ?oc=5"
-    },
-    {
-      "headline": "A Nearly $45 Million Reason to Buy GE Aerospace Stock Today - Barchart.com",
-      "source": "Barchart.com",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQTdIZVVUYVc5T3Q5TW5CMU0waGpzeXlTTUFiRWVEeHdQOTVPNzFZX3dOWHV1NGdYTUVMUFoteHp4UWRTeHhIaXEwZ3poSHVHTjhoMjdqZHh6TU5EbEtucF9iTjBfUXFzZ28zVXJxSWREX25MaUFoZGtNR0R1UGktTVhIcGZUZ0c2Y3Atc2hJRGVfVTJ4MjRFU0xENk5GNGQ5OEt5aw?oc=5"
-    },
-    {
-      "headline": "The Dates That Matter Most For GE Aerospace Stock - Trefis",
-      "source": "Trefis",
-      "when": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQajdTekx0M3B1UHNBdTVQeExnNGQxV2JXYW5aM2NkYng5U2tGMG94QU1ySDZrT1lkVVE1T1JfY2FpTFdIaTVWX0JWMFUwQ0VFX19fUW9BUFFxcVZJNUZEMkwtVzRwYXliTjF6ZmVTRXdwakkyckVKYTVvaFRfZjNFR1BBYkNfdWpwUTRObHJsMUZHNzRGeW02SDFnTVBmOERRQ2txRmR5ZEZSTV9S?oc=5"
     }
   ],
   "insight": "Tracking GE Aerospace (GE)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:46.737Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:28.760Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    338.92999267578125,
-    302.6300048828125,
     346.8699951171875,
     323.760009765625,
     311.17999267578125,
@@ -24,11 +22,11 @@
     304.8999938964844,
     326.57000732421875,
     328.260009765625,
-    317.75
+    317.75,
+    299.95001220703125,
+    302.1199951171875
   ],
   "6m": [
-    585.780029296875,
-    568.22998046875,
     592.9199829101562,
     617.1099853515625,
     640.1799926757812,
@@ -158,10 +156,11 @@
     304.8999938964844,
     326.57000732421875,
     328.260009765625,
-    317.75
+    317.75,
+    299.95001220703125,
+    302.1199951171875
   ],
   "1y": [
-    260.2300109863281,
     260.7799987792969,
     261.8999938964844,
     263.04998779296875,
@@ -410,29 +409,31 @@
     304.8999938964844,
     326.57000732421875,
     328.260009765625,
-    317.75
+    317.75,
+    299.95001220703125,
+    302.1199951171875
   ],
-  "lastClose": 317.75,
-  "oneYearReturn": 22.10351865092679,
+  "lastClose": 302.1199951171875,
+  "oneYearReturn": 15.852441341898102,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "‘We Need More Info,’ Says Jim Cramer. Applied Materials Just Slid 7% as Congress Sends China Chip-Equipment Curbs to Trump - Yahoo Finance",
+      "headline": "Why Did Applied Materials Stock Fall? - Trefis",
+      "source": "Trefis",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ1BQRGpzRWRjMUNYMGhTS0t1MmNvTU1XWDJDNExMUVRPV0V4U3RIdVl1REdjMmtnUmFRV3FHRWV2NGR5NllmaW5TV0FJYnJPUkh4S1lYY1g3M1RUcXM4U0pIZ29ER25FMTIxdEt4YTBlVlh4SzUtY1lPQXV1NXZ0ZnFfWmw2MExhZEE4WmRuNzNHVkdoV3dPTGw2LWtHTFpk?oc=5"
+    },
+    {
+      "headline": "What Could New Export Rules Mean For Applied Materials (AMAT)? - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZXhQeGxEaXhLR0dUZHhteWoxMHJ4eWNvOUpMckwtZHMzdGhQQ0l6LVRUTVFzd3J2bmEzVmQtcnRVUThFRkVsTzNZTGNoWEdRTVhnR0pqcG9hNWlYWHRuTkhyM2s0N29pRDdGVGE3QVROOTdwaUUxWklTM3Y0R2xZc0kxZm9RaFVadDd6SFgtcjhYWDhnRjh0cQ?oc=5"
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaWpZd1BONGFCMTVrSTBfSHlKaE00NW1tS2F5RVF5TEowaGRQMlZ1WnRKemczTnFVaWdyM1BldG9Ed09KQjZZbXdjZEdodVpyaFZWcnZ4Sy14Qjk3RVNoSmVuYmN3T2d1TTJzTmNTSjBYRDlWVmNpbFU0OFk1c0dyWmpXeGhYNlZQVUI0bmxUS2VZVXdqaGxZ?oc=5"
     },
     {
       "headline": "Applied Materials retreats 6% amid Citi's semiconductor caution and chip-export vote (AMAT) - Seeking Alpha",
       "source": "Seeking Alpha",
       "when": "2026-12-22",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFdUZ0wzM2YtUkFqQlUyY3hwWldDWWpUX3ZRRzR3VEFaUm9DQjJnUWRYTnJsWkFacURXeUdBWFNiWXNBMjRJcVBGV0xqc2pHN2tmcUpXeDdudE01QUlPQVBFTHE5alZybVAwXzRhd28zamQ2UDFSUUhjZmtBWWVoVS1ydGlVdVJ2dUN6d3dCeFViWUV6U1ZUTVZUQVJNTHlwenBmbWV3WUNEOFFPamVtVTh4TWRwcFA5V2ktcWVXWVZOZy1ydXo0?oc=5"
-    },
-    {
-      "headline": "Applied Materials Stock’s $9 Billion China Risk - Trefis",
-      "source": "Trefis",
-      "when": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQUlJOWt4NWY3cXpMU1U1blJhM2U3ZEI3OEVPOXZNeWhMUkd4S25HLWxORzJBQUREcFdMQi1XRWVWdEZpdUJHbHNzbWdsaTZlc3R4QjdMOVFUR0xVYkJsdnpKZGp6cmo0LU9MRG0zOTBBOG44WENPenF0SGhVWUY1TGZqc3lwMUh1TTB1VS02R09nTUlYcVZZWXc3c3hfczhMc1ROOVdmMjJYaWQ1dzZwZE1JU01kYW92b01nVmpxQ3VDSFU1d01ULWdRQVVZOTJ2YXVJSnFGaGU0am5vU1pj?oc=5"
     }
   ],
   "insight": "Tracking Applied Materials (AMAT)."

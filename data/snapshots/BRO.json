@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:51.253Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:32.816Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    72.3499984741211,
-    73.06999969482422,
     72.7300033569336,
     76.01000213623047,
     78.43000030517578,
@@ -24,11 +22,11 @@
     71.61000061035156,
     71.37000274658203,
     72.68000030517578,
-    72.80999755859375
+    72.80999755859375,
+    72.5,
+    73.05999755859375
   ],
   "6m": [
-    59.279998779296875,
-    59.70000076293945,
     59.040000915527344,
     59.099998474121094,
     58.2400016784668,
@@ -158,10 +156,11 @@
     71.61000061035156,
     71.37000274658203,
     72.68000030517578,
-    72.80999755859375
+    72.80999755859375,
+    72.5,
+    73.05999755859375
   ],
   "1y": [
-    79.95999908447266,
     80.81999969482422,
     80.77999877929688,
     80.86000061035156,
@@ -410,18 +409,14 @@
     71.61000061035156,
     71.37000274658203,
     72.68000030517578,
-    72.80999755859375
+    72.80999755859375,
+    72.5,
+    73.05999755859375
   ],
-  "lastClose": 72.80999755859375,
-  "oneYearReturn": -8.941972996179484,
+  "lastClose": 73.05999755859375,
+  "oneYearReturn": -9.601586445845317,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Brown & Brown Stock Price Forecast. Should You Buy BRO? - StockInvest.us",
-      "source": "StockInvest.us",
-      "when": "2020-12-01",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5TekpMeWR0VkJMeXVENjMwcVRRbnhSRWxfRlAtV2VkVmFKWUdPRUI2YWUxc3BJZmI1VzBnZThXcW83T2ozbHJV?oc=5"
-    },
     {
       "headline": "Brown & Brown, Inc. (BRO) stock price, news, quote and history - Yahoo Finance UK",
       "source": "Yahoo Finance UK",
@@ -429,10 +424,16 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jY1BVOEtWell4LVhPQXFqSkluRXZwNUJqSDd5TU9YV3ktcDNyV1hfbUVaemtPX3NnTlA4UF93YUEtZjlsVGVsa0FHNHFHVG5s?oc=5"
     },
     {
-      "headline": "Brown & Brown (BRO) Stock May Be Overvalued On Its 34% Slide - Simply Wall St",
-      "source": "Simply Wall St",
-      "when": "2026-10-01",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcVhSZFRxX05tRFBFLThtSXNBY2pNbzY4M2t1Q3pzODFXV3lKc0VCRllsSm1heGtOOVJJUF9rSEVWdTFHV0Rzc3owZnVaTDA2NHlIcndydDdBeGl4VE1Qc3l4NE1WRVpQQ1BHeDdsdmRfbGZLbUNyR0xXNHMwVEw5NjNGZXJGWm0tbkltdUtYYy1rYm1uUl9ZMHlPcHhSN2pCYzkzZFdaSFNyOFhmOEtSNmY1ZWdhZ1ZBSUdzZXQ5NF8?oc=5"
+      "headline": "Brown & Brown Stock Price Forecast. Should You Buy BRO? - StockInvest.us",
+      "source": "StockInvest.us",
+      "when": "2020-12-01",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5TekpMeWR0VkJMeXVENjMwcVRRbnhSRWxfRlAtV2VkVmFKWUdPRUI2YWUxc3BJZmI1VzBnZThXcW83T2ozbHJV?oc=5"
+    },
+    {
+      "headline": "Brown & Brown Inc (BRO) Stock Price, Quote, News & History - Benzinga",
+      "source": "Benzinga",
+      "when": "2021-01-11",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9YOFV6TEo4OHY5YXVjNGNObkpjVlFPNHRPRl9yR0c2QVV2S0sxeFZ2ME9YX3d6VkE4QUFZdkhXbmxjaDgydnlOdi1n?oc=5"
     }
   ],
   "insight": "Tracking Brown &amp; Brown (BRO)."

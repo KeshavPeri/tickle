@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:14.089Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:52.966Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    45.61000061035156,
-    44.08000183105469,
     45.470001220703125,
     45.790000915527344,
     45.95000076293945,
@@ -24,11 +22,11 @@
     41.22999954223633,
     41.119998931884766,
     42.18000030517578,
-    42.20000076293945
+    42.20000076293945,
+    41.45000076293945,
+    43.0099983215332
   ],
   "6m": [
-    46.08000183105469,
-    47.43000030517578,
     46.65999984741211,
     47.970001220703125,
     48.56999969482422,
@@ -158,10 +156,11 @@
     41.22999954223633,
     41.119998931884766,
     42.18000030517578,
-    42.20000076293945
+    42.20000076293945,
+    41.45000076293945,
+    43.0099983215332
   ],
   "1y": [
-    41.560001373291016,
     41.47999954223633,
     41.279998779296875,
     41.119998931884766,
@@ -410,18 +409,14 @@
     41.22999954223633,
     41.119998931884766,
     42.18000030517578,
-    42.20000076293945
+    42.20000076293945,
+    41.45000076293945,
+    43.0099983215332
   ],
-  "lastClose": 42.20000076293945,
-  "oneYearReturn": 1.5399407326770207,
+  "lastClose": 43.0099983215332,
+  "oneYearReturn": 3.6885216879980405,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Southwest Airlines Co. stock underperforms Tuesday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaDhFRDVva0laN0x6RkpCdk16WjZERGlBcWQ2TWZoUHBjY0RHcjhKWmN5OWxDd0pzY0l6al93emtSLVlKUXBFU0w1NXBFMVRfTFg5RE9yRlEtZ1c0TDVBUzBKWTdrZGFnWEE0RFgtY2t5VHdxcnRrcUlVSU4wQVNGZjdsNGMtaU96aDA4am5jUHdPOFk4ZGIyWE5JWVdQWlFZbUxsUV9fd1E0THNSbGdvMllOZzJjM29qdXQ3SkxmR1kzdFYtRXhPZUZpY3RwbUtMVXd0OEVrTktSdkl4NTZ1S0Y3OHV4RDlRVW5Fbg?oc=5"
-    },
     {
       "headline": "Is Southwest Airlines Stock Outperforming the Dow? - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -429,10 +424,16 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbGtUXzZvZjRiQ0ZsakY4Y1I3T1RuZG9NYXN2NjNTbkFOdDZhSV9Jal80WmRrOXhDcks5R3B0ckI3NTE4ZEN2MUkzdTdIRmRiYXBSa0lIeGc3ZC1FUVFaTFFfSGM0Q3RSekZaVDB1SnpHckJMTGgweDU1STVHQkZ2U3V2UkE5N2x1QkdPeWppNW9HZWwyRkpGT29adUlhMDZucU92VDJWazFmWlU?oc=5"
     },
     {
-      "headline": "Southwest Airlines Co. (LUV) Stock Price and Data - Business Insider",
-      "source": "Business Insider",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsUFM5YVpjTGtZOTNELUQtLVFZa1BiQUZUeTczQ1JfZTg3ZjdRd08xUDd3ZUZ4U3otQWdORUpYWWw5Y21SeVZtRXI3ZVNOXzdhMWlpbFN6SVdBUlNScGZIWmp2Z21zemM?oc=5"
+      "headline": "Southwest Airlines Co. stock underperforms Tuesday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaDhFRDVva0laN0x6RkpCdk16WjZERGlBcWQ2TWZoUHBjY0RHcjhKWmN5OWxDd0pzY0l6al93emtSLVlKUXBFU0w1NXBFMVRfTFg5RE9yRlEtZ1c0TDVBUzBKWTdrZGFnWEE0RFgtY2t5VHdxcnRrcUlVSU4wQVNGZjdsNGMtaU96aDA4am5jUHdPOFk4ZGIyWE5JWVdQWlFZbUxsUV9fd1E0THNSbGdvMllOZzJjM29qdXQ3SkxmR1kzdFYtRXhPZUZpY3RwbUtMVXd0OEVrTktSdkl4NTZ1S0Y3OHV4RDlRVW5Fbg?oc=5"
+    },
+    {
+      "headline": "Southwest Airlines Co (LUV)'s True Worth: A Complete Analysis of Its Market Value - GuruFocus",
+      "source": "GuruFocus",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOalFrdXVBa1Iyd3BUeWlfT3V3dVVhQ1dnYmtIVTRkTEQ5dVdqc1dqQ09ySkFEUG9qeUdrQmRlV0daYzh0VmtjRGNpSmVEbGh6OHB2d0RGdV9IdUlBckV2aGI3cE9MaVExZzNwWVdnczdUVWc3dlU1Y1EtZTJGdzVDM2ZOXzBGTG9oNHJfUFducU1OTzB4VjRZQWd6MGRlUHB6MlNmMGRPWC1mbnBJVEl3Y0FoTHRlcW8?oc=5"
     }
   ],
   "insight": "Tracking Southwest Airlines (LUV)."

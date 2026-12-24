@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:48.554Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:30.271Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    37.36000061035156,
-    35.33000183105469,
     37.90999984741211,
     37.43000030517578,
     37.54999923706055,
@@ -24,11 +22,11 @@
     34.95000076293945,
     36.20000076293945,
     36.25,
-    37.59000015258789
+    37.59000015258789,
+    36.810001373291016,
+    37.310001373291016
   ],
   "6m": [
-    66.62000274658203,
-    65.68000030517578,
     62.869998931884766,
     63.68000030517578,
     63.56999969482422,
@@ -158,10 +156,11 @@
     34.95000076293945,
     36.20000076293945,
     36.25,
-    37.59000015258789
+    37.59000015258789,
+    36.810001373291016,
+    37.310001373291016
   ],
   "1y": [
-    76.36000061035156,
     76.7699966430664,
     76.91000366210938,
     76.79000091552734,
@@ -410,23 +409,25 @@
     34.95000076293945,
     36.20000076293945,
     36.25,
-    37.59000015258789
+    37.59000015258789,
+    36.810001373291016,
+    37.310001373291016
   ],
-  "lastClose": 37.59000015258789,
-  "oneYearReturn": -50.772656034405415,
+  "lastClose": 37.310001373291016,
+  "oneYearReturn": -51.40028265630943,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Aptiv PLC stock underperforms Tuesday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ0lIRlRqOWpDdUY0MVN0WVB3TlhTM3Bham45Mms3YjJfWjRiTXpJQnMwV2lYeS1iVjVWX2dyYWZxeXFtTHpncVJ5MFFrNXhJcmR2TUpvWGxscEJoR2JCWEFRMmMwZUVNaGU0X2RwZF9SUXVBN1ZxckJaWWo0U1YtV2x3dmRFNHVfYkxQTWNncFRQT2o1YUtQa0VKSEJTRkV3ZVA3Wml5M3FYTmNTZU04M09JN3phMjlWT3VrUEJWUm9ma2ho?oc=5"
+    },
     {
       "headline": "Aptiv PLC (APTV) Falls More Steeply Than Broader Market: What Investors Need to Know - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-22",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQWRGWWgxNTcxR3dxcEp0T242MnAzNHdlc1JKXzVBTmdVY1U1ZXJ4TjhhZnVzQkVnVFB5QzVyem1vQmJ2MUZPME5VRmd2OGFWWnY1cjNuWHZmRVVxOVE4S3NTdEttWmdjcXVWS3U5QnhNcjlqUmlUcFFsQTQwTzdnWnNOR2RvRktOSXk4R0dmQVl3ZjZN?oc=5"
-    },
-    {
-      "headline": "Is Aptiv Stock Underperforming the Dow? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGlfblhNQ29yR2tBaDg1TW93ZHkyeXctVDFvMUFQUENsS25NYmxWNzF4aFNmQlY0NnJnR2w4Mk1sdmN5M3ZRRUR3SWZjUFNOeGJCLVNaTk5pM1E3Qm5rdzlFRnBYTjNfS1VfVEhBSDg0eEstNTJ1TTZiTERDQjVJSm1LTTFXem1XTnJaMVdibHlYV3VjWUpzY0hlTXI?oc=5"
     },
     {
       "headline": "Aptiv PLC stock outperforms competitors on strong trading day - MarketWatch",

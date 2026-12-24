@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:51.444Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:33.195Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    42.9900016784668,
-    41.97999954223633,
     42.33000183105469,
     44.13999938964844,
     45.119998931884766,
@@ -24,11 +22,11 @@
     45.709999084472656,
     45.34000015258789,
     45.0099983215332,
-    45.540000915527344
+    45.540000915527344,
+    45.849998474121094,
+    46.529998779296875
   ],
   "6m": [
-    46.7599983215332,
-    46.91999816894531,
     44.95000076293945,
     45.290000915527344,
     44.33000183105469,
@@ -158,10 +156,11 @@
     45.709999084472656,
     45.34000015258789,
     45.0099983215332,
-    45.540000915527344
+    45.540000915527344,
+    45.849998474121094,
+    46.529998779296875
   ],
   "1y": [
-    96.08999633789062,
     96.12999725341797,
     96.05999755859375,
     95.76000213623047,
@@ -410,12 +409,20 @@
     45.709999084472656,
     45.34000015258789,
     45.0099983215332,
-    45.540000915527344
+    45.540000915527344,
+    45.849998474121094,
+    46.529998779296875
   ],
-  "lastClose": 45.540000915527344,
-  "oneYearReturn": -52.60692824319547,
+  "lastClose": 46.529998779296875,
+  "oneYearReturn": -51.596795892301486,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Boston Scientific: Looking Beyond The 2027 Earnings Trough (NYSE:BSX) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ3U1YjBKZ1RHR25HdnJmRDM3VXhDQmdKUkRuX2I5Vnk5T1FFZDE0dUg5WXQxLUlTMGFRenh6cFphS3dMWHFQQ3dKM09LTlRsb2c0dFpaQ2ZVekY1b0dCeWVFNE5tUExCcmY4NEJ3cW1MR0d4Mzdkb0x5UUF2N1VRRzF3bl9fa0tsREdwU0J3MHNFWC1oRDVndE8zQk9pOEE?oc=5"
+    },
     {
       "headline": "Boston Scientific Stock Is Having Its Worst Year Since It Went Public in 1992 - 24/7 Wall St.",
       "source": "24/7 Wall St.",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdVBhdDAxN2lMQ0RyZXdFa2t2VE4yb0xTQjR1M19hZzd2MXVwazhtaXg3NC1VM0ROSjV0N0poa3lYOXhBaUtIakRZSS1NcUp1NUxoT0U4bldzVVhGX1ZObVZuZngxTXFEQnU3UzlIUnNtVW5GRC1oWFlYb1NWY1hpODJMUGVLb3g1UlZsWXlXd25zZVFNXzBscGpudDlFOE9lbXhWV3cwWHkzekFMc3BQR29TYjBzZ2RWeVV6cHR3?oc=5"
     },
     {
-      "headline": "Penumbra, Inc. Announces December 22, 2026 Mailing of Election Materials for Boston Scientific Corporation Merger - Nasdaq",
-      "source": "Nasdaq",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2dUcU41TlhrcUIwQVFTNUZhME13QnZJUlYtV1JlX0l3dTNHNDZSNGJtOERiTDk0czB6eXN6ak95aW9mSFQ2RVRXNzJFam84ektldWcwLUtPNkV4RkZ6VmF5VmJfV05nOGkxbWs5TkcxeVQxSDVxQXBZdngxaVpxUDdyS0xQOVBhWmNOSmdNcUlpd2JfQkFKM3N3US01MTBmeTEwS09mSm5hQzlGRnJVbV9wbmJ0Mms?oc=5"
-    },
-    {
-      "headline": "Boston Scientific stock Buy rating reiterated by Stifel on next-gen PFA waveform data - Investing.com South Africa",
-      "source": "Investing.com South Africa",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOV3BXSkhjZDV2TTZlTUprd2x6WnBzcXJLMGlmM2I3V3EtcEF1QWNSdWlNXzdqSlItUVJ4RkpyXzlNY21yMk1WMm5wTERyUW9YRl9zVFI4RU12aXNCTk9udUI5MVN4MF9oME5CTHdoOXhvUUd2bG5KejBkM2VaQWJLRVlWclJDWnpCbnRhbFhMQU1SS2VrZ2dRbUlKSFRwYWpfSkpMcTNZbmlRUmNaMDRVbEVlRjRTLV9jMGNmYWs0eWZLQWdPUUVaeTU0VXVIUW1KejU0Y1F6RW01SEViVVE?oc=5"
+      "headline": "Boston Scientific Corp. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT2FUTUZEMHI0TDFDREZ0WGQxQ0tfSjl5YkpxcHd5YzBfaHdGR0RBc0Iyc2xPRzFOWFJoZzctLWdIcllFZFhHbFhsYXNmNjJOZnN5TklKWUFna1ZqYzRBM2Uxbk03VFRMZ0ZTdWo1c0Y1ajF6bVBkQ2trRHJPajhUcDZ4Z2w2a0w5Z1VwTThLLVBjTUYzTXFiOXBjSy1SU21EOEctS2RBcFZJWEpnd1Vmc19zRF9NOTIyUHVqTllfeVlfVkRuQl9BRnFyYjcyRE1XWDdCWm9wNjA2Y0hGTklsekNaZWNnUUE?oc=5"
     }
   ],
   "insight": "Tracking Boston Scientific (BSX)."

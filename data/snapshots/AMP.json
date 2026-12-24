@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:47.311Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:29.394Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    492.3599853515625,
-    480.2900085449219,
     494.0400085449219,
     497.79998779296875,
     504.9800109863281,
@@ -24,11 +22,11 @@
     455.3299865722656,
     464.42999267578125,
     470.04998779296875,
-    472.32000732421875
+    472.32000732421875,
+    476.04998779296875,
+    478.6000061035156
   ],
   "6m": [
-    459.8800048828125,
-    471.3299865722656,
     471.9700012207031,
     467.42999267578125,
     471.4100036621094,
@@ -158,10 +156,11 @@
     455.3299865722656,
     464.42999267578125,
     470.04998779296875,
-    472.32000732421875
+    472.32000732421875,
+    476.04998779296875,
+    478.6000061035156
   ],
   "1y": [
-    498.3800048828125,
     500.9700012207031,
     501.8299865722656,
     497.7799987792969,
@@ -410,29 +409,31 @@
     455.3299865722656,
     464.42999267578125,
     470.04998779296875,
-    472.32000732421875
+    472.32000732421875,
+    476.04998779296875,
+    478.6000061035156
   ],
-  "lastClose": 472.32000732421875,
-  "oneYearReturn": -5.228941230240851,
+  "lastClose": 478.6000061035156,
+  "oneYearReturn": -4.465336260191029,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Ameriprise Financial (AMP) Stock Could Be A Bargain On Earnings Power - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYzBqUFFQTzdMUjh3cjRCN2xqc3laR0ttYXFaOTRjdVlReHhPc3M4S01zdlhNWHVEcE9fMEhsRmJLMFYxVUhubHZROXBESFNaNUdUZUoxVjFTWUJwdFFOVno0MzJyWHVOQWdEZC1LRkFTdXJ2SERPT0ZqQmo3cXYtUGIwWVdwQnpnOEtJdjRDNGR2a01SRVlCZ19ENU9ZdExSWHlR?oc=5"
-    },
-    {
-      "headline": "Ameriprise Financial Inc. stock rises Thursday, still underperforms market - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLXVMXy1SNVpjM3NiU0xnNU1XMzVnM1dtR0doSWZzZkh3eEx3WVZibGM3WXIwelhjUnlkYTY2aHV6Z0FnSlZqb0ltdEg5T0lQQ3FyNXBDNG55Y256LWlVdEpBa1hpQ0hrSG5VWGY5SHJWNGRMa1VocjN3OFdGaFNHSENFd04wU04zQXp2YkJ1TW1yZ2YxNS1hSUxLTUs4Ukk3Y0xjQm9TQnh2aTRDUDduTlBrUU13RXlhWm9tcDJ1ZE5BMkJQdXJTcFhtUUI?oc=5"
+      "headline": "Ameriprise Financial, Inc. (AMP) stock price, news, quote and history - Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "when": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52WmlQRWZFbFVQM1FuN1gzdmd6M1dkZTRMR3RRRElSQUVtdlp0OTRla1BRZjFtOWJQa2NsSm96MzVVcmNpbnBMclVodzNzcER4aHh4QmFiMWVKdWxKdGQ2RA?oc=5"
     },
     {
       "headline": "AMP Stock Price Prediction 2026-2027 | Ameriprise Financial Forecast - 24/7 Wall St.",
       "source": "24/7 Wall St.",
       "when": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaElrdmx0MGdFTkxSNGZpbV9HaWZhd1AtZ2d1MGFhd05hTVBpLUhUeEFnc0JaaUgwNVRGcF9UY3VqbEljNkxiV2tuZ2ZJM3BuNmJuanV2NkJSdTE4dUlZckdNVUJYVkFRWDU0M3BNMkRicDJfVkkyeUppQ1MtcDktR3hEbDdwaTdXV0t2aFdQaF8?oc=5"
+    },
+    {
+      "headline": "Ameriprise Financial Inc. stock rises Thursday, still underperforms market - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLXVMXy1SNVpjM3NiU0xnNU1XMzVnM1dtR0doSWZzZkh3eEx3WVZibGM3WXIwelhjUnlkYTY2aHV6Z0FnSlZqb0ltdEg5T0lQQ3FyNXBDNG55Y256LWlVdEpBa1hpQ0hrSG5VWGY5SHJWNGRMa1VocjN3OFdGaFNHSENFd04wU04zQXp2YkJ1TW1yZ2YxNS1hSUxLTUs4Ukk3Y0xjQm9TQnh2aTRDUDduTlBrUU13RXlhWm9tcDJ1ZE5BMkJQdXJTcFhtUUI?oc=5"
     }
   ],
   "insight": "Tracking Ameriprise Financial (AMP)."

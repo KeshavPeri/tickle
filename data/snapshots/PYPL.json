@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:20.497Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:59.348Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    56.369998931884766,
-    53.290000915527344,
     55.2400016784668,
     56.16999816894531,
     57.810001373291016,
@@ -24,11 +22,11 @@
     53.66999816894531,
     54.2400016784668,
     55.369998931884766,
-    55.41999816894531
+    55.41999816894531,
+    55.6150016784668,
+    56.41999816894531
   ],
   "6m": [
-    42.4900016784668,
-    43.650001525878906,
     42.08000183105469,
     42.5099983215332,
     42.34000015258789,
@@ -158,10 +156,11 @@
     53.66999816894531,
     54.2400016784668,
     55.369998931884766,
-    55.41999816894531
+    55.41999816894531,
+    55.6150016784668,
+    56.41999816894531
   ],
   "1y": [
-    59.40999984741211,
     60.040000915527344,
     59.970001220703125,
     59.4900016784668,
@@ -410,12 +409,20 @@
     53.66999816894531,
     54.2400016784668,
     55.369998931884766,
-    55.41999816894531
+    55.41999816894531,
+    55.6150016784668,
+    56.41999816894531
   ],
-  "lastClose": 55.41999816894531,
-  "oneYearReturn": -6.7160439130023,
+  "lastClose": 56.41999816894531,
+  "oneYearReturn": -6.0293182734543205,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "CME vs. PayPal: Which Stock Is a Better Buy for 2027? - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oMzhkOHRTYVVlcW16SVA1a21MVFlwMEpuVW9uN3JEdkpWdHV3YURQRTJ0Q2RodWw4Y1dZcVAzNm5laVUwbnMweDU0ZUZ2SUE2eVB6SmM3SVJvMWpicjFTWS16WlJaQUNWSS1GamV1OEFJYmo4R1huWHFEa3plUQ?oc=5"
+    },
     {
       "headline": "PayPal Stock (PYPL) Could Benefit from Higher Margins in 2027 - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSjlkMTFxUmJUNVNCS1B6aVllbkNiTFNrUXM4aUcxZlNjUTZ0aFNmeVluQkN0c2RnLTctTzBMZ0pNY213Y3Z5QnVvRXh0TFZjUXlqckVqTmUtSW9WR2RLOW5rVF9pUEd6dDlNbUtiLUhaTWs3Y0I4akV4dXhiOW1SaHZnUFdJQTVHYXRaOGRXcG1vSFFBaDVvVi1wN2w?oc=5"
     },
     {
-      "headline": "PayPal vs. SoFi Technologies: Which Financial Services Provider Enjoys the Superior Revenue Trend? - Nasdaq",
-      "source": "Nasdaq",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeURMQ0lUSkVwdXRPcTh1bFpSNjh5cmVzb3BfSmlic1Z2TFZUb09FZEgwOWFsVmxNZWU3Q0l4VU1xZWdZdkRzcHVCaFZYeGk2NFhVWDdsa1NaVEx2R3cxX2ZJRGsxTG9NN3kzaV96UjI2Q2xjUE15REVSakFXWWdRNGRzR01uN2JwNVJNTkZMcmROazUwNHBVMkpDQ2JBQmFObll6NmZOSm9HS0JBUDFDVzZKY0pBNENn?oc=5"
-    },
-    {
-      "headline": "PayPal Stock Crashes 18% After Stripe and Advent Abandon $50 Billion Buyout - BeInCrypto",
-      "source": "BeInCrypto",
-      "when": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HcndIeEEtNXhlb19lLTNybldaM1FNZjZrRVRqZUxQRVJTY19kTHYxZ0FhZ2pDMHNEaGgzM2ZjQzFyeEJ3WExVdFYzNkdOdXZwOTVPLTVtdHBqYjdEeHEwenZiX2J3cWwxZkxKbFN2MlBmeWpkWF9BbzNoTVNnQQ?oc=5"
+      "headline": "PayPal: The Darkest Days Are Well Behind Us (NASDAQ:PYPL) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbUd0YUFkeG9qbmlVZm1wM3JkV3NLSjFjM1dFMm1yZG14dHhXdlZ1akNwRGI1cjV4NENSTUdXTWF3bkJzT0gyT29MLWxrYmJPcGNVYndQaGZvUWF3Qk9YRTJWSGRlSVFvQzNwdWpjMGRhU1ItTTNYU1NmR1JtbURNSUxCLW1KeDBzUGtV?oc=5"
     }
   ],
   "insight": "Tracking PayPal (PYPL)."

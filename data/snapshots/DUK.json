@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:59.955Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:40.676Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    128.86000061035156,
-    129.77999877929688,
     129.47000122070312,
     130.9600067138672,
     131.89999389648438,
@@ -24,11 +22,11 @@
     123.91999816894531,
     125.27999877929688,
     125.4800033569336,
-    125.63999938964844
+    125.63999938964844,
+    126.87999725341797,
+    127.58999633789062
   ],
   "6m": [
-    125.27999877929688,
-    126.05999755859375,
     123.7300033569336,
     123.86000061035156,
     123.5199966430664,
@@ -158,10 +156,11 @@
     123.91999816894531,
     125.27999877929688,
     125.4800033569336,
-    125.63999938964844
+    125.63999938964844,
+    126.87999725341797,
+    127.58999633789062
   ],
   "1y": [
-    116.79000091552734,
     117.4800033569336,
     117.18000030517578,
     117.5199966430664,
@@ -410,11 +409,32 @@
     123.91999816894531,
     125.27999877929688,
     125.4800033569336,
-    125.63999938964844
+    125.63999938964844,
+    126.87999725341797,
+    127.58999633789062
   ],
-  "lastClose": 125.63999938964844,
-  "oneYearReturn": 7.57770220459385,
+  "lastClose": 127.58999633789062,
+  "oneYearReturn": 8.60571390199943,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "Duke Energy Forecasts Higher 2026 Profit on Strong Power demand - EnergyNow.com",
+      "source": "EnergyNow.com",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdkxncFhHaDEyUjQxc056MFczblNqcFZ4Qy03cXB0dC1UZnVBbS13Z0dEeVhUekI4TTNuTkVYTW5iem96ZGpDYWg2S3hPd25odmNxY1pjb2loTzRrTE5xbFdPVUNFSW9KQmszVnFYUXdTR0ZOVEFYYzhKLTM1VkRFWmVvNnlqaUJUUWtwWDJVZldYX2U0VHl3V1RR?oc=5"
+    },
+    {
+      "headline": "Duke Energy (DUK) Stock Could Be Trading At A Premium On Its 54% Run - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORzlxRWVIcVJ1TzZOdmJMY3B1enJxaVR5T2QxdVpDWmJVX2FfTjBjWDFNVDRuWlYzdktzV2xlTmNpWk8xTHU3eXVSNExBSUNzeDJkNDB6bUtEN0RzYURDLTlfLVZfQVJKcWtVUHhLRUZTWm8tNXM1Vi03T0Ntb0xjYkt1LTlSelZlYUtLeG5IcjJ3LTBHMHM0?oc=5"
+    },
+    {
+      "headline": "Own Duke Energy For Income? Debt Now Funds It - Trefis",
+      "source": "Trefis",
+      "when": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNDViUGNfYmNnMGFxQldTZzBGWUJ1QUVITXZpSkJsY3pfU010MEVpajBIOWF4eVE4Y0E2NHFSRzBfVnVCWjNwbnp0Y2xBQ1FHWWlIU2lYVUVqZFFwbzNwMlpVSVFqZjB2LUZaeEdBOWllNUhGSXAwX190TWQzcWw1UHBqdENXcXJJRW12Sk9BTk5pbC1Ba1BGejBIWHZIY3VYQ3I2c3ZUbw?oc=5"
+    }
+  ],
   "insight": "Tracking Duke Energy (DUK)."
 }

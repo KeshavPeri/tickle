@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:25.835Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:34:04.083Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    629.3400268554688,
-    615.739990234375,
     625.02001953125,
     641,
     642.6400146484375,
@@ -24,11 +22,11 @@
     618.47998046875,
     620.2100219726562,
     635.3699951171875,
-    611.4299926757812
+    611.4299926757812,
+    610.8400268554688,
+    612.989990234375
   ],
   "6m": [
-    471.6499938964844,
-    463.67999267578125,
     450.75,
     456.1300048828125,
     465.05999755859375,
@@ -158,10 +156,11 @@
     618.47998046875,
     620.2100219726562,
     635.3699951171875,
-    611.4299926757812
+    611.4299926757812,
+    610.8400268554688,
+    612.989990234375
   ],
   "1y": [
-    604.0900268554688,
     608.52001953125,
     607.52001953125,
     604.6400146484375,
@@ -410,29 +409,31 @@
     618.47998046875,
     620.2100219726562,
     635.3699951171875,
-    611.4299926757812
+    611.4299926757812,
+    610.8400268554688,
+    612.989990234375
   ],
-  "lastClose": 611.4299926757812,
-  "oneYearReturn": 1.2150450254111909,
+  "lastClose": 612.989990234375,
+  "oneYearReturn": 0.7345642804929031,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "How to Play Ulta Beauty Stock After a 33% Rally in the Past 6 Months? - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaWJKVEZHWjM5ZV8wa2Y2a2prWkwzakdMWU5kcVk0N0lxVklCQk04UHNSc1I0Rlg0M0pkUmNFOGhxU0ZkVFBXa053QVVNZEs3M2tRcDJXODFaWU1MV280bWxTYXZPTmljQWhYcjFUZU1NVDlBeXowUzJ3RkxUZ2JNQ2dqdWpMcksxXzA4OExuUXY?oc=5"
+    },
+    {
+      "headline": "How to Play Ulta Beauty Stock After a 33% Rally in the Past 6 Months? - Zacks Investment Research",
+      "source": "Zacks Investment Research",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWNBQnJWZFNFSUc2UTBCRU0ta3hwY01lM3h4YWQxbzFyOW5acnJNa3YtWENoTnVBYTRHUE9BWjdIOGVqbUVCbEtpTlZ2SHBYYzlIR00xRGlIZEViNThRZEEtZUpMWUE4emxYR2FrLXZZVjlqR1Q5REV4eTBXd0czV0Ztc0tJTDBRd3FOb1R4M0N2R0lKRHJEeHVZY0dpU1lBRU54Tm1BODFtcTBO?oc=5"
+    },
     {
       "headline": "Ulta Beauty (ULTA) Stock Looks Fully Priced On Cash Flow - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOXdyUG1ZN1l0UEY2MzJYN2tMUlhXTFM2VmgybW9USXdKZkluc25EZVhpWFJYakd4SEFrNHBKM0E0WndYRE9pbzB5Y19BV2RHQVI0X2tTSEY0ejBFTE1wcmRzT3FsT2ZfaFpKSm1HbG1YbWg5V25WZ2o2alpKSUdXQkJuTkI3NTh1aUN3dmtYWnFoY2NRNG5Fcg?oc=5"
-    },
-    {
-      "headline": "Ulta Beauty Inc. stock outperforms competitors despite losses on the day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa29US01SbzFNaUFMZ0FnQVJibHpPd0FCdnlBc1dMaUZ6dzNrSFE5YTg4QzB2RWY1Nk44eE9ZVTlsZFljRG8zZ1RPQ0dMb3BoNkxKSDNsMTMyeXphU19KY1dBOGdTc29uanFFdFJoY3hvblRvcUR3SFkycXdUYXpIajZwWWRvaGllNHhXN015endnd2NyMklnN3JSME9XYTZTR1R2QTNJcFp5RVg0RG9mQVluZWF6c1llYWpnMVNXY2V1YjM4cVUxMmRCRQ?oc=5"
-    },
-    {
-      "headline": "Ulta Beauty: I Like The Fundamentals, But I Do Not Like The Price - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0prN1RwR3NkV0JVZGdabGZxdG0wSktYZHVtVVZlUXRMeXdWalVYWEJ1MWNhWWwxQ3I0WmtPNVl6SXlYTm1WeGFLME1fc1BxcUY0bVdUc1AyNDZIQ3V4Q05xMk03cHdkeXRqMlNDblloVmN6NERBOHVPMDJhWVNKWE9SV2owM2duMTU5QXpNNWp0c0VqUnV1OUZFaERwa1o3UVc0aEl6MA?oc=5"
     }
   ],
   "insight": "Tracking Ulta Beauty (ULTA)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:46.946Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:29.017Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    489.19000244140625,
-    424.3900146484375,
     453.4599914550781,
     413.2699890136719,
     406.0299987792969,
@@ -24,11 +22,11 @@
     454.45001220703125,
     507.17999267578125,
     512.8400268554688,
-    504.94000244140625
+    504.94000244140625,
+    475.6400146484375,
+    487.6199951171875
   ],
   "6m": [
-    547.260009765625,
-    507.2900085449219,
     512.47998046875,
     537.3699951171875,
     551.6300048828125,
@@ -158,10 +156,11 @@
     454.45001220703125,
     507.17999267578125,
     512.8400268554688,
-    504.94000244140625
+    504.94000244140625,
+    475.6400146484375,
+    487.6199951171875
   ],
   "1y": [
-    214.89999389648438,
     215.0399932861328,
     214.99000549316406,
     215.61000061035156,
@@ -410,18 +409,14 @@
     454.45001220703125,
     507.17999267578125,
     512.8400268554688,
-    504.94000244140625
+    504.94000244140625,
+    475.6400146484375,
+    487.6199951171875
   ],
-  "lastClose": 504.94000244140625,
-  "oneYearReturn": 134.96510785599736,
+  "lastClose": 487.6199951171875,
+  "oneYearReturn": 126.75781730906166,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Why Advanced Micro Devices (AMD) Doubters Were Wrong Before A 121% Gain - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY3VPNG1TSjBpbndLUld0RjI4V0RsYUtGTFRPSWxkc0oxTzU1YnBjMk5SMDJ5VzEzYVR6WXR6YVJQVTdMTVpBSWJ4RVVmSHlhQjRiZklqMHYxQUhVbEkwc2c0SzB2LUdYeGlBbkE0RHFabmwwazN2bW1WZmpCcUtaQ3kxQmdoV29IcXVVLS1zREY5amVPUWIxMDBFNA?oc=5"
-    },
     {
       "headline": "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027 - The Motley Fool",
       "source": "The Motley Fool",
@@ -429,10 +424,16 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeW11NFhoWkFNbE5kVk9iMmFDOEwxdlVLZWhMdGFfZHJER2IwSDJkUEc5SVl1a0dTZXd3b3YwTjBVRkdkaEZBVUdVQlVidWFmdXp0R293ZXZiSl8ySENxZlB4OXZfSWwwaDR5aktWTFVQTC1BX0dWVEZGX3JvYWNMOXNkZHk2a2FGbU9jMllmeHc3WUtTOUFfRy04dDJMUTRRay1Mbk5QMUt1Z0RSZUdZRU5KQlF5RHJpTHc4bzZEREQ?oc=5"
     },
     {
-      "headline": "‘That’s a Big Tab,’ Says Investor About AMD Stock - TipRanks",
-      "source": "TipRanks",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMXVGcVk3dkZVanZWTW43cERGTzJmMkVKZ1BPT0I3Umg1ejhFdjlYNDU0d28tcUNTcDZ1WGZXSEItX0tCcmF6UWNacldmVzlLbmtRVzZ5aFZMZk5nR29GV0d5UE9xdzNsb3hzeHRlUjVfVnNXZ1g3bFJCUnZPWlNnZUVSOC04MXh0cldv?oc=5"
+      "headline": "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY0xodWFjSFdIY0g4cFQwZ21scmlqS0t1endCSm1nNE4yRUh1UXUwS3F2X2k0ZzVRU3gtVDFWZ3RkYW52Sm5mSkNQZ2h3WjVDd2UycDVzdTZXQ2hvTmlUcGNsWEk3ZzJSQ1p1WlFLRVppWEVQVDNmbmJ3TDhYTDFpWHFTeGFqM2VidjFWbWFTMDh2WFY2eWdPdkNPblNaX05CaEV6RjZjbU1ZQTdRLVNiejhKal9EMGhibnlXanh5Z09FUXdpMVdkTDJLZk9JRkRkTF9RUno5cUpzMG1XcFhfRUZ4THFHNEk?oc=5"
+    },
+    {
+      "headline": "Why Is AMD Stock Falling? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNDZ0MG5ncW1Wa0lNeGdHdW5kME03M3JTd1JTVTFVM3pISUZWaUFUR3AzaHZoMFpEcjhuckRZVkR3VW00QkNibFR1YURYQ2E5aUpHQS04c2FGRnRZYUo0a1BsR280QXdWc3AxVjlid2J5TFNZdW5NZmlEYmdSTHRWWHNxc2RVbDNXNnY1R3B2OA?oc=5"
     }
   ],
   "insight": "Tracking Advanced Micro Devices (AMD)."

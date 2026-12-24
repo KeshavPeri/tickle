@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:44.272Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:26.680Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    349.2099914550781,
-    342.55999755859375,
     349.0799865722656,
     354.07000732421875,
     355.5799865722656,
@@ -24,11 +22,11 @@
     326.57000732421875,
     328.7300109863281,
     337.760009765625,
-    342.010009765625
+    342.010009765625,
+    341.5400085449219,
+    342.42999267578125
   ],
   "6m": [
-    296.4200134277344,
-    299.239990234375,
     295.95001220703125,
     298.010009765625,
     297.010009765625,
@@ -158,10 +156,11 @@
     326.57000732421875,
     328.7300109863281,
     337.760009765625,
-    342.010009765625
+    342.010009765625,
+    341.5400085449219,
+    342.42999267578125
   ],
   "1y": [
-    272.3599853515625,
     273.80999755859375,
     273.3999938964844,
     273.760009765625,
@@ -410,12 +409,20 @@
     326.57000732421875,
     328.7300109863281,
     337.760009765625,
-    342.010009765625
+    342.010009765625,
+    341.5400085449219,
+    342.42999267578125
   ],
-  "lastClose": 342.010009765625,
-  "oneYearReturn": 25.572781671345073,
+  "lastClose": 342.42999267578125,
+  "oneYearReturn": 25.061172246825365,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside - TradingView",
+      "source": "TradingView",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNNzYySnNJTlNxUTM1U09EOUlxdHJrVFVYd1h5U2ZQdjgzc0pUb2pJd3hvZ1h6cy1EcFdEc0pXcXFNUFBOQlMwQXZRb0RGTHpMU0JsMEJYZlJ0N0NsdUYyZVlMVzI2UldCNFV2djNVN3pkRXJoWG1mUll5T204UGZiZUE3cWNMcWZqcU4yQUdMUTE3MExnNGdaQ3A5cFJRdU5HWXctTnViVzVvdEVIQURxM1h4WWNhSnNGUXR1VDVJMDIwcEZDLXRsZm5nNDFfSE5SamItaUZKM3hOX1R5Q0hoVHVGSjdsTm10LURKaFJTenVCdGU2TmIzdV9GNl9nbC1oRmk3RkRjcw?oc=5"
+    },
     {
       "headline": "Apple Inc. (AAPL) is Attracting Investor Attention: Here is What You Should Know - Yahoo Finance Singapore",
       "source": "Yahoo Finance Singapore",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc0FYRVhnRjFuQk02YUM2bWFNMGFsOGNMTnM0elBiYVpvR2p0WTA3bUQ1ZFZHa2tKVFY2Mzg0ZU5ZN1VxcTBaRnpEZlNrSDZLdnJoR0Z2TlFfbDlWZ0JtWnEwUnBmT3lwcDkxSkd5cVlhS3pZUzJ0bE9LSjdNblpxSkg2c1dxWDVidEVV?oc=5"
     },
     {
-      "headline": "Apple: The Memory Crisis Is Handing It The Smartphone Market (NASDAQ:AAPL) - Seeking Alpha",
+      "headline": "Apple in focus as Yorkville Ives reiterates Outperform rating on product cycle, Siri AI (AAPL) - Seeking Alpha",
       "source": "Seeking Alpha",
       "when": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGFDdFo3czRUYTFyMDJ1YnpvWXZXdU44cUFINDFMNW96MmxPcXVpNnNiTnlyYnNSa2pzcFRfUGpXcTNmVWNfMVo0Y2xKUzZMSlV6MG92aXpzZFZ2RFZtQ1BYdWkybW5HMTY0aE5zSmtUblNCVXlNZjZiQmtkYXhHYUx2c3Nod0pORHk2d2hmdWN4TDZ6MExDcjJXV2Y0ODc4Y3c?oc=5"
-    },
-    {
-      "headline": "What's Going On With Apple Stock Tuesday? - Benzinga",
-      "source": "Benzinga",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcnBZZW51ZFNscUljUFF1Y0JpbFN2RDdvbzBMa25ENUZISU5pdVRSUjRWM1hWSmdWOGgzNTVHN2VxS1V5YlhIY1BLMkN6TWcwX0ZiSllLemZkdmNucXNYcnJPNmM2RW9oWU8yVlFQZEJId0duVDVkLXdGTjViOVhvVUdXOEJFTGFQV3dtWjhvOVhZZkJfd0NvSHFxU2hYcXJFMEZFVg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnFGUkdRQndsekx0NldZVWx5eVRlRjUydTN4OTZzREJfeHBBaUZwSE1fai1VaFBMa0hoYnN5UVBMNzUwSWFfRHdfU2JCMW1OLXBldGdyZU5YcU1yMmpUZGYwazNka0pieUM0d29CZnl3enRUcUxxQUtmSGJVeXJLLWJyckZoSUdaZmxPdDBxd01SQXhKMDRCMFNjTGxXb3NiVEYyRWR1WV9HQmFlZzFZdURwOWpBUENhRnRHQ3E3NmxCZw?oc=5"
     }
   ],
   "insight": "Tracking Apple Inc. (AAPL)."

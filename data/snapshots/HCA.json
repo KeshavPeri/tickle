@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:08.105Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:47.866Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    460.3299865722656,
-    475.57000732421875,
     479.9599914550781,
     481.7699890136719,
     491.010009765625,
@@ -24,11 +22,11 @@
     478.9700012207031,
     483.70001220703125,
     490.260009765625,
-    492.42999267578125
+    492.42999267578125,
+    505.8399963378906,
+    509.4100036621094
   ],
   "6m": [
-    389.9700012207031,
-    396.92999267578125,
     388.1600036621094,
     375.1700134277344,
     376.989990234375,
@@ -158,10 +156,11 @@
     478.9700012207031,
     483.70001220703125,
     490.260009765625,
-    492.42999267578125
+    492.42999267578125,
+    505.8399963378906,
+    509.4100036621094
   ],
   "1y": [
-    474.0400085449219,
     474.05999755859375,
     477.1300048828125,
     474.0199890136719,
@@ -410,12 +409,20 @@
     478.9700012207031,
     483.70001220703125,
     490.260009765625,
-    492.42999267578125
+    492.42999267578125,
+    505.8399963378906,
+    509.4100036621094
   ],
-  "lastClose": 492.42999267578125,
-  "oneYearReturn": 3.8794160407067553,
+  "lastClose": 509.4100036621094,
+  "oneYearReturn": 7.4568633264919955,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Is the Options Market Predicting a Spike in HCA Healthcare Stock? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdDU0eWRRdzRnMHRFamJZLVVJTndSSG15MUo1cXRXaUR6elZsRzBpNW5pdGdaZGxMOFdzTFhENS14YUpfMW5heEpJWFp5bnpRN2JWc09YVWdyTFFyRWZmQTlSVVNjM2RpeWlUUTZqTHUxcDRIU0VFa0hfQkVOWWdRSURwUEpLTW82REtjQWFaSHl0WmxhNEpKdmZVUldtRGVRTG9J?oc=5"
+    },
     {
       "headline": "HCA Healthcare Inc. stock outperforms competitors on strong trading day - MarketWatch",
       "source": "MarketWatch",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQVZoQWtfVlVtcDUtR3RVVkJIdjBTMEVVMUZUeVFTaldsTndRMGFpdklEV3dLVW02WFNQTzljVDI2QVhZN3QtckRsUVFfX1hFODFKNnNoTVloVUxjSGp6YU9xZjlUNVk2RUhKOUZrdFR6aGQwOWM2MU9jNkVpVVFqV2dIY0lUenJWVm5uQTZLRFZhWWJZaGk5Z1owaFZqejQ4dVR0ZGdCRFI3b3FWWHU2SGd1UmNfdzN0cUUwdkc4ODZSMjQ4cWJ4R2JOU0VuZi1YMGkwbHVVcERXU0RtYURVV3Vn?oc=5"
     },
     {
-      "headline": "HCA Healthcare (HCA) Positioned to Benefit from Aging Demographic Tailwinds - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNalBJczRsN0hTUFNaXzVYZ2ZQc0NGbERJYWJ2MGpnTndIUGRqRUx0b1l6QUNpNmVaNnJadUltQWNYLS1nTTkzS0J3NjNTU2FreVFaNVpRVE9iNlFlNDg1R1Y3a25wVTAzOEFUSDdXYTFmQXlYcUdnVlRmeXdsUXlITldSc1cwanQ4dFhCcEtvb1RDZG5fdENRcDh4dUFKb0E?oc=5"
-    },
-    {
-      "headline": "Is HCA Healthcare Stock Increasing Your Market Risk? - Trefis",
-      "source": "Trefis",
-      "when": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTVFERTJVY0JQY3BvVDFURGpfUmZEc0pnbGoza2hXT0lTa1A1Y0FXTjFhZG9BWVp4cGRmVTBnenljX3BDWUtSZnp4LUdvTkFrNzNYRjJIZUFFV000ZHlkYlM2TEVHUEVSRm92UlpDX1BJSzc5MmkyQzY5bmkzTVdzX2pTbkxHdWRoNkdycUlvbXdZbjU4NGI4eHlIZ213Q3NRUHhyVEZRVmtQVTV3S1lNcA?oc=5"
+      "headline": "HCA Healthcare (NYSE:HCA) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "source": "Simply Wall St",
+      "when": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PZE9ibmI1Ym1rdEFRWjZQS1I5QTMtdk5tSy14NHJxaGF1NmdibDhCTndSTTZLdUM0NEtrU1k4MnZrTlhXQ09yRFN3QlVyZUF6ZEZBWnc0OVIyZy1EMkRTbm9taG1qZTJsUDJBdkNBY3NNdHdoZzFlU1duMnRqUQ?oc=5"
     }
   ],
   "insight": "Tracking HCA Healthcare (HCA)."

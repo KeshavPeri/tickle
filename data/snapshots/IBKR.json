@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:10.004Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:49.242Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    75.6500015258789,
-    71.19000244140625,
     76.47000122070312,
     74.70999908447266,
     74.73999786376953,
@@ -24,11 +22,11 @@
     76.1500015258789,
     80.2699966430664,
     81.37000274658203,
-    83.02999877929688
+    83.02999877929688,
+    82,
+    82.12999725341797
   ],
   "6m": [
-    92.76000213623047,
-    93.0999984741211,
     95.08999633789062,
     96,
     96.81999969482422,
@@ -158,10 +156,11 @@
     76.1500015258789,
     80.2699966430664,
     81.37000274658203,
-    83.02999877929688
+    83.02999877929688,
+    82,
+    82.12999725341797
   ],
   "1y": [
-    65.95999908447266,
     65.9800033569336,
     66.16000366210938,
     65.3499984741211,
@@ -410,12 +409,20 @@
     76.1500015258789,
     80.2699966430664,
     81.37000274658203,
-    83.02999877929688
+    83.02999877929688,
+    82,
+    82.12999725341797
   ],
-  "lastClose": 83.02999877929688,
-  "oneYearReturn": 25.87932069702316,
+  "lastClose": 82.12999725341797,
+  "oneYearReturn": 24.477103781152252,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Will Interactive Brokers' Product Expansion Boost Revenues in 2027? - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVmdUd3ZYRFgyam9wYWRLUklwZWVUSUR1dHh2ZWRaWUliUTVsUkxteTJLRktqakRzM1ZxSnBVd2g2R2MwNlZzQzlGY2dDQ2hYS0V5NDM1RUxQZ0RWdFFXd0VXZkVUMG1ja1BNQk5mWWVqYTQ1TTB3M1RfdHZyWklrdzV0bWVtM3RSNU4wSFNxRU5lN091UFdHTGln?oc=5"
+    },
     {
       "headline": "Interactive Brokers Group, Inc. (IBKR) Declines More Than Market: Some Information for Investors - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHFGcm1UTkVvRHZJRzVTeUYySldVZVBrangtU2hvamNxZUNEelFkamdsYjhmcUVwZlFNamE4YW5QQXZXQnIzRlpBcllKc21PY3RSWDB3N3dhMDF3R1ZWbjh3REU1ZURDYm9TQ2otc3dNa29iUmloU05uXzhEcmptZkhNOXNiZVE0V3d5am92N2ZYVFh6TmF6SXAyWTd6Qm5q?oc=5"
     },
     {
-      "headline": "Interactive Brokers Launches 24/7 Trading for 13,000 US Stocks and ETFs - FF News",
-      "source": "FF News",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOODFkSTh1VGF4bWwzcU1tV0N0a2RHcTNLeEVldFFaeHBPaVNEbktZc0tKdGxiM2lfdHlENGIyQUhtQUs4U3F1Um1xSllrS0hpeFNGbGtsQnIzd0g0cjl1WjYxMVFkWmd0cjJvc2NnRFlJYlRka2s3SXppREVZYXU0a1dtVG9zV3dfZXZiblVzRnF3MXpEUXVhZUdXR21xcGgyMDlURnBTM0RQSG55X2ZsMjZR?oc=5"
-    },
-    {
-      "headline": "Interactive Brokers: Top Business Model, But Wait For Better Entry (NASDAQ:IBKR) - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORHNmbWc1YVd0OVRTb1pRRncxRGJRY1pqbGVqQllPZUE5NzNwOEc5Nkc5ZG1keTZtaWJ3YmVQV3Y1Sjc5Nnh0cnJWazB0UUNXalVoVHlNNVlMVUFoclBjNkRlcXMwMlN1WlI1OFVYUWNOX2VUZnpGaU1TNjhNMjkxZ014OTJhWHo5TTc5MWFvUHJ5T3E5S1NxWjVPWHdCOHozdW85REZKYWk?oc=5"
+      "headline": "Interactive Brokers Group (IBKR) Launches 24 7 Trading For 13,000 US Stocks And ETFs - Webull",
+      "source": "Webull",
+      "when": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pdmJ5Z3RHZGJjNGxBamM5c3dSSmhIMm01c2I5a1VtdTBhRWR1TDZzbGZCVWFYQ2FseGhWYXA5YkZXSHRocUVPVGZsSE9FTDVLT2lNQWxHekE?oc=5"
     }
   ],
   "insight": "Tracking Interactive Brokers (IBKR)."

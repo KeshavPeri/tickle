@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:24.706Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:34:02.922Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    104.91000366210938,
-    100.98999786376953,
     103.83999633789062,
     103.08999633789062,
     103.55000305175781,
@@ -24,11 +22,11 @@
     92.0999984741211,
     93.81999969482422,
     94.12999725341797,
-    94.0199966430664
+    94.0199966430664,
+    93.98999786376953,
+    93.97000122070312
   ],
   "6m": [
-    108.61000061035156,
-    108.94000244140625,
     108.12000274658203,
     107.6500015258789,
     107.98999786376953,
@@ -158,10 +156,11 @@
     92.0999984741211,
     93.81999969482422,
     94.12999725341797,
-    94.0199966430664
+    94.0199966430664,
+    93.98999786376953,
+    93.97000122070312
   ],
   "1y": [
-    104.02999877929688,
     104.68000030517578,
     104.75,
     104.52999877929688,
@@ -410,29 +409,31 @@
     92.0999984741211,
     93.81999969482422,
     94.12999725341797,
-    94.0199966430664
+    94.0199966430664,
+    93.98999786376953,
+    93.97000122070312
   ],
-  "lastClose": 94.0199966430664,
-  "oneYearReturn": -9.62222652474218,
+  "lastClose": 93.97000122070312,
+  "oneYearReturn": -10.23117983688343,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "T. Rowe Price (TROW) Ascends But Remains Behind Market: Some Facts to Note - Yahoo Finance",
+      "headline": "Is T. Rowe Price Institutional Small-Cap Stock (TRSSX) a Strong Mutual Fund Pick Right Now? - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaWNHOVlSWUNCLVhCamkzd0J1VU40OTNrb2ZGVHNkb3MwMlB3dDFWR0xRZWZyaHprNVdxUDg2bzgzUmUtUllBMmNGdzRsNVhsbnBXZkZ5Y3MxRzRfTU5IOVptYk5QVHRsYkxDcFVxWVM4UjcxMlhyLTNrVG8zLXl0YVcyRnBVU1lNckpnSmVvelIwbDBU?oc=5"
+      "when": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNTRFa0o5cG5TVjNlWnJ2eTRULTM3Q3JUbEJxdlh0RWFpN3pZWnZSd042ZndXNXRVck9NREFXOFJOMkVXLTlFYmZ4OWU5RzA2a2h6OU10ZG9vMHlld1J5Z1NDcEhuOWk0YjRaUFVaeFk2X0kxRWRtem5lMHpocnJROWdXdW1ycTZLVkF6NnY3XzJrckQ2bVYtSHpqdVo3UQ?oc=5"
     },
     {
-      "headline": "Rate Hikes & AI Funding Doubts Put Volatility in Focus - ETF Database",
-      "source": "ETF Database",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdG93UzFxWWpyYm5LTzJLc25DZXpVVFYyZmg2RTg0eFgzQy1nck91VHlfS0ZIWXJNaXBfQ2JHWUN5TEdobnU0b0RrdDkya21wOHlabVg2YjNHQllPWmJqR21VTmZsUllac1hkaVBOUGU5anhyZ1JCckd5RkNWOHotaXR1ZVc5blRUQmVRSkNGU0szRThBYkpyLUN3?oc=5"
+      "headline": "Is T. Rowe Price Group (TROW) Undervalued On Its Returns? - Simply Wall St",
+      "source": "Simply Wall St",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNThGQkdXRTJfQXgxOEY2MmdReDExbjNRMjduUUdGc0w1MlVZTVJvR0NvVFVMeTFsOUFCWVBkcTdabHE1MXZSdWVQREs2Ymw1cDYwZGo4THJjQjlxMTBPNFZYTzBWZlhKQjA1VGVhcnBxbXhqcUJINUk2TXBVVWxfTGx6dGMwMVR1eHlOTlJ2Z0tfLUNWSDhhQmVKcWUtc21VMkNWa2Q4SW9ON1RPTXVvSjJMREhtZlBWOUhNWG4zZVlDR1loNjQyYUhMTkphZzRLT21WdWkzT3FuMXVU0gHiAUFVX3lxTE1JMGlLRFdTNG1VMi1Ld3hRMmp0bDVvV1hjbXFvWVgtbmdFT2l6Q1B0RHpibDM1eFhJRDlBbXI0R19PMWNnVGpTVnZIemNtZWZiSTY3WXRNcF91UFREeTAwU1ZWeGh3S3hRcGZMU3lQUmJ4UUVqYmFBdFBaWGE4QjI0NXJVd05oWlRpdW02WVdOZmt6Sm9XWGppb0lQRXFPcFlBNE5qbjRnM0NOOXhsVGV2NXJyczdSWGtKTlI2TnVRRW0wemdyZGUxZEFLRDFpQ0dnSEJkOUNxOG9vQ2M5b0oxVXc?oc=5"
     },
     {
-      "headline": "T. Rowe Price (TROW) Q3 Earnings and Revenues Surpass Estimates - Eastern Progress",
-      "source": "Eastern Progress",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVDlsRFhjM19ydDNiWDhDMnc2blNIWmtnWDE3VE1Tc0RRMGZoYkpjSExhNEVVQ2xGVW9BYVpSeTNmT0NlRlJkRnVRRDBqSVMtM3FUS0hNdXNtaUR1SkNMbG9vZnlEY1ZsOEE5NV9rLW12VkdLSnNEVl82XzRqcGpCZWtvbVV4a3NWbGRrRXFlNDY1VFlDcUhFNnJySVoyTmNYbXJpYzlaR0VsUWQ3QThvMlNWLTlCZjhZbTc0UGl5ek9sSjdqRWZuZHE1bWxOdjhOY2Zxa0dGX3JMZw?oc=5"
+      "headline": "A Manager Change Doesn’t Shake Our Faith in T. Rowe Price Blue Chip Growth - Morningstar",
+      "source": "Morningstar",
+      "when": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTVh4UTVJODVtZUdQU1hTWmRDNS1xSWM2aXhWT21iLU44bVJKOFIwSmctX0JEeWdHNWV1YXFhdDVjM3NmSzdjZFgzOXRCR3djT09WYlphblo5WE92RnlwemQzVjVEbzJTTUJXbEhqMmRkQlNYdjQ5dFVwclBwTmVvSWVuYzJia09vWHBjZk1acU9Va25oUXhIbjNOSjdPbHpEcmJR?oc=5"
     }
   ],
   "insight": "Tracking T. Rowe Price (TROW)."

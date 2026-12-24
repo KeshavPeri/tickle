@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:07.706Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:47.410Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    847.530029296875,
-    790.6900024414062,
     823.6199951171875,
     806.02001953125,
     801.030029296875,
@@ -24,11 +22,11 @@
     792.9400024414062,
     814.510009765625,
     822.9199829101562,
-    820.7000122070312
+    820.7000122070312,
+    811.47998046875,
+    815.6099853515625
   ],
   "6m": [
-    1076.1700439453125,
-    1090.6700439453125,
     1099.1400146484375,
     1096.56005859375,
     1106.3699951171875,
@@ -158,10 +156,11 @@
     792.9400024414062,
     814.510009765625,
     822.9199829101562,
-    820.7000122070312
+    820.7000122070312,
+    811.47998046875,
+    815.6099853515625
   ],
   "1y": [
-    901.7100219726562,
     910.780029296875,
     907.0399780273438,
     892.1799926757812,
@@ -410,29 +409,31 @@
     792.9400024414062,
     814.510009765625,
     822.9199829101562,
-    820.7000122070312
+    820.7000122070312,
+    811.47998046875,
+    815.6099853515625
   ],
-  "lastClose": 820.7000122070312,
-  "oneYearReturn": -8.984042296480272,
+  "lastClose": 815.6099853515625,
+  "oneYearReturn": -10.449289716945602,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Is Goldman Sachs Group (GS) Worth More If AI Lifts Returns? - Yahoo Finance",
+      "headline": "Goldman Sachs: The Current Price Needs A 21.4% ROTE Every Year - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYk9SbnZRQ0R3VUJkQ00xX3V2czRYMFBHVkJhWGZWdEdMNWZOYUlnSmIydDVnMkE0ckxhMS1oMWxsdkhWekhnVWFGZzNTNmFtWFVFVkFxZzFqODBqZGxYWUV0SWJSd2lGd21pTUkxT2xLN3JRb3R3WGcyUzM1MFU1aTJCTktQdWVHaExnYlp2eE5XTEFLWXFQbDZibDRpM2lCWUlDWENuNGkwOUZfVHc?oc=5"
+    },
+    {
+      "headline": "Forget AI Stocks. Goldman Sachs Picks 2 Standout Stocks for 2027. - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMmFWN1BIUmhoSEhOM1R4NEJNeUZsZm43ZldBOXBrc2RNcFdDX09ndmVZaWRkYnJuMXBuQ2FwRkNHRGd0MlJpWHBPUC1xemgxa283VjJ0c18wZlRmeHNseU1MUTFQOXFiaU5IdHk4UF9ETnBNNktWbzJKZ0sxX2NFdUlNVTl3ZHNWb1E4UHM2dWtPMDlBUXA3Sw?oc=5"
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTHNiZ0s0TDJFMEZVUkVyaXdQc25xUGQzZDdlZTZOUU1TdTNoUWJMbmU0S1pDOXQwZnVNTVA0Wkp5TDJIc2xxTGhGQ3pTc2lPOVBRU2dTbmRKbGU3VXU3NjFBSjFNYXJscU5iTnBPcEZMYkdSOHdXZldDR3h4MlBmUjFFdFRLYWtjVFRmR2xlNzBjVUl3RGZsaWJuMA?oc=5"
     },
     {
       "headline": "Goldman Sachs Stock Nears a Historic Buying Zone, Or Another 2018-Style Drop - BeInCrypto",
       "source": "BeInCrypto",
       "when": "2026-12-19",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1raHprR3FwNDNaM29YQVZFeW5NN0dfcmhzV1F5NWM1ZzFaNUs2eXdfd3JfMlFuVDhXbUlRQzdjT0xMYnJFQjN5cmp0dV9WSC1TbTlISHNELVotcjR2WUYzTUZqa2d6Nzk4NkJ0bzVjbw?oc=5"
-    },
-    {
-      "headline": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year. - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQlc2ZFBBc0RWLUEzUFVhQTU4NThKRHYyMllPZEN2S1k2M2FhYk40VHNZbDExMzJvemxldTVoVjFxN3JxY21WNTM3SXBuVDEwc19iNEdldTdRZy1pbGxvQlpoZHF6cDZMZGdKNDUzc0JSZGs4LXY2a1BLUXFDai1mWnZtY2FfcEJOc1FWWF9keVFvMm1PNXJKdFZfRmxsdjBsNHJYYlBEX1JhT2RZZDludk9uMms1aGI4MlFyLUV1Z2NQQW5BUlg4MFgxdGVybGY2NTNEclFPcER5YzJEUjFFYg?oc=5"
     }
   ],
   "insight": "Tracking Goldman Sachs (GS)."

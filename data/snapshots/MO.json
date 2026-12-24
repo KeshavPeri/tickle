@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:15.787Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:54.572Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    74.68000030517578,
-    74.87000274658203,
     73.80000305175781,
     74.81999969482422,
     76.27999877929688,
@@ -24,11 +22,11 @@
     74.72000122070312,
     75.76000213623047,
     76.38999938964844,
-    75.80000305175781
+    75.80000305175781,
+    76.4000015258789,
+    76.83000183105469
   ],
   "6m": [
-    69.58999633789062,
-    70.19000244140625,
     68.94999694824219,
     69.12000274658203,
     69.51000213623047,
@@ -158,10 +156,11 @@
     74.72000122070312,
     75.76000213623047,
     76.38999938964844,
-    75.80000305175781
+    75.80000305175781,
+    76.4000015258789,
+    76.83000183105469
   ],
   "1y": [
-    58.75,
     58.97999954223633,
     57.599998474121094,
     57.619998931884766,
@@ -410,29 +409,31 @@
     74.72000122070312,
     75.76000213623047,
     76.38999938964844,
-    75.80000305175781
+    75.80000305175781,
+    76.4000015258789,
+    76.83000183105469
   ],
-  "lastClose": 75.80000305175781,
-  "oneYearReturn": 29.021281790226062,
+  "lastClose": 76.83000183105469,
+  "oneYearReturn": 30.264500555032637,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Altria's Imperial Brands gamble offers global reach, but not without risks - Reuters",
+      "headline": "Altria, Japan Tobacco make ‘final’ £40/share cash offer to buy Imperial (update) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUxoMG12cGlnSERkN25ITEQyTmt3NGx5dDFWZHFGREV6SGE2T3lvTXZPREFoWm91N3BjZHBMRmE3bzdra01jdGNablZGZ25Gb1UwczdsWDBBRW1rMjdGVkZYZGxsZ0FrVXBpS3pxYzQ1aUczaVc1MElIRWdpb2g4MDY4OHVybE44U2VlVTRiNFk3akh1c0JRTXZ0WlFTbmxWSUt1TE4tNXM?oc=5"
+    },
+    {
+      "headline": "Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer - Reuters",
       "source": "Reuters",
       "when": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNHVzMFh4VklaRzU2VEo1SU93YWRUVzN6RWJxYlRHdEd3amp5ZWEzSWlTM2JORjVud2JjZEtvcTl5NWEwRFJkZ2ZtT3gwOEFubWFmamhYa2RfZmFZUHRxM2NfaXFBQjE3S2R6Y2kzcDJDRDF2TFNpbDAtcEtyNGhPb0hETV9aZnI4YXpKNmtlOTBqWEZKZmFGeXFqeVN3M19BQTRiQXpwSlpZZVdKS29NbzFBMWJ5UTR1T0hQSDZ4YVMwUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5"
     },
     {
-      "headline": "Altria vs. Philip Morris: Which Stock Should Investors Favor? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbTR0d2ZYOHg2ZXk4aDNmd1dMMVlxOVQ5b2FpdkNXbTJQeEhMbmpCMWs4enpFMTJlbnY1bWpHcXVWbGdEb1BncTNnYkl1Wng4R25ORGFYWm1Uajg3N2xVZ2JYRE1YVUgxU2RKNmJnejd2QmI3VVl0SnNTM2d0YXJtdHBHV2tib292dWlLMm94UDc1NGVTVU94eXlB?oc=5"
-    },
-    {
-      "headline": "Altria vs. Philip Morris: Which Stock Should Investors Favor? - Zacks Investment Research",
-      "source": "Zacks Investment Research",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2s2X0NBdnBxaEc2OTZySDNlX25Kb0c5RFU2NFF4RzdVUS1xNzcxTFdSdTRmNFNJbXI4NjF6UFh3bWFoUU5jdlVMdVZPUGlzSlBpTUVqTjVXbDBHRmQ4WUExblotU3ktS3h3RWJjWTIzMF8xTmxVdFNLY3h6cjlzc0Y0bjBfRHFkQ1hyMzNiZkxucUVnVzVaOTJzZS0zaHd4?oc=5"
+      "headline": "Altria, JT Lift Imperial Offer to £30 Billion in ‘Final’ Bid - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjBEMGNubnEtOGFiNUZxY1JZRHI3WWpNU2FuN0JGZks3cGNnekxEZXJSbVFIdW1tWGNnc29uT0xOSkwxWGxCSmhjYXJWWnFOb1UzaGVTM3ROV0k2ZmYyVWd5RmpGU3BiWEpTTjRXVngwX0JhMW5reDV2OU1TS2w4ZG9qN2dkTDZTa2pGaThqcy1QSTd2aTdzOHpIcUJzMzBEUlRSU0pyLWNfNk1qYWgwdExXOA?oc=5"
     }
   ],
   "insight": "Tracking Altria (MO)."

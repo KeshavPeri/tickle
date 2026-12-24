@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:45.156Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:27.417Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    377.44000244140625,
-    345.9200134277344,
     378.75,
     312.95001220703125,
     333.1099853515625,
@@ -24,11 +22,11 @@
     339.239990234375,
     362.8599853515625,
     367.1499938964844,
-    368.2200012207031
+    368.2200012207031,
+    356.5899963378906,
+    362.6199951171875
   ],
   "6m": [
-    427.5799865722656,
-    416,
     414.45001220703125,
     434.4599914550781,
     445.4800109863281,
@@ -158,10 +156,11 @@
     339.239990234375,
     362.8599853515625,
     367.1499938964844,
-    368.2200012207031
+    368.2200012207031,
+    356.5899963378906,
+    362.6199951171875
   ],
   "1y": [
-    276.7300109863281,
     277.55999755859375,
     276.8399963378906,
     275.6300048828125,
@@ -410,12 +409,20 @@
     339.239990234375,
     362.8599853515625,
     367.1499938964844,
-    368.2200012207031
+    368.2200012207031,
+    356.5899963378906,
+    362.6199951171875
   ],
-  "lastClose": 368.2200012207031,
-  "oneYearReturn": 33.06110165221475,
+  "lastClose": 362.6199951171875,
+  "oneYearReturn": 30.645625560879797,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "If You Invested $1000 in Analog Devices a Decade Ago, This is How Much It'd Be Worth Now - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlNyUTlSOUs1aUpuY0prZVVYWTF4d0pSeHJSdjJEM2hIRDI1U2Q4eE5qcGFKTk9xdXJ2dy10akswZE4tNGFHNzBvYndKX01UT0JkSTJBLTFDaDEzWVREakMyLXhwSkJHUm1rLWFGNjdsNkgxVGNlQ0Fyc0lNVGtwdkMxQ0YzT2FwMmstYzhXNTBmb18ydmJxeWd0NnljSGNxLUE?oc=5"
+    },
     {
       "headline": "Analog Devices Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
       "source": "MarketWatch",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORlNpYnJ1NHpGNVFscDdJTnJ4LV9MallhMkZpTUExbWRqaG9rZkk1dzdENDNTbDBNaVltS1JmYmU2UzRfMnRNdXlZNDdVN1JDd294NkNMTEhhaWxqbTdDTHpnM2ZUbkxyN3N2d3h3Y2VFQ3YtM0JITU84UThuSC12REwxanNKZlQ3akR6cTJrUzJxYmptT0hsM2pZcHFmUjVZdW9taDc2QkE4YXFTcDV6dzBpcWlFUmZrcDBkR25DUE5qWFpJUFVwNzhzYzU0OHVVdDU0bUIteTUtWm82X3ljSV9PckctcDVz?oc=5"
     },
     {
-      "headline": "Here's How Much $1,000 Invested In Analog Devices 20 Years Ago Would Be Worth Today - Benzinga",
-      "source": "Benzinga",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN1oyTldPQlJ0XzA3Ql82aFVLUzhwQXFvV1Q1aVpGWXVidnFrZnYyLUE1NFcybjhIcmpzc09pOW5lZHJfVTA1S0FQQy1JZHdUUXkweWw4YlRoU3ZCbHlYZ3hHNk9kZDlUTWdXRHRka0NCOWJwOFpHRk9GOTQxR2NLNzY4aDBnTGF6am5QcHZyckgyVlBkSXpFV2FSTS1wSjNBMTZGTWtmUFdfX0ZZZUdRbUhnRlhSbkRPOHFRRzdJV3NCUk0?oc=5"
-    },
-    {
-      "headline": "Missed Analog Devices (ADI)'s Run? What Early Buyers Saw - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPelQ2S0ZpbFlUUkRNZm02NHNlYXBTYlN4c1dha25NT19RekcwNkFMMmM2MTRZNmt5NzRIME1oU0ZlNXBDaGRmdXRWNjRndkZjZEQtR1ctODdQM0I5UkZwVm5UR1lTUDZyTDdrR0x6MUM5MVpXc0JwRk5ISEszQlJ5MFNvbzNJRnl0N09ncnphM2gzcHpwcjRmZzlB?oc=5"
+      "headline": "Why Analog Devices Stock Fell Nearly 20% Today - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-11-24",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUy1HRXhKcTVsTnBfUTBXM083VjZXWm5waWRFN2VLTEExOE85T2QzUGVaaUU1WURjeFRRZUpLOXBNV0lvSkhrY0dBRlNfN19uaHR0TnlFSUFqamRRc05pUEN0TTZ3YmVERkJKd005d0VJQkgxb0NXZEE0N0ZfZDFTZU91cGFJTnZidzRJWVFibGRLQQ?oc=5"
     }
   ],
   "insight": "Tracking Analog Devices (ADI)."

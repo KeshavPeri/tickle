@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:51.361Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:32.756Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    58.34000015258789,
-    58.79999923706055,
     59.84000015258789,
     62.02000045776367,
     61.560001373291016,
@@ -24,11 +22,11 @@
     53.459999084472656,
     53.93000030517578,
     54.97999954223633,
-    55.75
+    55.75,
+    56.060001373291016,
+    56.099998474121094
   ],
   "6m": [
-    56.2400016784668,
-    55.91999816894531,
     55.279998779296875,
     54,
     54.70000076293945,
@@ -158,10 +156,11 @@
     53.459999084472656,
     53.93000030517578,
     54.97999954223633,
-    55.75
+    55.75,
+    56.060001373291016,
+    56.099998474121094
   ],
   "1y": [
-    54.279998779296875,
     54.709999084472656,
     54.63999938964844,
     54.11000061035156,
@@ -410,12 +409,20 @@
     53.459999084472656,
     53.93000030517578,
     54.97999954223633,
-    55.75
+    55.75,
+    56.060001373291016,
+    56.099998474121094
   ],
-  "lastClose": 55.75,
-  "oneYearReturn": 2.70818211820558,
+  "lastClose": 56.099998474121094,
+  "oneYearReturn": 2.5406679088081647,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Bristol-Myers Squibb Stock Plunged on Stroke Drug Results. A High Dividend Yield Means You Should Look at BMY Anyways. - Barchart.com",
+      "source": "Barchart.com",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSGNKbUlsNE5SOFktSGY1a090eFdaOWw1bmRLZ1M4T1pzSElLVXBINm4tc1lHTDVkdVpCVlc3V2ZROTNYbVRITEtJNXpNa0taRHppS3lMZ1J2QXEzVXA4eHJtc1hPaEJ3aTVfcURxbDJBbVd6TGVMY2FLVWtDMFhrb01MZjF5b3FCemVLMFI5RXlTWTdhSDVZbDNzRDh2aUsyLWZ4bl92TFNsS09kVFl4R0RsRUVLTmZuR1BtUzJRTlROYmVaMnNJVTBGNHJpOTJqdGJuRUUxcHpjSi1LSzBZbHl2T0hPMlJVcnhmM3k3RnlTQQ?oc=5"
+    },
     {
       "headline": "Bristol Myers Squibb stock falls on a stroke trial miss - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRGJvRUpUbmc4SU5kbm9CZW5ZXzliVkRXcnZweVU0d3dFSVZzSlllRkdiZFJTaFhGZ0pFXzRFb0lKU2dHSHZ2OVdTbTJKMndjWk13TkI4a20xdjlvNnBiZHlTWXE5UjJLVVFaTnNWTlExQVkxUEdHVFdCV2hvUVJwdVlrUWpTckhnQ0lrTVEweG55T3FUZ2ZSR2I2dHlGeVBwWE1NcDRvYXFVUDh3WFhNbDk4SWFGR1BKUkhv?oc=5"
     },
     {
-      "headline": "Does Bristol Myers' 'Stunning' Late-Stage Failure Put M&A Back On The Table? - Investor's Business Daily",
-      "source": "Investor's Business Daily",
-      "when": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVUFFcHNKRVhTTEVvUnk1TVFvNElzaXBHbkxvbnIwYktXbEZzTkwzTjc5QS1ZeUlfU2JOZlFITm1PNEdDSEpBMDRnZUxJSmlWNFl5X0t3Uk81M2luRUlnUEU2R3NUcE9YZ283N1VfUU9NV2YyYk1PWk8ySE5sbEY5eWVJX3NBUndISFplU1JUYWNfbktyQzcxMjdxVXg0QWJrSzlhLVV4dk5pYzg?oc=5"
-    },
-    {
-      "headline": "Bristol Myers Squibb Co. stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQ0EyMV9CeUhicXl5RWVNemM4QTZodGJpaFNVSm55S005N2ROWnZqRHg2b05Ma2JLUGx5VU54QTYxMUdVRFFDanMtV01VN1RFLThCRUdqNWg2c3FFeUVzTzdLSnZPbUp0ZV8tNnBNLW1abzFPaEVBNlVsSTZlbnJIQll2VzJBTWJib2FRTHhwaWdrTzZyTkY3MEVMTTlYV3VMYzcyVXVkQkNjbnVLb0JRQUFKenY4eDYwSFNxSktwcHQ1OVVUMVdYbzNRcFJlZm1QVHMwd3FFMHYwOVpuOU1LU2huTzRNRlJP?oc=5"
+      "headline": "Should You Buy Cheap BMY Stock At This Price? - Trefis",
+      "source": "Trefis",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRXYwLUQwX1EzRnJpbXJQc0wyUGpwMXJHOEtYNGRYMXo3TkhuVVJVTlhjbmtvMGNyd3VpRFFHclA1VXFiR3BEaV9QRXl3Z2lUNG9iZ0l5ZzVvZzZuYWd0ZWhmcE9NNU01V0Mxa3RadmRpQ3BPRm9HV01nTFdoandESGVybkh3bS10SEJxdXk1RHBWZGIwU0ctclQzem15dTladnBrdjZlWQ?oc=5"
     }
   ],
   "insight": "Tracking Bristol Myers Squibb (BMY)."

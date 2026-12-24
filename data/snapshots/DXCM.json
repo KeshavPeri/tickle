@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:00.365Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:40.945Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    80.19000244140625,
-    79.31999969482422,
     82.41999816894531,
     84.63999938964844,
     84.83999633789062,
@@ -24,11 +22,11 @@
     77.87000274658203,
     79.5,
     79.1500015258789,
-    80.29000091552734
+    80.29000091552734,
+    80.33999633789062,
+    80.55999755859375
   ],
   "6m": [
-    74.22000122070312,
-    73.16000366210938,
     71.2300033569336,
     72.47000122070312,
     69.06999969482422,
@@ -158,10 +156,11 @@
     77.87000274658203,
     79.5,
     79.1500015258789,
-    80.29000091552734
+    80.29000091552734,
+    80.33999633789062,
+    80.55999755859375
   ],
   "1y": [
-    66.86000061035156,
     67.41999816894531,
     67.56999969482422,
     67.47000122070312,
@@ -410,29 +409,31 @@
     77.87000274658203,
     79.5,
     79.1500015258789,
-    80.29000091552734
+    80.29000091552734,
+    80.33999633789062,
+    80.55999755859375
   ],
-  "lastClose": 80.29000091552734,
-  "oneYearReturn": 20.086748702626377,
+  "lastClose": 80.55999755859375,
+  "oneYearReturn": 19.489765272199197,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Byron Donalds reports DexCom stock purchases in IRA - Investing.com",
+      "source": "Investing.com",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUXNsY0t4bTJGNm84djREbmoxaEQ1LV9tYmRjVHJBSk9TcVBCSlp6WmR1YjdoVXlUV3V5QnNOYTQxaThSb1daY3RZTXRtUUxjZGo0X2g0WW9oMVdXaG5aWV9BaUlIZWZheU16dFRvODJKQlFkTTI4MjV4OGcwYUVMRHBuWWo2dlN5a3lwbkJ3alhqMDhvWnhJZF81MWFhaTV1ZWpndVZSUG1nOFV4?oc=5"
+    },
+    {
+      "headline": "DexCom, Inc. (DXCM) Stock Forecasts - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVXI4UzRWeVdXXzRROUpIanoyWXhQcUdxM21ZTnJWanozbVJERS1CYXB0akUySzVfWEpLS0NrYzhzTmhNOXNVX1Q4WF9rbi1WLU5GVHhNY3UwdVNzUlM5YUN2WTNXT3F1S0lRRkN4Ti1IQkpoMGc2TS1lYkRrZ1FoSWJVd3VCSlZ0ZktGcU55OA?oc=5"
+    },
     {
       "headline": "DexCom Inc. stock outperforms competitors on strong trading day - MarketWatch",
       "source": "MarketWatch",
       "when": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU2wyX05pRWxON3pWWG04VUdDNzRXN0g4NnBkZTd0NEh4RmRMTHRIUVhraUJqOUJBb2w5WDc1SVdia2JLRWNfdV9tLWVTMnlFMVlFa1ZIUzJHSVUwOXdxVkxJakxPMi1ONy12dHpEMlJQcWdxVU0wWTJJWEJjOGtYeDRDZ2lRb3RFd2VFMWNWVEJYT3dXLXV3dXNKWjA3WUpkUWFEaFlEV1FxWEROOUkxR0dNeFFCTDF2Y3J6d190UQ?oc=5"
-    },
-    {
-      "headline": "DexCom officer Michael Jon Brown sells $132,294 in stock - Investing.com",
-      "source": "Investing.com",
-      "when": "2026-12-20",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOWZOZHpIa2JGbHZTNm40ckZlaER5RldPcGFNRjhzRXpMU0IybzRlZVp5V2Z6cWxZM2dDa2tieGM2RnR1WkszZTFsNldrbTF3YzhTdzFzb1hFYW1BYTdYOHFoQ2VlTmNTc1F5V21mbFc5VVh1RkNOLU9TWW1RQm5oNENGbEExWHlPWUJiWkZkSE1zOFNza0lxajluSThSTXl0cG9LX0VrTFBibm1JSXMxWEJZZXZmY0otYURB?oc=5"
-    },
-    {
-      "headline": "DexCom (DXCM) Asia Pacific Push Puts Fair Value Debate Back In Focus - Simply Wall St",
-      "source": "Simply Wall St",
-      "when": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTTVxSEJSYkRTeXduQXZQcDJyVGV5MVBSUmF1Ukhvcm1waFFhRE1OU0JDQmhGTGo3QndpdGlPX05PaU02a3M0cjBHMW1aWmpZQVdxOFRjb2FUNXQtdTNaYkZtbTV3Qk1wUUUwYjRiZmNMRnZ3UGJjS1p4YmpoUlBoZlpOc1VjZFVXU012U0VYNWlLckNkMmlmOHl3b3dnR294ZzhRM3ZpajRhdFZ0TkdoR3E0QWd1S2VUYjRtbWx6ZHAzVUtuQ3fSAcsBQVVfeXFMTnhoNGJ3NmtQQzNwaE5jam13dmdxYl9DTHprcHJrenVaaU80dHVQU01kamJWYTlzNUI0VE5xZEJVUVRIQ0F0anZNeGVkRW9LTkh5SlNZVEJfM2lfMWQtaG04d1FQdzg4VVhJeDMxMXo0RkE0LXFUTno0RzFmM0FveExSVUFYSXZwMXNRX0VmRFJOMWU2aWJrbTdMMlpocXVnai03c3EtVXJCbjRDNXhkTm9sQTRVWWZHRC12R19QTjNsVTJnTzUwOTJVeTA?oc=5"
     }
   ],
   "insight": "Tracking Dexcom (DXCM)."

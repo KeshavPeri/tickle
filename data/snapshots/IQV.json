@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:11.010Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:50.371Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    250.5500030517578,
-    245.82000732421875,
     251.9199981689453,
     252.00999450683594,
     251.1199951171875,
@@ -24,11 +22,11 @@
     267.55999755859375,
     268.8900146484375,
     268.9100036621094,
-    272
+    272,
+    271.82000732421875,
+    272.32000732421875
   ],
   "6m": [
-    178.38999938964844,
-    179.1699981689453,
     170.6699981689453,
     167.77000427246094,
     167.80999755859375,
@@ -158,10 +156,11 @@
     267.55999755859375,
     268.8900146484375,
     268.9100036621094,
-    272
+    272,
+    271.82000732421875,
+    272.32000732421875
   ],
   "1y": [
-    225.14999389648438,
     226.02000427246094,
     226.9199981689453,
     227.11000061035156,
@@ -410,12 +409,20 @@
     267.55999755859375,
     268.8900146484375,
     268.9100036621094,
-    272
+    272,
+    271.82000732421875,
+    272.32000732421875
   ],
-  "lastClose": 272,
-  "oneYearReturn": 20.80835326384931,
+  "lastClose": 272.32000732421875,
+  "oneYearReturn": 20.48491380256078,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "IQVIA (IQV) Stock Could Be 28% Undervalued Despite Strong Bookings - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRV9ISEY5TmMteDJpbkR6cG5LNUZSU2o3LWZvaUMwT21aajVlQ1hMbFd5Uy1IWlh2bG0xTnhaMFpxSG5fTHRXMEJ4eEdYTDA2akQ4aU95Sml5RUtVNUcwX2pvejlfUjdTMFk2ZHktNHI1UGNfSGsxOVN0M2VVM1l0dzVyZGlCYXY2MkpoWDcyeEJQYVU?oc=5"
+    },
     {
       "headline": "IQVIA Holdings Inc. stock outperforms competitors on strong trading day - MarketWatch",
       "source": "MarketWatch",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZzNKSC1oczZIbXhFZ0RueThWbDAtUHNIOVlfOGFGVjAyTGJKSVVBcHRUUS1WcDVFR1hFYWl3ZHVYb3VibjlTVDM1a3U2S2dWYWNIYjlvUXBWTWdiU0F1RXk0TWVBN3BicVVjTUtPZUdwZ3VsMkpIMkR1SlhUYU51Y0JnLUFkbEtSOV8tUUdCTEc0MUFjZ1BiTTFIOEhIaEktSkc0VU14NUtVQnJCVmZVWWtwaDUzSlFpYlJGR1lmT0pwSHRHbG1UTm9wYzA5c2NYTmdwS1I2SHVrbU5CbTZtTjhR?oc=5"
     },
     {
-      "headline": "IQVIA Holdings, Inc. (IQV) Stock forecasts - Yahoo Finance UK",
-      "source": "Yahoo Finance UK",
-      "when": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMU4tTlVSMy01V1VET3dtcGUwUjlrbHNCTnpWcHJNNGp2U1JtSDJmQ2IxZzZRVWozc045M25Fa0lwUVJIZEFSWW1iNkxJZE9zWWRoY2dQclNsNmJ5ZThhNTVscEgzbnlxSGhHQnF3X0MzT2psNzZJenFYZEUzRDY5NmFnVWdEQmQzUHhNT2hmcW4?oc=5"
-    },
-    {
-      "headline": "The Oral GLP-1 Tracker: Wegovy pill hits new record as Foundayo scripts hover below 70K - Fierce Pharma",
-      "source": "Fierce Pharma",
-      "when": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUl1anVGbWRDTnRCUVVGWkU3V1NLZkI4TVpVamVheHZEWV9DSksyZC11NHpRcGl4b2g3TG9LUjNqcUNGamJYVUxHMWVWNnJZUzJKWFpaMHdqZ01Fb0M3LTJCcHZHR2sxOElyNk0wNFgtOW45endMcjRFcmZNd2ItSUwwSVdsUEN1Tkt6SnNuNGVWeVNjMTM0WW5mYmpoTWxzaVNhdTNLT1RNQQ?oc=5"
+      "headline": "IQVIA executive sells over $2.1 million in stock By Investing.com - Investing.com Australia",
+      "source": "Investing.com Australia",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaTYtT1YtcWVSMGQ3QjRUbk4wWEZrSXE0Q1Vqd29LVHpvUkZhaXFoZHNESnlKVVU5SEdxZURjSVlpYk1NdEhCRmhBampndGRDTm81enYwcVVjSGxtbG50cDMxNGQ3d2UtNEVhaHY1TE05REVnazJKVC1US29zS3J5anFVanVXVjRXZUhDc1ExVVdSNlZHSVNDZDY0c2VGcEtZTE5kQWktSUlQd28?oc=5"
     }
   ],
   "insight": "Tracking IQVIA (IQV)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:01.584Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:41.985Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    636.0800170898438,
-    603.3200073242188,
     649.489990234375,
     631.97998046875,
     628.719970703125,
@@ -24,11 +22,11 @@
     653.239990234375,
     681.3499755859375,
     687.219970703125,
-    690.2999877929688
+    690.2999877929688,
+    677.47998046875,
+    691.9400024414062
   ],
   "6m": [
-    842.2999877929688,
-    834.77001953125,
     827.5,
     836.5900268554688,
     868.8800048828125,
@@ -158,10 +156,11 @@
     653.239990234375,
     681.3499755859375,
     687.219970703125,
-    690.2999877929688
+    690.2999877929688,
+    677.47998046875,
+    691.9400024414062
   ],
   "1y": [
-    625.6900024414062,
     626.0700073242188,
     627.0900268554688,
     623.260009765625,
@@ -410,11 +409,32 @@
     653.239990234375,
     681.3499755859375,
     687.219970703125,
-    690.2999877929688
+    690.2999877929688,
+    677.47998046875,
+    691.9400024414062
   ],
-  "lastClose": 690.2999877929688,
-  "oneYearReturn": 10.326197493880047,
+  "lastClose": 691.9400024414062,
+  "oneYearReturn": 10.521186823612817,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "EMCOR Group, Inc. (EME) Stock Price and Data - Business Insider",
+      "source": "Business Insider",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wdVE5czdiQ1hzNXI3bVBvN2xaVkxibjlYaURocWVZbW5KSVJrdG90blZuRjB0cUFQdTM1ZlhfaExZeGFBMEdsOXI1LTg5ZEhRUU9YbUFJUVItUGtEQjZKMEMtRlUwUG8?oc=5"
+    },
+    {
+      "headline": "EMCOR Group, Inc. (EME) Stock Forecasts - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUhCUmlzeW9fMkRUeVAwU0VaQ2pldl9FaHJjc0tWampkYW9OZlAzcTVXVnJ0LWJ2OVRkcEZDU1VINkhaSVFrYVRkeWp1dk9SYXRBUVZna1hOemdsQ1UwZlU3N1ZzVUd1bmQ1ZUt0YXEzRXAzQTFDUHNxN3JBR0xoTlRvcGNlcktTcUltMmRhYw?oc=5"
+    },
+    {
+      "headline": "Quanta vs. EMCOR: Which Infrastructure Stock Is a Better Buy for 2027? - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNUZlZ09GaEpSZTk4QVVQUGRZRlZvcmJaM2NEU1RCM0MyUlpEbW5JZ1E3UXNTREd2OUtiX3lLTFA0QmxUVlhUWUtUZkFGSlR2TDl4R3d3TnNHYjVFWWxRY2YxNXQtMERiSW1UWWl0Zk04ZkVnejdTTTFuVFB5UmRrUDI3eE9kQm1zai1Va0JTLVI5bTMx?oc=5"
+    }
+  ],
   "insight": "Tracking Emcor (EME)."
 }

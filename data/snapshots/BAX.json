@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:50.077Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:31.770Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    25.389999389648438,
-    25.389999389648438,
     26.59000015258789,
     26.979999542236328,
     27.260000228881836,
@@ -24,11 +22,11 @@
     25.510000228881836,
     25.5,
     25.75,
-    25.760000228881836
+    25.760000228881836,
+    26.280000686645508,
+    26.399999618530273
   ],
   "6m": [
-    20.809999465942383,
-    20.459999084472656,
     19.389999389648438,
     19.889999389648438,
     19.65999984741211,
@@ -158,10 +156,11 @@
     25.510000228881836,
     25.5,
     25.75,
-    25.760000228881836
+    25.760000228881836,
+    26.280000686645508,
+    26.399999618530273
   ],
   "1y": [
-    18.93000030517578,
     19.110000610351562,
     19.3799991607666,
     19.25,
@@ -410,29 +409,31 @@
     25.510000228881836,
     25.5,
     25.75,
-    25.760000228881836
+    25.760000228881836,
+    26.280000686645508,
+    26.399999618530273
   ],
-  "lastClose": 25.760000228881836,
-  "oneYearReturn": 36.08029484203768,
+  "lastClose": 26.399999618530273,
+  "oneYearReturn": 38.1475603105415,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Is Baxter International Stock Outperforming the Dow? - Yahoo Finance",
+      "headline": "Baxter Stock Climbs 37.5% Year to Date: What's Driving the Rally? - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOTFKXzZFZWZUVFRXc3JEbzR2MlY1N2x3cWVJVE1MdnRmc1NOUU5sb1VvNTdnOWR4ZWV4eFZCZk95dUJRRWsxMEVTYVI4bFhKOEg5Y0tuX0wxVlBPLXpIS05qYnh5aEhxX3BOd0hHVTBxak1kNVNpZ0pWZ09RbmI4ZHF3Ny1aLTVzMTYxc280MGpSbnFoWlVPd2JmQlcwVUZSekJvM3ZqLV9CYUl4YWc?oc=5"
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUWt6LWEzZXpGZ0g4bUl3eXNBOGRrTWJBY21maGJhcHgzekg0NVdvZFFHNVhrelh3dzdsbFJOb2hKN1puSTloVWNUX05WV3ZZV2NLcTdVVVNXQjZ1Yjl5YkZTeGFkeGo4SE9mSnJYM0VBOHBIelJOeFFCTXJlbjcxMXY0cnNjSlJBX255WERR?oc=5"
     },
     {
-      "headline": "Baxter International stock hold reiterated by TD Cowen ahead of Q4 - Investing.com South Africa",
-      "source": "Investing.com South Africa",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR3ZCeEpscHpKckJBSFFWSDBLMUpCd1AxUV9PTm1xUlNUakxTdXlDR21SR3JZcUQxa3ptOHVpZkNBTWE1UzV4Y3BiTVNZZ3luYnZ4bkJsQWpRMlBpS1BsQ2ZJSVB2cnJTaG1USDBOS2xkYmJuTzRtUU1sY0M5R084WDFPaUtjTzU4T0JLVzNxd1FyU0ttWlVCVEd5bDRLX2Jhc3NXVDZ5c1UxaTRvZ0NGMVlfWTlZeFh6SjFFaHZYS0xGYk1CRVE?oc=5"
+      "headline": "Is Baxter International Stock Outperforming the Dow? - Webull",
+      "source": "Webull",
+      "when": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWWWRFbWYwSHRURTd0VTA5WUxiTFotWXRDX3hNTmU5aHhmM2dXRWdqWjF4aWhEaHRzb0hLeWJiR2hqVFpiYVU4OE9VOGRKRHl0aUNLS1dPVGU?oc=5"
     },
     {
-      "headline": "Analysts Estimate Baxter International (BAX) to Report a Decline in Earnings: What to Look Out for - Eastern Progress",
-      "source": "Eastern Progress",
+      "headline": "Baxter International stock hold reiterated by TD Cowen ahead of Q4 - Investing.com",
+      "source": "Investing.com",
       "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWUxtbGlhTExVcE5ROG0xeWJzQ2JUUGp5bmpDQWF4cW9kVS1DTWsxX0Q2aDFQQUZFS29ZSFN1aXl5ZFdHNDYxbjZSd0c5Y1RabFR6MjFiRzE5TjVBTFg2VVdqVGN4RTJUY0RvTVo3cC1ZMWhFeHVEZEt2TUlhdzB5R2VRQTFlT2ZJbzhYbEpXSGhFSVJRZTFqcGpuT09Nc3ZGWXFGZ2Z4Mzlfdm9rbHZ1X2ZMbVpGcm94WDZJSm10a2ZGVzZhNm5WSlhsbndGRU85b29BNHdDQWpwYXZOVWJKUXl2MUdkdnhfY29KQmNoNEtqTTdoWkhPbkRlaEw3Q3dHMkhj?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONjlrQmx6ZVdjVjNUMHFNMGoyWE5GREc4aXlVQk82UGVJWHA5QjJnaUNNeXBPcjB6X2JJZXpmajVlSUVsN2c2VVdpT1pfZS1kZVhaaE8xNUp0MjJrblR6aXJTcnVOdC01c0lVeHMzRjhKVm05dGluWHByMmxIZGxxUGxfWnREZHRvQkpIXzhZaFpxNnV3Z09PX1JGRUhVbThvcXEzU2FqUmFpR0V0TjI4WWZFaUVMcWtDM091c3ZSQ2NlVF9h?oc=5"
     }
   ],
   "insight": "Tracking Baxter International (BAX)."

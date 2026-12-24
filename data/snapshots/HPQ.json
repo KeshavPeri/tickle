@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:09.130Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:48.634Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    27.81999969482422,
-    27.959999084472656,
     28.899999618530273,
     27.940000534057617,
     31.149999618530273,
@@ -24,11 +22,11 @@
     28.360000610351562,
     28.979999542236328,
     29.850000381469727,
-    31.09000015258789
+    31.09000015258789,
+    31.780000686645508,
+    32.02000045776367
   ],
   "6m": [
-    24.600000381469727,
-    24.290000915527344,
     23.18000030517578,
     23.5,
     23.540000915527344,
@@ -158,10 +156,11 @@
     28.360000610351562,
     28.979999542236328,
     29.850000381469727,
-    31.09000015258789
+    31.09000015258789,
+    31.780000686645508,
+    32.02000045776367
   ],
   "1y": [
-    22.93000030517578,
     23.15999984741211,
     23.260000228881836,
     22.729999542236328,
@@ -410,29 +409,31 @@
     28.360000610351562,
     28.979999542236328,
     29.850000381469727,
-    31.09000015258789
+    31.09000015258789,
+    31.780000686645508,
+    32.02000045776367
   ],
-  "lastClose": 31.09000015258789,
-  "oneYearReturn": 35.586566676016254,
+  "lastClose": 32.02000045776367,
+  "oneYearReturn": 38.255616013493096,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "HP Inc. (HPQ) Stock Forecasts - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbFV5ell5d0k4TjA1YUpkWGtyMGphRGhnckNoZy16Yi12ajFFVjM1S0F0U0x3elVYVUZNWW95aXFqUjF0Mnk1UE9yNnF5X002dlBDbjJhXy1yYXAxWU1IMHFjVVphdzlRN3hPMWRkRXJBQTZ4cjZKY3czTklGb1VERzZxUFVTQ0ZXX2VsSQ?oc=5"
+    },
+    {
+      "headline": "HP Inc.: Not Even A 29% Drop Could Break The Cash Flow Story (Rating Upgrade) (HPQ) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdzd0UXpGUEZzV25QRHMzdjJnM0g0ZlVKOUlTVGtLeWhlbmFPdmZlV3p3MmFpUHFhRlY2WmxUazNrZ1FUSEROWUpPZER1UHhCNXByWndjWnF5Y29PbUxOU0tIMXd6aWl0ZU1qWWItNU1UUmJSNGJVdDY4NnZFbnZXT1o2Yno4R3BwNTIxYjd5YURaMldhTUtHX2hOVkx2aFFxcW9SOHJqOGducEt6bVNWVEVIZlpOZw?oc=5"
+    },
     {
       "headline": "HP Inc. stock outperforms competitors on strong trading day - MarketWatch",
       "source": "MarketWatch",
       "when": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSmdSN0lRLThlc2dEWTBfS1VnRERfb2gwZkVBUFpJWE5aNDRrNTFna3ZlWW9kbXpiR1B0S0JYOUVEX096U081cTRMTXVpeTVZcmVlcXZRMXAxZWhaVlo1ZExvenMtSzFmUUhJV2k2bGtLTDhXRlhxS2Q1ZnJ1QWVtVFpOQ3cxZzhPelkzck5oNjR6NlJwZTRKYTRWTGhfRWV3STFlX3dxUUt0RzJXVTBmXzBxQ1ZtS3B6Tnc?oc=5"
-    },
-    {
-      "headline": "HP: Strong Dividend And Low Valuation Offset By Huge PC Cost Risks - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY1ZVamtzYkt5U2U2ZmswclVvc0VoY0E4MnpIMEEtXzNHVEVpcXI3d0JIa2U2V2Q0MDBCd0kxOElXNVcxSWM3bFJFckxSQXNEQTQ3UXF3Wnc4RUhnTlRROWNPLVh4a0U5VEE2aEpaNV9OX0FDTkZYaHdtbHY1N0VmVWpsRlN4VHJoZW15WHZzX2x0N1I0dmlMUHZXRF9mYU94RjBmY29lZk5RRjZ2a0sw?oc=5"
-    },
-    {
-      "headline": "Why HP Inc. Stock Jumped Nearly 15% Today - The Motley Fool",
-      "source": "The Motley Fool",
-      "when": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLURBY3htakJEOVR1bWo3bU5rRzgtNlRnR0dMSlBNME9UcGVUaXBuVzNGRlJkMWtxZ0IwUmFYRlF5VF9NSlZ1dkZ6Q3FETXVPYVJteVlEYlpwcTRDR1daUFlHb0pmS1VmZENJc1Rnc3Y0ckZwR3RNSklyeExyb1MtR3Y3UE1xNzc5Zmc?oc=5"
     }
   ],
   "insight": "Tracking HP Inc. (HPQ)."

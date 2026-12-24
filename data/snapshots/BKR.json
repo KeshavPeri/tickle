@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:50.925Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:32.316Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    46.66999816894531,
-    44.810001373291016,
     46.040000915527344,
     45.88999938964844,
     46.36000061035156,
@@ -24,11 +22,11 @@
     44.38999938964844,
     45.7400016784668,
     47.20000076293945,
-    48.08000183105469
+    48.08000183105469,
+    47.75,
+    48.279998779296875
   ],
   "6m": [
-    62.459999084472656,
-    61.52000045776367,
     60.06999969482422,
     58.40999984741211,
     59.150001525878906,
@@ -158,10 +156,11 @@
     44.38999938964844,
     45.7400016784668,
     47.20000076293945,
-    48.08000183105469
+    48.08000183105469,
+    47.75,
+    48.279998779296875
   ],
   "1y": [
-    45.189998626708984,
     45.29999923706055,
     45.25,
     45.380001068115234,
@@ -410,12 +409,20 @@
     44.38999938964844,
     45.7400016784668,
     47.20000076293945,
-    48.08000183105469
+    48.08000183105469,
+    47.75,
+    48.279998779296875
   ],
-  "lastClose": 48.08000183105469,
-  "oneYearReturn": 6.395227466631527,
+  "lastClose": 48.279998779296875,
+  "oneYearReturn": 6.578365546192659,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Baker Hughes Co. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUlNzMVM3eV8yVGhFTHdIMWdqMHZSQ3lwMHBYcFU3LWwzeEo0U05ZTER6cHhQOEdtVkRFek5JcTYwUXlpaVhRSk95ZjhXVFhTQUtZbjA1dHhJLUxYQ1pxcFgzMnM3aklOZkxDdUJjNGlUdTZNeW1WQllkaE1MRDJQYVVuNkZ6cFhVQmFnTWdpZG5VYlFqaXJEcHVyMXpwZlliRk1veHVtRWhPY05CYUhZc2xtZkdnSm1xQ2tKUXRZRjFFQkZUX3c?oc=5"
+    },
     {
       "headline": "Baker Hughes Is Selling a $3.5 Billion Oilfield Business Without Walking Away - NewsBreak: Local News & Alerts",
       "source": "NewsBreak: Local News & Alerts",
@@ -423,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONnVKNW5vc09QZ2JwOXQ1RjBIN0hFc3FtanlOSHNzUFNhM1Fmb05xQzV3X0E2Vm56NnhZYmd2ZVZqa0dfVGVtT21kSmhoOUZjQVVJYTVpQTNtUUFhdkI0ZkNnU294WkNYNkY5Tm1uXzFWNjk3WmROaDZORG5KTnVFV0kzdGtyOFNVZnRFY1h3UndLRHdOemNiRlBfalR3RnRUWF9IdjRTTGc1ejdEUGtLMEhWb2htRVk1OHJ6eHI1YW9JQXNKOUt6WDRPbFdSV3Q4cURR?oc=5"
     },
     {
-      "headline": "Baker Hughes Company (BKR) Stock Price and Data - Business Insider",
-      "source": "Business Insider",
-      "when": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pQ0JZQ3ZYeGdzUFlRYi01YzBkWWtVckt5RnBKLURhejRBdHJIbGFHQnN1WTZzb01uazRpYlNQYXMtLWJkN3kwQUZYMVJyVWloMldjVmFFVVcxdlZSVXdTYS11em1LLUE?oc=5"
-    },
-    {
-      "headline": "Baker Hughes Co. stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUlNzMVM3eV8yVGhFTHdIMWdqMHZSQ3lwMHBYcFU3LWwzeEo0U05ZTER6cHhQOEdtVkRFek5JcTYwUXlpaVhRSk95ZjhXVFhTQUtZbjA1dHhJLUxYQ1pxcFgzMnM3aklOZkxDdUJjNGlUdTZNeW1WQllkaE1MRDJQYVVuNkZ6cFhVQmFnTWdpZG5VYlFqaXJEcHVyMXpwZlliRk1veHVtRWhPY05CYUhZc2xtZkdnSm1xQ2tKUXRZRjFFQkZUX3c?oc=5"
+      "headline": "Baker Hughes Wins Major Long-Term Deal for Rio Grande LNG Services - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOWM4b1A5M0VtcDVsVUFfaWkwN3ZsR0N2M1JxaEtPVTJiblZzT0VmUEdVVWY5WDJ4b2tRZHVDOGRBeW1XNjJ5d1RQMlJ4WEcwQzZwWlFUTmZMY3djTzBwV0RMNDZqbjkwU25YTmF6QzBpeWJ6eXJJMDdmY2VVTFpoLTN3ZUVkZHVzMWNhdXp3WTczNmxpVVl6SUFR?oc=5"
     }
   ],
   "insight": "Tracking Baker Hughes (BKR)."

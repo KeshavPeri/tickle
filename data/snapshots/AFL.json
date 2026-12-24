@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:45.765Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:27.911Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    124.76000213623047,
-    124.31999969482422,
     125,
     125.77999877929688,
     127.51000213623047,
@@ -24,11 +22,11 @@
     112.37999725341797,
     113.30999755859375,
     113.62999725341797,
-    113.91000366210938
+    113.91000366210938,
+    115.06999969482422,
+    115.2699966430664
   ],
   "6m": [
-    116.95999908447266,
-    117.41000366210938,
     116.23999786376953,
     115.47000122070312,
     116.55000305175781,
@@ -158,10 +156,11 @@
     112.37999725341797,
     113.30999755859375,
     113.62999725341797,
-    113.91000366210938
+    113.91000366210938,
+    115.06999969482422,
+    115.2699966430664
   ],
   "1y": [
-    110.72000122070312,
     110.62000274658203,
     109.9000015258789,
     109.95999908447266,
@@ -410,29 +409,31 @@
     112.37999725341797,
     113.30999755859375,
     113.62999725341797,
-    113.91000366210938
+    113.91000366210938,
+    115.06999969482422,
+    115.2699966430664
   ],
-  "lastClose": 113.91000366210938,
-  "oneYearReturn": 2.881143791759427,
+  "lastClose": 115.2699966430664,
+  "oneYearReturn": 4.20357420089474,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Aflac Stock: 3 Key Takeaways Investors Should Know - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWS1FcWVHX0lxb0NESjVGZXU1YzlqbWxET1g5ZzJNaW5jazNpVmM4alFkOF9EV3AyVTM5LVMzaEVOWkg5endVcmk1QkxIaTNmRkdjZFUxYTVGdkNLYl95OFd5bmJvaEJudFk4UERWcUQ3aU10MDJVMU5GTlNWd1lMdTZfMDVXbmIxTEJKdHRPRzlqUnlPNzBNUll5b0Fqeld0WkFv?oc=5"
+    },
+    {
+      "headline": "Japan Post sells $1.18 million of Aflac stock - Investing.com",
+      "source": "Investing.com",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN2RBNDhKUGlEank2TGx3SndPSUhMN3l0TDZqVzNFdG0wY2tkQlNaRkQ5cGlwRDVWbDZQXzVRVGxienhiWGtuaUVrV1NCMnZIZjJZRFZid19ub0N3VEtiSHFnaDlSak9TNW9WTXNZNUE1ZVRzLWNsZS1KZGdMQTZlWmVwQVJ3aWdySDVEY2xQRHVjYVpOUGgzS2d4YzJCWG05RkVmQ092Yk5nR1hJ?oc=5"
+    },
     {
       "headline": "Aflac (AFL) Stock May Be 35% Undervalued After CFO Change - Yahoo Finance",
       "source": "Yahoo Finance",
       "when": "2026-12-23",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaUJUZEZGelphTE1XZEVaMmlOU3hweHFaVnl3ajlGSkk0NE40Z3pBMDJzVUM1Z3dWNXR3VnZCOEd6OE0tX1VQTzM0THdyaVdXTUN2ZlAxUDM3X1JJRW9ENlJDem1UM01SV2RYN3EwdTFsTE5GbnNiUm40VHRFMVkxUFppalQ5ZFRDRGZwSjNnM1k?oc=5"
-    },
-    {
-      "headline": "AFLAC Inc. stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNk5xb3BKdmhnRGtkUnNyblUyOWF6WUxoTFc2QWJIQ0o1M1pHdlVhcFAtZzdVNlpLTlVzaXVraWhMbW9nS19Lbms3bEhJRmJXUmlsSzlYMFltdklWVzk1Ykc4Wm91elBVZUExVjA2a1lTa1pscmxpRzJCbGVnYmxpaUxObVpqSDItekdMVEJCdHNGLXRiRWJfZVRJQXNWcUl5aVdIQnFtdTFVODdtU0xrb1FYenlQUnZRdExOVFVR?oc=5"
-    },
-    {
-      "headline": "Japan Post sells $1.24 million in Aflac stock By Investing.com - Investing.com Nigeria",
-      "source": "Investing.com Nigeria",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkJtSzNaeUFuQ25FaFNXTkw5QmFmZU9IcFg5cER1OEdVWEgzVDdCQTVGNElWazdIdEVDWHFfWV81VUVTMzNhdGU1QnFIYWFwR0J5ZjBhclBpYVpVNm5aTjRkWERkYmhYaTBZYnVLYUdFSkJreUJla0V6dXVVZW1XbWY3OXhEWXViSjNlcjVjelRUZTY4LUpxYjNpeGh0WHFtT01leFp3TQ?oc=5"
     }
   ],
   "insight": "Tracking Aflac (AFL)."

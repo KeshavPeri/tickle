@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:56.369Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:37.556Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    243.4600067138672,
-    229.44000244140625,
     208.97000122070312,
     210.86000061035156,
     209.3000030517578,
@@ -24,11 +22,11 @@
     235.1300048828125,
     241.10000610351562,
     255.13999938964844,
-    256.1199951171875
+    256.1199951171875,
+    253.4600067138672,
+    257.07000732421875
   ],
   "6m": [
-    173.2274932861328,
-    169.87249755859375,
     170.74000549316406,
     171.21499633789062,
     168.86000061035156,
@@ -158,10 +156,11 @@
     235.1300048828125,
     241.10000610351562,
     255.13999938964844,
-    256.1199951171875
+    256.1199951171875,
+    253.4600067138672,
+    257.07000732421875
   ],
   "1y": [
-    119.70999908447266,
     119.27749633789062,
     120.29750061035156,
     118.97750091552734,
@@ -410,29 +409,31 @@
     235.1300048828125,
     241.10000610351562,
     255.13999938964844,
-    256.1199951171875
+    256.1199951171875,
+    253.4600067138672,
+    257.07000732421875
   ],
-  "lastClose": 256.1199951171875,
-  "oneYearReturn": 113.95037764260438,
+  "lastClose": 257.07000732421875,
+  "oneYearReturn": 115.52263856711744,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "The Zacks Analyst Blog Highlights Okta, CrowdStrike, SentinelOne and Zscaler - Yahoo Finance",
+      "headline": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum - Yahoo Finance",
       "source": "Yahoo Finance",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSHljOWZESG5SWUJ3NmQxckZoYndIYkh0ZW9uQldpSjJPXzlCd0k3V0ZKNUlzVnJZbXQ2RlBMWXp4d0t5UGdTUVVJbHoyUVJVdGhtR25Uel9ZMHdrdTY1MmlLTVNnT1p1UUUxR2lJYjBKeVNqRTZiZG5uLWYxNmh0M1hYYloyS09tOENKSTl3cTJjdjd2VFdXSWNva201T2xKcWV6VC1vSk55dw?oc=5"
+    },
+    {
+      "headline": "This Magnificent Cybersecurity Stock Might Be a Better Value Than CrowdStrike and Palo Alto Networks Heading Into 2027 - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNHh2SUR4ZlFtWllmXzluOUxCaVZLRWxNb1EwLVpENWlZN2tsVzlYMVNWMmp5Tk1jTW1UV29xdHBCd2xBRllFX3IxQWtXNzNhV3NQb1ZHSlI5ZnFfbEE2RUE0U1hGakxxeV80bUxFUVpNNDNTZG1SR2NUR1MwczRlZ0doV2NoQVZlNUZnUzgzUk5KVHdneWtvUVd6akt6ZmFIQmQ1NkUzY3d4MTV3Q2Z2UEhYSkRhLW1WYlEwVklVTlloN2NUWGlfaWFrV3V5a3V3cTN4UUhKUXE?oc=5"
+    },
+    {
+      "headline": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks - Investing.com",
+      "source": "Investing.com",
       "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTF9SSGpELUppY2NQZVlSX2wzY29RLWlwd3RCYy1MeEpEQzlrcUJBeU9reWI4dGU1Yi1oWmRPbzg5Qld5bGhjRjhEb3g3QXFFNlpKZEtsSkQ5WmRPOXIwMGhpcmd4Z2JlOWJ6Vkpidkpib29CdUtYSFFFYTFKTGZ2TWg3dU1QNU91ZG04ZTE1VUtfU0QwZnlHTGpSTUJtUXc2?oc=5"
-    },
-    {
-      "headline": "CrowdStrike leads a stock rally few saw coming - TheStreet",
-      "source": "TheStreet",
-      "when": "2026-12-20",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX1hRMnNFOEpyOFhRVk1UaG1XcExqc1hJOEtvVTB3Q214Unl0VUpaUlIxRk1ENk9CVmtXaWtzdFIxTzd2ZngtUlJMRkE3T2dFNmVYQUNEcGFmNkFiNzJCOFhhcHBWVDBNQkdyUzVEVDdCVU5kMUo3a0tPb20xZHZMcXhnYXlid3BKWngxdmZmeDVwaTg?oc=5"
-    },
-    {
-      "headline": "CrowdStrike, OneSpan lead overnight rally in cyber stocks on security fears - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSjRlSmphUHFSRU5wdkZ0Sk5zdlpqN0Z6elpScjU3VUYxVUZ3SGxrQzM1VHJOM0pmOTdWVjk1RDNmVk5XT2Vlc3lkc0Y2bjRhWlN3UUtPTHQzNGVTNk4ydHJpMXp0UXpTNDIxV1liTG1OREluSHp4cjYyS3RkY1FWVDc4RWJoYTJPRkY3c2l4RldCenJKUEtQQUNJNm5TVjgtMlAxbGJ2RTM1UC0wTWFXOG9n?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ0NiSWk2MExlZEJseUZ3dEs1YmJxMHdCVWRTNWwxOG5iUE56NXJlalNBX2NrX3hUbXNjb1cyaUxhRVNtak00Zlk4Z3Y4M1FhbUVBdlY3d0tvNFhlZEQ5TTREOEtmQndWNHhBMk1zcmRMNTZJOENUTXhIV2l2cDRfSlJwbjJDZVlWTEJmZ1lhaWUzWk9ZSEJtbnU1Mm1kZC11WGc0MWVvNnBNQ0tuRndfTFlfWDVDeTNPSUdZOGYwelNiR19tYnM4dDJDNkpzRzVFVjhXSXMyajM?oc=5"
     }
   ],
   "insight": "Tracking CrowdStrike (CRWD)."

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:02.125Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:42.355Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    1018.0499877929688,
-    968.219970703125,
     999.4000244140625,
     982.77001953125,
     978.219970703125,
@@ -24,11 +22,11 @@
     1034.4000244140625,
     1049.550048828125,
     1054.31005859375,
-    1055.02001953125
+    1055.02001953125,
+    1054.4200439453125,
+    1061.9300537109375
   ],
   "6m": [
-    1064.3800048828125,
-    1094.6800537109375,
     1088.52001953125,
     1092.18994140625,
     1115.93994140625,
@@ -158,10 +156,11 @@
     1034.4000244140625,
     1049.550048828125,
     1054.31005859375,
-    1055.02001953125
+    1055.02001953125,
+    1054.4200439453125,
+    1061.9300537109375
   ],
   "1y": [
-    760.1300048828125,
     758.719970703125,
     763.2999877929688,
     765,
@@ -410,11 +409,32 @@
     1034.4000244140625,
     1049.550048828125,
     1054.31005859375,
-    1055.02001953125
+    1055.02001953125,
+    1054.4200439453125,
+    1061.9300537109375
   ],
-  "lastClose": 1055.02001953125,
-  "oneYearReturn": 38.794681535285534,
+  "lastClose": 1061.9300537109375,
+  "oneYearReturn": 39.963371825684256,
   "marketCap": null,
-  "topNews": [],
+  "topNews": [
+    {
+      "headline": "Equinix (EQIX): Is Its Data Center Growth Story Already Reflected in the Stock Price? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjFKRTY2TEpFekVHSFNic1RudGZFcFZtRGd4NDJpTERCMFlqUTVQT01seUxaR180WWtjeE5NblBRVkFYeldMQnF2MURnWjZUaTNkVnpSd2FHN19fQmExWVpCZkZxd1lLUkdoNURja3BvUTdmU2FZbDU0dVhKc1QyX2RabkVQaHRoNEhNbVFjOVVGWVdIV2FfYTdDWjg?oc=5"
+    },
+    {
+      "headline": "Equinix Inc. stock rises Thursday, still underperforms market - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMDZaV1JHM0s4ekhRMGRjTThLeW9qRHBsT2dQa2NWWHRIOURMSGN6NVBXQ3lpcU9raHlIVXVvNEZNU1M3bDNNY3dLZEE4TWRYbEFGcTYwWXV6eWl6d3kySEJ3a3kwaUp1YmE1SjljbjMxVDh5NEE1cTIwWjFLZXNPZHBNdEFKdXhyX3V5SnIyTlMwcUJYTWpna29rX25CUmJfTEl3aU5ocW9WcW92R0g5OXcxV3g3WGRiNW9V?oc=5"
+    },
+    {
+      "headline": "Equinix Stock: Is EQIX Outperforming the Real Estate Sector? - Barchart.com",
+      "source": "Barchart.com",
+      "when": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbDJRbmdZWXZlSHBfWFZ6T0pRLU1Yb0Q5cTZ1R19KTnlLcnJrVTF2WTNZV1RXc3l1QkhsVzE0MFN6Y2hrQ24tcUlVaE10RDBZX0ltcEtpMkF0MlNPMXM4Zi1ldmh2NG0wUlZKeEotcDduZzFHeUp4VHo4UUxZNy1ld3hxb2ZSLWVrSzBpdGx4T1VXZWRnVnhUeVZIS21EWXAzQzNqNA?oc=5"
+    }
+  ],
   "insight": "Tracking Equinix (EQIX)."
 }

@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:11.562Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:50.788Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    172.3000030517578,
-    174.49000549316406,
     175.80999755859375,
     180.0800018310547,
     184.8000030517578,
@@ -24,11 +22,11 @@
     172.5800018310547,
     169.22000122070312,
     174.39999389648438,
-    170.57000732421875
+    170.57000732421875,
+    172.25,
+    171.25999450683594
   ],
   "6m": [
-    142.77000427246094,
-    142.24000549316406,
     133.5800018310547,
     127.48999786376953,
     125.7300033569336,
@@ -158,10 +156,11 @@
     172.5800018310547,
     169.22000122070312,
     174.39999389648438,
-    170.57000732421875
+    170.57000732421875,
+    172.25,
+    171.25999450683594
   ],
   "1y": [
-    250.3800048828125,
     251.17999267578125,
     252.61000061035156,
     253.8000030517578,
@@ -410,12 +409,20 @@
     172.5800018310547,
     169.22000122070312,
     174.39999389648438,
-    170.57000732421875
+    170.57000732421875,
+    172.25,
+    171.25999450683594
   ],
-  "lastClose": 170.57000732421875,
-  "oneYearReturn": -31.875547568563995,
+  "lastClose": 171.25999450683594,
+  "oneYearReturn": -31.817820088921117,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Gartner, Inc. (IT) Stock Price and Data - Business Insider",
+      "source": "Business Insider",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0cGE2bEJfMkgwODNPN3BDemxFRjNLeU82czBzLUthYjhYeTN4VWhvNmZlc0RPWm5WZjZLdGZpb2ljY3lmMTNLYW9MTUg3elBzbTNCN0ZBRnVjWUxYNlpXMzRwUEZFUQ?oc=5"
+    },
     {
       "headline": "Gartner Inc. stock underperforms Monday when compared to competitors - MarketWatch",
       "source": "MarketWatch",
@@ -427,12 +434,6 @@
       "source": "Seeking Alpha",
       "when": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUUVpb0FsYktVSGh6TnhRdmV5SFMwWEJJYzl5UVdueGpkQ1REMmRNMlVXUHF0Y2FfNmFqdm00X2lIR09ialFVdURmM2E0cnE1enBjV3Z4V1NsX1lCYjk1a2NnNXgzanY1bjRibWxOS3J6aGl0SDZ1SUhzaGlEcnRnWTJBNDNHcWRWNENLNFNSaHdFeWFw?oc=5"
-    },
-    {
-      "headline": "Gartner Stock Rises 27.3% in Six Months: Here's What You Should Know - Nasdaq",
-      "source": "Nasdaq",
-      "when": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVTY0MUxJZG1fQWwzM0xWZTRwX29EdERXczhwR1o1Zi13bHhtMmYtcUQtMUJzdnludXpiQnRsV0dSS1hBYWhXVlBnLU5wd3J1T1FsZFh1QjJ2Q3lSYmtlbWYwU2pDU3oxV3hxWVFremZwRmVQbWxSNmlBUi15Y2RWMWl5UVp0dHQtUXV0TlFIQlpJVjVfRXdNRg?oc=5"
     }
   ],
   "insight": "Tracking Gartner (IT)."

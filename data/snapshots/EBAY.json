@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:00.538Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:41.214Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    117.22000122070312,
-    115.58999633789062,
     117.63999938964844,
     113.7699966430664,
     115.54000091552734,
@@ -24,11 +22,11 @@
     101.19999694824219,
     99.62999725341797,
     101.08000183105469,
-    99.05000305175781
+    99.05000305175781,
+    101.12999725341797,
+    98.30000305175781
   ],
   "6m": [
-    109.18000030517578,
-    109.31999969482422,
     107.88999938964844,
     108.23999786376953,
     104.94000244140625,
@@ -158,10 +156,11 @@
     101.19999694824219,
     99.62999725341797,
     101.08000183105469,
-    99.05000305175781
+    99.05000305175781,
+    101.12999725341797,
+    98.30000305175781
   ],
   "1y": [
-    84.05000305175781,
     84.5999984741211,
     85.20999908447266,
     87.73999786376953,
@@ -410,29 +409,31 @@
     101.19999694824219,
     99.62999725341797,
     101.08000183105469,
-    99.05000305175781
+    99.05000305175781,
+    101.12999725341797,
+    98.30000305175781
   ],
-  "lastClose": 99.05000305175781,
-  "oneYearReturn": 17.846519280627547,
+  "lastClose": 98.30000305175781,
+  "oneYearReturn": 16.193859130892907,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "eBay Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "headline": "eBay Inc. stock underperforms Wednesday when compared to competitors - MarketWatch",
       "source": "MarketWatch",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSDVXTlRlT3ZibWtNSVdaZS1qQW5DSXZIY0dSU1FkS2MxR3FFQ0hrWnc4Rmx2V0F4TW5PQmRrUlRndUdCSlZyWV9NNUJSQmREenU0ZXg4dWRwT3BrOTRwYmdNdDg2RW9ZV0ZrOWpQQ19fUU5oemhDQjBzbFdGbGV3aElhNzkwMkVWYlNvUUFJc29HOXd3NlBPR0NSZmlQaHBqOEcxcl9OUUJ1c2xlekhxQU80eXRMbUZISENfTQ?oc=5"
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc3MzUnZFMHVmaHhzdkxZR2ZsTnBWOFhIclBIZ1JzRzZQUUM2TlBrT2RCWTN1NU5HbjJtUldTNklzSVlVM29KZk4zM0hZeGo2SHQzRW1CN0s5bUxfRE4wSUEtaEhiall3dVdvOWxvakRXVjV4SEJ4UjhWLUtZVy1zZ3VVcjkxaWl3dHF2Q1RSTWs1OV9kOHBkQy1XRWozVU8zazNNa3lvS184NjJNbkV6SEIwQ3oyVWNDSFBRLXpyVVZDc3RZSkE?oc=5"
+    },
+    {
+      "headline": "Strategy Eliminated eBay (EBAY) Position as Stock Reaches Valuation Targets - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaHdfc09aWUZkUDFRR3hhaWRncjF1cjRtbF9BVkRTN2FNRmxmaGhoajh1SHZuNWtDeFN6UFdkd1hfWDI1OGJCcXotY1pWU0Q1MGpPUnFVUTN5dndPZGVXOHRaSGJaVnU0dW1CNjVFOEJlT2ozbjNfVDZydjBrUldFczRPeGdseG5xVUE5Tmx3eHJFalV2b3FaSzNieE5Fci1ENnVrWnpn?oc=5"
     },
     {
       "headline": "eBay Inc. stock underperforms Monday when compared to competitors - MarketWatch",
       "source": "MarketWatch",
       "when": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd1RsOHNjdDlJX2p4WHJpbWozSFdZeGEtY2tsNy1VX0dwRjYxRFRkSlFNNmdDSnpEUVpjaXVaanA0QzlzeDluWkhlTTZVTmotN3B4ZE1lWDRZQkpDcXJvakc4RnNUWDZicmtSd05lMGNuSXJlenVmMi1PazR1VDF2bVRCbUNROC02SXA0OUFOLXlLWkdIODZxblZ4Tm9Md3ZHaHh5c0EyM1BYaUJDZFhFOGFYempuUWpZOW10TkQtX1VrQQ?oc=5"
-    },
-    {
-      "headline": "eBay Stock: Is EBAY Outperforming the Consumer Discretionary Sector? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlVUXzJYb0x3SUd4Qk01OEFWaHVZOC1ZWnIyb2t6aXp5SHdyQlItcHNtWmlmRjFrdk1qdDVkN1pZTVZOcTRxeUgtWnFSSUxkTVlmV29NeU9TdEdzUHhiRnZLdFlUWlhtZkdXTkE4cFFtWFRRRUNaRDlza3Z0R016OV9RX1NJaGlhQU5IcmxidDA0N0p5OWpoekZHZWpMc3lWQ0pnLWt3?oc=5"
     }
   ],
   "insight": "Tracking eBay Inc. (EBAY)."

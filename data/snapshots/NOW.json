@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:27:17.368Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:55.984Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    88.87000274658203,
-    87.61000061035156,
     91.72000122070312,
     91.73999786376953,
     92.16000366210938,
@@ -24,11 +22,11 @@
     75.91000366210938,
     79.13999938964844,
     79.48999786376953,
-    78.58999633789062
+    78.58999633789062,
+    78.9000015258789,
+    78.08000183105469
   ],
   "6m": [
-    104.1500015258789,
-    101.33000183105469,
     95.4800033569336,
     95.04000091552734,
     93.01000213623047,
@@ -158,10 +156,11 @@
     75.91000366210938,
     79.13999938964844,
     79.48999786376953,
-    78.58999633789062
+    78.58999633789062,
+    78.9000015258789,
+    78.08000183105469
   ],
   "1y": [
-    154.36000061035156,
     152.58999633789062,
     153.88999938964844,
     154.5800018310547,
@@ -410,29 +409,31 @@
     75.91000366210938,
     79.13999938964844,
     79.48999786376953,
-    78.58999633789062
+    78.58999633789062,
+    78.9000015258789,
+    78.08000183105469
   ],
-  "lastClose": 78.58999633789062,
-  "oneYearReturn": -49.086553493690325,
+  "lastClose": 78.08000183105469,
+  "oneYearReturn": -48.83019614329322,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Down 49%, ServiceNow Stock Is on Pace for Its Worst Year Ever. Time to Buy the Dip? - Yahoo Finance",
+      "headline": "ServiceNow Shed 50% in 2026: Wells Fargo Says It Will Double in Price - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLVB6RDZ0cGNvYk11blVUM3ctdmVEOW5TRHBkVktwVVVhcEpwMGY3SURUcGpKNXlUSGtmeUxtMk1kSDJ5Si1ubXFUOHZLb1NyNDJ4TFV1cU13Z1RXU3Jfck1Eb1lpMS1vbTRfeEhmRVFpOExzaU54SGdESTZlODdhQlhnRVhId29fSTdOdzIzZXhMX0NZd3JWeFpB?oc=5"
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTUJMZG5UWUZTcGNRTlpWZjBKc2VvT3JUdmtLck9MMlV6ZjlXWjVZX3BlNDBwUTlxT3Y2ZkliMnZOSVQ5b1hURHVRVjFsdHJPQ2dCTXltaXZXdU1FT1N0M1dxYk5FYkt6NTVMSXU3SzhzSnBsS2Rlb3ZCYkpHTG5JNF9pbFVWTGdDMi1nZjdYbDlmOXBMMzlWX253?oc=5"
     },
     {
-      "headline": "Down 49%, ServiceNow Stock Is on Pace for Its Worst Year Ever. Time to Buy the Dip? - 24/7 Wall St.",
+      "headline": "ServiceNow: AI Unlocks Revenue Growth (NOW) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbmxPaVZPaE9VeWtFY2Izb2NCLVBFVlJQMWtsSXlZTm5nRWtGV0RZRHV4bWEzLVVDU0o5eUt6bFJGZ1hCelFTSVhjV0xtd204NXVlRUtGdlRrUi1heWMtaC11SWdfVWxXeFg0cm9hRVNLVGVZU0Y2V3ZLcEttaXJMOVlxbw?oc=5"
+    },
+    {
+      "headline": "ServiceNow Shed 50% in 2026: Wells Fargo Says It Will Double in Price - 24/7 Wall St.",
       "source": "24/7 Wall St.",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVmV6VU9zQkMxOWhHY09hOHh0eE83dWYyLU1Wc2NyUVlyZzczZ2tobTFvNXFNNUh6LUJHTjdzSERESmZkZ192aFY0SlRZcFkteFZPd1gxOWxIVXR6WU1PcndLdGFQSGp1TDNFTVhyX2JhZEM3bTZ2TWJTNVBuVk8xelFXbjA4UlozUkpEQlJVc3Q1U0R3ODMtSURZazBBMEE3TG9PX3V1Q3E5QmxtdG0yeUJYc0xjMTZCODBjVkd3MXo?oc=5"
-    },
-    {
-      "headline": "Can ServiceNow (NOW) Stock Rally 40% From Here? - Trefis",
-      "source": "Trefis",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaXBYRThSb3pkOS1lUnFYRHktamlHbnFnLTdvWVJHZ1gwRDVTOWszTHFNdTctaGRVMzRXakdBNlhobnFhLTBWWTdfQmVNd3l3NEFjaE1vR1NFeFJqMHBaLVlwUEQ1aTFjel9ReWk3UzhSUTZTSHlGWDZKLWIybnVJTkxqekE2Rld2TWxnWjNfRTJkbU9wd2cwLVRkRWNfVktZVlpUU2NB?oc=5"
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNzloYm1TZ2ZUNzJmNVlUbEJ3a2hpdjZ0ejgtSENsaWJIb3NFU0ctM0Exdm9NcmhNaWRKZGdpeWplN3lGUURLcl9kV2ZxX0JOYVRZQl9fZndfbkY1OEFQRmFISUgxYTlreEw1Rm9IWGxrbnJ2VG11bjlSWXBLT2RZbkVHbnc3V2dXREVPdTBfUVJVUXBwSlZmWFNoUHBrd1lWdkZjQlF6T2dYcFhlM2s5bA?oc=5"
     }
   ],
   "insight": "Tracking ServiceNow (NOW)."

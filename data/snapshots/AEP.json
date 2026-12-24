@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:45.723Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:27.858Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    124.97000122070312,
-    125.13999938964844,
     127.19000244140625,
     127.30000305175781,
     127.58999633789062,
@@ -24,11 +22,11 @@
     121.52999877929688,
     123.54000091552734,
     124,
-    124.05000305175781
+    124.05000305175781,
+    124.80999755859375,
+    125.45999908447266
   ],
   "6m": [
-    129.30999755859375,
-    129.75,
     128.27000427246094,
     127.69000244140625,
     130.3000030517578,
@@ -158,10 +156,11 @@
     121.52999877929688,
     123.54000091552734,
     124,
-    124.05000305175781
+    124.05000305175781,
+    124.80999755859375,
+    125.45999908447266
   ],
   "1y": [
-    115.1500015258789,
     115.30999755859375,
     115.66999816894531,
     115.7699966430664,
@@ -410,29 +409,31 @@
     121.52999877929688,
     123.54000091552734,
     124,
-    124.05000305175781
+    124.05000305175781,
+    124.80999755859375,
+    125.45999908447266
   ],
-  "lastClose": 124.05000305175781,
-  "oneYearReturn": 7.7290502891384785,
+  "lastClose": 125.45999908447266,
+  "oneYearReturn": 8.802360368381132,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "American Electric Power Company Stock Price Forecast. Should You Buy AEP? - StockInvest.us",
-      "source": "StockInvest.us",
-      "when": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9NYWQ1bXYtOW5EMmNNby1oUl9OSnByQjd2elNDRWtYa1A1aWVYM2YyWU13MVNZYkRsYXZnT19idzI0emZRbldF?oc=5"
+      "headline": "American Electric Power’s Data Center Boom Comes With A Financing Bill (NASDAQ:AEP) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXhpRkJKa0F0Z0cwNTZxS1BRVDFfMVg4bDN3YnVKSzNscm1HWU8xc3VSNVdnRzN3RHdCY2t5NVZ6SUo4NnppbWFzeVF4OUtNQk5oc1MwM2RUZDJHRFlNOUxYMko3TVUtVUR4Y0Z0NVlpdlNJTHFrSThaUUV2WHc3QXJ6VjBJenRLRGEzQXdkVUJ4WHV4M2ZqUno0T3JSUVBzSFBOTEVENmlORzd3N0Fj?oc=5"
     },
     {
-      "headline": "American Electric Power Company, Inc. (AEP) Stock Price and Data - Business Insider",
-      "source": "Business Insider",
-      "when": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jWldkNEhqUlhweWpDVnhKSWlJenhNZjN3aU5wR2VyVFdsdHNqdm5WQXRFOUdVTEVMa0N3TzhfRXFPWVpOMWJBTXhPMzYwWW1kUDV0WmtlVXFjZ3ZRekp0Y1hiLVBTaE0?oc=5"
+      "headline": "American Electric Power Company (AEP) Stock Looks Pricey Based On Dividends - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGt0MnNueHYtTVVYTFJuZDQ5ZjVXUzZtX014bFVaZTVXYUJIQlpsUkplazdvOVRaUEZvZDM3OGt3ZEhvMkRuT0xQS3BKUzNjQmlJdzBTQW02VVAzOTlwV1Q4VVhkVDcwRHhtb29Wak1Xb2gxNkVQZVZKX095Y0t3SWl4bU1qdk8wN0lVVkRqTmFkNTBOMmg3bXhwc05CRnNvZ2c?oc=5"
     },
     {
-      "headline": "American Electric Power Company (Nasdaq:AEP) - Stock Analysis - Simply Wall St",
-      "source": "Simply Wall St",
-      "when": "2026-12-20",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYTJVWDQ1NzI5N19wbENWNXdzSVlFX1NfQlBHMC1rRHdSU2ZCeVI3TFIyeGZsUGJTaUx4SEE2MUxPSjVpeU5pbkpiYzdqd3RtNlBEVERPdFk1Rl9BWDdJNEpFWHlocFpNTzRRbFJGcTdmazJZcDlVZWZEMGdwbDVHSmJR?oc=5"
+      "headline": "American Electric Power Co. Inc. stock rises Thursday, still underperforms market - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ3RpM2hqVWxSNW1BczFnbTZHWmFUTFZxdXdRV2pMSW00OG9SY3pVM21tczhyWm9xN3BBbEVncW93ZGRZcFQzUU15T09ldFB3M1U2TDRWUGRuN2lTUlZBZWVjN2JFTFpta091X3dJQjNFc2hBbS1DME9VcnNFZllUbDRxTjFmUHlOaHFSd3JYVlBYUURYYWdpZmdyd1Fmd0dhY0lCREVrV3c1ak02azVhdFVKd1I5STJ1SzA4Tmg2aG9DMkp0eFY2Mm9GMU0zUTYycVlDNg?oc=5"
     }
   ],
   "insight": "Tracking American Electric Power (AEP)."

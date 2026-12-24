@@ -1,10 +1,8 @@
 {
-  "builtAt": "2026-12-23T07:26:45.272Z",
-  "builtDateUTC": "2026-12-23",
+  "builtAt": "2026-12-24T07:33:27.419Z",
+  "builtDateUTC": "2026-12-24",
   "source": "yahoo-finance",
   "1m": [
-    301.19000244140625,
-    301.7099914550781,
     302.1099853515625,
     310.7900085449219,
     316.7200012207031,
@@ -24,11 +22,11 @@
     304.8900146484375,
     306.510009765625,
     311.0199890136719,
-    307.760009765625
+    307.760009765625,
+    312.3599853515625,
+    312.5
   ],
   "6m": [
-    223.22000122070312,
-    222,
     218.75999450683594,
     218.41000366210938,
     214.60000610351562,
@@ -158,10 +156,11 @@
     304.8900146484375,
     306.510009765625,
     311.0199890136719,
-    307.760009765625
+    307.760009765625,
+    312.3599853515625,
+    312.5
   ],
   "1y": [
-    257.010009765625,
     258.1000061035156,
     258.8399963378906,
     259.6099853515625,
@@ -410,29 +409,31 @@
     304.8900146484375,
     306.510009765625,
     311.0199890136719,
-    307.760009765625
+    307.760009765625,
+    312.3599853515625,
+    312.5
   ],
-  "lastClose": 307.760009765625,
-  "oneYearReturn": 19.74631262271863,
+  "lastClose": 312.5,
+  "oneYearReturn": 21.077099035273285,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Automatic Data Processing (ADP), Why Is Its Latest Update Drawing Attention? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcXBEV011RGFvYjhrMy10M1h6VjhnMjhvaDI1enhTRUdSSlE3V19qdTJVTlBZNlkyQlpaU1dBZ2tidTFSSlQycEl3Qks5OXYwUWp5emtMc1hZY21DSmkyaHJQLUFZVGwyNHRWT2s4MEE1Tnk4N05ZaVQyVTdxTnhTMGhmNWJLd3ZIY1owV1ZNVUZqV1Jta2JkOVNIWHVhVFU?oc=5"
+    },
+    {
+      "headline": "Automatic Data Processing (ADP) Is Back In The Spotlight, What Is Driving Attention? - Simply Wall St",
+      "source": "Simply Wall St",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbm01MXI0Y0ZhMkl5bW5aU21FckdKRE43ak1uUlRsYTFhZDloenJnSHlpTjF4eU93Z0I3bFhXcG5PQ282MEstM1BEdHJlQVZxeU1tYUljX0xXYTFXd0hidTRMekNmeUljQWZEVFhZVEJCNWJYSVo0SmlUa29DcWZGSEsyVjJBdER5M2NxaWlkYzVZRlYzWmdVUF8xVnJqemsyRE9jOVBnNVZJLWtCc1JUcThuSWNXb2l6ajduSUFBck5YbEpKRGdrVTM5NVVtLUloRkNmdGllbjU2U24wRE1jYlQ1Mk5RZHFh0gHuAUFVX3lxTE93dVU4aHgyc1lPNVkzR2tzTFRXXzh2MjEzR1ljVDRuaDh4NWJnaWo3aXFVTU0xbktQVmZCRW4zTVM5blJZaVMwV3RIZkpYNERZUW9tMEI2U3FjdHBJblFLbGhIS1llRlRUbFdLQkZWSVNkbWliSUlsc2JRVHAzX042bEx6UldkY3g1dVZ2d1lvMldEbmdiRmVhTFNFbTJVREhQVTFuQlozQlVsaGpHZ1JnQTc5d0x5Rm9wem1HMmtXUXVaWmlIVnFFbHN3UmdueVR5eHhENGFZSTdIWHBHOHp2UVZNT0x2MEhUWDdXaGc?oc=5"
+    },
     {
       "headline": "Automatic Data Processing Inc. stock outperforms competitors on strong trading day - MarketWatch",
       "source": "MarketWatch",
       "when": "2026-12-22",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdnNEbC1zdFA3ZmloN1A2RC04SjREVjQ1Q05FX3ZQOEUzQmd4NjBMY3ZzWVR0RzRreHZYbXNtcFdvZkxBUFJ1ZE9TXzNhYjJ2c3VMT2JvR0lCZTVhdFdfR1FOUHRfWExCZzJTU29GV3B5QTk5emFtT1pCWlo3U2lSNC00X1hhaGxhR3pxZS1HNU02dlBuektTS3VXaGN6V3ZQRndfYzNnLWtFeERhNHdySWV0VTJxWHUxMkFCTVdYN2tvYnY4NW56TThIcGlseHp6WnhNU01ILTVlcHlIelpCUjFDNS12emhweTV4dG11TE8?oc=5"
-    },
-    {
-      "headline": "Automatic Data Processing (ADP) Stock May Be Reasonable Following Raised Outlook - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcjJmN2NkMFBYcm85aFNqT2VZOTA5a0llOWZoVEVlMDlwOV9ld0sxb09fZE1Za2ppX05GNzQ3cXZtOEhNRG1hdFNsaEwybWZSNUNrX3VaYUF6QW9wYTdjamItdEk2SllMRkFKTkU0NWwxcURhc0pyaDA2MDBGYml0dVlJZEVNQzVDU3B1LUR0UFBMZTQ1QmtfVXFWYzktY0RqOWc?oc=5"
-    },
-    {
-      "headline": "Automatic Data Processing (ADP) Receives a Hold from Wells Fargo - The Globe and Mail",
-      "source": "The Globe and Mail",
-      "when": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOXE0Yk1KTjRvbVo1bE52TzVJUWpaWEZ1S0xPUHpfNjhKaGR4ZnpQdjF4VUlQOG5JRW9pZlFobGxFMzFEMXJEZ1hCNUNNcnNjeDBiU0RCTGgwS1YyOGItZ19Pc2FmVEw4OE9HVkszM3BCY0U4eXVjZUpTOVR3UTdIanhhdURKcVc0VUgzb3MxT0pjdlprNUdiUmlSR3hxR0ltTVAycUZNOFBIcEZpX21fbkYtZVAwaHdsUXphdXc3VXhyeUEzemQ4Tl9LSVFfMmd5dGxadTJjanBKb3ZaQmVV?oc=5"
     }
   ],
   "insight": "Tracking Automatic Data Processing (ADP)."
