@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-24T07:33:44.206Z",
-  "builtDateUTC": "2026-12-24",
+  "builtAt": "2026-12-25T07:47:21.717Z",
+  "builtDateUTC": "2026-12-25",
   "source": "yahoo-finance",
   "1m": [
-    312.489990234375,
     320.7200012207031,
     324.54998779296875,
     323.1199951171875,
@@ -24,10 +23,10 @@
     303.489990234375,
     302.79998779296875,
     306.1099853515625,
-    303.1199951171875
+    303.1199951171875,
+    310.44000244140625
   ],
   "6m": [
-    228.3000030517578,
     221.2899932861328,
     218.6199951171875,
     218.14999389648438,
@@ -158,10 +157,10 @@
     303.489990234375,
     302.79998779296875,
     306.1099853515625,
-    303.1199951171875
+    303.1199951171875,
+    310.44000244140625
   ],
   "1y": [
-    290.0899963378906,
     292.1300048828125,
     293.42999267578125,
     291.3999938964844,
@@ -411,29 +410,30 @@
     303.489990234375,
     302.79998779296875,
     306.1099853515625,
-    303.1199951171875
+    303.1199951171875,
+    310.44000244140625
   ],
-  "lastClose": 303.1199951171875,
-  "oneYearReturn": 4.491709105377013,
+  "lastClose": 310.44000244140625,
+  "oneYearReturn": 6.26775656473178,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Will $1b Buyback Change FactSet Stock Narrative - Yahoo Finance Singapore",
-      "source": "Yahoo Finance Singapore",
-      "when": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOejZMN245a2RBZXdxVEZITmRDQzdKWXZGcTZEdTdnTEJqeVBRV19mUmJYOWIyZm84S2E5T1l6a0ZsZHJtN2dnd1BnZnIteTlUSHFpSFZqZVRTVmhHTU1Hd3lxU3J1ZWdfNnQ2MlpxM2ZsSWVkWFkwRzNOa1FzN0pUV3NyckNGWlU?oc=5"
-    },
-    {
-      "headline": "Factset Research Systems (FDS) Stock Price and Data - Business Insider",
-      "source": "Business Insider",
-      "when": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIQjZucEFGdW9sZlJYTmxjT2dkOThVYl9lcFVUYUh0Z1czSTA0MUczT1JzY1pGQW12cXliZGEtTGhub3JEU0pxa0lkU2YyUURpcXRjbENDWHRLbERZdm43TGhFOEY2cXM?oc=5"
+      "headline": "Is FactSet Research Systems Stock Outperforming the Dow? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVkpEcFkwSlZUR0lad0I5cnNZWjl2SVJSMlVhSll1bHhDaExDRFRNdDdQUFFkYXUtZHpuYm02WktaanhPMTlKV3RMdXUwQWhVZDZiZUNzNHJtQ2FTWXNIR2V0RXNLNDZLVWtLSFZ4NEFWUVR0U2cxak5NMnY0R1pRMXFxWU5HVmhRV2t0ZFdBWDY4MGVCM0hJN1JYUURzVU9vaDhENGFER3B6UldnSEE?oc=5"
     },
     {
       "headline": "FactSet Research Systems Inc. stock outperforms competitors on strong trading day - MarketWatch",
       "source": "MarketWatch",
       "when": "2026-12-22",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMnZNTWp3dmk2MVVha3dwTWRhMWt0V21sa19NMjhWM2NZeThsYnRFa1E0blk4c2RvT1p5M3RsRUZCVWxCTUNoMW12bGpLTjNuX2ZmWFlCMkpiTHBSRjJoa0V1ZVY0SFJNUXE1QmR2c2pTeFRzWWRpamNHUjhaZ2xLSVpNYUx2V09QWHNYcTBpYmQwb1pUVFNIZGVJTER2bzZ3Q2t6QlNubktMZVR6aXZQSGhVNUJmdGo2WUdKbklTV3o5YjJiT2hfOUVqUGJDaGxTQ25WQ280NA?oc=5"
+    },
+    {
+      "headline": "Redefining Industry Peers: A Spectral Clustering Approach to Equity Classification for Custom Risk Models - FactSet Insight",
+      "source": "FactSet Insight",
+      "when": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc3JTR2FNM3c5bzZaVjRjY2FMRFJPYmF4SVpkNzExWVZ1M3AzOTNab29fdDhnSUVNTzI3bUIzdDhvUGJoSk5aNkhKa0o3NzhHdHRMSXpwUEpUY2hzUlNDcDZkUnYwRE9VTFFyd09xUkNVV1ViZzVuNVR2dzdodEdTVTNNQ0dOQU1sUlFscjZYcVBoTjdROXR5NTM5X3BET0xXNEZOZUFjbFk4UVNlM0FMeURkN29QNTRKc3JWZ1RpTmhvXy14b00yX1VvanDSAdwBQVVfeXFMUDZ2aS1NenJIMUJHdUJIeXc0bENadUkweElBTXlHamFYTnJzVlloaXNjeThKZDA5SWJ2NDhPVHd2ZW9jMkZyYWlqNnRhaUpfLTY3cTdPZ1FoUlNxclluWHdwYVU0LU9OcGdtR0s1Q3JUSVo0YzA0U1pwaHFOY3JJbmhWeWszS1A3a3RmSU9JcGJPdC1Gend0b2ktY21pd0NMUWdxeFpQeXd2TzQ2X1ZQMHhKUG9MdWNBTjdkMDN1Y0YyeXlYbEFGY1dIN3NmU1FRektjZnJ4QXFLSmJaYw?oc=5"
     }
   ],
   "insight": "Tracking FactSet (FDS)."

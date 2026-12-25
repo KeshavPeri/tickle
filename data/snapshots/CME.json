@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-24T07:33:35.579Z",
-  "builtDateUTC": "2026-12-24",
+  "builtAt": "2026-12-25T07:47:12.151Z",
+  "builtDateUTC": "2026-12-25",
   "source": "yahoo-finance",
   "1m": [
-    304.42999267578125,
     309.25,
     311.739990234375,
     313.1000061035156,
@@ -24,10 +23,10 @@
     312.2799987792969,
     313.80999755859375,
     317.25,
-    319.6499938964844
+    319.6499938964844,
+    321.9599914550781
   ],
   "6m": [
-    252.5399932861328,
     246.3800048828125,
     245.1999969482422,
     242.25999450683594,
@@ -158,10 +157,10 @@
     312.2799987792969,
     313.80999755859375,
     317.25,
-    319.6499938964844
+    319.6499938964844,
+    321.9599914550781
   ],
   "1y": [
-    276.3800048828125,
     276.7300109863281,
     278.4200134277344,
     275.8299865722656,
@@ -411,29 +410,30 @@
     312.2799987792969,
     313.80999755859375,
     317.25,
-    319.6499938964844
+    319.6499938964844,
+    321.9599914550781
   ],
-  "lastClose": 319.6499938964844,
-  "oneYearReturn": 15.655976644192737,
+  "lastClose": 321.9599914550781,
+  "oneYearReturn": 16.344443563435767,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "CME Group: Market Uncertainty, But Certainly Fairly Priced (NASDAQ:CME) - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaXA1UzNkblJJVjhvWGc1ODFYRVZiUTZBZ1FkdnJDU0FrMXduZlRrOHRNVU1wcVVsd2ZNdzlpenl3MnpVTE90U2UyaFdhZWZBV0NMVDNEVnY3TDhZUEt6Nk1UeHJDaUtFUG44a2RhLVJjaGp2cWRwNzFHNXM4eWFTbVAzTUFudzk4S2tlNElXTnBaWjgwZDI0WXpHMXNmQQ?oc=5"
-    },
-    {
-      "headline": "CME vs. PayPal: Which Stock Is a Better Buy for 2027? - The Motley Fool",
-      "source": "The Motley Fool",
-      "when": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZElodEZka1dkZm5GWjg3MnpyR2gwalhmOHp3RUM1Vko5Q3FEOFhvZlpteDFKMDBkM1U3VUViWUxfaWJZSFppSGpxbHlRMGZ4T0tOdndwdGRKWEZFX2QxTkpQTzRfYzkydE0wc0pRUTBSYnBDbnBNVkh4OW5PSDJTSXNwaktqVWludE8zM3ozSnROMjlMUDlwV18xUmE1VUlmaWpYekVB?oc=5"
-    },
-    {
-      "headline": "E-mini Nasdaq-100 Futures - CME Group",
+      "headline": "E-mini S&P 500 Futures - CME Group",
       "source": "CME Group",
-      "when": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5NUZiY2xGajR3Mjd0LXVTR3VjRTBFNFdwSGgwV3ZKMFhBYkNHT2VHeDBYZTN0azgwRXVsTVRuTDhlbl9oOFhlM05mVTc4NUZoRmhVdXZsczBibjhmR2JLWjh0NmJFUlQ2LVRlZXZwN2hXVEtM?oc=5"
+      "when": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xWEJSUmxNNlg4ZmpIdzM0eUZFVzNWbDJHOU5RQkU4cnR0VkI4TkFZaWZUMGU4a3hDNXJnZ2pMTUpSWHB2RHJSLTNyR25sVzJnLUJVX1V6cTF3aFQzWmJvX3lXcXljZWNvV3NLdA?oc=5"
+    },
+    {
+      "headline": "CME Group (CME), What Is Behind The Fresh Attention? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMFd2bWJMdjNDdDVqQm1JTG9JT1o1TlhkR05Oc2Ezd2FoUmsyZXRoUkZtQXZzdEtGMFhEVEc0YTFqdjZDR2N1SmRibmZnYmpKd1F6b3JZZG1naU85WXZuekt2Q3UzOGxZZl9FVGUtVnRSSjNYQi05OUtKYm9mMThIZkkzVFBuWC1VY1dFVVkzMHRpWHpVZDFn?oc=5"
+    },
+    {
+      "headline": "CME vs. PayPal: Which Stock Is a Better Buy for 2027? - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oMzhkOHRTYVVlcW16SVA1a21MVFlwMEpuVW9uN3JEdkpWdHV3YURQRTJ0Q2RodWw4Y1dZcVAzNm5laVUwbnMweDU0ZUZ2SUE2eVB6SmM3SVJvMWpicjFTWS16WlJaQUNWSS1GamV1OEFJYmo4R1huWHFEa3plUQ?oc=5"
     }
   ],
   "insight": "Tracking CME Group (CME)."

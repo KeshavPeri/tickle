@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-24T07:33:52.020Z",
-  "builtDateUTC": "2026-12-24",
+  "builtAt": "2026-12-25T07:47:30.930Z",
+  "builtDateUTC": "2026-12-25",
   "source": "yahoo-finance",
   "1m": [
-    145.85000610351562,
     133.64999389648438,
     134.1999969482422,
     140.86000061035156,
@@ -24,10 +23,10 @@
     152.82000732421875,
     147.0399932861328,
     138.39999389648438,
-    140.57000732421875
+    140.57000732421875,
+    138.60000610351562
   ],
   "6m": [
-    238.72999572753906,
     259.55999755859375,
     269.1600036621094,
     244.49000549316406,
@@ -158,10 +157,10 @@
     152.82000732421875,
     147.0399932861328,
     138.39999389648438,
-    140.57000732421875
+    140.57000732421875,
+    138.60000610351562
   ],
   "1y": [
-    127.6989974975586,
     127.95999908447266,
     126.03900146484375,
     124.36499786376953,
@@ -411,12 +410,19 @@
     152.82000732421875,
     147.0399932861328,
     138.39999389648438,
-    140.57000732421875
+    140.57000732421875,
+    138.60000610351562
   ],
-  "lastClose": 140.57000732421875,
-  "oneYearReturn": 10.079178442184897,
+  "lastClose": 138.60000610351562,
+  "oneYearReturn": 8.315104013105673,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Profit-Taking and Elevated Expectations Weighed on KLA Corp. (KLAC) - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQnV2ZWpWdzNoa21xNUdoMTMxX0oyOXNoLVRxMWRieHZsZF83VDBtcV9fVGpOZ1FBN0stVXRabDNkUE14djZXX3pDMWtkdDdPRi1tQTRJeWJDaFNRdVdxcHEwYVF4RUZSeW4zcGdHdUtURkk1OGxNbnJOTnkyN09XUzIzc3JkTXktbV9PTjBBdnlqNHJrRXVYNXN4LWNockZzemRwandRczQwN1Zx?oc=5"
+    },
     {
       "headline": "KLA Corporation retreats 5% as semiconductor equipment stocks move lower (KLAC) - Seeking Alpha",
       "source": "Seeking Alpha",
@@ -424,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaDNWdVpuMTI4RzMxMjJISlktQVhDdVVDRVNtYkEzQUJNVE9VT1llc3dNdmlVR1pISFZuTmtOQU52eTNLZmpHaF9CUTJzYlQ2T291ZDV0dEJrSGVDZVhIYVY5aWhHNUx3SGJHYklfc3ZBbjJEdkhuZkk1STZnZWFsQXA5bFNVWjY3TXN4eTg3YXgyLTQzZ1pRWGpaZzJxSnBJbVlaSURvd0VrcWdKcTZXV0lIRUYxMEN6?oc=5"
     },
     {
-      "headline": "Here’s Why KLA Corporation (KLAC) is a Beaten-Down Semiconductor Stock With Strong Growth Prospects - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZlRRV083bGsyc1BRaWYxRGc1bms0ZHhxczFDeDlRR2h5TnU4X1gydWtqZFRBZUVneFB5UTB5UlJONTN3SC1mekhzX2d2aS1ncGREWk45MlVqYkFtUlE3bmEtcl9aY0FrMWVRLVVoR1BTZ0Fpbk00YjlWaXdNNml4UnRDZE55TFFhWENuOVp1TFQ0eVJDSHBN?oc=5"
-    },
-    {
-      "headline": "LRCX vs. KLAC: Which Chip Equipment Stock Is the Better Buy? - TradingView",
-      "source": "TradingView",
-      "when": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHVJdkp5LTYyS2l2c2dvVXhyX2NXcng2dUpHZU1wVGw5YUpHazhsM1lCZmN5cDZPQmxpR2J4X1hYN0o4bjZCSGZmamFtV2dsZ1FJUmpBMDlaOUhxdFE3RFo1U1I2cVladGMzdFN3THhjaVpFeUZ0dW5wWElmcXlUZFNacXZaVTdRc2JYd3Ffd0h6UnZoVWlXVk5KVUxwaTBrNjFicEIwVGx3cEZoMWp4N1oxYw?oc=5"
+      "headline": "KLA (KLAC) Stock Could Be 44% Overvalued Following China Export Curbs - Simply Wall St",
+      "source": "Simply Wall St",
+      "when": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTZXNG50T0JGeE56ODVDOW10ejNfaUFwY1pxdkV0YmlYZndkMWpERm45NE41ek1XcVRaVE1NN3ZMTldJTGRWR2RlWkVleUFvMG5YMVR6eE5fejJpMnV5YzA4eGdFTmlSZmtGTVdPRVVzN1JyczdCRlJfYV9IcVhaRHN1b09VZ2VSYjZNQVotTDdxRTVpLWNQZ0F0RVVhZDAxdHFyRTRzdWJnVjVvZWVTdE5NSFJnVXJqNl9RYzl4eVBqQ1lHaEs40gHMAUFVX3lxTE04X3hwTi1hNng5ZlpoaUljU3llOWFvSDVySzRvRnQzREg2b1JvVzFrZDlXWU9ZUGZTY3pvWmZGTHB0SDZTOGxYc3U1X1ZiVDdJWU1zdkVNSjlveGRrUnFLdmp5N1RXWGVIVWhMUVRhTzNCN3F1QzFsN0FsYllaeTIyM0YxZXFhSDU2R2JNWk81YjRlajFyTXhOS2RNRnNzT0JhQlM1R3RXWDdHVXlLSFJOQnB2aHJfSmdLMEYzQmhrWU8yb1ExNWl5bk1NMg?oc=5"
     }
   ],
   "insight": "Tracking KLA Corporation (KLAC)."
