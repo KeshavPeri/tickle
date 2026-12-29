@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-28T08:24:19.090Z",
-  "builtDateUTC": "2026-12-28",
+  "builtAt": "2026-12-29T08:30:47.324Z",
+  "builtDateUTC": "2026-12-29",
   "source": "yahoo-finance",
   "1m": [
-    308.6300048828125,
     312.3900146484375,
     316.3999938964844,
     315.8500061035156,
@@ -24,10 +23,10 @@
     299.5299987792969,
     300.2900085449219,
     302.5400085449219,
-    306.6600036621094
+    306.6600036621094,
+    306.8599853515625
   ],
   "6m": [
-    338,
     338.07000732421875,
     337.7799987792969,
     342.55999755859375,
@@ -158,10 +157,10 @@
     299.5299987792969,
     300.2900085449219,
     302.5400085449219,
-    306.6600036621094
+    306.6600036621094,
+    306.8599853515625
   ],
   "1y": [
-    381.04998779296875,
     375.32000732421875,
     373.3900146484375,
     369.95001220703125,
@@ -411,29 +410,30 @@
     299.5299987792969,
     300.2900085449219,
     302.5400085449219,
-    306.6600036621094
+    306.6600036621094,
+    306.8599853515625
   ],
-  "lastClose": 306.6600036621094,
-  "oneYearReturn": -19.522368852896218,
+  "lastClose": 306.8599853515625,
+  "oneYearReturn": -18.24044032737038,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "American Express Stock: Are Credit Card Delinquencies Rising? - Yahoo Finance",
-      "source": "Yahoo Finance",
+      "headline": "American Express Stock: Are Credit Card Delinquencies Rising? - The Motley Fool",
+      "source": "The Motley Fool",
       "when": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOV9ZRzVWUFZxWjYyWUd3bk1jWG9XZTFXYXNhMTlyU1VQUTRlemNycnZvV2FuWTZReExrYjRvNGJUYzNhaVhGWWVJWm92RWxUVUphR2xiUEthVXNZamRtVzljNzlPUlhUMjgyVUhEdGxQVkE0TEI2QVpDclBhR0NNbmFpNUM4WVZiWGNzSE5FQU50TnBZWHpld0lLWURDWHYx?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdjBRMzI1QnFtaS1yNVUxMGliUmVPNmgxeGI3ejUyZ2VuYWFUQlRWU1UyVXhhUDl1QWRsU2QyR1pxdmlpRmU2RVM3Uk4tQlB4XzF1QlU0a2h4UUl5QlMwSzd6V1FsQnhaei1oZVlWRF90RExHc1FTMUhUdU5Wd2tUajJ3WmVxbFo1Z3dtZGw2b09zRk55eWNXRmwxdk1FeklwcTVEYg?oc=5"
+    },
+    {
+      "headline": "American Express Is a Potential Comeback Story: Chart of the Day - Barron's",
+      "source": "Barron's",
+      "when": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEZWUWV2bkpQSGZrWDl4cjdLZG1NeUg1V3U3M0hyVFY1UGdrYkhBajlNWjhhRkM4Q1VhQkZqbjF1ZFZfc003YXdROTdDSlVCVVoxcURCdGlUMlBQLVZkQnFubHBvNTBOVUlpREp3MmFYY2ZhbkNhMFNCQ1lkUEw1NWpIR2tGZHZfNDdqTkx3?oc=5"
     },
     {
       "headline": "American Express Calls Its Credit Quality \"Excellent.\" Its Stock Is Down 18% in 2026 Anyway. - Nasdaq",
       "source": "Nasdaq",
       "when": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeURBN29zeWdMT0VxWlYzVVpRNDdtaVdTMHg3djhzTjd2NnEzMnZ1ZGM3NF90Q1EyazhFY2NuVUYtbzYyczBBVGJJTnVaOEZ0UElJUEw2VTA2MkxvWFRCOUxrNzJXOWZMcUVrTUtrSHlRaUNueC1YWjREVkVaV215dHdEZkZEMFdfaGdGS3liNTNaNnQxV1lOdW43V182OU1tUlpjMjh5cTNSOVJJUkxPZUcwVQ?oc=5"
-    },
-    {
-      "headline": "American Express Stock Is Having Its Worst Year in a Decade. History Says What Usually Follows. - Eastern Progress",
-      "source": "Eastern Progress",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVS11c1VjRERPUjVtUzNFTEFra043R1AzUF9WQy1CcGFOLTNZbHhUSVRUWGNnLXQ3Q25tR25YdUtHTnFYREpGVkdzcGdWaDg5R0dReHJyZk9tUGlRQi1VaExiRldrM0pwcV80N185TXBwU0JyWU8xU0dNUGVZalJDdlgyeHhoMWx6MVRtNjZNaWllTUZBWmhhN2tYVEdDUDFBcUtydHFZUFhJWURmbHZ4alQybWhMdVMyZEdhVDh6eXBtcDdsMWlFVHRKYXczQlRjZjZKRFhhS0pwai1id2dtS0F2U0RMVmV4bFY3bl9MdHk0V0owY2Q5SXZYZw?oc=5"
     }
   ],
   "insight": "Tracking American Express (AXP)."

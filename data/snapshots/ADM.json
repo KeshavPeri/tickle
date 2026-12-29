@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-28T08:24:14.821Z",
-  "builtDateUTC": "2026-12-28",
+  "builtAt": "2026-12-29T08:30:43.079Z",
+  "builtDateUTC": "2026-12-29",
   "source": "yahoo-finance",
   "1m": [
-    64.9000015258789,
     66.66000366210938,
     67.81999969482422,
     67,
@@ -24,10 +23,10 @@
     61.189998626708984,
     61.630001068115234,
     61.349998474121094,
-    61.88999938964844
+    61.88999938964844,
+    62.7400016784668
   ],
   "6m": [
-    75.0999984741211,
     76.29000091552734,
     75.83999633789062,
     75.08000183105469,
@@ -158,10 +157,10 @@
     61.189998626708984,
     61.630001068115234,
     61.349998474121094,
-    61.88999938964844
+    61.88999938964844,
+    62.7400016784668
   ],
   "1y": [
-    57.90999984741211,
     58.220001220703125,
     58.16999816894531,
     57.4900016784668,
@@ -411,12 +410,19 @@
     61.189998626708984,
     61.630001068115234,
     61.349998474121094,
-    61.88999938964844
+    61.88999938964844,
+    62.7400016784668
   ],
-  "lastClose": 61.88999938964844,
-  "oneYearReturn": 6.8727327796983015,
+  "lastClose": 62.7400016784668,
+  "oneYearReturn": 7.763655724823916,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Archer Daniels Midland Co. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQalh2bllWa19yT0hVVFRrSTVxd1ZwSWFkTFVvYVdKODV6TWlCb3phMUpjeFh4X0tsWVU4OUJlb0xLOFFNdF80VFVvWjk1S0dmSkpDeDRLLTNSY05KNzF4NHFrODlnVWhIcm5FM1ptZC0wam1KLU1JRUtOVHJoUWlHMkUwc3B2dDRuOUxRZzM4dnZXdVRMSldNaUtSMGFtSjU1UTBvZDRkRGZfLVRHRGlEd1NDUDNFdkJmcXg3bms3TzA1d0M1R09RdVNHYXg0ei1lelBEUGJ6RkhwWHI2U3BIcnhoYmtzUi1EVmww?oc=5"
+    },
     {
       "headline": "What Archer Daniels Midland Stock's 2026 EPS Outlook Means For Shareholders - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -424,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOE4wY1RBLVhQLTg3amJFd3poRklKTVFMNTBWeUNJMU4zMU53d29jd3lIM3loUVFZelNUOXRVTlNFN1EwVmgtc3MtbmpFaUNocEo3LWhkUDlNeWdEUkowemRsSWRsOThTMmozd0NoamVtMGdGZWdDN184RkVqVnhLakEwa09UcjVsc1REWGZGQkdILXR5bXl4MXZnT3A1Mjdh?oc=5"
     },
     {
-      "headline": "Archer-daniels-midland Stock Price Forecast. Should You Buy ADM? - StockInvest.us",
-      "source": "StockInvest.us",
-      "when": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE05enpkMUtLTDhFSzZVV0hiTmVZc2ltUHYzcTZtR1NLS3VNZHNPQXM3RWRPX2lPZHdidzZ1ZTNNbThhZFN5MDNR?oc=5"
-    },
-    {
-      "headline": "Avient or Archer-Daniels-Midland: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine - TIKR.com",
-      "source": "TIKR.com",
-      "when": "2026-12-27",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXgtOEdmU0FCMlZjV1JIYmVhS3Y0Vnp5UktlNGtRa2Q0M1hIZGxVTmd6cWhVSm92dndxZ3JUVlJrUFQ3TWR1d3k0Y1Nza3VueEhweTRlVkdORFJvcFNGTVp2Ynd5MjBZckR4eUNoN19HOVE4UHo2eUFHY3c5TjdoVXRuU094aVdMUm90cUxGZk9PdzBoYVR4NjFNeC1iSmtUT2o5UU1qRXlGX0RzdERoOHppTnBSWkZybWF3dlRIeDhYeU9E?oc=5"
+      "headline": "Archer-Daniels-Midland Stock: 11 Straight Red Days, Down 10% - Trefis",
+      "source": "Trefis",
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMXZnak9FUmJ5R0xGcVBzSXV3RTB3RkdGU1U1Nks2VFhualdTa3o4M2xGelNnb245MVRFVml0eTgwaGZEb0p3UHFGTWtfQ1EtWUVmMVZ4eWotUENiSnQ0TUctTVVhZHE1bUlraTZKUXFuZXhGV0ltOHFpLW9ZUXVxYkJYMU5MUXpMQVdjTkpxMUduVUNTallVMTRtaUVlZmQwdzBoSkNOeG5obEs3aDB1bWFPblhYNGVV?oc=5"
     }
   ],
   "insight": "Tracking Archer Daniels Midland (ADM)."

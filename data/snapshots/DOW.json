@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-28T08:24:28.562Z",
-  "builtDateUTC": "2026-12-28",
+  "builtAt": "2026-12-29T08:30:58.127Z",
+  "builtDateUTC": "2026-12-29",
   "source": "yahoo-finance",
   "1m": [
-    28.950000762939453,
     29.65999984741211,
     30.200000762939453,
     29.90999984741211,
@@ -24,10 +23,10 @@
     26.110000610351562,
     25.979999542236328,
     25.729999542236328,
-    26.059999465942383
+    26.059999465942383,
+    26.639999389648438
   ],
   "6m": [
-    31.729999542236328,
     30.790000915527344,
     30.329999923706055,
     29.3799991607666,
@@ -158,10 +157,10 @@
     26.110000610351562,
     25.979999542236328,
     25.729999542236328,
-    26.059999465942383
+    26.059999465942383,
+    26.639999389648438
   ],
   "1y": [
-    23.290000915527344,
     23.350000381469727,
     23.510000228881836,
     23.3799991607666,
@@ -411,12 +410,19 @@
     26.110000610351562,
     25.979999542236328,
     25.729999542236328,
-    26.059999465942383
+    26.059999465942383,
+    26.639999389648438
   ],
-  "lastClose": 26.059999465942383,
-  "oneYearReturn": 11.89350983910135,
+  "lastClose": 26.639999389648438,
+  "oneYearReturn": 14.089931282354984,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Dow Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVTBnUGRmUHJjUUMxMVpKZm1NZTJkRnJENGpNRG1yMUpnZWxrUVh4aTNRYmJ0N1pDeHczX2VmSmxwa1N3X0x6OERLelR0Y3JGR214Q0YzSnNMZ3Z1N0hVQmpjRkd1dHdnVTJoT3NrZGJyMkMxNUF3cnBIS1psc3V6M1pTR0hBZVZnR1BfTk1oOXp2QVBrRGphWDZNRk91c3BNXzJoSVBVWTEwTER6TlpyVFpWcFc3alI3QWdtS1k1d1U4SF9MeWxIVkF3bi13dmtxNUZJ?oc=5"
+    },
     {
       "headline": "Dow Inc. (DOW) Stock Falls Amid Market Uptick: What Investors Need to Know - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -424,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN3NjbmhfbmtmM3JtLWtxWmUydDBmS3BDTVBOeEp2WTN0Y2J0YmJXMEJrdV9nT1dLLUVxZlN5RzFPMmhPTG1oaWlKMFJmbGgxSHhvNTc5WlNhZWszVGc0T2R2RHRhUjFWUjJyRC15b2dBMExhQml3RklfSWVNUTFPamR1YlpMTkVHa19ibGVoWnNaQQ?oc=5"
     },
     {
-      "headline": "Dow Inc. stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTEU5LUIxNXRGRm9IbDdiZHFMbFNSYmhmOWNrVUpIdnJvSXVhaEZZdGJUZlpja19UQnJxanpERE0yTXhraUNSZzlNTERGQjltLW5vQVlhcEdldjB0bC0tellCOE1VWWZ2dm9nTkR4NHZ1RWtub2d4bjhlT29aZUpaYllMTGFmbDJZY3dndXRxX05BNVVneVptNUpIc0FhWEdZSnBjbTVvNmpQc1BMUTFXTU43VGdMMW4waEh1bkhmLTc4TlBGQ0xqSkdHQXY2LUpHMkdn?oc=5"
-    },
-    {
-      "headline": "Dow Inc. (DOW) Laps the Stock Market: Here's Why - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX3ZVWkdQOXplT2RBN2hsQjdZT0FfdUdBSjFoVUlEbG5pekNIYkg3dks5Sm9NbFVQdXlWeUhoa29vNWZJQlZ3cElEcTZUY2ZaNGlaRDRRTnJHaGNKcW5CNG9zSDBra09YVGxWZXlYektmMTN4MXNENHRuaEtFRllyN3NYdm5QdHBXYUZDQ2gzNmI?oc=5"
+      "headline": "Dow Inc. Stock Is Down 38%. Can Retirees Wait? - Trefis",
+      "source": "Trefis",
+      "when": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUTFCdVVncnZLQ0FhU05fYWw4STk2djIybE9yMnhtNkFrVlpJUGJzRWZqRzlQeHRhVmdkUjQzUkQ4Q3NiSFl6dHpObmhKVWVYbjRpaHJrb1VENTY0MTVHM0puQ3VQWHB3Z3hVVGlYT1dhcENaTnNXSi1DaWgxNkZ0TEF6eVBVSVJWbXhwUE9qbjZOUUtPcVB2VWZPUFpMeUQ0RDhCUU9KM1ZYZw?oc=5"
     }
   ],
   "insight": "Tracking Dow Inc. (DOW)."
