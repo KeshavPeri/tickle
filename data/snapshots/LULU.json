@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-29T08:31:12.773Z",
-  "builtDateUTC": "2026-12-29",
+  "builtAt": "2026-12-30T08:05:41.480Z",
+  "builtDateUTC": "2026-12-30",
   "source": "yahoo-finance",
   "1m": [
-    107.44000244140625,
     108.01000213623047,
     101.05999755859375,
     103.88999938964844,
@@ -24,10 +23,10 @@
     91.70999908447266,
     95.47000122070312,
     96.18000030517578,
-    99.08000183105469
+    99.08000183105469,
+    97.77999877929688
   ],
   "6m": [
-    105.43000030517578,
     108.91999816894531,
     113.08999633789062,
     112.05999755859375,
@@ -158,10 +157,10 @@
     91.70999908447266,
     95.47000122070312,
     96.18000030517578,
-    99.08000183105469
+    99.08000183105469,
+    97.77999877929688
   ],
   "1y": [
-    212.5399932861328,
     210.6699981689453,
     207.80999755859375,
     210.80999755859375,
@@ -411,12 +410,19 @@
     91.70999908447266,
     95.47000122070312,
     96.18000030517578,
-    99.08000183105469
+    99.08000183105469,
+    97.77999877929688
   ],
-  "lastClose": 99.08000183105469,
-  "oneYearReturn": -53.38289029788956,
+  "lastClose": 97.77999877929688,
+  "oneYearReturn": -53.58617760993053,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Lululemon Stock Is 81% Below Its Record After a \"Terrible Holiday\" - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "when": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQXlvZ3REZ3pYeFhUS05Ea1VDSlZwQjVDcHJ6OWp0cDJpS0VLSTQ3SkhGZVA0Nm5mZFc3QlltYkdPRXFiREozTkdzQjJ5MU1MMzJCQkk4X2RpYVdnQkJVYmdfdXI5eWlteW9zODdBdW1zNnF5Z25PWjFMTlZyUzdBR29BSmYxYmlud3ZvSmhwUUtLYkNaQWwtcEZya1ItSUNsbGh1dEk2dHpGNkk?oc=5"
+    },
     {
       "headline": "lululemon athletica inc. stock outperforms competitors on strong trading day - MarketWatch",
       "source": "MarketWatch",
@@ -424,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOXVrMUpwc2RmbzFMSE45M2RnT0V5bl90QTZzWnltTmVLVHJqMXVkaFJ0TnBXOUNsYzQwRjdvN05xbThGOHVXWjFwcVktUDl2ZFFsZlBRMDBlWW5GdTJaYkhaYkl1V2E4cXVsbEhpYXdfT1hkamNMak93QUZvRnFvT1FWZmxYc1RYalNidW43ellqMXN3YUVZRnBsRTRmaWJ2WS1oWDFobWI5VlVLNlhLQ1Y2S0VlWUxXMGUxbjhZeUtBYlBoRDc1cjY4c09od0tu?oc=5"
     },
     {
-      "headline": "Is LULU Stock Worth Buying at a Discount Despite Its Recovery Risks? - TradingView",
-      "source": "TradingView",
-      "when": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXcxYUxHc3d5Zm5QbnZfZk1SMUtwNWhwNkdXY1NvRXpEeHlzTHBCX3dLYkZHN2Jpc2I4eHRZbXQ2RWtuQV8zRkh4UERhaHNHSlVNblA1WXRTTi03amZGNUVteDlxZWdQTlpJaGVEb2Uydko3UGpiM2tBZ19nSjRNUnQ2VFpOLXlRZzk4MVdxN25hMkxVaXdYZkctekMtdlBWUktnQTh5YmxfRmppX2tPbndDWVZucUk1Y2R6dnY3TFU?oc=5"
-    },
-    {
-      "headline": "Lululemon Athletica (LULU: NASDAQ) Stock Price & News - Google Finance - Google",
-      "source": "Google",
-      "when": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RV205cFBBOWc2ZWZDQWVOdHVoRWhQZzJtZ0EyOEZtQmVFR1ZKbVBHUU9wSHVlSUFPOVlER1VzQ0pNNERWQVJmM0lkVXZ0aTJ0UVNxMU9MVnFnLVZocmZxbDBJckE?oc=5"
+      "headline": "Lululemon vs. Nike: Which Beaten-Down Stock Is the Better Buy for 2027? - The Motley Fool",
+      "source": "The Motley Fool",
+      "when": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRkJoWG8yN1c0M3FfLWdadzNXZ29reHFOeFR0cmxKNnIwUUxwV1JMRTIwODgxZUtVZlF1R0luUThaMFdKczVFX3o3Nnk1b2pLLXprVF9uZ2VOWHREZTBDZXh3WGRURGxvYzlLWTB1TVZGRno0ZnI3ZE5od3AtdmR4cFc5c2dyaXlscHlLbEJmTVhrWFJWNERLU1dDemZkSlVTLXJBRTJ0SUJTLTdvc1lFRw?oc=5"
     }
   ],
   "insight": "Tracking Lululemon Athletica (LULU)."

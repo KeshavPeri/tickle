@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-29T08:31:11.947Z",
-  "builtDateUTC": "2026-12-29",
+  "builtAt": "2026-12-30T08:05:40.810Z",
+  "builtDateUTC": "2026-12-30",
   "source": "yahoo-finance",
   "1m": [
-    109.44999694824219,
     109.11000061035156,
     107.80000305175781,
     107.44000244140625,
@@ -24,10 +23,10 @@
     101.19999694824219,
     101.5199966430664,
     103.3499984741211,
-    102.88999938964844
+    102.88999938964844,
+    101.47000122070312
   ],
   "6m": [
-    100.5,
     103.94999694824219,
     106.7300033569336,
     108.0999984741211,
@@ -158,10 +157,10 @@
     101.19999694824219,
     101.5199966430664,
     103.3499984741211,
-    102.88999938964844
+    102.88999938964844,
+    101.47000122070312
   ],
   "1y": [
-    101.02999877929688,
     101.56999969482422,
     100.88999938964844,
     101.4000015258789,
@@ -411,18 +410,13 @@
     101.19999694824219,
     101.5199966430664,
     103.3499984741211,
-    102.88999938964844
+    102.88999938964844,
+    101.47000122070312
   ],
-  "lastClose": 102.88999938964844,
-  "oneYearReturn": 1.8410379420223402,
+  "lastClose": 101.47000122070312,
+  "oneYearReturn": -0.09845276599541966,
   "marketCap": null,
   "topNews": [
-    {
-      "headline": "Kimberly Clark (KMB) Stock Looks Reasonable Despite The Kenvue Deal - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdlBqSWFBenN6M3JZRWVuZ3ZNSjB1aXB5WnozV3pPempLT2pYWWs1TXRyaEJqb3ZwWEZJYXEtRnlneU0xX3FLaU1UVHNVeUg1aGtqNkVJNWRrQTRGclBqQTIzZGxnSzJuMkozUGtFWkp3Y2V3VzBSTHRtTW5kcmdXak11MG1Md0RObmJvTEVtZTVDNFpqMUhlemQ2OA?oc=5"
-    },
     {
       "headline": "Kimberly-Clark Stock At $103: Is The Dividend Safe? - Trefis",
       "source": "Trefis",
@@ -430,10 +424,16 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcEprb2xxVkRKd3ZsN3VsSlh4LWpHc0tJWWN6eXF6bG9wbGtoblhNYzZwMnRpUDZhWk9RalM1NUxaX0lmOVEyX2lIVngyRHRDR1JkRDJwWXV5QlY2eVZDRDJJNV9ZaldybnBjMU9UUUxZeHk2ZWpTSFg5QzhzTTBzUTBma0paU3Q0a3BvTjM1Sy14cWZoQVBTeU9EQkowaVdrN2F6QnJ0VjN6WlhUZ3RV?oc=5"
     },
     {
-      "headline": "Kimberly-Clark vs. On Holding: Which Consumer Stock Is a Better Buy for 2027? - The Motley Fool",
+      "headline": "Kimberly-Clark vs. Coca-Cola: Which Dividend Stock Is a Better Buy? - The Motley Fool",
       "source": "The Motley Fool",
       "when": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2ZPUjlEZDlXZXU5aUlnMllxQzY1V182aFd2WDNuc3IwVGM4T0R2cTFvTWt3MWNwOEVpVkdDYTdhd3VwTzkxRkRLVDVVQkRkVzA4ckFqaHY3cDk1ZXlfYUxhd1JvZmhabmdhWWR5WXZwV3hZaXJZQ3ZQUk40M21IclBseGdqSVJoM1Z6UlM4dnh6ZHZNbzJmcENoVTFQTkVac1U4TnhIQlgyY3lyTG8xRzktTTIwdTlUUXRVemxNLVR6V3ZpTWc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWVhcGVldklnVURKYlpOaU1NSmpZOVJrZkFNNnRscE93MFBzR3ExTVZxYW9mMFdPRDdGdmtaSk1RdlVlckNFelV1SFhKLV8wRGw0ZE95ak9rZ09zbUxKSkVJQXhYNm5JdmtDNnZaMnZpZFY4MTE1SGtLZUU2SnRCTGZjanV5Rmgyak9vSVRERUV3MzhPT3M5X01NUTc5V01DNU5mUXVBbVRsQ0R2ZGJmZXhfZU8tMjlq?oc=5"
+    },
+    {
+      "headline": "Kimberly-Clark Earnings Preview: What to Expect - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOG9ETFBxVlhSUDlBaTAtZ1ZBQVUtY1Mxak01WFZrT2VOYk1uTURlUUZjYVdhdFliWVoydnBfd0ZKdDYxTjlGWEVaS2dzRExnRFN1eUgwUG1heXI0VWl2WXFMVTRab1lWZUdFSXY2cUYya014T1g0aUxkX05McWZkUl9ZWWlhcnFIN1FTVWJ1SE8tdFdhTGNmN2R4OF8tQ251SXpoMWNB?oc=5"
     }
   ],
   "insight": "Tracking Kimberly-Clark (KMB)."

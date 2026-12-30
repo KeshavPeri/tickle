@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-29T08:31:12.734Z",
-  "builtDateUTC": "2026-12-29",
+  "builtAt": "2026-12-30T08:05:41.706Z",
+  "builtDateUTC": "2026-12-30",
   "source": "yahoo-finance",
   "1m": [
-    235.64999389648438,
     236.4600067138672,
     236.6699981689453,
     236.6999969482422,
@@ -24,10 +23,10 @@
     216.63999938964844,
     218.13999938964844,
     219.39999389648438,
-    219.72999572753906
+    219.72999572753906,
+    220
   ],
   "6m": [
-    214.39999389648438,
     213.5399932861328,
     221.4499969482422,
     221.92999267578125,
@@ -158,10 +157,10 @@
     216.63999938964844,
     218.13999938964844,
     219.39999389648438,
-    219.72999572753906
+    219.72999572753906,
+    220
   ],
   "1y": [
-    243.8300018310547,
     243.17999267578125,
     241.16000366210938,
     246.88999938964844,
@@ -411,29 +410,30 @@
     216.63999938964844,
     218.13999938964844,
     219.39999389648438,
-    219.72999572753906
+    219.72999572753906,
+    220
   ],
-  "lastClose": 219.72999572753906,
-  "oneYearReturn": -9.88393795781295,
+  "lastClose": 220,
+  "oneYearReturn": -9.532031159605257,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "Home Depot or Lowe's? $1,000 in the Smaller Rival Came Out More Than $300 Ahead Over the Past Decade - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "when": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMGRHd2V4bEJsOWwtQ3FBYzZnd1dId1RUM1VEcnd6VUhObHk0MUJxSWNjRlozQ1JxenBtR215WWpPNW95Ym9zYUtOOVhxLXU5MlczWmlaM29RRWlmVU9xb1o1eXNBMUZwSm9hTGJSb2lOUnFNMmJhbVMwUnJGQXhBNG44T1ZUMlBVdWctMldZS1dfM2lxdnUxVTVUcWJ0QUoyaDdiYkNMdjMxbUNNWjRvN1g3WjEzZnVJUTd4d0Z0aWFuMXZ4a3B3bXl4WjZ4eFVVWDJRYXpfSWtXVDRBVDFlZ1BlYUhtWFNtWWRqaVhEdExpclVjZW0zeEEwTkxDbU9FY0NiTw?oc=5"
+      "headline": "Lowe's (LOW) Stock Could Be Cheap Based On Future Cash Flow - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVDJYSDM1N1l5b3g5NjAtMmFhaVFyWHpJYXQ1cTZwUUx3X0tva2g0LTJLYXdWUGxtNTE3SnRuNWtDaXRud2NwakpJbGdKM3dFZHFCdlVVSjhob0dqVkgxQUtWOE5oTHpGR1JneGd2cU5zc2JCdm1nd050Z3pjRVZXWDFUbnhLVkphaFdpVlViYl84b3NTbXVR?oc=5"
     },
     {
-      "headline": "What Lowe's Stock's 2027 Sales Outlook Means For Shareholders - Simply Wall St",
-      "source": "Simply Wall St",
+      "headline": "Is Lowe's Stock a Buy Before 2027? - Nasdaq",
+      "source": "Nasdaq",
+      "when": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTNV9jb3d5dkFpcS1tbVhCcERIdVBoak9UVTJHX3RpMlVSMzR6YnZsdlcwMjJaQnJLTmM3TVk1Tkhkd2U4UjBMUUNOZjgwcmFaQUtNeTJGSTh0c1k2c0QtRC1n?oc=5"
+    },
+    {
+      "headline": "Lowe’s Is Growing Around Its Do-It-Yourself Slowdown - Trefis",
+      "source": "Trefis",
       "when": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcEJfd3ladFNDWmZHVTIxblBpLW5FR0V5X2hkdEs5bnVLMFgtNlZzOTVEU2VQTDZhbEVROERnQ1d5Vk40bTNIbnF1eU94M0N4MUlTZzNxd3BIQTYtY2RubmoteUFJR2ZGYXE2VHFiVGV3eHlkMEd0cWo1Q2xyMHhLdnI4SnAtdk1ZSEVuSUdEVEtFTTNIaTFuUEEyYXR3RVAtLTRMeVo0QTE0bDNDMVR4T2p2WkEwalI3Si1sVkJYdmVKQ21ob2040gHMAUFVX3lxTE55OTRPTmxKSzZtVFh6Z09TVURPWkxXUjVDdmJ0NXE4WklRUHRXMDVOQUM2b2tWaXNyWEQxQmRDTGpNVHRRLXZIZmstRmh5UnhvVmtZM2lJY2o4Nk9UandyMWhDTTlXUGxRRVNtcXJLMEs1MWE4U1BiZkhBOWZJUlJpUmpNa00zOUhUT3hzbllodHFkZTZtSkdKQVRmcWI0MXZiMEVXalhTWmRvM0xYaDIyRk1PblRtMzhWVkpyMmU5OGsyYk1kalRfeUxWMw?oc=5"
-    },
-    {
-      "headline": "Is Lowe's Stock a Buy Before 2027? - Webull",
-      "source": "Webull",
-      "when": "2026-12-25",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qcTdlNGsxMEdDdEF3VGFGZVB5S0ozZ1JaWEhqc2luaVVRSGZfNWVNOTNFOVRjR3pkdm9XX1pkcHRGbDFhZ21oODF4SS16cmJmMlMtLVNZOUE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWVyS1JMQXd5MUpSTVRTUlpHdTBodngtZ2xJMTBSd1luZHZQbVYxRmhYd2FEMzBlcnk0TlBZWDd6emRRR18xX0NhQ3R3VkM1VGxYamFmSW52MDl4b1hMcHU3T09IWklwUWNZN19RNGlJQ0o5SWt3VkUwak4waGdrWVNERFBrbGJiTEpQbm9HZ013YTJFVDZkUTJiX1k4LVRFMDJjLWI2VmJuNW1UdVo5cGpR?oc=5"
     }
   ],
   "insight": "Tracking Lowe's (LOW)."

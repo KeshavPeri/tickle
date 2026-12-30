@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-29T08:30:57.604Z",
-  "builtDateUTC": "2026-12-29",
+  "builtAt": "2026-12-30T08:05:24.600Z",
+  "builtDateUTC": "2026-12-30",
   "source": "yahoo-finance",
   "1m": [
-    166.42999267578125,
     167.16000366210938,
     164.0800018310547,
     169.92999267578125,
@@ -24,10 +23,10 @@
     171.11000061035156,
     173.75999450683594,
     174.64999389648438,
-    175.6699981689453
+    175.6699981689453,
+    171.58999633789062
   ],
   "6m": [
-    195.5399932861328,
     195,
     193.02000427246094,
     192.44000244140625,
@@ -158,10 +157,10 @@
     171.11000061035156,
     173.75999450683594,
     174.64999389648438,
-    175.6699981689453
+    175.6699981689453,
+    171.58999633789062
   ],
   "1y": [
-    155.64999389648438,
     156.38999938964844,
     154.7100067138672,
     155.02999877929688,
@@ -411,29 +410,30 @@
     171.11000061035156,
     173.75999450683594,
     174.64999389648438,
-    175.6699981689453
+    175.6699981689453,
+    171.58999633789062
   ],
-  "lastClose": 175.6699981689453,
-  "oneYearReturn": 12.862194062002546,
+  "lastClose": 171.58999633789062,
+  "oneYearReturn": 9.719289601358158,
   "marketCap": null,
   "topNews": [
     {
+      "headline": "Digital Realty Trust Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU3BzcHdoU1lRQUR0UTUwUm1oWU5Xalg0dmxrYlI4TkhaczJMclR4aTgyX01jb2lIdklXU3U2NnpJTlRRMnNSVXNhcFJEVEtmMzhWNVJ3NlBLQnZlQkRrSVI1VG9iTUpTWVlyazcwOEdyLVN0cURkNVB2N1JRV2lqbTQ5X0lhaUpPRUk0ZEpTRzRfOFlkVllEemNUT3ZVSzRsZXoyeWU2R0RwSFlOMW5uZmJCYUpadW56WVJsSWFQa1UwV05Ba2Q5RDB0SWhSWjBUOFkxcHZkbnI?oc=5"
+    },
+    {
       "headline": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control - Reuters",
       "source": "Reuters",
-      "when": "2026-12-29",
+      "when": "2026-12-28",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQUUzWGtEZGhQN2tPQnNGemkyb3NCemJvSS1hdGRYT0p3Z0tzTVZxUWd0N0p6blR4U2diUV9nMlRwUG4taW1sU05wR0huM2ticEpHMnhJRUd3TXhTN29mSk84SGwtNVc1THZtWHlJUVYwanM1MTI2STAtYm9OUXJTa2tLb1FLQzA1ZGp1X3ZxZ25HZDBuSlB1cVEzaVpaUXRuc1VMZi1CczVGeGd5RWgtODNLRmd2U3NobmhGS04xRVJXV2xYMFJ1VHJR?oc=5"
     },
     {
-      "headline": "NEXTDC Rejects Goodman And Digital Realty Proposal For Board Seats, Control Without Premium - Nasdaq",
-      "source": "Nasdaq",
+      "headline": "Digital Realty’s NEXTDC Strategy Meets Resistance Over Control and Price - finchannel",
+      "source": "finchannel",
       "when": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdm9BOTVxQUVvLXJGcktCZUdKdjk3V3drUXk1TXc5RzBQbm1BYmttVWpCY0tuZHAxdS1DcC1XVmM4ZnB0VUFGZjltRmJ4cTZyVWh2MlFId3NPcFd3SmljOHVncU9PT0VWejR1WGZ5Tk9MLWdrRlZtSGIwV1VmZGtTaDdCNVNKNVJ5TmxZRDl3U3pMMHg3UDVKUVlXRnl3LUdPeVEtTGRQVHFIRVBlOEVzVFFrLW5CNVNYRFE?oc=5"
-    },
-    {
-      "headline": "NEXTDC rejects Goodman and Digital Realty's plan for control without a premium - Startup Fortune",
-      "source": "Startup Fortune",
-      "when": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTWltdEIydmtMSVVRZTI3SkV3ZDFFVjRaUnNPU1YxUWNMcGp3WlVWZHEwWHc2cndXTEZWczh2SkFaTFY2R3hXbzA5QUkxQUN6Z0RUTWdtWjZtNzZyWmxqdVpTNU1fYTM3XzZ2TFQwTXhRZEJORUtvalFMVWp0bURRVmt0SFZwT2JkMWdLTVJacjVKekJnZ1RydXR2eThaRDRkeVR5amFJVkY?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMHZmeXh4NnhXeTFxSVpHTE02V1c5SElnak9fZjdoU0VaZjBwNDdSNFI3VnVOWTJMOWh5YXpnbGtyOU1MU3h2bFpMeW9DUk5mYXBQbFpRcHpzOURjc3dacmlKYTJtLXpLYnBvdGNmdGh4LVV6b2o2UjVkOHdrRF9VUlFzV1hKRjVCZ3BsWjZRSHYwM2d0cHo2V1p4Zm5xclJOSHFuaTNpb0FKOE84Y1c0Y1pJazNGVDZFcWdldUJwRzlFSnI4NUJvalp4NGFHMlpM?oc=5"
     }
   ],
   "insight": "Tracking Digital Realty (DLR)."

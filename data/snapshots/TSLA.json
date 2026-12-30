@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-29T08:31:23.863Z",
-  "builtDateUTC": "2026-12-29",
+  "builtAt": "2026-12-30T08:05:53.357Z",
+  "builtDateUTC": "2026-12-30",
   "source": "yahoo-finance",
   "1m": [
-    380.1400146484375,
     400,
     413.7300109863281,
     424.4599914550781,
@@ -24,10 +23,10 @@
     392.1600036621094,
     394.0199890136719,
     393.5199890136719,
-    385.8299865722656
+    385.8299865722656,
+    384.239990234375
   ],
   "6m": [
-    405.04998779296875,
     381.6099853515625,
     375.5299987792969,
     375.1199951171875,
@@ -158,10 +157,10 @@
     392.1600036621094,
     394.0199890136719,
     393.5199890136719,
-    385.8299865722656
+    385.8299865722656,
+    384.239990234375
   ],
   "1y": [
-    459.6400146484375,
     454.42999267578125,
     449.7200012207031,
     438.07000732421875,
@@ -411,12 +410,19 @@
     392.1600036621094,
     394.0199890136719,
     393.5199890136719,
-    385.8299865722656
+    385.8299865722656,
+    384.239990234375
   ],
-  "lastClose": 385.8299865722656,
-  "oneYearReturn": -16.058225072642244,
+  "lastClose": 384.239990234375,
+  "oneYearReturn": -15.44572399988664,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Tesla, Palantir, SpaceX Among Top Stock Picks for 2027: Shay Boloor, Tom Nash Reveal What They’re Avoidin - Benzinga",
+      "source": "Benzinga",
+      "when": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaUI0dUFNRmowWXkxNlo0dnNIcHVDc2REYlpzS2dEc25JV3FzbkhsU1dHSjlXTEI2RnRJNmw0c0pub2RpYTk2dnlENnJqcGdYQUoyZzJSblAwVmhaVEVvUGIxYVVVNWNpTlhmYXI1ajRHU2M1Mm94Q1llZ1Fka2RrQ2NqNDQwWFl3c3JTMlN0RnJ6YWR0UGdOelE1LTJLNjFmd3YwQV9DM05WTUZITVhJdUlLYTZ4M0ZONm9wVXB5bm1KWWVhdmZMeTQ0ZmM1RloyLVZkX2pGbUFLeU8wN185SzRzUDRsYXNPMWZ0TnRJcw?oc=5"
+    },
     {
       "headline": "Tesla In 2027: Little Reason For Excitement After A Rocky 2026 (NASDAQ:TSLA) - Seeking Alpha",
       "source": "Seeking Alpha",
@@ -424,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaU5OenFVWE5pbDZiaFBpWmtJNDEza1Y5Tnc0WjhIaENMSlRIQW5UTU9WZ2lFdHJ6Mk5tR2FiZmpKRUdjN3owbWVFMjlyV1h2T1FCcVhTZVRyYWx1Tm5jYjVmTFdNS1F4WXZRYzFyZFZnRmJOMUVPZWo2ZHV3dWFoVmRfQ2NYbDllNzZRaFg5VW5RT2JDaHBfd29ha2hCZmptSDl3Qg?oc=5"
     },
     {
-      "headline": "Form 4 Tesla Inc For: 28 December - Investing.com South Africa",
-      "source": "Investing.com South Africa",
+      "headline": "Wall Street Is Divided on Tesla Stock. Here’s What Could Settle the Debate. - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
       "when": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN3VXa2hHZFBJWFlKMDlwM3hSNG04dmJjU2JuTlpMQVV0QURIRTRRM0ZUaXhfYkVVRzdfaThkci1oWWZRbG5JSHBkdkU4bXVpVGdIZ1RIbnZfdlZreXUyUm5JMWJWWHpIc1pRRnNGMkxYWG5SNVdVR1hSdUFJQThhclR6UGxwMU9hMlNQMm9CRG9oS0lWUm5YRw?oc=5"
-    },
-    {
-      "headline": "3 Things Tesla Needs to Get Right in 2027 - NewsBreak: Local News & Alerts",
-      "source": "NewsBreak: Local News & Alerts",
-      "when": "2026-12-27",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNejd1U0RRb1MxVDBFVXFpaUhXZlNIdXlnZUlsQXlES0JqSjVWN0s0VmdZbWx3cVZlTFg4WktVd2xxNmtfYUhZUXlSdUVIZTJqMnQtRktuU3dDOE1rcS1pUlFyZnFoMG5kUktqNnhUUzhPWVVGMGEwOFdNZGt0ZVEtbC01SUZRcWtyTWNXSDBBdUotR3FMaDdXNnR4cEVQLXdpUlpSVw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbHBVZ0UtdjRUMUV6YnN3aklIdm13TU5ncFB5TkFHSTBsbTB4QVRVdnNxdEhxRFlVTFlMMkVBMEd3UHhlWmZSRDE4T0lDWEZuQWF4MEZFcGN5TVUtc2NERERlS0RfTlhDRmRGcmYyR0ZuLVNDWVo1TGNYdU1pYVRyUWRSN09tUE1MQV95U3R6MWpmS0dEX3pRS0FJcWJuNXY1SUh0NkMyMmhMeDFhMFk2eUU0SURPWUk?oc=5"
     }
   ],
   "insight": "Tracking Tesla, Inc. (TSLA)."

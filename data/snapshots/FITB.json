@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-29T08:31:03.208Z",
-  "builtDateUTC": "2026-12-29",
+  "builtAt": "2026-12-30T08:05:30.972Z",
+  "builtDateUTC": "2026-12-30",
   "source": "yahoo-finance",
   "1m": [
-    51.709999084472656,
     52.06999969482422,
     51.36000061035156,
     50.65999984741211,
@@ -24,10 +23,10 @@
     46.58000183105469,
     46.880001068115234,
     47.27000045776367,
-    47.209999084472656
+    47.209999084472656,
+    47.060001373291016
   ],
   "6m": [
-    53.61000061035156,
     54.66999816894531,
     54.959999084472656,
     56.40999984741211,
@@ -158,10 +157,10 @@
     46.58000183105469,
     46.880001068115234,
     47.27000045776367,
-    47.209999084472656
+    47.209999084472656,
+    47.060001373291016
   ],
   "1y": [
-    47.81999969482422,
     47.529998779296875,
     46.810001373291016,
     47.709999084472656,
@@ -411,12 +410,19 @@
     46.58000183105469,
     46.880001068115234,
     47.27000045776367,
-    47.209999084472656
+    47.209999084472656,
+    47.060001373291016
   ],
-  "lastClose": 47.209999084472656,
-  "oneYearReturn": -1.2756181811887082,
+  "lastClose": 47.060001373291016,
+  "oneYearReturn": -0.9888437157094582,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "What to Expect From Fifth Third Bancorp’s Next Quarterly Earnings Report - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOThuOFRhTVl2N2E1M1RBS3lVYVBwTmtpcHppXzhaM3dNT2hOR3dsaW1Wdi12bVVuaGNic1BIZ3psaWoxMjg3UVJmLWZxaDJZb1diSGUzSG9xbG5Gdk55WGdaME5oSERsRzlKZndGb2t6eFB0eVVPYmNYMm5fVXZnbmpzS1ctTW1VekRnUDBycjdvVW5sUFBjaGFuSXU?oc=5"
+    },
     {
       "headline": "Cash Dividend On The Way From Fifth Third Bancorp's Preferred Shares - Nasdaq",
       "source": "Nasdaq",
@@ -424,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdnFzcWZ6WUR2WjZ6NU5yWlJQVGtFd0VBeHZ6aGVRS3NjODhZdEtKbE41b190T0RTa2VHNXVwZUkxSERwTkx6RGJMdmpySFZ3V3JCX25vYXY5OUxZMzBvSERobFJZbHhfYjZrR3pMQ2FpUm5LMVJQVkhuTkVpT0JhRHFHY3hvR3ZyRE5QYmdleEs?oc=5"
     },
     {
-      "headline": "Do Wall Street Analysts Like Fifth Third Bancorp Stock? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTEpBUDFVLThzRGtkZTA1VEx4dUNqRWlWVDQxTE5aYWI0LWZGQjhKNkJ2bWg2NHNld3ZMdVZqdXhXTHpWUFd6NVdwbHkyNVF4Tk9EMDgySEw4Y0tqWGJpMW9fR0YzcmMtd2dhOGI1WjlidkxPZVBFS2xyb2VwQkZoTk9JN19VRVNMMGJZRFA2ZjROOU5XZmZpRlh5Tlh1Zw?oc=5"
-    },
-    {
-      "headline": "How Many Shares of Zions Bancorporation, National Association, Fifth Third Bancorp or Independent Bank Pay $1,000 a Month in Dividends? - TIKR.com",
-      "source": "TIKR.com",
-      "when": "2026-12-27",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaF9FYnhpM1RqTDhWZVhFOGxPTUNtcG1YWURvWnVGanNxUjI1dUpyMmlLUEpRWGZTVjF1YUtjTmVSeU83c0NSUDd1aGJTSTQwUXZ5c21fUzhNTmNKR1VoWlJhRlZKZ04tZUE0MFk2MGhzczk5c2JoUnN1TjFWRVFYVmVINFV6bUlfbkFmY0xBY3JrdkhOY1h1Zkl1WU9ndWR5NlBNbnlvcjRNeXI2NVJlLXQ5a2RWcXZGVi0tdlNRM2JqV2hNdjh4VUYtWGtPRS1fby1ZaEJlaHZlSlhWUkhha3E1UUJfQVZzOG5GVw?oc=5"
+      "headline": "Fifth Third Bancorp: I Prefer A Combination Of Preferred Stock And Common Shares - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-10-22",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQjBsdy1QdEk1ZVpBdGxLdjl6OHBWdkt6SFF0NDllY292dUYtRklYODRxQkpBekNTTk5sdzZOWDZEdjR6WFZsSTQwSTNzajJUQ3FyLVFYLXhJR2UwSnRlcFMtNHBGcXZXWFowaTZtTm9ZZzU1Rl90RFU2eHYxU2pJMXpHQ0dBZ2ZwUkQwQ3AyUFo1Qi1kMGpBNWo1SDFEaGNmMlctajRSRklSN3U0U3NybXdERlFHZW5jS01XMA?oc=5"
     }
   ],
   "insight": "Tracking Fifth Third Bancorp (FITB)."
