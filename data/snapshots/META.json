@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-29T08:31:14.365Z",
-  "builtDateUTC": "2026-12-29",
+  "builtAt": "2026-12-30T07:51:58.316Z",
+  "builtDateUTC": "2026-12-30",
   "source": "yahoo-finance",
   "1m": [
-    609.8900146484375,
     628.9600219726562,
     633.469970703125,
     647.969970703125,
@@ -24,10 +23,10 @@
     732.0399780273438,
     730.219970703125,
     736.8900146484375,
-    729.1099853515625
+    729.1099853515625,
+    722.0700073242188
   ],
   "6m": [
-    563.8499755859375,
     562.2000122070312,
     557.6699829101562,
     542.8699951171875,
@@ -158,10 +157,10 @@
     732.0399780273438,
     730.219970703125,
     736.8900146484375,
-    729.1099853515625
+    729.1099853515625,
+    722.0700073242188
   ],
   "1y": [
-    658.6900024414062,
     665.9500122070312,
     660.0900268554688,
     650.4099731445312,
@@ -411,29 +410,30 @@
     732.0399780273438,
     730.219970703125,
     736.8900146484375,
-    729.1099853515625
+    729.1099853515625,
+    722.0700073242188
   ],
-  "lastClose": 729.1099853515625,
-  "oneYearReturn": 10.690914185602878,
+  "lastClose": 722.0700073242188,
+  "oneYearReturn": 8.427058200839983,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027 - CNBC",
+      "source": "CNBC",
+      "when": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOFlhMi15QjNGNGtzc19Mck8xczQyY0c5V2F4alEzblh1Y0xHSExPb3ZiQmN2d19NX1JyODFkd0pERmxQRU5lZm45VUp6WnZuOTlkY0UwOEU4a05HUU9LRkxaemZhdzJuVTB6N1pMMW1LOGlzOHM0SV82UmVXLUZGYm52czZsbVFRdnpn?oc=5"
+    },
+    {
+      "headline": "Meta Platforms: 'All Your iPhone Are Belong To Us' (NASDAQ:META) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "when": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONWx6X1VoQ3Z2SXQ0YkdNbmxkWnpzQjZxQm9SYVNFZ1dONkp1cU9NaGhRb1lva1JyR0I1dXNPOHhRNDF6OUVRc0trRnozbFZjUmRCSER2emZuY2R5Y3pkVll6bTltSmU0TFRsbHNtME56eV9qSUdRWGlTYVJMYTFtank2bzZoTXZGcWxZRm5Va0l4Zw?oc=5"
+    },
     {
       "headline": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It. - The Motley Fool",
       "source": "The Motley Fool",
       "when": "2026-12-28",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdjdaMWVGeU5sMnY4NE5WRGlXX2dwNTVyUVZxak82d1B2VnFha0RzT3pIcjVCMUxjdDUyOTExNXBlbkNNdnVoRTJZbFlKQjlMVkhWVXZtQ3ZJdGRwMGVsdHBEenlTUjRPYnJSNi1jTDhLOEZiTHR5SzRlbEhqd3Ita2RkYVBRT2gxQmI5ZXpEV2hib0xTUXJ5SFVzTUVNWU4zdHpSZGhsMU5NcmNpdW5vN2xjUXE0cl95VkFiVk9PYkpRMkFSanpxUUdpT1VKMXgz?oc=5"
-    },
-    {
-      "headline": "Meta Platforms Is Up by 23% in 1 Month. Is It Still a Buy? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-26",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWWYxUWI5ZEx5SC1tM3BCNS1hYkRmOWxSNjdvN1dxbi15WGJRZlRRWk5RT1NZckdsRHNWOW1GTlh2NGlWaEY0cnZqZHpwOGVYZ1hXVGlpU1BWdWd1UFpJMGlrT1kyWlY3aTlVSmJCQWtBZzh0d1VTdkJDcXJSMmtKSmQyNzlzRHh6b3JBaXBmOGltVTdY?oc=5"
-    },
-    {
-      "headline": "Why Is Meta Stock Falling Today? Tech Weakness Weighs On Shares - Benzinga",
-      "source": "Benzinga",
-      "when": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ2lNSnNvdHNocGY3ZXRLWFRPRVFzRmtLakZiVS1zZWlzeU1aZTE1RWdCRjQ5TlBoM1praURQVGdsbXhheG9fOVgwZmx3Zkl0Q0ZPV1paNl9qS3R6ZGRvcW5FekJFam05LVMweFVkYkxiMnAtY3d4YlhfN0J5eUJZUjVWZHZQR0laTXVtVmNqdnpTaFRoUjRKRkJQbVpvbnpmS1J0QWhaTEJESGp5NVc2bUhTbl9kT2xLaGFQeWQyNTU?oc=5"
     }
   ],
   "insight": "Tracking Meta Platforms (META)."
