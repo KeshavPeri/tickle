@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-30T08:05:21.551Z",
-  "builtDateUTC": "2026-12-30",
+  "builtAt": "2026-12-31T08:06:34.485Z",
+  "builtDateUTC": "2026-12-31",
   "source": "yahoo-finance",
   "1m": [
-    217.1999969482422,
     235.24000549316406,
     232.97000122070312,
     239.25,
@@ -24,10 +23,10 @@
     257.07000732421875,
     259.6400146484375,
     259.2799987792969,
-    263.1300048828125
+    263.1300048828125,
+    272.1000061035156
   ],
   "6m": [
-    170.22999572753906,
     168.2550048828125,
     169.66250610351562,
     175.2725067138672,
@@ -158,10 +157,10 @@
     257.07000732421875,
     259.6400146484375,
     259.2799987792969,
-    263.1300048828125
+    263.1300048828125,
+    272.1000061035156
   ],
   "1y": [
-    118.90750122070312,
     117.19000244140625,
     113.3949966430664,
     114.13749694824219,
@@ -411,12 +410,19 @@
     257.07000732421875,
     259.6400146484375,
     259.2799987792969,
-    263.1300048828125
+    263.1300048828125,
+    272.1000061035156
   ],
-  "lastClose": 263.1300048828125,
-  "oneYearReturn": 121.28965976201897,
+  "lastClose": 272.1000061035156,
+  "oneYearReturn": 132.18704704743286,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMjJ3Z0pndzFtWnFPT3cyVldGQndxUUpLN2pFVTAwUXpSRFN0TUF2Z0k4UW5oTlhPbXBCb2tScFJqa0tISlBQbkdMZ2NIR1pmWE5zM1BQZEthSi10NmJvczFvSzI3dHdILXJyWFp0Q0RsbWEycnZIU1cxX1EwS1dQbXhtRlcteDRCdHZUMURjTTktb2FmWTU2djZ2UjFwdTRmOGNZSjlHbWdiUFUwSmtlQ1M1ZmctQVQyQVpTMWZvdWhOSVEyOFQybnp3?oc=5"
+    },
     {
       "headline": "Moderna, Micron, IonQ, Alphabet, CrowdStrike, SpaceX, and More Stocks That Explain Today’s Market - Barron's",
       "source": "Barron's",
@@ -424,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wWG9ESHFkZjRVT0tHMVduWDdVMkZkVlI5ZUJOVmZNQzVyeGt6SWw1MGdSQzlyUVMwd0lYWGdKaVFZeGtYMU1SZlp6NHBKZkNVeUtycTE1ZWM3TS1QOXljTzJidmM?oc=5"
     },
     {
-      "headline": "CRWD, PANW, RBRK Stocks Could Ride This AI-Driven Cybersecurity Wave In 2027 — What Wedbush Sees Coming - Yahoo Finance",
-      "source": "Yahoo Finance",
+      "headline": "Stocks to Watch: Kering, BYD, CrowdStrike - WSJ",
+      "source": "WSJ",
       "when": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdEVGcjY4MVVXSTNIOF9DUWx2Tkk2cklLOHBVYkVMaVlPQnNwdENRMFdtRkVQU3VieUVscUNaNkFzZ2t3TGd5Z19UNFZMYzA5cGxYQjlLVFFYSEtodGZxYS1oRGtteklIR2RfdEk1bmdxWDNUVW9MOTJQNGY3dU4wVl9ocEs3OHlXeHQ3b21ZWXVHNnJKREE?oc=5"
-    },
-    {
-      "headline": "Palo Alto, CrowdStrike, Security Stocks Called 'Rock Solid' Amid Attacks - Investor's Business Daily",
-      "source": "Investor's Business Daily",
-      "when": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUGdTN1R5aXpNMUdNVFZlN0VtUDhhREdrZjJPZWZOUktBYlJST3cycG9Ia1h3dzVBYzdlZWhDVUJXVVJpRWRxZUZnbER1TVlTSG1CT3czeVExWWFCMVI2ZDVPeDlCRG8zSTRtRzFrQTl5ckZMb0RodU4zQ2hUajdzODJrX0Zmd1gtcDZJeXdvLXNwbFR3NXJiT1NsTWZYenBUcWdMbl9VNWNfNjFVRGlTcA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONXJYQkFiUElkQXU3Z0JMbjJiUTZCQ1JkbDJiZTAxVkJLbXhRX2ZsbUlSMXUyWEdpcmxiQkxiODFpWV9vd0IyQjhXX0dZbUFScVdZNEVXbUhKZjZMbUxYLTFCSFR6UTc4cDFCbVJRQ2NWX3pzV0lmSnZpNjdzRkJab3ZjWWFVaURkZklkanNOT3F3aGpKRndRQUNIczYzcnZEYW5ROVl2Nzcxb3ZtaHh5YS15MkktRjZhQjNCcng5blctWllPd0tiSEVpNDkxZVAxMWUxOHlBZXhSemFYVGc?oc=5"
     }
   ],
   "insight": "Tracking CrowdStrike (CRWD)."

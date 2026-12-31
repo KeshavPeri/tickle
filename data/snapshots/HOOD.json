@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-30T08:05:35.449Z",
-  "builtDateUTC": "2026-12-30",
+  "builtAt": "2026-12-31T08:06:47.204Z",
+  "builtDateUTC": "2026-12-31",
   "source": "yahoo-finance",
   "1m": [
-    67.91999816894531,
     69.30999755859375,
     73.83000183105469,
     75.41999816894531,
@@ -24,10 +23,10 @@
     75.76000213623047,
     76.63999938964844,
     73.83000183105469,
-    72.06999969482422
+    72.06999969482422,
+    70.27999877929688
   ],
   "6m": [
-    103.25,
     97.19000244140625,
     93.47000122070312,
     98.69000244140625,
@@ -158,10 +157,10 @@
     75.76000213623047,
     76.63999938964844,
     73.83000183105469,
-    72.06999969482422
+    72.06999969482422,
+    70.27999877929688
   ],
   "1y": [
-    115.44999694824219,
     113.0999984741211,
     115.20999908447266,
     123.23999786376953,
@@ -411,12 +410,19 @@
     75.76000213623047,
     76.63999938964844,
     73.83000183105469,
-    72.06999969482422
+    72.06999969482422,
+    70.27999877929688
   ],
-  "lastClose": 72.06999969482422,
-  "oneYearReturn": -37.57470627986748,
+  "lastClose": 70.27999877929688,
+  "oneYearReturn": -37.86030085988202,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Robinhood Markets, Inc. (HOOD) Falls More Steeply Than Broader Market: What Investors Need to Know - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVlBWNTJHTlY4Y3BsZ3REaVl6dDVlN3M3d0xXdkZzRDk3X3phbHVBbEJYSHl4Q2xpU3Y4RnJGR1FSTkROV3NuVXBfT3Byb3BydThXa194VnAzNC1ReER0c0RkaHpDMXkxUDRCeDBnRVJ3MmwtZ1dFbUdXM3lTb3JveXJCV1UyWmFYWXVqa3lWRTdmQVdFdXNOSndqcnVZUQ?oc=5"
+    },
     {
       "headline": "Robinhood Markets vs. Toast: Which Stock Is a Better Buy for 2027? - The Motley Fool",
       "source": "The Motley Fool",
@@ -424,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVGNMR3oxV0Y0UGFJM0g2YU4wZFQwdHR5enBFeFBRSk1wNUJ4dkVLcGxYRUNyUkZGOEZCbE04aDVxUTctTmEyQmRfNWpHakJtUTU0RGd0Ry1UbDFpeUtxaTZuM041RVFCZ2l2UF9KU0NndmZxaHRlMGdsdFd3aVU2TG44c0ltNXRJdkdLd3psaGw5TGhWdVZmQXJ6UFgwTFdXZUZRSHh2LVRsQkN4Zjd2S2FrRnNUb1E?oc=5"
     },
     {
-      "headline": "Robinhood Stock Is Riskier Than Its Record Quarter Looks - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVV2Ty1JRHVQMkxJVk53QWtQYkxRVGc0QUdYTHpiZDlaeDhDRGhhMThWVE11TEVRaGpEalBBQ2ZHRElGbWo4QWw3bXRvdUNtTFhsa1BTN0ZvUHd3TUhmdVhTVnI5YTBha3hJdE54aWk3SmkxSVAwMlBzNWIzbGRIaWtEeWZuZDFmUWVTSVBhVThXc2pBeUEzT2lIWk5ESHhvN0cxQWNn?oc=5"
-    },
-    {
-      "headline": "What's Going On With Robinhood Markets Stock Thursday? - Benzinga",
-      "source": "Benzinga",
-      "when": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVk5oc0x3SnFTWnNRekV6ZVlHd2gwRGVGM2R5WGJsUW9KOTE3dER0d2JYSk9yZ1c0Z3hXVEJ0SjJOcWt1TGJqR2xDcGhlUTBpei1PZ3VOa3E5dlVQUzRpT1NPWlNfNVhpR2pFY1dfQUJ6Njd4Y1BTOUdkYzFrQmxWV3VxREtlcU41eUVXOTFtLXJZTDJFQlRXblhvQ1JUa25jRlNteGZUUTRfNVFNdm0zTUJ2ajZHUWxZRnM0NjNvWkUyNkVrYXBv?oc=5"
+      "headline": "Robinhood Plots a Tesla-Style Payout—How Many Billions the CEO Could Get - Barron's",
+      "source": "Barron's",
+      "when": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUE1hbEc0UDlPQXZ3b3k2b1RYOTlZWnFNM1pwWG1ieldBRjRwZFgweHpjMWNaMEJ2QUtfRWV5X3JOcHlJdjZjU05MazR2anBSTDlaRTB4SEFnczVuVzBRNmhEeDRwbjhVUlNZbGJmYllmWEoxSWEzV3NfRzNGTEswZkctQQ?oc=5"
     }
   ],
   "insight": "Tracking Robinhood Markets (HOOD)."

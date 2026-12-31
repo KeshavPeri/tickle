@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-30T08:05:30.399Z",
-  "builtDateUTC": "2026-12-30",
+  "builtAt": "2026-12-31T08:06:42.794Z",
+  "builtDateUTC": "2026-12-31",
   "source": "yahoo-finance",
   "1m": [
-    311.6000061035156,
     316.0400085449219,
     322.5,
     323.989990234375,
@@ -24,10 +23,10 @@
     309.44000244140625,
     311.5,
     315.9599914550781,
-    315.19000244140625
+    315.19000244140625,
+    310.75
   ],
   "6m": [
-    317.239990234375,
     316.8299865722656,
     329.44000244140625,
     318.5299987792969,
@@ -158,10 +157,10 @@
     309.44000244140625,
     311.5,
     315.9599914550781,
-    315.19000244140625
+    315.19000244140625,
+    310.75
   ],
   "1y": [
-    234.5366668701172,
     232.76390075683594,
     236.20468139648438,
     239.6938018798828,
@@ -411,12 +410,19 @@
     309.44000244140625,
     311.5,
     315.9599914550781,
-    315.19000244140625
+    315.19000244140625,
+    310.75
   ],
-  "lastClose": 315.19000244140625,
-  "oneYearReturn": 34.388369480817104,
+  "lastClose": 310.75,
+  "oneYearReturn": 33.50437889620808,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "FedEx Corp. stock underperforms Wednesday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLVRVSlpJZmFuYkY1X3B6RmZMeGlKazlWUHBaTlZaVF9NWjVNMjRZdXJ1aENKQ0pGWnkzMTNNOGN3S2d0OU9ubnVya0RoUC1PajFScjRBNUNFb04yRmE3OFA5cVFKMkpmZFB2T193eDlJTEI3azdjQmp2aXd0ZWtWSkdfa09taC1mOXlEVlAtMGVIYkpGdDQ1VzdtUEpNVmpRX3NpYi1nVjY0bE95WDFsb2d6WURsNFQ3WTUwM01mMXdsc3BaYVAxWTc2Q2xUV0toeG5ZODIxQlA0OG43SzZPSQ?oc=5"
+    },
     {
       "headline": "FedEx Stock Has Gained About Twice as Much as UPS Stock in 2026. Here's the One I Think Looks Better for 2027. - Nasdaq",
       "source": "Nasdaq",
@@ -424,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHI5N2hHQno5TG9CSGE4eGFBTDViSUVfSUFoRjdjdnhJZnhFMjlnVkZxQ2JMS0Y5YXpkaUdlczV4TVZWSVBKdlRhNnRvLUNnN0dSeUxBam1ZMzZmODZrNTVaUGd3SERZcG54c0swbmhiWkpzNDN0Qm1EMS00ZWl4a1ZOYzZvSGtyZzAzeXdqSWxOWUtLTXA2ZXA2V0c0ZHpGOUJKcUE5YmZyNVpfVmhFSE1tS1lfeDEtbXNlYURMcw?oc=5"
     },
     {
-      "headline": "FedEx Freight Holding Company, Inc. (FDXF) Stock Price and Data - Business Insider",
-      "source": "Business Insider",
-      "when": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uUDZCRVcxZmdTVnR6eEZKODFwVGN6R2l6a0I0bUIwUDlYQzh0aWZ2cG5zclY1NUlYNEE4OXJSWGxsU2FmbDR0QU5EenRSOXBySFRDaHJDbHJoWU5hbkdNd1hoZFZVdnY5?oc=5"
-    },
-    {
-      "headline": "FedEx Corp. stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTkt0MGt3WWNZWldMZDJmaHVKOFlHZmxWc1FqMF90RUYxU05LZ0dVYWpKWjRyMWhaa3JrRlA2ZGRNSTM2MGx0MDFEZjhEWlRrUUpqYm1yc2kwTGw0WFJuZmQ1RG94SXBkaFllbS0ycVVha0lQU2tvbGUyOEtEUTVNRWtFTDEyX29EVWZFYlBSU01XRmZiS09VTmd2M3VLQk9sMXEzTk9Zc19fVG52UTdRMzA5UnZlLVU5X0txNGg2emZfeUZjWmZKTXp1Mk15VDRSbk56U1lXWQ?oc=5"
+      "headline": "UPS Stock Is Up 9 Straight Days While It Fights to Get Its Packages Back - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "when": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTlDVENRN2RUQnhpbTNpaTVrOWhGVW1nazFJczI4TVo1Rzc5LUp3TmdwdHlaNW8ydWpac050RFc5cTY0c1k2ajhjanBtZzZ6dXdPQlAyaE5qRUxuRVp6emtKR3M1cHVLSzV1MlNqb2xZc3dwMWFpZE5FUkZ0TDBuRWlEbC1uY296U0d3U3NfYzI5Z25sTThNY25INFNZZzR1SHN1RU40V1J3SkZZTWRyVllCLXFORHc?oc=5"
     }
   ],
   "insight": "Tracking FedEx (FDX)."

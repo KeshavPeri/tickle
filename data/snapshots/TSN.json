@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-30T08:05:53.778Z",
-  "builtDateUTC": "2026-12-30",
+  "builtAt": "2026-12-31T08:07:03.943Z",
+  "builtDateUTC": "2026-12-31",
   "source": "yahoo-finance",
   "1m": [
-    63.20000076293945,
     62.79999923706055,
     61.650001525878906,
     62.869998931884766,
@@ -24,10 +23,10 @@
     63.099998474121094,
     63.68000030517578,
     64.08000183105469,
-    64.55000305175781
+    64.55000305175781,
+    63.7599983215332
   ],
   "6m": [
-    57.41999816894531,
     57.810001373291016,
     57.79999923706055,
     58.54999923706055,
@@ -158,10 +157,10 @@
     63.099998474121094,
     63.68000030517578,
     64.08000183105469,
-    64.55000305175781
+    64.55000305175781,
+    63.7599983215332
   ],
   "1y": [
-    59.18000030517578,
     58.619998931884766,
     58.040000915527344,
     57.130001068115234,
@@ -411,29 +410,30 @@
     63.099998474121094,
     63.68000030517578,
     64.08000183105469,
-    64.55000305175781
+    64.55000305175781,
+    63.7599983215332
   ],
-  "lastClose": 64.55000305175781,
-  "oneYearReturn": 9.074016084640641,
+  "lastClose": 63.7599983215332,
+  "oneYearReturn": 8.768337569608303,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Tyson Foods Inc. Cl A stock outperforms competitors despite losses on the day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZDJVRTlQMEt2TVQxRm55cjFkQUpjQmxsd2YtdG80Y0RwWk93bXVYeVVjUmVVZkJWZ0k4OGdhSjZqQVpLRGJKYloyVVpFa1FCOXoyNkxFN3NVUTRITVFBa012YVY0bWJ6WThnVmtHVHU3bEI0b2Y5dGpBbGJCOWcyQkVqQkcyVFNPRDI0SU95bnBLQzQwd281b2V0OEZLWXJ5WTBraDI2Zm1POUJKUFVONlZBZXZZdWdvdDQ5YzRYdjNkTzRHNURCWG1QZUQyeGpndWdqeG96MWVoVzA1UTIxelZuR0EwUmphOFE?oc=5"
+    },
+    {
+      "headline": "Tyson Foods (TSN) Suffers a Larger Drop Than the General Market: Key Insights - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMmpzRUhIczNmVC1hYTZ3LW0xNXVsSFY1WE4zaENSUFJjZWRqMmVEY29jTERuczF0ekZJSk83dFZLQ290RzRWRnRKa1JLZ3Noc0VFcGY3N0JUTWhOWmhtSGd4N3l5X2s4c2ZRVTlydkNVSm8zMnVKY1VIM2RoY1BtS21ZVXhJc3RnTzB2MzNoSU8tQklPcFk0Y19XYw?oc=5"
+    },
     {
       "headline": "Tyson Foods, Inc. (TSN) Stock Price and Data - Business Insider",
       "source": "Business Insider",
       "when": "2026-12-24",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2XzVwNVVXcl9VdjcxMkJmbk1kSmJFcDNGT3BmZGZEQnBsZ1IxX0J0Wmx6eERVTHR0RS0yMnBoSV91dkxnVGViaGhTc1JjOW1LQ3BXLUcxVnBZc3BxdXBFQU11TFpjdHc?oc=5"
-    },
-    {
-      "headline": "Tyson Foods (TSN) Stock Dips While Market Gains: Key Facts - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjUtZDYtcFV4b2ZCTlpJbFU4dC1FRUdKQUhNelFocVQ5T2NFWkpUY3RNQ2VHUzNMN2JGYXQ2UGpldjJ0Z0VPSUxxZkxGTG1jWUx6SWJoUG8zS2xBRDRzdXNOUlNrNEdGNXJfWmRoY3Vzb0EzbnFLZzJEdnpHZVJjbk92ZXMzYnlJM0NKRjJaaEtNUUV0dVE?oc=5"
-    },
-    {
-      "headline": "Tyson Foods Inc. Cl A stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdVQtLVJOcUNZT2VZbnoxdXdUamV3d0Qxc0JJdDA2N0hBQWhoek5XYzRDMnItblVoUTNoVW0yTEdMdVlFNlFrN2p1MWV5VVB5NGFocGRRNjlYeFpIcVpna05MazYxMzQ1WVhsVTVnWWdGWXVoNXozSGVqeFFZV3NjLUozLXluckwtbmtJRTFOM3pJbFlRaDRPRjNIWTRjOGtFemlITFM2TmdOalBGNklZRXRCNWs2XzRNdklHWFJjdWgzSUNDTDhPX1RLN1ItTnFmdlhmWVZPMnR4eU5fTEk3aWFXRmk?oc=5"
     }
   ],
   "insight": "Tracking Tyson Foods (TSN)."
