@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-31T08:06:53.160Z",
-  "builtDateUTC": "2026-12-31",
+  "builtAt": "2027-01-01T08:36:48.287Z",
+  "builtDateUTC": "2027-01-01",
   "source": "yahoo-finance",
   "1m": [
-    61.939998626708984,
     64.41999816894531,
     61.83000183105469,
     66.83999633789062,
@@ -24,10 +23,10 @@
     67.30000305175781,
     68.04000091552734,
     67.37000274658203,
-    65.9000015258789
+    65.9000015258789,
+    65.04000091552734
   ],
   "6m": [
-    92.4800033569336,
     94.12000274658203,
     87.93000030517578,
     89.05999755859375,
@@ -158,10 +157,10 @@
     67.30000305175781,
     68.04000091552734,
     67.37000274658203,
-    65.9000015258789
+    65.9000015258789,
+    65.04000091552734
   ],
   "1y": [
-    63.720001220703125,
     65.02999877929688,
     67.05999755859375,
     74.87000274658203,
@@ -411,12 +410,19 @@
     67.30000305175781,
     68.04000091552734,
     67.37000274658203,
-    65.9000015258789
+    65.9000015258789,
+    65.04000091552734
   ],
-  "lastClose": 65.9000015258789,
-  "oneYearReturn": 3.4212182413886745,
+  "lastClose": 65.04000091552734,
+  "oneYearReturn": 0.015380803349565887,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Microchip Technology Inc. stock outperforms competitors despite losses on the day - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdkE4MTJ1U1hwaFlkZGJzcUllczlLRFJHZXVEVnctQnlvamRBYkpEa3F4UXdHZnMtTWo5d0E4eWVETnk5SnZGY0tHemFESldITzl5aHM4UGp2QWQ5X2x0YlptVno1Q0ZGbFE5bExsNGJvRFJPTXJBbGxIRnFpczVHTm9MZWtuNDlXcmlQVXplc2dpVUJZRHNral9JN2ZfSWZGRXZULWlua0VTLVd5ZktWSXpDSTlpRS1GZVdYYzRHemQ2ZzRJM2MwQkpXT0NlOUlUODhHWmUzMTJ2NWdrb1p2ckRCUkdFZXZIamM1d2RGZw?oc=5"
+    },
     {
       "headline": "Microchip Technology Crash Is Your Opportunity For 2027 - Seeking Alpha",
       "source": "Seeking Alpha",
@@ -424,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0dXdl9aMjBVY19JWXlTRFdEQmlrWVNvOU5pLXVpSExrRXpFLXhhUkY5WlJCQmlZNzRfOEd5TXJoRFc0SVdBMllrT1pDcllsODR3X1BlQ0hla013SXlRdU1XUC1rbi1DOWlTdXhMQjNaOXBaejE5X3R6d2sxRXJWNkZpbnd4YWZXVWhaTkNibUJwV1pYZXhrWlVybE4?oc=5"
     },
     {
-      "headline": "Microchip Technology Inc. stock outperforms competitors on strong trading day - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSUJ5YTJHaGRtN29kMl9rZWR0aGlKTUJxNF9PNHhFNGV4MC1vcWE2b2RuV1ltQzBGLXFIemlRV3ZlZlV1S1lQbEJZa2xFaEpHY2ZHVE1ILVBnZGRBSWVUZjZVYXRqaHBCSXBoLTZxbGpIbU9aZ01EYW8wV0ExMDhuUW8wMVliY0szQWtFZXZnQnVSdUdwbzFDR2VTYUt4SUNMOGpKVzU5NTE0dldWOEpsdDJESW42dFZwZ3Qzb2V5UlNTTElpV3RIZ2pSZUZyX0ZFNFg0TXBGMFk2bklrOGFVSkVNMlJXTkZWOEE?oc=5"
-    },
-    {
-      "headline": "Microchip Technology (MCHP), Why Is The Stock Getting Fresh Attention? - Simply Wall St",
-      "source": "Simply Wall St",
-      "when": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNWxpQzVBM09OOVpHZE1iR0Q5cm5yS0dneWF2Yjl5X3NDN01FTm9RMDJQWUJMcFdqZG1Ed3JYMzFtNHhFOENWWEkxbzcyRFdJUGVJTW9ONzVvUFJ4Tjh5MUlKR3RZT3lxREFHd1poNDR2VWRRNUl1czQtVktmSGxHSEFWSFlVWHBjS1RRaER5MUwzZDRNWkx1dmR1VjdXYXd2SUwyNHZybGVxaHE2TUUxNXlKOXJmVExid1FMaVB2OVdoV1FGUWFPTUlaSFp5S3NuOG5MNUdxZS1CVHRuZFE?oc=5"
+      "headline": "Microchip Technology (MCHP) Stock Trades At A Discount To Cash Flow Value - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "when": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdk5vZGtRZHRTSEFLcmlwbzh0b2RPcHZVdHlsRnEyNmkxVGE1b1B5WXRWbElWdmtLbDg1a1c5cHlzQ1c1Ulh5eHozZE95UzFFMzVmZjg5dFFod3BXc3VMaEJoX2lyTi1aS3I0S3dJdG5iMzI2MVZLU285VTJ0QTZzNjh4TXpLOWoza1JhT2R1cEJybFdOMEpoOUpHbFNLM1V4QkdZOEN3?oc=5"
     }
   ],
   "insight": "Tracking Microchip Technology (MCHP)."

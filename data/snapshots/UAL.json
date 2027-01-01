@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-31T08:07:04.620Z",
-  "builtDateUTC": "2026-12-31",
+  "builtAt": "2027-01-01T08:36:59.423Z",
+  "builtDateUTC": "2027-01-01",
   "source": "yahoo-finance",
   "1m": [
-    106.79000091552734,
     107.18000030517578,
     106.98999786376953,
     108.94999694824219,
@@ -24,10 +23,10 @@
     108.29000091552734,
     108.0999984741211,
     107.87999725341797,
-    109.94000244140625
+    109.94000244140625,
+    105.30999755859375
   ],
   "6m": [
-    130.5399932861328,
     134.61000061035156,
     136.11000061035156,
     135.19000244140625,
@@ -158,10 +157,10 @@
     108.29000091552734,
     108.0999984741211,
     107.87999725341797,
-    109.94000244140625
+    109.94000244140625,
+    105.30999755859375
   ],
   "1y": [
-    111.81999969482422,
     113.01000213623047,
     114.88999938964844,
     117.52999877929688,
@@ -411,12 +410,19 @@
     108.29000091552734,
     108.0999984741211,
     107.87999725341797,
-    109.94000244140625
+    109.94000244140625,
+    105.30999755859375
   ],
-  "lastClose": 109.94000244140625,
-  "oneYearReturn": -1.6812710235635848,
+  "lastClose": 105.30999755859375,
+  "oneYearReturn": -6.813560244299946,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "United Airlines Holdings Inc. stock underperforms Thursday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaEE3cl9uT1FOUHlwSlRvZEJLTVRoY3FwTDRWQmhyS2FCVXpWamh6bW8zRmJNbUJIS1pzaFpCdUg5dUwtaTNqLTRqZGVQNTRFUFRvLXV0cHpVQjc1U2VYOHBUNnQwNG90UzJZSjV2TnQ0cXdwRGJxdlVQQ1JkQUdJN2hmLWFWWks5b1dKOVRKbzVUVktTUTRDbC1tTHlGdDJHaUdreGhKczRKTTQ1bTN1OUx0UG10VUlaUWlIZmdEblhrOHRxZVRKVzdQbU5VRXlBY0tsS3E1U3NHRG5kMS1J?oc=5"
+    },
     {
       "headline": "United Airlines (UAL) Stock Still Trades At A Discount After A 162% Run - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -424,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNDA4Y2NDZUFiMmV4cEcydGJILTBlMDRFZ2JqbGVfTHNGZ0pEWG1reFpTU1NFbnRDSWlNZ3BVVGY3cHpMc2hlRm90eTItNDlXaEh1SHZzZkI3SkZuQS0wZUlaNWN5NFREcER1c2xrZ28tcERiRHdSTFJVeDZNeG1iUHlLTXFoU3c5ekJ4M1NpNUU5alNaU19PM3gxS00?oc=5"
     },
     {
-      "headline": "Third Quarter Results and Fuel Costs in Focus: United Airlines (NASDAQ:UAL) Stock Sees Elevated Volume - kalkine.ca",
-      "source": "kalkine.ca",
-      "when": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX2haQmNXQlJHN1Vpa0daYkRRYUwtaUViNHdLRVA4Ry1xcW1ickRlclRvMm9vSzJnS1hfTllqWDZWMVRmQjViY0xGOWwweW1OMmdQNm03ZmdiUHJsaDdheE5GQlJMV3pPa2NYT3ZoemxxZUNUUmRNTlRVdWhEdW16WS1ZNmozUmJBOElwbzZDVjRoTXpDZ2haUUh4elV6NS1Qb1F1SkZ3d1JyTDlzMnowd3hwRE1Pd2pkYURjZVhJNDF3VGZDYzdKUw?oc=5"
-    },
-    {
-      "headline": "United Airlines Holdings (UAL) Names A New IAM Director, Is It Still Below Fair Value? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "when": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTEJ3V3UwZmNxWkFjNzFTeHlFb0JCUXc5aDlpRm5oeHdhWWZiaTQ0VjU2a2dGQUtKODJ5bl9KYWdfOFIyTDhNMlY4Zm9sZnAwZ2QzaEczeW9iREFGcEtHNUJHSTlOTlJqZ2xCRG1ZTGhYVDZfZ0xhVnMzYThSdEJHM2JZZ3lKeWlWcC1fMmhLdktFQUhMRkxKWlRGT2V6S2FT?oc=5"
+      "headline": "UAL Fairly Valued at $107.5: Is United Airlines a Buy? - GuruFocus",
+      "source": "GuruFocus",
+      "when": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMU9QNUdCTW1MYklGMDlRdE03MjZPcGtVTkZWMFVKekVVdklrc2ZWMTEtaUhpbFpiQ1FxX25NRktZTjh5OWx4ZGtaamNrQzR6NkhINXdBb1FPNk5ta2ZoMHFzay1NTE5zVzBNbkhvWGhteHVUTUY5b01LZXgtTTVzSVFDbUU2TVBzcTEyMkxmMloyZXc?oc=5"
     }
   ],
   "insight": "Tracking United Airlines Holdings (UAL)."

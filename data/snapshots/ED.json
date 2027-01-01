@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-31T08:06:39.175Z",
-  "builtDateUTC": "2026-12-31",
+  "builtAt": "2027-01-01T08:36:33.694Z",
+  "builtDateUTC": "2027-01-01",
   "source": "yahoo-finance",
   "1m": [
-    119.08999633789062,
     117.94999694824219,
     119.37999725341797,
     120.38999938964844,
@@ -24,10 +23,10 @@
     118.08999633789062,
     117.77999877929688,
     117.87999725341797,
-    116.61000061035156
+    116.61000061035156,
+    115.80000305175781
   ],
   "6m": [
-    110.72000122070312,
     110.76000213623047,
     112.05999755859375,
     112.29000091552734,
@@ -158,10 +157,10 @@
     118.08999633789062,
     117.77999877929688,
     117.87999725341797,
-    116.61000061035156
+    116.61000061035156,
+    115.80000305175781
   ],
   "1y": [
-    99.31999969482422,
     99.98999786376953,
     98.5,
     99.31999969482422,
@@ -411,12 +410,19 @@
     118.08999633789062,
     117.77999877929688,
     117.87999725341797,
-    116.61000061035156
+    116.61000061035156,
+    115.80000305175781
   ],
-  "lastClose": 116.61000061035156,
-  "oneYearReturn": 17.408377938636225,
+  "lastClose": 115.80000305175781,
+  "oneYearReturn": 15.811586684428654,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "Consolidated Edison, Inc. (ED) Stock Forecasts - Yahoo! Finance Canada",
+      "source": "Yahoo! Finance Canada",
+      "when": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdlMwcGw4azV0VEl6U21zamtDdFJrMEdOSml6SkdoQXRLZDUzbVVFZFdMTFpKSDAyaVphMzdYSHhHcWQ0UWN6SlJORDVrR0xTMmI5UDh2ZTJvQ3N3QWlsdkZTa3pKZ0pGeTUyTFhTY0F2OVhrWEN4TXlhaVhhYmVlZF9zQk5qNWtWUHo0aw?oc=5"
+    },
     {
       "headline": "Consolidated Edison: The Price Of Playing It Safe - Seeking Alpha",
       "source": "Seeking Alpha",
@@ -424,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVVlTS1qYVUtbmtMcW9PdUViOXBPXzlaZFlGbm1ySFNWODdxNmR6cHFQVllQbGIwVnN3ZlcxbFNZYU1wSjdZUWF3WEJwOTVnTFFDUXRhRHJJbzNXVk5pSnlKakNfa2lOQ2stb1N0MC10eVpkcTdFVmFWT3M2djBSRG0zYmQ0cF9GUFVrbnJFVUE4TGs?oc=5"
     },
     {
-      "headline": "Consolidated Edison Inc. stock outperforms competitors on strong trading day - MarketWatch",
+      "headline": "Consolidated Edison Inc. stock underperforms Wednesday when compared to competitors - MarketWatch",
       "source": "MarketWatch",
-      "when": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWmtld1UxUHBkUXB0Z1NWeG9lakwzQVJOYmpOandkaWdoSm1wbjFXRDhzSWRrNU5RMW83RlVRWDU3ZDBHVVdWT25FbEFWYm53RHlEWGlld1dmY0t0alhCVzlIU1RxVF9ZNjgwTWpBNGUtSTlqbm8tZnExU19ZZXAzOFZyc3ZBNTl4QjNrTEtRd1NjbHAxbzJQS0k0QWlyUHoyQXF6OXZUQUY2bWRaSnNvMl9KTXVkemhacGFveDVkWDhTY0dVQkEwSXk5NDdfQ053?oc=5"
-    },
-    {
-      "headline": "Con Edison Stock Is Having Its Best Year Since 2014 While Constellation and NRG Sink - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "when": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc0Z3R3A3a1Rkc1dobFhBMTFsTzlkNXh6SWpvbXRCTlBudWp2NTNoU0ZIZURFVTVNRnQwRHo1TkhNMGUtY1ZWOURkeVRTWmthM001MzMyemRmQXFqdFViMTZwX0wycnl1d2VETk1ZaDlJZjVHdm9pMnNlV2xxTFVhelUxYVJSSmZzNTFPOXExNjRGcUVKaGczTkEwU1F6Tml5NV9JSjc0aW9CdmxCc3JKeVRpSnc4eUVrMjBRdUVXcHFmNFR5ZDVF?oc=5"
+      "when": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOS21SNkMzRXlhMFM5dGl5WHViOWVzUnhhUlNPSnhoXzhOU19SSzlnM1lXY19JYkdtYy15NWc3ZTVmckpVeHk2b3l4clZLc0plRktoZ1NyZDNXX1RvOEhqRHNJLTVnTnJrQUpTMWJmNVFwQjhYOFVfUlR4RHJ6LXFQNXozbmJWbWpINmF4YjRmNTNrVERJNHVzbk1ZaHdvYTIxUGQtTW9NUUZRbm04OXREUmxiYkRFZFkyaTRlemEtMG9JMVdWQjcxTEpxNE1mRGxOR0ROTl9XSGs2MXRWdmN4bFFmcDlLb1JJbG1iVVNuVDBRQQ?oc=5"
     }
   ],
   "insight": "Tracking Consolidated Edison (ED)."

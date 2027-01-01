@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-31T08:07:06.295Z",
-  "builtDateUTC": "2026-12-31",
+  "builtAt": "2027-01-01T08:37:01.191Z",
+  "builtDateUTC": "2027-01-01",
   "source": "yahoo-finance",
   "1m": [
-    77.75,
     76.8499984741211,
     77.33999633789062,
     76.62999725341797,
@@ -24,10 +23,10 @@
     74.86000061035156,
     74.9000015258789,
     75.16999816894531,
-    74.79000091552734
+    74.79000091552734,
+    74.5999984741211
   ],
   "6m": [
-    70.05000305175781,
     69.29000091552734,
     71.2699966430664,
     71.01000213623047,
@@ -158,10 +157,10 @@
     74.86000061035156,
     74.9000015258789,
     75.16999816894531,
-    74.79000091552734
+    74.79000091552734,
+    74.5999984741211
   ],
   "1y": [
-    70.12000274658203,
     69.36000061035156,
     70.70999908447266,
     69.98999786376953,
@@ -411,29 +410,30 @@
     74.86000061035156,
     74.9000015258789,
     75.16999816894531,
-    74.79000091552734
+    74.79000091552734,
+    74.5999984741211
   ],
-  "lastClose": 74.79000091552734,
-  "oneYearReturn": 6.660008536826462,
+  "lastClose": 74.5999984741211,
+  "oneYearReturn": 7.554783474133207,
   "marketCap": null,
   "topNews": [
     {
-      "headline": "W. R. Berkley Corporation Names Stacy M. Paquet President of Berkley Program Specialists - Yahoo Finance",
+      "headline": "W. R. Berkley's Quarterly Earnings Preview: What You Need to Know - Webull",
+      "source": "Webull",
+      "when": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mb3VhYlFSTWpoaXVBU01qUUR1VGdYMzlZWmlhOGZ1ajlDSmpGX3hhMkhrb2o4a0U1WGF4Z3dIc2d6S19TUHhEMVhHdF9sc2NISzRqV3V3Ml8?oc=5"
+    },
+    {
+      "headline": "W.R. Berkley Corporation (WRB) Stock Price and Data - Business Insider",
+      "source": "Business Insider",
+      "when": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZSXNQaDlBTERPd2lRcTMwRDBMTmpaRDFtTVpBaTQ5cHh6S09Qb2w5UWVaYmg5clJUd1ltR0hwZWRqVkEyUk92N0xwN0ZGbkxybnR6TUd5clBHWjhxLUFobTh2OE15ekU?oc=5"
+    },
+    {
+      "headline": "Is W. R. Berkley Stock Outperforming the S&P 500? - Yahoo Finance",
       "source": "Yahoo Finance",
-      "when": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcGhxTFREYzJtMDJBTDhHR2UwUFVhdzVYRjVnTnRpVllNcV9tOVNtX0R2Y2l1eXNqV3luZDF6dlplRTJIOW94S0J3SGJmSEVVdFRhNjJUN1ZqRy1tZzNzSndQZV9JOURURUdwRzBiNzAyaWtnQ0x1cWFCdmVFUTVRMFJoaGRPaGR5Vm0ySjZfUzVTcHdDNjQxRWRR?oc=5"
-    },
-    {
-      "headline": "W. R. Berkley (NYSE:WRB) - Stock Analysis - Simply Wall St",
-      "source": "Simply Wall St",
-      "when": "2026-12-26",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1od1pOQzhBMVlyT191X21RMWNEc0hOVHFrdXdva1lnR3pPWFhUQ2dQUzZlMXdkbThaS1U0QkxsWkMyUkwtNHdTc3k3R25pbXBVNXloeW1Xc0d2M3lHYkQ3TU5Hb0lzLXpwbjdRaGlXNA?oc=5"
-    },
-    {
-      "headline": "W. R. Berkley stock dips as Q3 net premiums written, ROE miss estimates (WRB:NYSE) - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "when": "2026-10-19",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNWtXSkpNUUF2ZlpJM2FmZkFTeVJSc2VlaHFTNFRnMnB1ZzVRNkM1RWpfSG9jQVJ3MzVDZ0ptQW9DY0NDQlJmZmRTNDc2am11QWNPWVBvdUlYalNKZS1YV3JDMGg5WG1sdTFtZWtLZnZKWTFzSk1pa3o3eFgxZHUxa3VGSlIyM0FKOGpEM2hfYjlmVXBPZFZsZXpkNExYYXNOR1Jjd3BzWjU0UQ?oc=5"
+      "when": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYldHWHdvWVI1WVRhQktlT2VPMnVrX2swQlE3dFhoVUpsUmdGSUQ3T3BZcS1YZFdfS1E0UmR0c0w2NjQ5OUJOdzluanU3cEgxdjdhTnRSUUc1SU96OHllTkhwaGhsbHdTWF9WVTVxQms4akhONTNGYjFFTHJ6c1N1SHR0aUJsRHNYVUp0dDdlOUVVQkxITEVWMHBaZVc?oc=5"
     }
   ],
   "insight": "Tracking W. R. Berkley Corporation (WRB)."

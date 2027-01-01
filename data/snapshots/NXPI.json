@@ -1,9 +1,8 @@
 {
-  "builtAt": "2026-12-31T08:06:57.135Z",
-  "builtDateUTC": "2026-12-31",
+  "builtAt": "2027-01-01T08:36:51.939Z",
+  "builtDateUTC": "2027-01-01",
   "source": "yahoo-finance",
   "1m": [
-    257.75,
     270.2699890136719,
     263.510009765625,
     286.82000732421875,
@@ -24,10 +23,10 @@
     267.5199890136719,
     271.95001220703125,
     269.1400146484375,
-    266.29998779296875
+    266.29998779296875,
+    261.7799987792969
   ],
   "6m": [
-    294.05999755859375,
     298.6400146484375,
     277.0199890136719,
     278.3699951171875,
@@ -158,10 +157,10 @@
     267.5199890136719,
     271.95001220703125,
     269.1400146484375,
-    266.29998779296875
+    266.29998779296875,
+    261.7799987792969
   ],
   "1y": [
-    217.05999755859375,
     221.27999877929688,
     223.8800048828125,
     245.9499969482422,
@@ -411,12 +410,19 @@
     267.5199890136719,
     271.95001220703125,
     269.1400146484375,
-    266.29998779296875
+    266.29998779296875,
+    261.7799987792969
   ],
-  "lastClose": 266.29998779296875,
-  "oneYearReturn": 22.684967653278918,
+  "lastClose": 261.7799987792969,
+  "oneYearReturn": 18.302603137843658,
   "marketCap": null,
   "topNews": [
+    {
+      "headline": "NXP Semiconductors N.V. stock underperforms Thursday when compared to competitors - MarketWatch",
+      "source": "MarketWatch",
+      "when": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTEhhNnM2Vy05SlJpQjBlOXhvRTI4VmhMZmg4aWpqdDdNQ3ZjbUpENFV5WF9GV1lHRVRWOW1oYzhNejJVR2RSZjBhVzJBdmlzbnIxRUozTVl1ODBENm5saE9aZ1hjaVV6M2M3aXZ5enBYRU5DVDNIUFBSa0tfdEo5RU51dERDS0l2RVdyLVFCOVFuaDRlNkdVa2hULXNYNnl4VnRuYml4S0tqNUtqTkF6dWpERGxFQ2pyZEozTE1VZ3BYTm8wa3FaXy1kRE4yS2hWc2FCU1lCdG9HeWNtS08xOS1takVKTWtKT2Z6bDRXUQ?oc=5"
+    },
     {
       "headline": "NXP Semiconductors (NXPI) Registers a Bigger Fall Than the Market: Important Facts to Note - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -424,16 +430,10 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQWtvaFBqNVRPODI2SmJpd1VnRnVHNXhKMThUTVhTM3c2dGJOdXlwQS1sZFRGbUNhRy1ISktrSXkyYUpjTi1pOTFhNFloNXdXNjVieEE1ZDZBY3M4OGk4aXlidnktWjhneXQ2V1lidjdUb2RGTFBleTVtVHpWelJMeE1ydEZyY19oR0F5S3padW5sY3JjMG5UVDdWR05HRWZPZUktZUVyR0U?oc=5"
     },
     {
-      "headline": "NXP Semiconductors N.V. stock underperforms Tuesday when compared to competitors - MarketWatch",
-      "source": "MarketWatch",
-      "when": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQamJmUHA0RUhjOF95NFRlWmhPZ29zWFpZVEh6eU1UUm55YkwxV1dzNnE4SENzb1pxcmhXa2ZiWV9EbXYxZkxkVEtYZDNKSFJzb0dqUDBST2JZTTg3UFdkSGUwRl9iOEdVRnBJUkwwWGh6Qm52MHVDa25oWHRKOHVfbTNEdVNiNWVxV1N3SkI1aHJSeDd6emVaZlJZTjZjWjFVamI2bHhzeHk1RU11bFYwcWNRU0J3MldSMWd3YjE0djNGWmRKblNsZkdqMnZZRklrUVY2MXhNSzR4bEJ4aExKbThncFppMllzTk9sRUlR?oc=5"
-    },
-    {
-      "headline": "What Investors Got Wrong Before NXP Semiconductors' Rally - Webull",
-      "source": "Webull",
-      "when": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96Q3JXbEF5ZmU2ckhzUnN2UzJ1OVZzYndweFdQYl93aDF0X0V0emZYZm95ZG1JY1BVN3p1OE9Bd09Dc1ROMW9DTzJSZTFTcV85V2pLTUhGMms?oc=5"
+      "headline": "NXP Semiconductors (Stove Tokenized Stock): Funding, Investors, Team and Key Events - CryptoRank",
+      "source": "CryptoRank",
+      "when": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQRXNXOTZNc2tTMHBhUUJreVkzX0x1UmN3WlhlRTlfbjQ0MXE5YmZhdFBSQkdtMzdaQmtqWmE0Y0lYTWtXMGM1RTVhNTRHSVREYzVpejdBdmNZX29KaEF0ZFQ2RXdSQmNtMHk2R0NveTRqQW9KTnlj?oc=5"
     }
   ],
   "insight": "Tracking NXP Semiconductors (NXPI)."
